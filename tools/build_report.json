@@ -1,9 +1,13 @@
 {
   "volumes": 142,
-  "lessons": 990,
+  "lessons": 1130,
   "files_without_5_lessons": [
     [
       "6o-ano-arte",
+      40
+    ],
+    [
+      "6o-ano-lingua-portuguesa",
       40
     ],
     [
@@ -15,6 +19,10 @@
       40
     ],
     [
+      "7o-ano-lingua-portuguesa",
+      40
+    ],
+    [
       "7o-ano-matematica",
       40
     ],
@@ -23,11 +31,19 @@
       40
     ],
     [
+      "8o-ano-lingua-portuguesa",
+      40
+    ],
+    [
       "8o-ano-matematica",
       40
     ],
     [
       "9o-ano-arte",
+      40
+    ],
+    [
+      "9o-ano-lingua-portuguesa",
       40
     ],
     [

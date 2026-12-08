@@ -5551,6 +5551,356 @@ PACK_DATA.searchIndex = [
     "text": "ler, interpretar e revisar: gramatica aplicada ao texto ler, interpretar e revisar — gramatica aplicada ao texto: substantivo, adjetivo e verbo; concordancia nominal e verbal; sinonimos no contexto objetivo da aula ao final da aula, o aluno revisa o proprio conto da aula 4 identificando substantivos, adjetivos e verbos, corrige pelo menos 2 erros de concordancia nominal ou verbal e substitui pelo menos 2 palavras repetidas por sinonimos adequados ao contexto. ef06lp04 ef06lp06 ef06lp03"
   },
   {
+    "id": "6o-ano-lingua-portuguesa#6",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Poema: ler em voz alta e sentir o som das palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "poema: ler em voz alta e sentir o som das palavras o poema — leitura em voz alta, ritmo, rima, aliteracao, onomatopeia e o efeito do som das palavras no sentido objetivo da aula ao final da aula, o aluno le um poema em voz alta marcando o ritmo, identifica rimas, aliteracoes e onomatopeias no texto e explica, em uma frase, que efeito o som das palavras produz no sentido do poema (por exemplo, imitar a chuva, dar pressa ou dar calma a leitura). ef69lp48 ef67lp28"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#7",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Tirinha: ler palavra e imagem juntas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "tirinha: ler palavra e imagem juntas a tirinha — leitura de texto multissemiotico: palavra, imagem e balao; humor e ironia pelo duplo sentido objetivo da aula ao final da aula, o aluno le uma tirinha relacionando palavra e imagem, explica onde esta o humor (o duplo sentido ou a diferenca entre o que se diz e o que se ve) e justifica a sua interpretacao apontando um elemento do desenho e um elemento da fala. ef69lp05 ef69lp03"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#8",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Notícia: ler, entender e checar a fonte",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "noticia: ler, entender e checar a fonte a noticia — fato central, circunstancias, titulo e lide; fato x opiniao; checagem da fonte e da confiabilidade objetivo da aula ao final da aula, o aluno identifica numa noticia o fato central e suas circunstancias (o que, quem, quando, onde, como e por que), distingue fato de opiniao no texto e aplica 3 perguntas de checagem (quem publicou? quando? ha fonte ou dado verificavel?) para dizer se a noticia parece confiavel. ef69lp03 ef06lp01 ef67lp03"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#9",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Texto de divulgação científica: como o texto explica o difícil",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "texto de divulgacao cientifica: como o texto explica o dificil o texto de divulgacao cientifica — titulo, subtitulo, box e imagem; linguagem impessoal, 3a pessoa, presente atemporal e vocabulario tecnico explicado; como o texto torna o dificil compreensivel objetivo da aula ao final da aula, o aluno identifica num texto de divulgacao cientifica o titulo, os subtitulos, o box e a imagem e explica para que cada parte serve, reconhece as marcas da linguagem do genero (3a pessoa, presente atemporal, vocabulario tecnico com explicacao) e reconta a explicacao central do texto com as proprias palavras. ef69lp29 ef69lp42"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#10",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Crônica: o cotidiano virando literatura",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "cronica: o cotidiano virando literatura a cronica — leitura de um texto curto sobre o cotidiano; o olhar do cronista, o humor leve e a reflexao no final objetivo da aula ao final da aula, o aluno le uma cronica, identifica o fato do cotidiano que ela conta e o momento em que o texto vira reflexao, e explica, em uma frase, o que o cronista quis dizer sobre as pessoas — nao so sobre o fato. ef67lp28 ef69lp44"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#11",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Relato de memórias: a voz de quem lembra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "relato de memorias: a voz de quem lembra o relato de memorias — leitura de um texto em 1a pessoa; marcas de tempo, lembrancas e a voz de quem conta a propria vida objetivo da aula ao final da aula, o aluno le um relato de memorias, identifica as marcas de tempo e a voz em 1a pessoa, e explica, em uma frase, por que aquela lembranca ficou na memoria de quem conta — o que ela significa para ele. ef69lp47 ef67lp28"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#12",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Figuras de linguagem: o sentido por trás da palavra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "figuras de linguagem: o sentido por tras da palavra figuras de linguagem — comparacao, metafora, personificacao, hiperbole e metonimia: reconhecer a figura e explicar o efeito de sentido que ela produz objetivo da aula ao final da aula, o aluno identifica comparacao, metafora, personificacao, hiperbole e metonimia em frases e em um poema curto, e explica, em uma frase por figura, que efeito de sentido ela produz (aproximar, criar imagem, dar vida, exagerar ou substituir). ef67lp38 ef69lp48"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#13",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Pontuação: um sinal muda tudo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "pontuacao: um sinal muda tudo pontuacao — ponto final, virgula, ponto de interrogacao, ponto de exclamacao, dois-pontos e reticencias: o efeito de sentido de cada sinal na leitura objetivo da aula ao final da aula, o aluno le frases com pontuacoes diferentes e explica como o sentido muda, pontua corretamente um texto curto sem pontuacao e explica, em uma frase, a funcao de pelo menos 3 sinais (ponto final, virgula, interrogacao, exclamacao, dois-pontos ou reticencias). ef67lp33 ef06lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#14",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Coesão: os fios que amarram o texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "coesao: os fios que amarram o texto coesao — pronomes e expressoes que retomam, conectivos que ligam: como o texto evita a repeticao e o leitor sabe do que se esta falando objetivo da aula ao final da aula, o aluno identifica num texto curto os pronomes e as expressoes que retomam um termo ja dito, os conectivos que ligam as ideias e explica, em uma frase, o que cada fio esta amarrando — e reescreve um trecho repetitivo usando retomadas. ef67lp36 ef06lp12"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#15",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Variação linguística: cada um fala à sua maneira",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "variacao linguistica: cada um fala a sua maneira variacao linguistica — as variedades da lingua falada, a norma-padrao e o preconceito linguistico; adequacao da linguagem a situacao objetivo da aula ao final da aula, o aluno compara o mesmo recado em tres variedades diferentes (formal, informal e regional), explica por que cada uma e adequada a sua situacao e identifica um caso de preconceito linguistico, explicando por que corrigir com deboche nao e corrigir — e desrespeitar. ef69lp55 ef69lp56"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#16",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Anúncio publicitário: desmontando a persuasão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "anuncio publicitario: desmontando a persuasao o anuncio publicitario — leitura critica de pecas publicitarias: publico-alvo, promessa, slogan, imagem e os recursos de persuasao (imperativo, exagero, comparacao) objetivo da aula ao final da aula, o aluno le um anuncio publicitario, identifica o publico-alvo, a promessa e pelo menos 2 recursos de persuasao (imperativo, exagero, comparacao, slogan, imagem) e explica, em uma frase, o que o anuncio nao diz — o que fica escondido atras da promessa. ef69lp02 ef69lp04 ef67lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#17",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Charge: a crítica em um quadro só",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "charge: a critica em um quadro so a charge — leitura de texto multissemiotico jornalistico: exagero visual, humor e critica a um problema real; a diferenca entre charge e tirinha objetivo da aula ao final da aula, o aluno le uma charge relacionando desenho e legenda, identifica o problema real que ela critica e o exagero que faz a critica, e explica, em uma frase, o que o chargista quis dizer — e se concorda com ele, com argumento. ef69lp05 ef69lp17"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#18",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Os modos e os tempos do verbo: o que o verbo conta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "os modos e os tempos do verbo: o que o verbo conta modos e tempos verbais na leitura — indicativo, subjuntivo e imperativo; o efeito de sentido do tempo do verbo e das marcas de ordem dos acontecimentos objetivo da aula ao final da aula, o aluno identifica em tres textos curtos os verbos no indicativo, no subjuntivo e no imperativo, explica que efeito cada modo produz (contar um fato, dar uma ordem ou imaginar uma possibilidade) e usa as marcas de tempo (antes, depois, quando, hoje) para dizer em que ordem os acontecimentos aconteceram. ef06lp05 ef67lp37"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#19",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Oração e período: quem faz o quê na frase",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "oracao e periodo: quem faz o que na frase oracao e periodo — a oracao como unidade em torno de um verbo; o sintagma nominal e o sintagma verbal como as duas metades da oracao objetivo da aula ao final da aula, o aluno identifica, num texto curto, as oracoes contando os verbos (uma oracao por verbo), separa cada oracao em duas metades — quem faz (sintagma nominal) e o que faz (sintagma verbal) — e explica, em uma frase, por que a oracao precisa das duas metades. ef06lp08 ef06lp10"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#20",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Período simples e composto: frases curtas, frases longas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "periodo simples e composto: frases curtas, frases longas periodo simples e periodo composto — um verbo, uma oracao; dois ou mais verbos, duas ou mais oracoes; a coordenacao com virgula, sem conectivo objetivo da aula ao final da aula, o aluno classifica periodos de um texto em simples (uma oracao) e compostos (duas ou mais oracoes), identifica periodos compostos por coordenacao com virgula sem conectivo e explica, em uma frase, por que o autor escolheu uma frase curta ou uma frase longa num trecho. ef06lp09 ef06lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#21",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Palavras da mesma família: prefixos, sufixos e palavras compostas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "palavras da mesma familia: prefixos, sufixos e palavras compostas formacao de palavras — palavras derivadas por acrescimo de afixos (prefixos e sufixos) e palavras compostas; antonimos com prefixos de negacao objetivo da aula ao final da aula, o aluno desmonta palavras em base + afixo ou em duas bases, distingue palavra derivada de palavra composta e forma pelo menos 3 antonimos com prefixos de negacao (in-, des-, im-, anti-), explicando o que cada prefixo muda no sentido. ef67lp35 ef67lp34"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#22",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Ler nas entrelinhas: o que o texto não diz",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "ler nas entrelinhas: o que o texto nao diz inferencia — ler nas entrelinhas: o que o texto sugere sem dizer; pistas, subentendidos e a conclusao do leitor objetivo da aula ao final da aula, o aluno le um texto de enigma, identifica pelo menos 3 pistas que o texto da sem dizer diretamente, formula uma inferencia com as proprias palavras (\"eu acho que _ porque o texto diz _\") e explica por que a sua conclusao e provavel — e nao certa. ef67lp28 ef69lp47 ef69lp44"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#23",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "Bilhete: escrever um recado claro para alguém de verdade",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "bilhete: escrever um recado claro para alguem de verdade bilhete — escrever um recado curto e claro para alguem de verdade: para quem, o que, quando e onde; o bilhete como primeiro texto de producao do ano objetivo da aula ao final da aula, o aluno escreve um bilhete completo (destinatario, recado, despedida e assinatura) com as informacoes essenciais — o que, quando e onde — sem deixar nada importante de fora, e revisa o bilhete do colega marcando o que faltou. ef69lp07 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#24",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Carta pessoal: escrever para alguém querido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "carta pessoal: escrever para alguem querido carta pessoal — escrever uma carta para alguem querido: data, saudacao, corpo, despedida e assinatura; a carta como conversa escrita com quem esta longe objetivo da aula ao final da aula, o aluno escreve uma carta pessoal (12 a 18 linhas) com as cinco partes do genero — local e data, saudacao, corpo com novidade e pergunta ao destinatario, despedida e assinatura — usando o tratamento adequado a quem recebe. ef69lp07 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#25",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "Relato pessoal: contar um fato que eu vivi",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "relato pessoal: contar um fato que eu vivi relato pessoal — contar por escrito um fato que eu vivi: o que aconteceu, quando, onde, com quem e o que eu senti; a diferenca entre contar e inventar objetivo da aula ao final da aula, o aluno escreve um relato pessoal (15 a 20 linhas) sobre um fato vivido, com comeco, meio e fim, situando quando, onde e com quem aconteceu, e fecha o texto dizendo o que sentiu ou aprendeu com aquilo. ef69lp07 ef69lp51 ef67lp36"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#26",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Poema autoral: escrever versos com ritmo e imagem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "poema autoral: escrever versos com ritmo e imagem poema autoral — escrever um poema em versos livres: ritmo, rima, imagem e comparacao; o poema como texto que diz com poucas palavras objetivo da aula ao final da aula, o aluno escreve um poema autoral (8 a 12 versos) em versos livres, com pelo menos uma comparacao ou imagem, um ritmo marcado pela repeticao de um som ou de uma palavra, e um titulo. ef67lp31 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#27",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Cartaz: produzir um cartaz que convence",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "cartaz: produzir um cartaz que convence cartaz — produzir um cartaz para uma campanha da escola: titulo chamativo, frase curta, imagem e informacao essencial; o cartaz como texto que se le de longe objetivo da aula ao final da aula, o aluno produz um cartaz (folha a3 ou cartolina) para uma campanha da escola, com titulo chamativo, uma frase curta de convencimento, uma imagem (desenho ou colagem) e a informacao essencial (o que, quando e onde), e explica em uma frase por que o cartaz dele convence. ef67lp13 ef69lp09 ef69lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#28",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Convite: escrever convites que ninguém recusa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "convite: escrever convites que ninguem recusa convite — escrever convites para um evento da turma: o que, quando, onde, para quem e como participar; o convite como texto que cria expectativa objetivo da aula ao final da aula, o aluno escreve um convite completo para um evento da turma (o que, quando, onde, para quem e como participar), com titulo chamativo e tom adequado ao destinatario, e revisa o convite do colega marcando o que faltou. ef69lp07 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#29",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Texto instrucional: escrever uma receita (ou as regras de um jogo)",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "texto instrucional: escrever uma receita (ou as regras de um jogo) texto instrucional — escrever uma receita ou as regras de um jogo: lista de ingredientes/materiais, passos numerados na ordem, verbos no imperativo; o texto que ensina a fazer objetivo da aula ao final da aula, o aluno escreve um texto instrucional completo (receita ou regras de um jogo), com titulo, lista de ingredientes ou materiais, passos numerados na ordem certa e verbos no imperativo, de modo que um colega consiga seguir sem perguntar nada. ef69lp07 ef67lp37 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#30",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Notícia: escrever e publicar no mural da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "noticia: escrever e publicar no mural da turma noticia — escrever uma noticia de verdade sobre um fato da escola e publicar no mural da turma: manchete, lide e ordem decrescente de importancia; a noticia como texto que responde a 6 perguntas objetivo da aula ao final da aula, o aluno escreve uma noticia (10 a 15 linhas) sobre um fato real da escola, com manchete com verbo no presente, lide respondendo a o que, quem, quando, onde, como e por que, e progressao em ordem decrescente de importancia, e publica a noticia no mural da turma. ef67lp09 ef67lp10 ef69lp06 ef69lp16"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#31",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "Crônica: escrever sobre o dia a dia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "cronica: escrever sobre o dia a dia cronica — escrever uma cronica do cotidiano: um fato pequeno do dia a dia, contado com humor ou com olhar atento, e um final que faz pensar; a cronica como texto que encontra o extraordinario no comum objetivo da aula ao final da aula, o aluno escreve uma cronica curta (12 a 18 linhas) sobre um fato pequeno do dia a dia, com comeco, meio e fim, um detalhe observado com atencao e um final com comentario, humor ou reflexao — e le a cronica em voz alta para a turma. ef67lp30 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#32",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Entrevista: preparar o roteiro e entrevistar alguém da escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "entrevista: preparar o roteiro e entrevistar alguem da escola entrevista — preparar o roteiro, entrevistar alguem da escola e tomar nota das respostas: a pergunta que abre conversa e a pergunta que aprofunda; a entrevista como oralidade planejada objetivo da aula ao final da aula, o aluno prepara um roteiro de entrevista com 5 perguntas (abertura, aprofundamento e encerramento), realiza a entrevista com alguem da escola seguindo o roteiro e fazendo perguntas a partir das respostas, e toma nota das respostas para contar a turma o que descobriu. ef67lp14 ef69lp39 ef67lp24"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#33",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Apresentação oral: apresentar um tema com roteiro e apoio visual",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "apresentacao oral: apresentar um tema com roteiro e apoio visual apresentacao oral — apresentar um tema pesquisado para a turma: roteiro com abertura, desenvolvimento e fechamento, painel ou slides de apoio, voz, postura e contato com a plateia objetivo da aula ao final da aula, o aluno apresenta oralmente um tema pesquisado (2 a 3 minutos), seguindo um roteiro com abertura, desenvolvimento e fechamento, com o apoio de um painel ou slides, falando com voz clara, postura adequada e contato com a plateia — e escuta as apresentacoes dos colegas fazendo uma pergunta. ef69lp38 ef69lp41 ef67lp21 ef69lp12"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#34",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Debate: defender uma opinião em roda",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "debate: defender uma opiniao em roda debate — defender uma opiniao em roda de discussao: argumento, contra-argumento, turno de fala e respeito a opiniao contraria; o debate como oralidade argumentativa objetivo da aula ao final da aula, o aluno participa de um debate em roda sobre um tema da escola, apresentando pelo menos 1 argumento com justificativa, ouvindo o argumento contrario sem interromper e respondendo com um contra-argumento ou uma concordancia parcial, respeitando os turnos de fala. ef69lp25 ef69lp15 ef69lp13 ef67lp23"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#35",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Sarau de poemas: ler em voz alta com entonação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "sarau de poemas: ler em voz alta com entonacao sarau de poemas — ler poemas em voz alta com ritmo, pausa e entonacao: a leitura oral como apresentacao; o sarau como festa da palavra objetivo da aula ao final da aula, o aluno le um poema em voz alta para a turma, com ritmo, pausas e entonacao adequados a pontuacao e ao sentido do texto, e comenta a leitura de um colega dizendo o que sentiu e o que a leitura fez ele perceber no poema. ef69lp53 ef69lp46 ef69lp19"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#36",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "Dramatização: adaptar uma cena e encenar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "dramatizacao: adaptar uma cena e encenar dramatizacao — adaptar uma cena curta para o teatro e encenar: texto dramatico com falas e rubricas, voz, gesto e deslocamento no espaco; a cena como texto que se fala e se move objetivo da aula ao final da aula, o aluno adapta uma cena curta (5 a 8 falas) para o teatro, com falas e rubricas, e representa a cena em grupo, usando voz, gesto e deslocamento no espaco de acordo com o personagem — e explica em uma frase por que o personagem fala e se move daquele jeito. ef67lp29 ef69lp50 ef69lp52"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#37",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "Resenha: escrever e recomendar um livro ou filme",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "resenha: escrever e recomendar um livro ou filme resenha — escrever uma resenha de um livro ou filme: apresentar a obra, contar um pouco sem estragar o final, dizer o que achou e recomendar (ou nao); a resenha como texto que ajuda o outro a escolher objetivo da aula ao final da aula, o aluno escreve uma resenha (12 a 18 linhas) de um livro ou filme que leu ou assistiu, com apresentacao da obra, resumo sem revelar o final, opiniao com pelo menos 2 justificativas e recomendacao clara — e le a resenha em voz alta para a turma. ef67lp11 ef67lp12 ef69lp51"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#38",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "E-mail de solicitação: escrever um pedido formal à escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "e-mail de solicitacao: escrever um pedido formal a escola e-mail de solicitacao — escrever um pedido formal a direcao da escola: assunto, saudacao respeitosa, apresentacao do pedido com justificativa, despedida e assinatura; o e-mail como texto formal que resolve um problema objetivo da aula ao final da aula, o aluno escreve um e-mail de solicitacao (8 a 12 linhas) a direcao da escola, com assunto claro, saudacao respeitosa, apresentacao do problema, pedido com pelo menos 1 justificativa, despedida formal e assinatura — e revisa o e-mail do colega marcando o que faltou. ef69lp22 ef67lp17 ef69lp56 ef69lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#39",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "História em quadrinhos: criar uma HQ com balões e onomatopeias",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "historia em quadrinhos: criar uma hq com baloes e onomatopeias historia em quadrinhos — criar uma hq curta: roteiro, quadros, baloes de fala e de pensamento, onomatopeias e legendas; a hq como narrativa que se le com texto e imagem objetivo da aula ao final da aula, o aluno cria uma hq curta (4 a 6 quadros) com comeco, meio e fim, usando baloes de fala e de pensamento, pelo menos 1 onomatopeia e 1 legenda, e le a hq em voz alta para a turma, mostrando os quadros. ef67lp30 ef69lp51 ef69lp07"
+  },
+  {
+    "id": "6o-ano-lingua-portuguesa#40",
+    "vol": "6o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Jornal da turma: revisar, publicar e apresentar as nossas produções",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "jornal da turma: revisar, publicar e apresentar as nossas producoes jornal da turma — revisar, editar e publicar as producoes do ano num jornal mural: noticia, entrevista, cronica, resenha, poema, hq e receita; a turma como redacao — reporter, revisor, editor e apresentador objetivo da aula ao final da aula, o aluno revisa e edita um texto produzido por ele no ano, escolhendo-o para o jornal da turma, participa da montagem do jornal mural com as secoes (noticias, entrevistas, cronicas, resenhas, poemas, hq e receitas) e apresenta oralmente uma producao da turma para a escola ou para outra turma, com roteiro e voz clara. ef69lp08 ef69lp06 ef69lp12 ef69lp51"
+  },
+  {
     "id": "6o-ano-matematica#1",
     "vol": "6o-ano-matematica",
     "n": 1,
@@ -6849,6 +7199,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "7º ano",
     "level": "fii",
     "text": "argumentacao inicial: meu primeiro texto dissertativo argumentacao inicial — tese, argumento e conclusao; o primeiro texto dissertativo curto objetivo da aula ao final da aula, o aluno escreve um texto dissertativo curto (3 paragrafos) defendendo uma tese sobre um tema da escola, com pelo menos 2 argumentos e uma conclusao, usando conectivos argumentativos (porque, alem disso, portanto, por isso). ef67lp05 ef69lp07 ef69lp18"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#6",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Reportagem: ler, comparar fontes e desconfiar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "reportagem: ler, comparar fontes e desconfiar a reportagem — ler, comparar fontes e desconfiar: o mesmo fato em dois veiculos, propostas editoriais diferentes (sensacionalismo × jornalismo investigativo) e os recursos usados para impactar o leitor objetivo da aula ao final da aula, o aluno le duas reportagens sobre o mesmo fato, compara o tratamento dado ao fato em cada veiculo, identifica os recursos de sensacionalismo (caixa-alta, exclamacao, palavras carregadas, fonte oculta) e avalia a confiabilidade de cada fonte, dizendo em qual confiaria mais e por que. ef07lp01 ef07lp02 ef69lp03"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#7",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Conto de suspense: ler nas entrelinhas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "conto de suspense: ler nas entrelinhas o conto de suspense — ler nas entrelinhas: inferencia, foco narrativo, tempos verbais e as vozes do texto; a referencia a uma lenda conhecida objetivo da aula ao final da aula, o aluno le um conto de suspense, identifica o foco narrativo (narrador em 1a pessoa) e os tempos verbais do relato, infere pelo menos duas informacoes que o texto nao diz diretamente (apoiando-se em pistas), e reconhece a referencia do conto a uma lenda conhecida, dizendo o que muda quando o mesmo motivo aparece nos dois textos. ef69lp47 ef69lp44 ef67lp27"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#8",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Divulgação científica: o texto que explica o mundo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "divulgacao cientifica: o texto que explica o mundo o texto de divulgacao cientifica — ler para entender e explicar: titulo, olho, introducao, subtitulos, box e nota de rodape; linguagem impessoal, presente atemporal e vocabulario tecnico explicado objetivo da aula ao final da aula, o aluno le um texto de divulgacao cientifica, identifica as partes da sua construcao (titulo, olho, introducao, subtitulos, box, nota de rodape), reconhece as marcas da linguagem cientifica (3a pessoa, presente atemporal, vocabulario tecnico com explicacao) e transforma um trecho discursivo em esquema, sem perder nenhuma informacao. ef69lp42 ef69lp29 ef67lp26"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#9",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Charge: o humor que critica",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "charge: o humor que critica a charge — o humor que critica: ler imagem e palavra juntas, identificar a ironia e a critica, e perceber como a escolha das palavras muda o sentido objetivo da aula ao final da aula, o aluno le uma charge (descrita e, se possivel, impressa), identifica o que a imagem mostra e o que as palavras dizem, explica a ironia — a diferenca entre o que e dito e o que e mostrado — e diz qual e a critica da charge, com uma frase de justificativa. ef69lp05 ef67lp06 ef69lp17"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#10",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Anúncio publicitário: ler a persuasão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "anuncio publicitario: ler a persuasao o anuncio publicitario — ler a persuasao: estrategias de convencimento (imperativo, jogo de palavras, imagem, promessa), publico-alvo e a diferenca entre anuncio de produto e campanha social objetivo da aula ao final da aula, o aluno le dois anuncios (um de produto e um de campanha social), identifica pelo menos tres estrategias de persuasao em cada um (imperativo, jogo de palavras, imagem, promessa, apelo a emocao), diz para qual publico cada anuncio fala e compara os dois, explicando o que muda quando o objetivo e vender e quando o objetivo e convencer para o bem comum. ef69lp04 ef69lp02 ef67lp07"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#11",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Verbete: a palavra exata",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "verbete: a palavra exata o verbete — a palavra exata: ler verbetes de dicionario e de enciclopedia, comparar fontes, selecionar a informacao certa para cada pergunta objetivo da aula ao final da aula, o aluno le verbetes de dicionario e de enciclopedia sobre a mesma palavra, identifica as partes do verbete (entrada, classe gramatical, acepcoes numeradas, exemplos, abreviaturas), compara as duas fontes dizendo o que cada uma responde melhor, e escolhe a fonte certa para 3 perguntas diferentes, justificando a escolha. ef69lp30 ef69lp32 ef67lp20"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#12",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Tirinha e HQ: a história em quadrinhos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "tirinha e hq: a historia em quadrinhos a tirinha e a hq — a historia em quadrinhos: ler imagem e palavra juntas, seguir a sequencia dos quadros, perceber o tempo da narrativa e o humor do ultimo quadro objetivo da aula ao final da aula, o aluno le uma tirinha de 3 quadros, identifica o que a imagem conta e o que as palavras contam em cada quadro, explica como o tempo passa de um quadro para o outro (sequencia, onomatopeia, recordatorio) e diz onde esta o humor — e por que ele so funciona no ultimo quadro. ef69lp03 ef67lp08 ef69lp47"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#13",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Verbos: o tempo da história",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "verbos: o tempo da historia os verbos — o tempo da historia: o verbo como nucleo da oracao, verbos transitivos e intransitivos, e os efeitos de sentido dos modos e tempos verbais nos textos objetivo da aula ao final da aula, o aluno identifica os verbos como nucleo das oracoes num texto curto, distingue verbos transitivos (que precisam de complemento) de intransitivos (que nao precisam), e explica como a mudanca de tempo ou de modo verbal muda o sentido de uma frase (relato no preterito × fato no presente × ordem no imperativo). ef07lp04 ef07lp05 ef07lp10"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#14",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Adjetivos e advérbios: as palavras que colorem o texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "adjetivos e adverbios: as palavras que colorem o texto adjetivos e adverbios — as palavras que colorem o texto: o adjetivo que amplia o substantivo, o adverbio que amplia o verbo, e as palavras que modalizam (talvez, certamente, infelizmente) e mudam a opiniao sobre o fato objetivo da aula ao final da aula, o aluno identifica, num texto curto, os adjetivos que ampliam o sentido do substantivo e os adverbios (e locucoes adverbiais) que ampliam o sentido do verbo, compara o mesmo paragrafo com e sem essas palavras, e explica o efeito de sentido de pelo menos dois modalizadores (talvez, certamente, infelizmente, provavelmente). ef07lp08 ef07lp09 ef07lp14 ef67lp06"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#15",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Conjunções: o “mas” que vira o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "conjuncoes: o “mas” que vira o sentido as conjuncoes — o “mas” que vira o sentido: periodos com duas oracoes ligadas por “e” (soma) ou “mas”/“porem” (oposicao), e as relacoes de causa e ordem entre as partes do texto objetivo da aula ao final da aula, o aluno identifica, em textos lidos, periodos compostos em que duas oracoes sao ligadas por virgula ou por conjuncoes de soma (“e”) e de oposicao (“mas”, “porem”), explica o que muda no sentido quando a conjuncao e trocada, e identifica as relacoes entre as partes de um texto curto (causa, oposicao, ordem dos eventos). ef07lp11 ef07lp13 ef67lp37"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#16",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Pontuação: o ponto que muda o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "pontuacao: o ponto que muda o sentido a pontuacao — o ponto que muda o sentido: virgula, ponto, exclamacao, interrogacao e reticencias; a pontuacao expressiva e o ritmo da leitura objetivo da aula ao final da aula, o aluno pontua adequadamente um texto curto, explica o que muda no sentido quando a pontuacao muda (virgula, ponto, exclamacao, interrogacao, reticencias) e le um trecho em voz alta respeitando as pausas e a entonacao indicadas pela pontuacao. ef67lp33 ef69lp47"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#17",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Ortografia e formação de palavras: por que se escreve assim?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "ortografia e formacao de palavras: por que se escreve assim? ortografia e formacao de palavras — por que se escreve assim?: prefixos de negacao (in-, im-, des-), sufixos produtivos (-oso, -eza, -mente), palavras derivadas e palavras compostas objetivo da aula ao final da aula, o aluno forma antonimos com prefixos de negacao (in-, im-, des-), forma palavras derivadas com sufixos produtivos (-oso, -eza, -mente), distingue palavras derivadas de palavras compostas, e corrige a ortografia de um texto curto explicando a regra que usou (e nao so “porque esta errado”). ef67lp32 ef07lp03 ef67lp34 ef67lp35"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#18",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Variação linguística: a língua muda com quem fala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "variacao linguistica: a lingua muda com quem fala a variacao linguistica — a lingua muda com quem fala: variedades regionais e sociais, norma-padrao, adequacao ao contexto e preconceito linguistico objetivo da aula ao final da aula, o aluno identifica, num dialogo e num texto formal, pelo menos tres marcas de variacao linguistica (regional, social, de registro), explica quando a norma-padrao e esperada e quando a variedade coloquial e adequada, e reconhece o preconceito linguistico, dizendo por que corrigir o jeito de falar de alguem e uma forma de desrespeito. ef69lp55 ef69lp44"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#19",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Meme: ler além das palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "meme: ler alem das palavras o meme — ler alem das palavras: imagem e texto, humor, ironia e critica nas redes; liberdade de expressao e o limite do humor (discurso de odio) objetivo da aula ao final da aula, o aluno le um meme (descrito e, se possivel, impresso), identifica o que a imagem mostra e o que o texto diz, explica o efeito de humor, ironia ou critica, e distingue um meme de humor de um meme que humilha ou de um discurso de odio, dizendo o que fazer em cada caso (rir, nao compartilhar, denunciar). ef69lp01 ef69lp03 ef67lp08"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#20",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Entrevista: ouvir quem sabe",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "entrevista: ouvir quem sabe a entrevista — ouvir quem sabe: escuta ativa, tomada de notas, temas e subtemas, e os posicionamentos defendidos e refutados na escuta objetivo da aula ao final da aula, o aluno escuta (ou le em voz alta, com o professor) uma entrevista, toma notas identificando e hierarquizando as informacoes principais, identifica os temas e subtemas abordados, e diz qual posicionamento a entrevistada defende — e qual pergunta ela nao respondeu diretamente. ef69lp11 ef69lp03 ef67lp24"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#21",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Infográfico: ler números, palavras e imagens",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "infografico: ler numeros, palavras e imagens o infografico — ler numeros, palavras e imagens: articular o verbal com graficos, tabelas e esquemas; selecionar dados relevantes e transformar tabela em texto (e texto em tabela) objetivo da aula ao final da aula, o aluno le um infografico (titulo, grafico de barras, tabela e texto curto), articula o verbal com o visual para responder a perguntas sobre os dados, seleciona os dados relevantes para uma conclusao, e transforma o conteudo de uma tabela em uma frase — e de uma frase em uma tabela — sem perder nem inventar informacoes. ef69lp33 ef69lp32"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#22",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "A oração por dentro: sujeito, predicado e concordância",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a oracao por dentro: sujeito, predicado e concordancia a oracao por dentro — sujeito, predicado e concordancia: a estrutura basica da oracao (sujeito, predicado, complemento), a concordancia nominal e verbal, e o efeito de sentido da ordem direta e inversa objetivo da aula ao final da aula, o aluno identifica, em frases de textos lidos, a estrutura basica da oracao (sujeito, predicado e complemento), explica as regras basicas de concordancia nominal e verbal, corrige 4 frases com erro de concordancia justificando a correcao, e explica o efeito de sentido de uma oracao na ordem inversa (“chegaram os livros novos”). ef07lp07 ef07lp06 ef69lp17"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#23",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "Carta do leitor: escrever para o jornal da escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "carta do leitor: escrever para o jornal da escola a carta do leitor — o espaco do leitor no jornal: referir-se ao texto lido, opinar com argumento e assinar; escrever uma carta para o jornal da escola objetivo da aula ao final da aula, o aluno le uma carta do leitor, identifica a que texto ela se refere, qual e a opiniao do autor e o que ele pede ou elogia, e escreve uma carta do leitor curta (8 a 12 linhas) para o jornal da escola, com referencia ao fato, opiniao com argumento e assinatura. ef67lp02 ef69lp06 ef69lp08"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#24",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Relato de experiência: contar o que vivi, do jeito que aconteceu",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "relato de experiencia: contar o que vivi, do jeito que aconteceu o relato de experiencia — contar um fato real vivido: ordem dos acontecimentos, marcas de tempo e lugar, emocoes e um fecho com o que ficou da experiencia objetivo da aula ao final da aula, o aluno le um relato de experiencia, identifica a ordem dos acontecimentos, as marcas de tempo e lugar e o que o autor sentiu, e escreve um relato curto (10 a 14 linhas) sobre uma experiencia real vivida por ele, com comeco, meio e fim e um fecho dizendo o que ficou da experiencia. ef69lp07 ef69lp51 ef67lp36"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#25",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "Reportagem: apurar na escola, escrever e revisar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "reportagem: apurar na escola, escrever e revisar a reportagem — apurar antes de escrever: escolher a pauta, entrevistar uma fonte, escrever com citacao e revisar em dupla; reportagem curta sobre a escola objetivo da aula ao final da aula, o aluno escolhe uma pauta da escola, prepara 3 perguntas, entrevista um colega, escreve uma reportagem curta (10 a 14 linhas) com titulo, contextualizacao, informacao apurada e pelo menos uma citacao da fonte, e revisa o texto em dupla. ef67lp14 ef69lp16 ef69lp06"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#26",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Artigo de opinião: defender uma ideia para publicar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "artigo de opiniao: defender uma ideia para publicar o artigo de opiniao — defender uma ideia para publicar: titulo chamativo, contextualizacao, tese, argumentos e proposta; escrever um artigo curto para o jornal da escola objetivo da aula ao final da aula, o aluno le um artigo de opiniao, identifica a tese, os argumentos e a proposta final, e escreve um artigo curto (12 a 16 linhas) para o jornal da escola, com titulo, contextualizacao, tese, pelo menos 2 argumentos e uma proposta de solucao. ef67lp05 ef69lp06 ef69lp18"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#27",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Debate regrado: defender, ouvir e concluir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "debate regrado: defender, ouvir e concluir o debate regrado — defender uma posicao com argumentos, ouvir o outro lado, respeitar o tempo de fala e buscar uma conclusao comum; debater um tema da escola em grupos objetivo da aula ao final da aula, o aluno participa de um debate regrado sobre um tema da escola, apresentando pelo menos um argumento e um contra-argumento, respeitando os turnos de fala e o tempo marcado, e ajuda a turma a chegar a uma conclusao comum ao final. ef69lp13 ef69lp15 ef69lp11"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#28",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Seminário: pesquisar, organizar e apresentar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "seminario: pesquisar, organizar e apresentar o seminario — pesquisar num material de apoio, organizar as informacoes num cartaz ou em slides, ensaiar e apresentar em 3 minutos, respondendo perguntas da turma objetivo da aula ao final da aula, o aluno pesquisa um tema numa ficha de apoio, organiza as informacoes num cartaz ou em slides, apresenta o tema em 3 minutos com as proprias palavras — sem ler o texto inteiro — e responde a pelo menos uma pergunta da turma. ef69lp38 ef69lp12 ef67lp23"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#29",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Entrevista: perguntar, ouvir e editar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "entrevista: perguntar, ouvir e editar a entrevista — preparar o roteiro, ouvir de verdade, fazer perguntas a partir das respostas e editar o texto em perguntas e respostas; entrevistar um colega e publicar a entrevista editada objetivo da aula ao final da aula, o aluno prepara um roteiro de 5 perguntas sobre um tema, entrevista um colega fazendo pelo menos uma pergunta nova a partir de uma resposta, anota as respostas com as palavras do entrevistado e edita a entrevista num texto em perguntas e respostas, com apresentacao do entrevistado e do tema. ef67lp14 ef69lp06 ef69lp12"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#30",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Podcast: roteiro, voz e gravação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "podcast: roteiro, voz e gravacao o podcast — planejar um episodio curto de audio: roteiro com abertura, blocos e encerramento; gravar em 2 minutos com voz clara, ritmo e entonacao objetivo da aula ao final da aula, o aluno planeja um episodio de podcast de 2 minutos sobre um tema da escola, escreve o roteiro com abertura, blocos e encerramento, grava o episodio com voz clara e ritmo adequado e ouve a gravacao avaliando o que melhorar. ef67lp11 ef67lp12 ef69lp12"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#31",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "Anúncio de campanha: convencer com palavra e imagem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "anuncio de campanha: convencer com palavra e imagem o anuncio de campanha social — convencer com palavra e imagem: slogan, imagem, texto curto e chamada para a acao; criar um anuncio para uma campanha da escola objetivo da aula ao final da aula, o aluno le um anuncio de campanha, identifica o slogan, a imagem, o texto e a chamada para a acao, e cria um anuncio em cartaz (folha a4) para uma campanha da escola, com slogan, imagem, texto curto e chamada para a acao, apresentando-o em 1 minuto. ef67lp13 ef69lp02 ef69lp04"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#32",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Verbete de enciclopédia: definir com precisão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "verbete de enciclopedia: definir com precisao o verbete de enciclopedia — definir com precisao: entrada, definicao, exemplo de uso e curiosidade; pesquisar e escrever verbetes para a enciclopedia da turma objetivo da aula ao final da aula, o aluno le dois verbetes de enciclopedia, identifica a entrada, a definicao, o exemplo de uso e a curiosidade, pesquisa um tema numa fonte confiavel e escreve um verbete curto (6 a 10 linhas) com definicao precisa, exemplo de uso e uma curiosidade. ef67lp21 ef69lp35 ef69lp32"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#33",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Roteiro teatral: escrever o esquete e encenar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "roteiro teatral: escrever o esquete e encenar o roteiro teatral — escrever e encenar um esquete curto: personagens, falas, rubricas de cenario e movimento; adaptar uma cena do cotidiano para o palco objetivo da aula ao final da aula, o aluno le um esquete curto, identifica os personagens, as falas e as rubricas, escreve em grupo um esquete de 2 minutos (com pelo menos 2 personagens, falas e 3 rubricas) e o encena para a turma, com voz, gesto e deslocamento no espaco. ef69lp50 ef67lp29 ef69lp52"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#34",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Contação de causos: narrar em voz alta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "contacao de causos: narrar em voz alta a contacao de causos — narrar em voz alta uma historia da tradicao oral: voz, pausa, ritmo e olhar; contar um causo da familia ou da comunidade em 2 minutos objetivo da aula ao final da aula, o aluno ouve um causo contado em voz alta, identifica o comeco, o problema, o desfecho e os recursos da voz (pausa, ritmo, entonacao), e conta um causo em 2 minutos, com comeco, problema e desfecho, usando pausa e variacao de voz. ef69lp53 ef69lp12 ef69lp07"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#35",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Júri simulado: argumentar com papéis definidos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "juri simulado: argumentar com papeis definidos o juri simulado — argumentar com papeis definidos: acusacao, defesa, testemunhas, juiz e juri; julgar um caso da escola com argumentos, provas e veredito objetivo da aula ao final da aula, o aluno participa de um juri simulado sobre um caso da escola, defendendo uma posicao no seu papel (acusacao, defesa, testemunha, juiz ou juri), apresentando argumentos com provas, respeitando os turnos de fala e aceitando o veredito com uma justificativa. ef69lp24 ef69lp25 ef69lp19"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#36",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "Resenha crítica: recomendar (ou não) com argumentos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "resenha critica: recomendar (ou nao) com argumentos a resenha critica — recomendar (ou nao) com argumentos: apresentar a obra, resumir sem revelar o final, avaliar com criterios e indicar para quem vale a pena; escrever uma resenha de um livro, filme ou jogo objetivo da aula ao final da aula, o aluno le uma resenha critica, identifica a apresentacao da obra, o resumo sem revelacao do final, a avaliacao com criterios e a recomendacao, e escreve uma resenha curta (12 a 16 linhas) de um livro, filme ou jogo que conhece, com pelo menos 2 criterios de avaliacao e uma recomendacao. ef67lp11 ef67lp12 ef69lp08"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#37",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "Texto instrucional: ensinar passo a passo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "texto instrucional: ensinar passo a passo o texto instrucional — ensinar passo a passo: objetivo, materiais, passos numerados em ordem e dicas; escrever um tutorial que outra pessoa consiga seguir sem ajuda objetivo da aula ao final da aula, o aluno le um tutorial, identifica o objetivo, os materiais, os passos em ordem e as dicas, e escreve um tutorial curto (8 a 12 linhas) ensinando algo que sabe fazer, com passos numerados em ordem — e testa o tutorial com um colega, que segue os passos sem ajuda. ef67lp25 ef69lp07 ef69lp51"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#38",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Carta de solicitação: pedir com argumentos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "carta de solicitacao: pedir com argumentos a carta de solicitacao — pedir com argumentos: datacao, vocativo, apresentacao do pedido com contexto, argumentos, proposta e fecho cordato; escrever uma carta real para a direcao da escola objetivo da aula ao final da aula, o aluno le uma carta de solicitacao, identifica a datacao, o vocativo, a apresentacao do pedido, os argumentos e o fecho, e escreve uma carta de solicitacao (10 a 14 linhas) para a direcao da escola, com um pedido real, pelo menos 2 argumentos e uma proposta de solucao. ef67lp16 ef67lp17 ef69lp22"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#39",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Texto de divulgação científica: explicar ciência em linguagem simples",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "texto de divulgacao cientifica: explicar ciencia em linguagem simples o texto de divulgacao cientifica — explicar ciencia em linguagem simples: pergunta-gancho, explicacao com comparacao do dia a dia, exemplo e fecho curioso; escrever um texto curto sobre um fenomeno da natureza objetivo da aula ao final da aula, o aluno le um texto de divulgacao cientifica, identifica a pergunta-gancho, a explicacao com comparacao, o exemplo e o fecho, e escreve um texto curto (10 a 14 linhas) explicando um fenomeno da natureza em linguagem simples, com pelo menos uma comparacao com o dia a dia. ef69lp35 ef69lp36 ef67lp21"
+  },
+  {
+    "id": "7o-ano-lingua-portuguesa#40",
+    "vol": "7o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra de produção: revisar, reescrever e publicar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "mostra de producao: revisar, reescrever e publicar a mostra de producao — revisar, reescrever e publicar: escolher o melhor texto do lote, revisar com lista de checagem, reescrever a versao final e expor no mural da turma objetivo da aula ao final da aula, o aluno escolhe o seu melhor texto do lote, revisa-o com uma lista de checagem (genero, coesao, ortografia e adequacao ao leitor), reescreve a versao final corrigida e publica o texto no mural da turma, apresentando-o em 1 minuto. ef69lp08 ef69lp51 ef69lp07"
   },
   {
     "id": "7o-ano-matematica#1",
@@ -8151,6 +8851,356 @@ PACK_DATA.searchIndex = [
     "text": "leitura critica de midia: desconfie antes de compartilhar leitura critica de midia — quem produz a informacao, com que interesse, e como checar antes de compartilhar objetivo da aula ao final da aula, o aluno analisa duas noticias sobre o mesmo fato em veiculos diferentes, identifica diferencas de enfoque e de interesse, e aplica um roteiro de checagem em 5 perguntas antes de decidir se uma informacao e confiavel. ef89lp01 ef89lp02 ef69lp01"
   },
   {
+    "id": "8o-ano-lingua-portuguesa#6",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Estratégias de leitura: ler com objetivo — inferir, grifar e resumir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "estrategias de leitura: ler com objetivo — inferir, grifar e resumir estrategias de leitura — ler com objetivo, inferir o que o texto nao diz, grifar o essencial, fazer marginalia e resumir em esquema objetivo da aula ao final da aula, o aluno le um texto curto com um objetivo definido, infere pelo menos 2 informacoes que o texto nao diz diretamente, grifa as partes essenciais com um criterio, anota uma marginalia (pergunta ou comentario na margem) e resume o texto num esquema de 3 a 5 itens. ef69lp34 ef69lp31 ef69lp32"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#7",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Editorial: ler, identificar a tese e os argumentos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "editorial: ler, identificar a tese e os argumentos o editorial — ler, identificar a tese e os argumentos; quem fala no editorial e por que ele nao tem assinatura objetivo da aula ao final da aula, o aluno le um editorial, identifica a tese, pelo menos 2 argumentos e a conclusao, explica por que o editorial nao tem assinatura e distingue o editorial do artigo de opiniao em pelo menos 2 aspectos (quem fala, para quem fala, tom). ef89lp03 ef89lp04 ef69lp16"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#8",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Charge: ler imagem e palavra — humor, ironia e crítica",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "charge: ler imagem e palavra — humor, ironia e critica a charge — ler imagem e palavra juntas: humor, ironia e critica; o que a charge critica e como ela critica objetivo da aula ao final da aula, o aluno le uma charge descrita (imagem + fala + legenda), identifica o fato ou a situacao criticada, explica o efeito de humor ou de ironia com as proprias palavras e diz qual e a critica da charge em 1 frase. ef69lp05 ef69lp03"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#9",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Meme e gif: o humor da internet como texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "meme e gif: o humor da internet como texto o meme e o gif — ler o humor da internet como texto: imagem conhecida, texto trocado, sentido novo; o que o meme critica e o que ele so repete objetivo da aula ao final da aula, o aluno le um meme descrito (imagem + texto), explica o efeito de humor com as proprias palavras, identifica o que o meme critica ou exagera e distingue um meme que critica de um meme que so repete um cliche — e explica quando um meme pode ofender. ef89lp02 ef69lp05"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#10",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Resenha crítica: ler para escolher o que ver, ler e ouvir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "resenha critica: ler para escolher o que ver, ler e ouvir a resenha critica — ler para escolher: descricao, avaliacao e recomendacao; como o resenhador convence sem contar o final objetivo da aula ao final da aula, o aluno le uma resenha critica, identifica as 3 partes (descricao, avaliacao e recomendacao), distingue o que e descricao do que e avaliacao, e escreve uma recomendacao de 3 frases sobre uma obra que conhece, com 1 motivo. ef69lp45 ef89lp04"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#11",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Texto de divulgação científica: ler, entender e explicar com as próprias palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "texto de divulgacao cientifica: ler, entender e explicar com as proprias palavras o texto de divulgacao cientifica — ler, entender e explicar com as proprias palavras: titulo, subtitulos, definicoes, exemplos, tabelas e a linguagem impessoal objetivo da aula ao final da aula, o aluno le um texto de divulgacao cientifica, identifica a ideia central e pelo menos 2 recursos de explicacao (definicao, exemplo, comparacao ou tabela), explica 1 termo tecnico com as proprias palavras e transforma 1 trecho do texto num esquema ou numa tabela. ef69lp29 ef69lp42 ef69lp33"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#12",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Notícia e reportagem: ler o fato — editorias e enfoques",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "noticia e reportagem: ler o fato — editorias e enfoques noticia e reportagem — ler o fato: as editorias do jornal, o fato central e as circunstancias, e o enfoque que cada veiculo da ao mesmo fato objetivo da aula ao final da aula, o aluno le duas noticias sobre o mesmo fato em veiculos diferentes, identifica o fato central e as suas circunstancias (o que, quem, quando, onde, como e por que), compara as editorias e os enfoques dos dois textos e explica, com 1 exemplo, como a escolha do que noticiar muda a informacao. ef08lp01 ef08lp02 ef69lp03"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#13",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Texto publicitário: ler o anúncio — o que ele vende além do produto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "texto publicitario: ler o anuncio — o que ele vende alem do produto o texto publicitario — ler o anuncio: o que ele vende alem do produto; estrategias de persuasao, apelo ao consumo e efeitos de sentido objetivo da aula ao final da aula, o aluno le um anuncio descrito (imagem + slogan + texto), identifica o produto, o publico-alvo e pelo menos 2 estrategias de persuasao (imperativo, jogo de palavras, imagem, apelo a emocao, promessa), e explica o que o anuncio vende alem do produto em 1 frase. ef69lp02 ef69lp04 ef89lp07"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#14",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Lei e estatuto: ler o texto da lei — artigos, incisos e direitos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "lei e estatuto: ler o texto da lei — artigos, incisos e direitos o texto da lei — ler artigos, incisos e direitos: a organizacao do texto normativo, o vocabulario tecnico e o carater imperativo da lei; o eca e o direito a educacao objetivo da aula ao final da aula, o aluno le 2 artigos do eca, identifica a organizacao do texto (artigo, inciso, caput), explica 2 termos tecnicos com as proprias palavras e aplica 1 artigo a um caso concreto, dizendo qual direito esta em jogo e o que a lei garante. ef69lp20 ef89lp17 ef69lp24"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#15",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Conto: ler e analisar — narrador, personagens e suspense",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "conto: ler e analisar — narrador, personagens e suspense o conto — ler e analisar: narrador, personagens, enredo, foco narrativo, tempo e espaco; como o suspense e construido objetivo da aula ao final da aula, o aluno le um conto curto de suspense, identifica o narrador (1a ou 3a pessoa), o enredo em 3 partes (apresentacao, complicacao e desfecho), pelo menos 2 personagens e o foco narrativo, e explica com as proprias palavras como o suspense foi construido. ef69lp47 ef89lp33"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#16",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Poema: ler e ouvir — som, imagem e sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "poema: ler e ouvir — som, imagem e sentido o poema — ler e ouvir: som, imagem e sentido; rimas, aliteracoes, figuras de linguagem e a mancha grafica objetivo da aula ao final da aula, o aluno le um poema em voz alta, identifica pelo menos 2 recursos sonoros (rima, aliteracao ou repeticao), pelo menos 1 figura de linguagem (comparacao, metafora ou personificacao) e explica com as proprias palavras o que o poema diz — e como o som ajuda a dizer. ef69lp48 ef69lp54 ef89lp37"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#17",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Variação linguística e preconceito linguístico: quem fala \"errado\"?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "variacao linguistica e preconceito linguistico: quem fala \"errado\"? variacao linguistica e preconceito linguistico — quem fala “errado”?: as variedades da lingua, a norma-padrao e o respeito as formas de falar objetivo da aula ao final da aula, o aluno distingue variedade linguistica de erro, identifica pelo menos 2 variedades da lingua (regional, social, de registro) em exemplos, explica o que e preconceito linguistico com 1 exemplo e diz em que situacao a norma-padrao e necessaria — e em que situacao ela nao e. ef69lp55 ef69lp56"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#18",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Orações subordinadas: ler o período — como as orações se encaixam",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "oracoes subordinadas: ler o periodo — como as oracoes se encaixam oracoes subordinadas — ler o periodo: como as oracoes se encaixam; coordenacao e subordinacao; subordinadas substantivas, adjetivas e adverbiais objetivo da aula ao final da aula, o aluno le um periodo, divide-o em oracoes, distingue coordenacao de subordinacao, identifica pelo menos 1 oracao subordinada substantiva, 1 adjetiva e 1 adverbial, e explica com as proprias palavras o que cada uma faz no periodo. ef08lp11 ef08lp12 ef08lp06"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#19",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Vozes verbais: ler quem faz e quem sofre a ação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "vozes verbais: ler quem faz e quem sofre a acao vozes verbais — ler quem faz e quem sofre a acao: voz ativa e voz passiva; o agente da passiva e o efeito de sentido de esconder quem fez objetivo da aula ao final da aula, o aluno le 2 frases (uma na voz ativa e uma na voz passiva), identifica o sujeito e o agente da passiva, transforma uma frase da voz ativa para a voz passiva (e o contrario) e explica com as proprias palavras o efeito de sentido da troca — em especial, quando a passiva esconde quem fez a acao. ef08lp08 ef69lp17"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#20",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Pontuação e modalização: ler os sinais — como a vírgula muda o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "pontuacao e modalizacao: ler os sinais — como a virgula muda o sentido pontuacao e modalizacao — ler os sinais: como a virgula, o ponto, a exclamacao e a interrogacao mudam o sentido; os modalizadores que mostram a opiniao de quem escreve objetivo da aula ao final da aula, o aluno le 2 versoes da mesma frase (com e sem virgula), explica como a virgula muda o sentido, identifica pelo menos 2 sinais de pontuacao com efeito de sentido (virgula, exclamacao, interrogacao, reticencias) e identifica pelo menos 2 modalizadores (adverbios, adjetivos, expressoes de grau) que mostram a opiniao de quem escreve. ef08lp16 ef08lp04 ef89lp31"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#21",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Coesão: ler as amarras do texto — retomadas e articuladores",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "coesao: ler as amarras do texto — retomadas e articuladores coesao — ler as amarras do texto: retomadas anaforicas, cadeias de substituicoes lexicais, pronomes relativos e articuladores; como o texto se segura objetivo da aula ao final da aula, o aluno le um texto curto, identifica pelo menos 2 retomadas (pronome, nome correferente ou pronome relativo), identifica pelo menos 2 articuladores (conjuncoes e expressoes de ligacao) e explica com as proprias palavras o que cada um amarra no texto. ef08lp13 ef08lp15 ef89lp29"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#22",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Formação de palavras: ler palavras novas — composição, derivação e o hífen",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "formacao de palavras: ler palavras novas — composicao, derivacao e o hifen formacao de palavras — ler palavras novas: composicao por aglutinacao e justaposicao, derivacao e as regras basicas do hifen em palavras compostas objetivo da aula ao final da aula, o aluno le palavras novas, divide-as nas partes que as formam, distingue composicao por justaposicao de composicao por aglutinacao, identifica pelo menos 1 palavra formada por derivacao e aplica 2 regras basicas do hifen em palavras compostas. ef08lp05"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#23",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "Resenha: escrever, avaliar e recomendar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "resenha: escrever, avaliar e recomendar resenha critica — ler uma obra, resumir o essencial, avaliar com argumentos e recomendar (ou nao) para um leitor objetivo da aula ao final da aula, o aluno le uma resenha-modelo, identifica resumo, avaliacao e recomendacao, e escreve uma resenha critica curta (3 paragrafos) de um livro, filme ou serie que conhece, com resumo sem revelar o final, avaliacao com pelo menos 2 argumentos e uma recomendacao com publico-alvo. ef69lp06 ef69lp08 ef69lp34"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#24",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Carta aberta: escrever para quem decide",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "carta aberta: escrever para quem decide carta aberta — escrever para quem decide: apresentar um problema da escola ou da comunidade, justificar o pedido e propor uma solucao, com destinatario real e publicacao no mural objetivo da aula ao final da aula, o aluno le uma carta aberta-modelo, identifica problema, justificativa e proposta, e escreve uma carta aberta curta (4 paragrafos) sobre um problema real da escola ou da comunidade, com destinatario nomeado, justificativa com pelo menos 2 motivos e uma proposta concreta. ef69lp22 ef69lp07 ef69lp18"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#25",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "Abaixo-assinado: escrever para mobilizar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "abaixo-assinado: escrever para mobilizar abaixo-assinado — escrever para mobilizar: um texto curto, coletivo e propositivo, com pedido claro, motivos e espaco para assinaturas objetivo da aula ao final da aula, o aluno le um abaixo-assinado-modelo, identifica pedido, motivos e assinaturas, e produz, em grupo, um abaixo-assinado sobre um problema da escola ou da comunidade, com pedido em uma frase, pelo menos 2 motivos e espaco para assinaturas, decidindo juntos o texto final. ef69lp22 ef69lp13 ef69lp07"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#26",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Conto: escrever uma história com virada",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "conto: escrever uma historia com virada conto — escrever uma historia curta com personagens, conflito e virada: planejar o final antes de comecar e revisar o texto com o colega objetivo da aula ao final da aula, o aluno le um miniconto-modelo, identifica personagens, conflito e virada, e escreve um conto curto (15 a 20 linhas) com personagens, um conflito e uma virada no final, planejando o final antes de escrever e revisando o texto com um colega. ef89lp35 ef69lp51 ef69lp07"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#27",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Texto de divulgação científica: explicar ciência com clareza",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "texto de divulgacao cientifica: explicar ciencia com clareza texto de divulgacao cientifica — explicar um fenomeno da ciencia com linguagem clara, dados confiaveis e uma pergunta que prende o leitor objetivo da aula ao final da aula, o aluno le um texto de divulgacao cientifica, identifica pergunta, explicacao e dados, e escreve um texto curto de divulgacao cientifica (3 paragrafos) sobre um fenomeno do dia a dia, com uma pergunta de abertura, explicacao com linguagem clara e pelo menos 1 dado ou fato confiavel. ef69lp35 ef69lp36 ef69lp29"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#28",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Roteiro de vídeo: escrever para a câmera",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "roteiro de video: escrever para a camera roteiro de video — escrever para a camera: video-minuto e vlog com gancho, roteiro em duas colunas (o que se ve / o que se fala) e tempo marcado objetivo da aula ao final da aula, o aluno le um roteiro-modelo de video-minuto, identifica gancho, desenvolvimento e fecho, e escreve um roteiro de video de ate 60 segundos, em duas colunas (o que se ve / o que se fala), com gancho nos primeiros 5 segundos, desenvolvimento com 2 informacoes e fecho com convite. ef69lp37 ef69lp12 ef69lp10"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#29",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Crônica: escrever o cotidiano com olhar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "cronica: escrever o cotidiano com olhar cronica — escrever o cotidiano com olhar: um fato pequeno do dia a dia, narrado com humor ou emocao, que termina com uma reflexao objetivo da aula ao final da aula, o aluno le uma cronica-modelo, identifica fato, olhar e reflexao, e escreve uma cronica curta (15 a 20 linhas) sobre um fato pequeno do dia a dia, com narracao do fato, um detalhe observado e uma reflexao no final. ef89lp35 ef69lp51 ef69lp08"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#30",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Revisão e reescrita: o texto volta melhor",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "revisao e reescrita: o texto volta melhor revisao e reescrita — oficina de revisao: ler o proprio texto com olhos de leitor, marcar o que melhorar e reescrever com cortes, acrescimos e correcoes objetivo da aula ao final da aula, o aluno revisa um texto com erros plantados, identificando pelo menos 4 problemas (de sentido, de estrutura ou de norma), e reescreve um texto proprio ja escrito (da aula 23 a 29), aplicando pelo menos 3 melhorias — corte, acrescimo ou correcao — e explicando cada uma. ef69lp08 ef69lp07 ef69lp51"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#31",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "Campanha publicitária: criar cartaz e anúncio",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "campanha publicitaria: criar cartaz e anuncio campanha publicitaria — criar cartaz e anuncio: planejar uma campanha sobre uma causa da escola, com publico-alvo, slogan e peca visual objetivo da aula ao final da aula, o aluno le um anuncio-modelo, identifica slogan, imagem e apelo, e produz, em grupo, uma peca de campanha publicitaria (cartaz ou anuncio) sobre uma causa da escola ou da comunidade, com publico-alvo definido, slogan e pelo menos 1 estrategia de persuasao. ef69lp09 ef89lp11 ef69lp04"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#32",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Entrevista: perguntar, ouvir e transcrever",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "entrevista: perguntar, ouvir e transcrever entrevista — planejar perguntas, entrevistar alguem da escola ou da comunidade e transcrever as respostas com fidelidade objetivo da aula ao final da aula, o aluno le um roteiro de entrevista-modelo, identifica perguntas abertas e fechadas, e realiza, em dupla, uma entrevista curta com alguem da escola, com roteiro de 5 perguntas, tomando notas das respostas e transcrevendo 3 delas com fidelidade. ef89lp13 ef69lp14 ef69lp10"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#33",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Seminário: apresentar um tema com apoio visual",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "seminario: apresentar um tema com apoio visual seminario — apresentar um tema pesquisado com apoio visual: esquema de slides, fala organizada e respostas as perguntas da turma objetivo da aula ao final da aula, o aluno le um esquema de seminario-modelo, identifica introducao, desenvolvimento e conclusao, e apresenta, em grupo, um seminario curto (3 minutos por grupo) sobre um tema pesquisado, com apoio visual de 3 quadros, fala organizada e resposta a pelo menos 1 pergunta da turma. ef89lp25 ef69lp32 ef89lp27"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#34",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Júri simulado: acusar e defender com provas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "juri simulado: acusar e defender com provas juri simulado — acusar e defender com provas: um caso da escola julgado em sala, com acusacao, defesa, testemunhas e veredito objetivo da aula ao final da aula, o aluno le o caso a julgar, identifica acusacao, defesa e provas, e participa de um juri simulado sobre um caso da escola, apresentando pelo menos 1 argumento com prova, respeitando os papeis e o tempo de fala, e aceitando o veredito da turma. ef69lp24 ef69lp25 ef69lp19"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#35",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Podcast: roteiro, voz e gravação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "podcast: roteiro, voz e gravacao podcast — roteiro, voz e gravacao: produzir um episodio curto de audio sobre um tema da turma, com abertura, conversa e encerramento objetivo da aula ao final da aula, o aluno le um roteiro de podcast-modelo, identifica abertura, conversa e encerramento, e produz, em grupo, um episodio de podcast de 3 minutos sobre um tema da turma, com roteiro escrito, abertura com vinheta falada, conversa com 2 perguntas e encerramento com convite. ef69lp10 ef69lp12 ef69lp37"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#36",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "Sarau: ler em voz alta com emoção",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "sarau: ler em voz alta com emocao sarau — ler em voz alta com emocao: escolher um poema ou um trecho, ensaiar a leitura com ritmo, pausa e entonacao, e apresentar para a turma objetivo da aula ao final da aula, o aluno le um poema-modelo, identifica ritmo, pausa e entonacao marcados pela pontuacao, e apresenta, sozinho ou em dupla, uma leitura em voz alta de um poema ou trecho, com ritmo, pausas e entonacao adequados ao sentido, respeitando a pontuacao. ef69lp53 ef69lp54 ef69lp55"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#37",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "Relato pessoal: contar uma experiência que marcou",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "relato pessoal: contar uma experiencia que marcou relato pessoal — contar uma experiencia que marcou: um fato vivido, narrado em primeira pessoa, com um momento decisivo e uma reflexao sobre o que mudou objetivo da aula ao final da aula, o aluno le um relato-modelo, identifica fato, momento decisivo e reflexao, e escreve um relato pessoal curto (15 a 20 linhas) sobre uma experiencia que marcou, em primeira pessoa, com um momento decisivo e uma reflexao sobre o que mudou depois. ef69lp07 ef69lp08 ef69lp51"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#38",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Notícia: escrever o fato com precisão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "noticia: escrever o fato com precisao noticia — escrever o fato com precisao: lide com as 6 perguntas, piramide invertida e titulo que informa sem exagerar objetivo da aula ao final da aula, o aluno le uma noticia-modelo, identifica lide, corpo e titulo, e escreve uma noticia curta (10 a 15 linhas) sobre um fato real da escola ou da comunidade, com lide respondendo as 6 perguntas (o que, quem, quando, onde, como e por que), corpo em piramide invertida e titulo que informa sem exagerar. ef69lp06 ef69lp16 ef69lp08"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#39",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Poema: escrever com imagens e ritmo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "poema: escrever com imagens e ritmo poema — escrever com imagens e ritmo: criar poemas curtos com comparacao, metafora e som, e ler o poema em voz alta para a turma objetivo da aula ao final da aula, o aluno le poemas-modelo, identifica comparacao, metafora e ritmo, e escreve um poema curto (2 estrofes) com pelo menos 1 comparacao ou metafora e 1 recurso sonoro (rima, repeticao ou aliteracao), lendo o poema em voz alta para a turma. ef89lp36 ef89lp37 ef69lp53"
+  },
+  {
+    "id": "8o-ano-lingua-portuguesa#40",
+    "vol": "8o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra de textos: revisar, escolher e publicar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "mostra de textos: revisar, escolher e publicar mostra de textos — revisar, escolher e publicar: a turma organiza os melhores textos do ano num mural ou jornal, com ficha de selecao e apresentacao para outras turmas objetivo da aula ao final da aula, o aluno revisa os textos produzidos no lote (aulas 23 a 39), escolhe 2 textos para a mostra usando uma ficha de selecao, justifica cada escolha com 1 motivo e apresenta 1 texto escolhido para a turma, explicando por que ele merece ser publicado. ef69lp06 ef69lp07 ef69lp08"
+  },
+  {
     "id": "8o-ano-matematica#1",
     "vol": "8o-ano-matematica",
     "n": 1,
@@ -9449,6 +10499,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "9º ano",
     "level": "fii",
     "text": "interpretacao avancada: ler nas entrelinhas interpretacao avancada — inferencia, implicito, figuras de linguagem e pistas linguisticas; o que o texto nao diz objetivo da aula ao final da aula, o aluno le dois textos curtos sobre o mesmo tema, compara informacoes de fontes diferentes, identifica pelo menos 3 inferencias (o que o texto sugere sem dizer), explica o efeito de pelo menos 2 figuras de linguagem e justifica a interpretacao com pistas linguisticas do texto. ef69lp30 ef69lp31 ef89lp37"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#6",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Conto: ler um conto, mapear a estrutura e interpretar o desfecho",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "conto: ler um conto, mapear a estrutura e interpretar o desfecho leitura de conto — estrutura da narrativa (apresentacao, complicacao, climax, desfecho), foco narrativo, tempo e espaco, e o efeito do desfecho surpreendente objetivo da aula ao final da aula, o aluno le um conto curto, identifica as quatro partes da estrutura narrativa (apresentacao, complicacao, climax, desfecho) com trechos do texto, reconhece o foco narrativo e as marcas de tempo e de espaco, e explica, com evidencias do texto, por que o desfecho surpreende — e o que ele muda no sentido da historia. ef89lp33 ef69lp47 ef69lp44"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#7",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Crônica: ler a crônica, achar o olhar do cronista",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "cronica: ler a cronica, achar o olhar do cronista leitura de cronica — o olhar do cronista sobre o cotidiano, o tom (humor, ironia, ternura), a diferenca entre cronica e conto, e o que a cronica revela sobre o tempo em que foi escrita objetivo da aula ao final da aula, o aluno le uma cronica, identifica o fato cotidiano que deu origem a ela e o olhar do cronista sobre esse fato, distingue cronica de conto em pelo menos 3 aspectos (enredo, personagens, desfecho), e explica, com trechos do texto, qual e o tom da cronica (humor, ironia, ternura) e o que ela revela sobre a vida na cidade. ef89lp33 ef69lp47 ef69lp44"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#8",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Poema: ler poesia, ouvir o som e sentir o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "poema: ler poesia, ouvir o som e sentir o sentido leitura de poema — recursos expressivos sonoros (rima, aliteracao, ritmo), imagem poetica, comparacao entre um poema do seculo xix e um poema contemporaneo, e o efeito do som no sentido objetivo da aula ao final da aula, o aluno le dois poemas em voz alta, identifica os recursos expressivos sonoros (rima, aliteracao, ritmo) e pelo menos 1 imagem poetica em cada um, explica o efeito de 1 recurso sonoro no sentido do poema, e compara os dois poemas dizendo 1 semelhanca e 1 diferenca de forma e de tema. ef69lp48 ef89lp33 ef69lp44"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#9",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Divulgação científica: ler ciência, separar fato de opinião",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "divulgacao cientifica: ler ciencia, separar fato de opiniao leitura de texto de divulgacao cientifica — contexto de producao, marcas linguisticas do genero, fato x opiniao, e como a ciencia explica um fenomeno do cotidiano objetivo da aula ao final da aula, o aluno le um texto de divulgacao cientifica, identifica o fenomeno explicado e o publico a quem o texto se dirige, separa pelo menos 3 fatos de 2 opinioes com trechos do texto, e explica, com as palavras do texto, 1 marca linguistica do genero (termo explicado, comparacao, dado de pesquisa). ef69lp29 ef69lp33 ef69lp30"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#10",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Infográfico: ler dados em imagem e texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "infografico: ler dados em imagem e texto leitura de infografico — como o dado vira imagem, como ler tabela e grafico, como transformar dado em texto e texto em dado, e o que o infografico esconde quando escolhe o que mostrar objetivo da aula ao final da aula, o aluno le um infografico (tabela e blocos de dados), extrai pelo menos 3 informacoes com os numeros, transforma 1 dado do infografico em 1 frase de texto e 1 trecho de texto em 1 dado esquematico, e explica, com evidencia, 1 escolha do autor do infografico (o que ele destacou, o que ele omitiu) e o efeito dessa escolha. ef69lp33 ef69lp30 ef69lp29"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#11",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Charge: ler a charge, decodificar a crítica",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "charge: ler a charge, decodificar a critica leitura de charge — humor, ironia e critica; o que a imagem diz sem palavras, o que o balao diz com poucas palavras, e o alvo da critica objetivo da aula ao final da aula, o aluno le duas charges (descritas em texto), identifica em cada uma o alvo da critica, o exagero visual e o efeito de humor ou ironia, explica, com trechos da descricao, como a imagem e as palavras trabalham juntas, e escreve 1 frase dizendo o que a charge critica — e quem ela critica. ef69lp03 ef69lp05 ef89lp02"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#12",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Propaganda: ler o anúncio, desmontar a persuasão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "propaganda: ler o anuncio, desmontar a persuasao leitura de propaganda — estrategias de persuasao, apelo ao consumo, slogan, imagem, tempo verbal e jogos de palavras; comparar pecas de uma mesma campanha objetivo da aula ao final da aula, o aluno le dois anuncios (um impresso e um spot de radio), identifica o publico-alvo e o produto ou ideia vendido, aponta pelo menos 3 estrategias de persuasao (slogan, imagem, apelo emocional, urgencia, jogo de palavras) com trechos, e explica, com evidencia, o que o anuncio nao diz — e por que ele nao diz. ef69lp04 ef69lp02 ef89lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#13",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Resenha crítica: ler uma resenha, avaliar a avaliação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "resenha critica: ler uma resenha, avaliar a avaliacao leitura de resenha critica — resumo da obra x opiniao do resenhador, as vozes no texto (resenhador, autor da obra, autores citados), argumentos da avaliacao e recomendacao objetivo da aula ao final da aula, o aluno le uma resenha critica, separa o resumo da obra da opiniao do resenhador com trechos, identifica pelo menos 2 vozes no texto (o resenhador, o autor da obra) e 1 argumento da avaliacao, e escreve 1 frase dizendo se concorda com a recomendacao da resenha — e por que. ef89lp04 ef89lp05 ef69lp30"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#14",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Manifesto: ler um manifesto, desmontar o apelo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "manifesto: ler um manifesto, desmontar o apelo leitura de manifesto — voz coletiva, reivindicacao, argumentos, apelo e imperativo; a diferenca entre manifesto, artigo de opiniao e abaixo-assinado objetivo da aula ao final da aula, o aluno le um manifesto, identifica quem fala (a voz coletiva), para quem ele fala e o que ele reivindica, aponta pelo menos 2 argumentos e 2 marcas de apelo (imperativo, repeticao, “nos”), e explica, com trechos, a diferenca entre manifesto, artigo de opiniao e abaixo-assinado. ef89lp14 ef89lp06 ef69lp01"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#15",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Ensaio: ler um ensaio, seguir o raciocínio",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "ensaio: ler um ensaio, seguir o raciocinio leitura de ensaio — tese, raciocinio, modalizacao (o grau de certeza das palavras), exemplo e conclusao; a diferenca entre ensaio, artigo de opiniao e dissertacao objetivo da aula ao final da aula, o aluno le um ensaio curto, identifica a tese e o caminho do raciocinio (tese → argumentos → conclusao) com trechos, aponta pelo menos 2 modalizadores (palavras que mostram o grau de certeza: talvez, provavelmente, sem duvida) e o efeito de cada um, e explica, com evidencia, a diferenca entre ensaio, artigo de opiniao e dissertacao. ef89lp14 ef89lp06 ef69lp30"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#16",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Texto legal: ler a lei, entender o direito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "texto legal: ler a lei, entender o direito leitura de texto legal — o estatuto da crianca e do adolescente (eca): estrutura da lei (artigo, inciso), linguagem juridica, direitos e deveres, e a traducao da lei para a linguagem comum objetivo da aula ao final da aula, o aluno le dois artigos do eca, identifica a estrutura da lei (artigo, inciso, paragrafo), traduz pelo menos 2 trechos para a linguagem comum com as proprias palavras, e explica, com os trechos, 1 direito garantido pela lei, quem deve garanti-lo e o que acontece quando ele nao e garantido. ef89lp17 ef69lp30 ef69lp01"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#17",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Variação linguística: o mesmo recado em registros diferentes",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "variacao linguistica: o mesmo recado em registros diferentes variacao linguistica — registros (formal, coloquial, regional), norma-padrao, adequacao a situacao e preconceito linguistico; o mesmo recado em tres registros objetivo da aula ao final da aula, o aluno le o mesmo recado em tres registros (formal, coloquial e regional), identifica pelo menos 3 marcas de cada registro, explica por que cada registro e adequado a sua situacao, e define, com as proprias palavras, norma-padrao e preconceito linguistico, dando 1 exemplo de cada. ef69lp55 ef69lp56 ef09lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#18",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Período composto: desmontar a frase longa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "periodo composto: desmontar a frase longa morfossintaxe — periodo composto por subordinacao: oracoes subordinadas adverbiais (causais, concessivas, condicionais, finais) e oracoes adjetivas (restritivas e explicativas); a conjuncao como peca que liga e da sentido objetivo da aula ao final da aula, o aluno le frases longas de textos conhecidos, identifica as oracoes e as conjuncoes que as ligam, classifica pelo menos 2 oracoes subordinadas adverbiais (causal, concessiva, condicional ou final) e 2 oracoes adjetivas (restritiva ou explicativa), e explica, com os trechos, o efeito de sentido de trocar uma conjuncao por outra — ou de tirar a virgula de uma adjetiva explicativa. ef09lp08 ef09lp09 ef09lp11"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#19",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Regência e concordância: caçar os desvios, entender a regra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "regencia e concordancia: cacar os desvios, entender a regra morfossintaxe — regencia verbal e nominal e concordancia verbal e nominal na norma-padrao x no portugues coloquial; a caca aos desvios e a regra por tras de cada um objetivo da aula ao final da aula, o aluno le 8 frases com desvios de regencia e concordancia, identifica pelo menos 4 desvios e corrige cada um explicando a regra, e compara o uso na norma-padrao com o uso no portugues coloquial, dizendo em qual situacao cada forma e adequada. ef09lp07 ef09lp04 ef69lp56"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#20",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Colocação pronominal: o pronome no lugar certo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "colocacao pronominal: o pronome no lugar certo morfossintaxe — colocacao pronominal: proclise, enclise e mesoclise na norma-padrao x no portugues coloquial; o efeito de sentido de cada posicao objetivo da aula ao final da aula, o aluno le frases com pronomes em posicoes diferentes, identifica proclise, enclise e mesoclise, compara as regras da norma-padrao com o uso no portugues coloquial, e explica, com os trechos, o efeito de sentido de cada posicao — e quando cada uma e adequada. ef09lp10 ef09lp07 ef09lp04"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#21",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Pontuação: a vírgula que muda o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "pontuacao: a virgula que muda o sentido pontuacao — a virgula, o ponto, a exclamacao, a interrogacao e as reticencias como marcas de sentido; a pontuacao expressiva e a pontuacao que organiza a frase objetivo da aula ao final da aula, o aluno le frases e textos com pontuacoes diferentes, identifica pelo menos 3 efeitos de sentido da pontuacao (a virgula que separa, a exclamacao que intensifica, as reticencias que suspendem), pontua 1 texto sem pontuacao aplicando as regras, e explica, com os trechos, o que muda no sentido quando a pontuacao muda. ef09lp04 ef69lp47 ef69lp05"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#22",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Coesão: os fios que ligam o texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "coesao: os fios que ligam o texto coesao — progressao tematica, retomadas anaforicas (pronomes, demonstrativos, nomes correferentes), catafora, organizadores textuais e conectores; o texto sem repeticao e sem buraco objetivo da aula ao final da aula, o aluno le um texto curto, identifica pelo menos 3 mecanismos de coesao (retomada anaforica, catafora, conector), explica como cada um liga as partes do texto, reescreve 1 trecho trocando a repeticao por uma retomada (pronome, demonstrativo ou nome correferente), e explica, com os trechos, o que acontece com o texto quando a coesao falha. ef89lp29 ef09lp11 ef69lp31"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#23",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "Carta argumentativa ao jornal: escrever para quem decide",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "carta argumentativa ao jornal: escrever para quem decide producao de textos — carta argumentativa (carta de leitor) ao jornal da cidade: defender uma posicao sobre um problema do bairro, com tese, argumentos e pedido claro objetivo da aula ao final da aula, o aluno escreve uma carta argumentativa (carta de leitor) de 15 a 20 linhas sobre um problema do bairro, com tese clara, pelo menos 2 argumentos de tipos diferentes, resposta a uma possivel objecao e um pedido direto ao destinatario, usando o tratamento e a estrutura proprios do genero. ef09lp03 ef89lp04 ef69lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#24",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Debate regrado: defender e refutar com turnos de fala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "debate regrado: defender e refutar com turnos de fala oralidade — debate regrado sobre tema controverso: defender e refutar com argumentos, respeitando os turnos de fala e as regras do debate objetivo da aula ao final da aula, o aluno participa de um debate regrado defendendo uma posicao com pelo menos 2 argumentos, refuta pelo menos 1 argumento do outro lado com uma replica, respeita os turnos de fala e as regras combinadas, e anota os argumentos do outro lado para poder responde-los. ef69lp15 ef69lp13 ef69lp14 ef69lp11"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#25",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "Manifesto: escrever, revisar e ler em voz alta para a turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "manifesto: escrever, revisar e ler em voz alta para a turma producao de textos — manifesto dos estudantes: escrever um texto coletivo de denuncia e reivindicacao, revisar em grupo e ler em voz alta para a turma objetivo da aula ao final da aula, o aluno escreve, em grupo, um manifesto de 15 a 20 linhas sobre a falta de espacos de lazer para os jovens do bairro, com denuncia, justificativa, reivindicacao e chamada a acao, revisa o texto do grupo com 3 criterios e le um trecho em voz alta para a turma, com entonacao e ritmo adequados. ef69lp21 ef69lp22 ef69lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#26",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Júri simulado: julgar um caso com base no ECA",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "juri simulado: julgar um caso com base no eca oralidade — juri simulado: discutir um caso submetido a juizo, com acusacao, defesa e veredito, usando artigos do eca (estatuto da crianca e do adolescente) objetivo da aula ao final da aula, o aluno participa de um juri simulado assumindo um papel (acusacao, defesa, testemunha ou jurado), apresenta pelo menos 1 argumento fundamentado em um artigo do eca, ouve os outros papeis, toma nota dos argumentos dos dois lados e formula o veredito com justificativa. ef69lp24 ef69lp15 ef69lp26"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#27",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Resenha crítica: escrever sobre um livro ou filme que a turma conhece",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "resenha critica: escrever sobre um livro ou filme que a turma conhece producao de textos — resenha critica: apresentar uma obra, resumir sem estragar, avaliar com criterios e recomendar (ou nao) ao leitor objetivo da aula ao final da aula, o aluno escreve uma resenha critica de 15 a 20 linhas sobre um livro ou filme que conhece, com apresentacao da obra, resumo sem revelar o final, avaliacao com pelo menos 2 criterios (historia, personagens, linguagem, ritmo) e recomendacao final com justificativa, usando parafrase e pelo menos 1 citacao ou referencia a obra. ef89lp26 ef89lp05 ef69lp08"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#28",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Seminário: apresentar uma pesquisa para a turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "seminario: apresentar uma pesquisa para a turma oralidade — seminario: divulgar o resultado de uma pesquisa em apresentacao oral, com roteiro, apoio visual e perguntas da plateia objetivo da aula ao final da aula, o aluno apresenta, em grupo, um seminario de 5 minutos sobre o destino do lixo na cidade, com roteiro em 3 partes (o problema, o que a pesquisa encontrou, o que se pode fazer), apoio visual simples (cartaz ou quadro), fala clara com contato visual e resposta a pelo menos 1 pergunta da plateia. ef89lp25 ef89lp27 ef69lp12"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#29",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Conto de suspense: escrever um conto com final surpreendente",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "conto de suspense: escrever um conto com final surpreendente producao de textos — conto de suspense: planejar a historia, construir o clima, esconder a pista e revelar o final so no ultimo paragrafo objetivo da aula ao final da aula, o aluno escreve um conto de suspense de 20 a 30 linhas, com personagem, lugar e tempo definidos, construcao de clima (pelo menos 2 recursos: som, silencio, escuridao, espera), 1 pista escondida no meio da historia e um final surpreendente que se explica com a pista. ef69lp51 ef69lp07 ef69lp08"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#30",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Entrevista: planejar, conduzir e apresentar uma entrevista",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "entrevista: planejar, conduzir e apresentar uma entrevista oralidade — entrevista: definir o entrevistado e o tema, elaborar o roteiro de perguntas, conduzir a entrevista, tomar nota e apresentar o que foi descoberto objetivo da aula ao final da aula, o aluno elabora, em dupla, um roteiro de entrevista com 5 perguntas (abertas, sem resposta sim/nao) sobre o tema escolhido, conduz a entrevista com um colega no papel de entrevistado (ou com um convidado da escola), toma nota das respostas e apresenta em 2 minutos o que descobriu de mais interessante. ef69lp39 ef69lp10 ef69lp12"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#31",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "Crônica argumentativa: escrever sobre um fato do cotidiano",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "cronica argumentativa: escrever sobre um fato do cotidiano producao de textos — cronica argumentativa: narrar um fato do cotidiano e, a partir dele, defender uma posicao, com humor e opiniao objetivo da aula ao final da aula, o aluno escreve uma cronica argumentativa de 15 a 20 linhas sobre um fato do cotidiano, com narracao do fato (quem, onde, quando), opiniao explicita sobre o que o fato revela e pelo menos 2 argumentos, usando linguagem leve e proxima do leitor. ef69lp51 ef69lp07 ef69lp08"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#32",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Podcast de opinião: gravar um episódio argumentativo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "podcast de opiniao: gravar um episodio argumentativo oralidade — podcast de opiniao: planejar, roteirizar e gravar um episodio de audio de 3 minutos defendendo uma posicao sobre a escola que a turma quer objetivo da aula ao final da aula, o aluno grava, em grupo, um episodio de podcast de opiniao de 3 minutos sobre “a escola que a gente quer”, com abertura, tese, pelo menos 2 argumentos, 1 trecho de entrevista ou depoimento e encerramento, falando com clareza, ritmo e entonacao, orientando-se por um roteiro escrito. ef69lp10 ef69lp12 ef69lp06"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#33",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Carta de solicitação: pedir uma mudança na escola ou no bairro",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "carta de solicitacao: pedir uma mudanca na escola ou no bairro producao de textos — carta de solicitacao (e de reclamacao): pedir formalmente uma providencia a direcao da escola ou a prefeitura, com justificativa e proposta objetivo da aula ao final da aula, o aluno escreve uma carta de solicitacao de 15 a 20 linhas a direcao da escola (ou a prefeitura), com apresentacao do problema, justificativa com pelo menos 2 motivos, proposta concreta do que deve ser feito e pedido formal com prazo, usando o tratamento e a estrutura proprios do genero. ef69lp22 ef89lp19 ef69lp27"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#34",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Apresentação de projeto: propor uma solução para um problema da comunidade",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "apresentacao de projeto: propor uma solucao para um problema da comunidade oralidade — apresentacao de projeto: comparar propostas, defender uma solucao para um problema da comunidade e negociar com a plateia objetivo da aula ao final da aula, o aluno apresenta, em grupo, um projeto de 5 minutos para resolver um problema da comunidade (o patio da escola sem sombra), com a proposta em 5 perguntas (o que, por que, para que, como e quando), comparacao com pelo menos 1 alternativa, fala clara com apoio visual e resposta a perguntas da plateia, negociando ajustes. ef89lp20 ef89lp22 ef69lp12"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#35",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Texto de campanha: criar uma campanha de conscientização para a escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "texto de campanha: criar uma campanha de conscientizacao para a escola producao de textos — texto de campanha: planejar e escrever uma campanha de conscientizacao sobre o desperdicio de agua na escola, com slogan, cartaz e texto de apoio objetivo da aula ao final da aula, o aluno planeja e escreve, em grupo, uma campanha de conscientizacao sobre o desperdicio de agua na escola, com publico-alvo definido, slogan de ate 8 palavras, cartaz com texto e imagem, e texto de apoio de 8 a 10 linhas com pelo menos 2 estrategias de persuasao (exemplo concreto, pergunta ao leitor, apelo ao bem comum). ef69lp09 ef69lp06 ef69lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#36",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "Enquete e pesquisa de opinião: levantar dados e apresentar os resultados",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "enquete e pesquisa de opiniao: levantar dados e apresentar os resultados producao de textos e oralidade — enquete e pesquisa de opiniao: levantar o que a escola precisa melhorar, organizar os dados em tabela e apresentar os resultados para a turma objetivo da aula ao final da aula, o aluno elabora, em grupo, uma enquete com 3 perguntas sobre o que a escola precisa melhorar, aplica a enquete a pelo menos 10 colegas, organiza os resultados numa tabela simples com numeros, e apresenta os resultados em 3 minutos, dizendo qual e a prioridade da turma e por que. ef89lp21 ef89lp24 ef69lp12"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#37",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "Dissertação argumentativa com dados de pesquisa: argumentar com fontes",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "dissertacao argumentativa com dados de pesquisa: argumentar com fontes producao de textos — dissertacao argumentativa com dados de pesquisa: planejar a redacao a partir de fontes, argumentar com dados e responder ao contra-argumento objetivo da aula ao final da aula, o aluno escreve uma dissertacao argumentativa curta (4 paragrafos, cerca de 20 linhas) sobre a inteligencia artificial na escola, com tese, pelo menos 2 argumentos sustentados por fontes ou dados (um da pesquisa da turma e um de fonte aberta), resposta ao contra-argumento e proposta de intervencao na conclusao. ef09lp03 ef89lp24 ef89lp23 ef69lp51"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#38",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Leitura expressiva: ler em voz alta com voz, ritmo e pausa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "leitura expressiva: ler em voz alta com voz, ritmo e pausa oralidade — leitura expressiva: ler em voz alta textos literarios (contos e cronicas da turma) com entonacao, ritmo, pausa e gestualidade, respeitando o ritmo da obra objetivo da aula ao final da aula, o aluno le em voz alta um texto literario (um conto ou uma cronica da turma) com entonacao, ritmo e pausas adequados ao sentido, marcando pelo menos 3 recursos da fala (pausa, mudanca de tom, aceleracao ou desaceleracao, gesto), e explica em 1 frase por que escolheu cada recurso naquele trecho. ef69lp53 ef69lp19 ef69lp12"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#39",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Petição online: escrever, revisar e coletar assinaturas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "peticao online: escrever, revisar e coletar assinaturas producao de textos — peticao online (abaixo-assinado): escrever uma peticao para a faixa de pedestres em frente a escola, revisar com criterios e coletar assinaturas na turma objetivo da aula ao final da aula, o aluno escreve, em grupo, uma peticao online (abaixo-assinado) de 10 a 15 linhas pedindo uma faixa de pedestres em frente a escola, com identificacao dos signatarios, apresentacao do problema, reivindicacao com justificativa e pelo menos 2 motivos, revisa o texto com 3 criterios e coleta pelo menos 5 assinaturas na turma. ef89lp19 ef69lp22 ef69lp07"
+  },
+  {
+    "id": "9o-ano-lingua-portuguesa#40",
+    "vol": "9o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra final: apresentar os melhores textos e falas da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "mostra final: apresentar os melhores textos e falas da turma oralidade e producao de textos — mostra final: selecionar os melhores textos e falas da parte b, apresenta-los para a turma (e para convidados) e avaliar o percurso do 9o ano objetivo da aula ao final da aula, o aluno seleciona, com criterios, 1 texto e 1 fala do seu percurso na parte b, apresenta-os em 3 minutos para a turma (lendo um trecho em voz alta ou contando o que aprendeu com a producao), e avalia o proprio percurso dizendo 1 avanco e 1 ponto a melhorar, com exemplo concreto. ef89lp27 ef69lp12 ef69lp06"
   },
   {
     "id": "9o-ano-matematica#1",
