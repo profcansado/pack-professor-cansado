@@ -1,6 +1,6 @@
 {
   "volumes": 142,
-  "lessons": 1340,
+  "lessons": 1865,
   "files_without_5_lessons": [
     [
       "1a-serie-lingua-portuguesa",
@@ -8,6 +8,18 @@
     ],
     [
       "1a-serie-matematica",
+      40
+    ],
+    [
+      "1o-ano-arte",
+      40
+    ],
+    [
+      "1o-ano-lingua-portuguesa",
+      40
+    ],
+    [
+      "1o-ano-matematica",
       40
     ],
     [
@@ -19,11 +31,59 @@
       40
     ],
     [
+      "2o-ano-arte",
+      40
+    ],
+    [
+      "2o-ano-lingua-portuguesa",
+      40
+    ],
+    [
+      "2o-ano-matematica",
+      40
+    ],
+    [
       "3a-serie-lingua-portuguesa",
       40
     ],
     [
       "3a-serie-matematica",
+      40
+    ],
+    [
+      "3o-ano-arte",
+      40
+    ],
+    [
+      "3o-ano-lingua-portuguesa",
+      40
+    ],
+    [
+      "3o-ano-matematica",
+      40
+    ],
+    [
+      "4o-ano-arte",
+      40
+    ],
+    [
+      "4o-ano-lingua-portuguesa",
+      40
+    ],
+    [
+      "4o-ano-matematica",
+      40
+    ],
+    [
+      "5o-ano-arte",
+      40
+    ],
+    [
+      "5o-ano-lingua-portuguesa",
+      40
+    ],
+    [
+      "5o-ano-matematica",
       40
     ],
     [
@@ -160,6 +220,6 @@
   "empty_md": 0,
   "empty_diary": 10,
   "volumes_without_pages": 0,
-  "lessons_without_bncc": 114,
+  "lessons_without_bncc": 120,
   "lessons_without_objective": 0
 }

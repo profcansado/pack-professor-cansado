@@ -1401,6 +1401,356 @@ PACK_DATA.searchIndex = [
     "text": "arte popular brasileira: barro, cordel e xilogravura arte popular brasileira — o barro de mestre vitalino, o cordel e a xilogravura objetivo da aula ao final da aula, a crianca reconhece que o barro, o cordel e a xilogravura sao formas de arte popular brasileira, identifica um artista popular (mestre vitalino) e produz uma pequena figura de massinha ou argila inspirada nos bonecos de barro do nordeste. ef15ar01 ef15ar03 ef15ar25"
   },
   {
+    "id": "1o-ano-arte#6",
+    "vol": "1o-ano-arte",
+    "n": 6,
+    "title": "O ponto e a linha: desenhar com pontinhos e linhas",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o ponto e a linha: desenhar com pontinhos e linhas o ponto e a linha — os primeiros elementos das artes visuais objetivo da aula ao final da aula, a crianca reconhece o ponto e a linha como elementos do desenho, diferencia linha reta, linha curva e linha quebrada e produz um desenho usando so pontos e linhas. ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "1o-ano-arte#7",
+    "vol": "1o-ano-arte",
+    "n": 7,
+    "title": "Formas geométricas: círculo, quadrado e triângulo",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "formas geometricas: circulo, quadrado e triangulo formas geometricas — circulo, quadrado e triangulo no desenho e na arte objetivo da aula ao final da aula, a crianca reconhece o circulo, o quadrado e o triangulo em imagens e no ambiente, nomeia cada forma e monta um desenho ou uma figura usando so essas tres formas. ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "1o-ano-arte#8",
+    "vol": "1o-ano-arte",
+    "n": 8,
+    "title": "Cores primárias: vermelho, amarelo e azul",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "cores primarias: vermelho, amarelo e azul cores primarias — vermelho, amarelo e azul e as misturas que nascem delas objetivo da aula ao final da aula, a crianca identifica as tres cores primarias (vermelho, amarelo e azul), experimenta misturar duas delas com tinta e nomeia pelo menos uma cor nova que nasceu da mistura. ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "1o-ano-arte#9",
+    "vol": "1o-ano-arte",
+    "n": 9,
+    "title": "Texturas: liso, áspero e macio",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "texturas: liso, aspero e macio texturas — liso, aspero, macio e rugoso no toque e na arte objetivo da aula ao final da aula, a crianca reconhece pelo menos tres texturas diferentes pelo toque (liso, aspero e macio), nomeia cada uma com as proprias palavras e produz uma colagem de texturas com materiais variados. ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "1o-ano-arte#10",
+    "vol": "1o-ano-arte",
+    "n": 10,
+    "title": "A paisagem da minha rua",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a paisagem da minha rua a paisagem — a rua, a praca e a natureza ao redor da escola objetivo da aula ao final da aula, a crianca reconhece a paisagem como tema da arte, observa o que existe ao redor da escola (casas, arvores, rua, ceu) e desenha uma paisagem com pelo menos tres elementos observados. ef15ar01 ef15ar02 ef15ar04"
+  },
+  {
+    "id": "1o-ano-arte#11",
+    "vol": "1o-ano-arte",
+    "n": 11,
+    "title": "Dobradura: dobrar papel e criar",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "dobradura: dobrar papel e criar dobradura — o papel que vira barco, chapeu e bicho objetivo da aula ao final da aula, a crianca reconhece a dobradura como forma de arte, segue uma sequencia de dobras com ajuda e produz pelo menos uma dobradura simples (barco, chapeu ou aviao). ef15ar04 ef15ar05 ef15ar06"
+  },
+  {
+    "id": "1o-ano-arte#12",
+    "vol": "1o-ano-arte",
+    "n": 12,
+    "title": "Colagem com folhas e sementes da natureza",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "colagem com folhas e sementes da natureza colagem com materiais da natureza — folhas, sementes, gravetos e flores objetivo da aula ao final da aula, a crianca reconhece materiais da natureza como material de arte, coleta e escolhe folhas, sementes e gravetos e produz uma colagem com pelo menos tres materiais naturais diferentes. ef15ar04 ef15ar05 ef15ar03"
+  },
+  {
+    "id": "1o-ano-arte#13",
+    "vol": "1o-ano-arte",
+    "n": 13,
+    "title": "O corpo dança: as partes do corpo em movimento",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o corpo danca: as partes do corpo em movimento o corpo danca — as partes do corpo e o movimento dancado objetivo da aula ao final da aula, a crianca reconhece as partes do corpo (cabeca, bracos, pernas, tronco) no movimento dancado, experimenta mover cada parte separada e depois junta as partes num movimento so. ef15ar08 ef15ar09 ef15ar10"
+  },
+  {
+    "id": "1o-ano-arte#14",
+    "vol": "1o-ano-arte",
+    "n": 14,
+    "title": "Para onde o corpo vai: deslocamentos e direções na dança",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "para onde o corpo vai: deslocamentos e direcoes na danca deslocamentos e direcoes na danca — andar, pular, girar, ir e voltar objetivo da aula ao final da aula, a crianca experimenta deslocar-se no espaco dancando (para frente, para tras, para o lado, em circulo), diferencia movimento lento, moderado e rapido e segue um caminho marcado no chao. ef15ar10 ef15ar08 ef15ar11"
+  },
+  {
+    "id": "1o-ano-arte#15",
+    "vol": "1o-ano-arte",
+    "n": 15,
+    "title": "Dançar como os bichos: criar movimentos com a imaginação",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "dancar como os bichos: criar movimentos com a imaginacao dancar como os bichos — improvisar movimentos com a imaginacao objetivo da aula ao final da aula, a crianca cria pelo menos dois movimentos dancados imitando um bicho, apresenta o movimento para a turma e reconhece o movimento criado por um colega. ef15ar11 ef15ar08 ef15ar12"
+  },
+  {
+    "id": "1o-ano-arte#16",
+    "vol": "1o-ano-arte",
+    "n": 16,
+    "title": "Escultura com sucata: bichos e objetos em 3D",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "escultura com sucata: bichos e objetos em 3d escultura com sucata — construir bichos e objetos em tres dimensoes objetivo da aula ao final da aula, a crianca reconhece a escultura como arte em tres dimensoes, escolhe materiais de sucata e monta um bicho ou um objeto que fica em pe sozinho. ef15ar04 ef15ar05 ef15ar02"
+  },
+  {
+    "id": "1o-ano-arte#17",
+    "vol": "1o-ano-arte",
+    "n": 17,
+    "title": "Grafismo indígena: desenhos dos povos originários",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "grafismo indigena: desenhos dos povos originarios grafismo indigena — os desenhos dos povos originarios do brasil objetivo da aula ao final da aula, a crianca reconhece o grafismo indigena como arte dos povos originarios do brasil, identifica padroes de linhas e formas na pintura corporal e nos objetos e produz um desenho com padroes geometricos inspirados no grafismo. ef15ar03 ef15ar01 ef15ar25"
+  },
+  {
+    "id": "1o-ano-arte#18",
+    "vol": "1o-ano-arte",
+    "n": 18,
+    "title": "Padrões e estampas africanas",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "padroes e estampas africanas padroes e estampas africanas — as cores e as formas dos tecidos africanos no brasil objetivo da aula ao final da aula, a crianca reconhece os padroes e as estampas africanas como parte da cultura brasileira, identifica cores e formas que se repetem nos tecidos e produz uma estampa com carimbo de batata ou de esponja. ef15ar03 ef15ar01 ef15ar04"
+  },
+  {
+    "id": "1o-ano-arte#19",
+    "vol": "1o-ano-arte",
+    "n": 19,
+    "title": "Fotografia: olhar, enquadrar e registrar",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "fotografia: olhar, enquadrar e registrar fotografia — olhar, enquadrar e registrar com a camera objetivo da aula ao final da aula, a crianca reconhece a fotografia como forma de arte, experimenta enquadrar uma cena (escolher o que entra e o que fica de fora da foto) e registra pelo menos duas fotos com a ajuda do professor. ef15ar04 ef15ar01 ef15ar26"
+  },
+  {
+    "id": "1o-ano-arte#20",
+    "vol": "1o-ano-arte",
+    "n": 20,
+    "title": "O museu vem à escola: artistas, galerias e museus",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o museu vem a escola: artistas, galerias e museus o museu vem a escola — artistas, galerias, museus e artesaos objetivo da aula ao final da aula, a crianca reconhece o que e um museu e uma galeria, nomeia pelo menos um artista ou artesao e monta uma mini-galeria na sala com os trabalhos da turma. ef15ar07 ef15ar01 ef15ar06"
+  },
+  {
+    "id": "1o-ano-arte#21",
+    "vol": "1o-ano-arte",
+    "n": 21,
+    "title": "Arte na rua: grafite e murais",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "arte na rua: grafite e murais arte na rua — grafite, murais e arte publica objetivo da aula ao final da aula, a crianca reconhece o grafite e o mural como arte feita na rua, diferencia arte de rua de pichacao e produz um mural coletivo em papel pardo com os desenhos da turma. ef15ar01 ef15ar03 ef15ar05"
+  },
+  {
+    "id": "1o-ano-arte#22",
+    "vol": "1o-ano-arte",
+    "n": 22,
+    "title": "A exposição da turma: mostrar e falar das nossas criações",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a exposicao da turma: mostrar e falar das nossas criacoes a exposicao da turma — mostrar e falar das nossas criacoes objetivo da aula ao final da aula, a crianca escolhe pelo menos um trabalho seu para expor, apresenta a obra para a turma com uma frase e reconhece o que aprendeu nas aulas de arte do ano. ef15ar06 ef15ar23 ef15ar05"
+  },
+  {
+    "id": "1o-ano-arte#23",
+    "vol": "1o-ano-arte",
+    "n": 23,
+    "title": "O corpo faz música: palmas, estalos e voz",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o corpo faz musica: palmas, estalos e voz o corpo faz musica — palmas, estalos, batidas no peito e voz como fontes sonoras objetivo da aula ao final da aula, a crianca descobre que o proprio corpo e um instrumento: produz sons diferentes com palmas, estalos de dedos, batidas no peito e na perna e com a voz, e combina pelo menos dois desses sons num ritmo simples, em roda, com a turma. ef15ar15 ef15ar14"
+  },
+  {
+    "id": "1o-ano-arte#24",
+    "vol": "1o-ano-arte",
+    "n": 24,
+    "title": "Os sons ao nosso redor: a paisagem sonora",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "os sons ao nosso redor: a paisagem sonora os sons ao nosso redor — a paisagem sonora da escola, da rua e da natureza objetivo da aula ao final da aula, a crianca reconhece pelo menos tres sons do ambiente (da natureza, da escola ou de objetos do dia a dia), diferencia sons da natureza de sons feitos por pessoas e imita um som do ambiente com a voz ou com um objeto. ef15ar15 ef15ar14"
+  },
+  {
+    "id": "1o-ano-arte#25",
+    "vol": "1o-ano-arte",
+    "n": 25,
+    "title": "Som alto, som baixo: a altura da música",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "som alto, som baixo: a altura da musica som alto, som baixo — a altura do som (agudo e grave) na musica objetivo da aula ao final da aula, a crianca diferencia som agudo (alto, fininho) de som grave (baixo, grosso), identifica os dois em instrumentos e na voz e usa a propria voz para fazer um som agudo e um som grave. ef15ar14 ef15ar15"
+  },
+  {
+    "id": "1o-ano-arte#26",
+    "vol": "1o-ano-arte",
+    "n": 26,
+    "title": "Som forte, som fraco: a intensidade",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "som forte, som fraco: a intensidade som forte, som fraco — a intensidade do som na musica objetivo da aula ao final da aula, a crianca diferencia som forte de som fraco, controla a propria voz e as palmas para fazer os dois e usa forte e fraco com intencao num jogo musical com a turma. ef15ar14 ef15ar15"
+  },
+  {
+    "id": "1o-ano-arte#27",
+    "vol": "1o-ano-arte",
+    "n": 27,
+    "title": "O coração da música: o pulso e o ritmo",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o coracao da musica: o pulso e o ritmo o coracao da musica — o pulso, o ritmo e a marcacao do tempo com o corpo objetivo da aula ao final da aula, a crianca sente e marca o pulso de uma musica batendo o pe ou as palmas no tempo, diferencia um ritmo rapido de um ritmo devagar e acompanha uma cantiga marcando o pulso junto com a turma. ef15ar14 ef15ar10"
+  },
+  {
+    "id": "1o-ano-arte#28",
+    "vol": "1o-ano-arte",
+    "n": 28,
+    "title": "Cada som tem sua voz: o timbre dos instrumentos",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "cada som tem sua voz: o timbre dos instrumentos cada som tem sua voz — o timbre: reconhecer instrumentos pelo som objetivo da aula ao final da aula, a crianca reconhece pelo menos tres instrumentos musicais pelo som (pandeiro, violao, flauta, tambor), explica que cada instrumento tem uma voz diferente e constroi um instrumento simples com material reutilizado. ef15ar15 ef15ar14 ef15ar04"
+  },
+  {
+    "id": "1o-ano-arte#29",
+    "vol": "1o-ano-arte",
+    "n": 29,
+    "title": "Canções de ninar: música para embalar",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "cancoes de ninar: musica para embalar cancoes de ninar — musica para embalar, acalmar e contar historias de familia objetivo da aula ao final da aula, a crianca reconhece a cancao de ninar como uma musica que serve para embalar e acalmar, canta pelo menos uma cancao de ninar com a turma e diferencia, ouvindo, uma musica calma de uma musica animada. ef15ar13 ef15ar24 ef15ar14"
+  },
+  {
+    "id": "1o-ano-arte#30",
+    "vol": "1o-ano-arte",
+    "n": 30,
+    "title": "Desenhando os sons: a partitura criativa",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "desenhando os sons: a partitura criativa desenhando os sons — a partitura criativa: registrar musica com desenho objetivo da aula ao final da aula, a crianca inventa um jeito proprio de desenhar os sons (bolinhas, linhas, rabiscos) e usa o proprio desenho para tocar uma sequencia de sons com a turma, reconhecendo que existe mais de um jeito de registrar musica. ef15ar16 ef15ar14 ef15ar04"
+  },
+  {
+    "id": "1o-ano-arte#31",
+    "vol": "1o-ano-arte",
+    "n": 31,
+    "title": "Nossa canção: compondo a música da turma",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "nossa cancao: compondo a musica da turma nossa cancao — compondo a musica da turma com voz, corpo e instrumentos objetivo da aula ao final da aula, a crianca participa da criacao de uma cancao coletiva da turma (letra simples + ritmo + sons), canta a cancao com o grupo e explica, com as proprias palavras, que a musica foi inventada por eles. ef15ar17 ef15ar14 ef15ar24"
+  },
+  {
+    "id": "1o-ano-arte#32",
+    "vol": "1o-ano-arte",
+    "n": 32,
+    "title": "O teatro é faz de conta",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o teatro e faz de conta o teatro e faz de conta — o que e teatro, quem e o ator e quem e a plateia objetivo da aula ao final da aula, a crianca reconhece o teatro como uma historia contada com o corpo e a voz, na frente de outras pessoas, diferencia quem esta atuando de quem esta assistindo e participa de um primeiro jogo de faz de conta diante da turma. ef15ar18 ef15ar19 ef15ar21"
+  },
+  {
+    "id": "1o-ano-arte#33",
+    "vol": "1o-ano-arte",
+    "n": 33,
+    "title": "A voz do personagem",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a voz do personagem a voz do personagem — entonacoes: falar grosso, fininho, bravo, com medo e com alegria objetivo da aula ao final da aula, a crianca experimenta pelo menos tres entonacoes de voz diferentes (grossa, fininha, brava, com medo, alegre), usa a entonacao para mostrar como o personagem esta se sentindo e reconhece o sentimento de um colega so pela voz dele. ef15ar19 ef15ar22 ef15ar21"
+  },
+  {
+    "id": "1o-ano-arte#34",
+    "vol": "1o-ano-arte",
+    "n": 34,
+    "title": "O corpo do personagem",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o corpo do personagem o corpo do personagem — andar, gestos e expressoes: o corpo conta a historia objetivo da aula ao final da aula, a crianca experimenta pelo menos tres jeitos diferentes de andar e de se mover como um personagem (devagar, rapido, pesado, leve), usa gestos e expressoes do rosto para mostrar quem o personagem e e reconhece o personagem de um colega so pelo corpo dele. ef15ar22 ef15ar19 ef15ar09"
+  },
+  {
+    "id": "1o-ano-arte#35",
+    "vol": "1o-ano-arte",
+    "n": 35,
+    "title": "Mímica: contar histórias sem falar",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "mimica: contar historias sem falar mimica — contar historias sem falar, so com gestos e expressoes objetivo da aula ao final da aula, a crianca conta uma acao simples so com gestos e expressoes, sem falar nenhuma palavra, e adivinha a acao que um colega esta mostrando, reconhecendo que o corpo sozinho ja conta uma historia. ef15ar21 ef15ar20 ef15ar19"
+  },
+  {
+    "id": "1o-ano-arte#36",
+    "vol": "1o-ano-arte",
+    "n": 36,
+    "title": "Teatro de fantoches: os bonecos contam histórias",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "teatro de fantoches: os bonecos contam historias teatro de fantoches — os bonecos contam historias: construir e manipular um fantoche objetivo da aula ao final da aula, a crianca constroi um fantoche simples com meia ou saco de papel, da voz e movimento ao boneco e apresenta uma cena curta com o fantoche para a turma, reconhecendo o teatro de bonecos como uma forma de teatro. ef15ar20 ef15ar21 ef15ar18"
+  },
+  {
+    "id": "1o-ano-arte#37",
+    "vol": "1o-ano-arte",
+    "n": 37,
+    "title": "Teatro de sombras: luz e sombra no palco",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "teatro de sombras: luz e sombra no palco teatro de sombras — luz e sombra no palco: contar historias com silhuetas objetivo da aula ao final da aula, a crianca reconhece o teatro de sombras como uma forma de teatro feita com luz e silhueta, constroi um boneco de sombra simples com papelao e apresenta uma cena curta atras da tela, movendo o boneco. ef15ar20 ef15ar21 ef15ar01"
+  },
+  {
+    "id": "1o-ano-arte#38",
+    "vol": "1o-ano-arte",
+    "n": 38,
+    "title": "A história ganha som: sonorização",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a historia ganha som: sonorizacao a historia ganha som — sonorizacao: criar os sons de uma historia com voz, corpo e objetos objetivo da aula ao final da aula, a crianca cria sons para uma historia curta usando a voz, o corpo e objetos da sala, sonoriza pelo menos dois momentos da historia com a turma e reconhece que os sons ajudam a contar o que as palavras nao dizem. ef15ar17 ef15ar20 ef15ar15"
+  },
+  {
+    "id": "1o-ano-arte#39",
+    "vol": "1o-ano-arte",
+    "n": 39,
+    "title": "A peça da turma: montando a nossa cena",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a peca da turma: montando a nossa cena a peca da turma — montando a nossa cena: escolher a historia, os personagens e os sons objetivo da aula ao final da aula, a crianca participa da montagem de uma cena coletiva — escolhendo a historia, o personagem que vai fazer e o som que vai sonorizar — e ensaia a cena com o grupo, reconhecendo que a peca e feita de muitas partes juntas: historia, corpo, voz, bonecos e sons. ef15ar20 ef15ar21 ef15ar23"
+  },
+  {
+    "id": "1o-ano-arte#40",
+    "vol": "1o-ano-arte",
+    "n": 40,
+    "title": "Dia de apresentação: palco e plateia",
+    "subject": "Arte",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "dia de apresentacao: palco e plateia dia de apresentacao — palco e plateia: apresentar a peca da turma e apreciar a dos colegas objetivo da aula ao final da aula, a crianca apresenta a peca da turma para uma plateia (outra turma, familias ou a propria turma), respeita o papel da plateia (assistir em silencio e aplaudir) e conta, com as proprias palavras, o que aprendeu sobre teatro e musica ao longo das aulas. ef15ar18 ef15ar20 ef15ar26"
+  },
+  {
     "id": "1o-ano-ciencias#1",
     "vol": "1o-ano-ciencias",
     "n": 1,
@@ -1801,6 +2151,356 @@ PACK_DATA.searchIndex = [
     "text": "leitura compartilhada de uma historia e reconto leitura compartilhada de uma historia e reconto — ouvir “a galinha ruiva”, reconhecer personagens, enredo e desfecho, e recontar com desenhos objetivo da aula ao final da aula, a crianca identifica os personagens e o enredo de uma historia lida pelo professor, reconta a historia com as proprias palavras (com apoio de imagens) e produz um reconto em 3 desenhos, em sequencia. ef01lp25 ef01lp26 ef15lp19"
   },
   {
+    "id": "1o-ano-lingua-portuguesa#6",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Palavras em pedacinhos: as sílabas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "palavras em pedacinhos: as silabas palavras em pedacinhos: as silabas — bater palmas, separar as palavras em silabas e descobrir que toda palavra tem um tamanho objetivo da aula ao final da aula, a crianca separa oralmente palavras em silabas batendo palmas, conta quantas silabas uma palavra tem e relaciona os pedacinhos da palavra a sua escrita. ef01lp06 ef01lp08 ef12lp01"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#7",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Letras, números e sinais: o que é letra e o que não é",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "letras, numeros e sinais: o que e letra e o que nao e letras, numeros e sinais: o que e letra e o que nao e — distinguir as letras do alfabeto de outros sinais graficos e descobrir o ponto final, o ponto de interrogacao e o ponto de exclamacao objetivo da aula ao final da aula, a crianca distingue as letras do alfabeto de outros sinais graficos, identifica o ponto final, o ponto de interrogacao e o ponto de exclamacao e le frases curtas com a entonacao que cada sinal pede. ef01lp04 ef01lp14 ef12lp03"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#8",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Trava-línguas: a língua que tropeça",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "trava-linguas: a lingua que tropeca trava-linguas: a lingua que tropeca — ouvir sons repetidos, brincar com aliteracoes e dizer trava-linguas com clareza objetivo da aula ao final da aula, a crianca identifica os sons que se repetem num trava-lingua, diz um trava-lingua curto com clareza (devagar e depois mais rapido) e cria um verso novo trocando uma palavra do trava-lingua. ef12lp07 ef12lp19 ef15lp09"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#9",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "A lista da turma: ler e escrever listas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a lista da turma: ler e escrever listas a lista da turma: ler e escrever listas — reconhecer a forma da lista, ler uma lista de compras e montar a lista de materiais da festa objetivo da aula ao final da aula, a crianca reconhece a forma de uma lista (um item por linha, com titulo), le uma lista de compras apontando cada item e produz uma lista curta, com ajuda, escrevendo ou ditando os itens. ef01lp17 ef12lp04 ef01lp20"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#10",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "O convite: ler e produzir um convite",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o convite: ler e produzir um convite o convite: ler e produzir um convite — descobrir para que serve um convite, quem convida e quem e convidado, e fazer o convite da festa da turma objetivo da aula ao final da aula, a crianca identifica para que serve um convite e quem ele convida, localiza no convite o que, o quando e o onde da festa e produz um convite simples, com ajuda, com as informacoes da festa da turma. ef01lp17 ef12lp04 ef15lp01"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#11",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Receita de culinária: ler e seguir uma receita",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "receita de culinaria: ler e seguir uma receita receita de culinaria: ler e seguir uma receita — reconhecer as partes da receita, ler a lista de ingredientes e seguir o modo de preparo na ordem objetivo da aula ao final da aula, a crianca reconhece as duas partes de uma receita (ingredientes e modo de preparo), le a lista de ingredientes apontando cada item e segue os passos do modo de preparo na ordem, com ajuda. ef12lp04 ef01lp17 ef01lp20"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#12",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Avisos e recados: para que serve e para quem é",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "avisos e recados: para que serve e para quem e avisos e recados: para que serve e para quem e — ler avisos da escola, descobrir quem escreveu e para quem, e produzir um recado oral para outra turma objetivo da aula ao final da aula, a crianca identifica a funcao de um aviso (para que foi escrito), reconhece quem escreveu e para quem ele se destina e produz um recado oral curto, com clareza, para ser repassado a outra turma. ef15lp01 ef12lp06 ef15lp13"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#13",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Poema para ouvir e dizer",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "poema para ouvir e dizer poema para ouvir e dizer — apreciar poemas curtos, ouvir rimas e sonoridades e dizer um poema com a voz do poema objetivo da aula ao final da aula, a crianca aprecia um poema curto ouvido em voz alta, identifica rimas e sons que se repetem no poema e diz um poema curto com entonacao, observando as rimas e as sonoridades. ef12lp18 ef12lp19 ef15lp17"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#14",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Tirinhas: imagem e palavra juntas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "tirinhas: imagem e palavra juntas tirinhas: imagem e palavra juntas — ler uma tirinha relacionando imagem e palavra, descobrir os baloes e as onomatopeias e montar uma tirinha em 3 quadrinhos objetivo da aula ao final da aula, a crianca constroi o sentido de uma tirinha relacionando imagens e palavras, identifica os baloes de fala e as onomatopeias e produz uma tirinha em 3 quadrinhos, com desenho e baloes, com ajuda. ef15lp14 ef15lp18 ef12lp05"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#15",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Notícia para criança: manchete, foto e legenda",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "noticia para crianca: manchete, foto e legenda noticia para crianca: manchete, foto e legenda — ler uma noticia curta, achar a manchete e localizar quem, onde e quando aconteceu objetivo da aula ao final da aula, a crianca identifica a manchete, a foto e a legenda de uma noticia curta, localiza informacoes explicitas (quem, onde e quando) e produz uma manchete e uma fotolegenda simples para uma noticia da escola, com ajuda. ef12lp08 ef12lp11 ef15lp03"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#16",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Cartaz de campanha: o slogan que convence",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "cartaz de campanha: o slogan que convence cartaz de campanha: o slogan que convence — ler slogans e cartazes de campanha, descobrir como a imagem e a palavra convencem e criar um cartaz para cuidar da escola objetivo da aula ao final da aula, a crianca identifica a forma de um slogan e de um cartaz de campanha, reconhece como a imagem e a palavra curta convencem quem le e produz um cartaz de campanha simples, com slogan e desenho, com ajuda. ef12lp09 ef12lp12 ef12lp15"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#17",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "As regras da nossa turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "as regras da nossa turma as regras da nossa turma — ler as regras da escola, entender para que elas servem e escrever as regras da sala com palavras e desenhos objetivo da aula ao final da aula, a crianca le regras da escola com ajuda, identifica para que serve uma regra e produz, com a turma, uma lista de regras da sala, com palavras e desenhos, respeitando os turnos de fala. ef12lp10 ef15lp01 ef15lp11"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#18",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Entrevista com um colega: perguntar e escutar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "entrevista com um colega: perguntar e escutar entrevista com um colega: perguntar e escutar — fazer perguntas, escutar com atencao e registrar as respostas com desenhos e palavras objetivo da aula ao final da aula, a crianca formula perguntas simples para entrevistar um colega, escuta as respostas com atencao (sem interromper) e registra as respostas com desenhos e palavras, com ajuda, apresentando o resultado para a turma. ef01lp22 ef01lp23 ef15lp10"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#19",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Palavras amigas e palavras contrárias",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "palavras amigas e palavras contrarias palavras amigas e palavras contrarias — agrupar palavras que significam quase a mesma coisa e separar as que significam o contrario objetivo da aula ao final da aula, a crianca agrupa palavras pelo sentido parecido (bonito–lindo, feliz–alegre) e separa palavras pelo sentido contrario (grande–pequeno, feliz–triste), com ajuda de figuras e do contexto. ef01lp15 ef01lp08 ef12lp01"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#20",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "A capa do livro: o que será que tem dentro?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a capa do livro: o que sera que tem dentro? a capa do livro: o que sera que tem dentro? — levantar hipoteses antes de ler, observar titulo, imagem e autor, e localizar informacoes no texto objetivo da aula ao final da aula, a crianca levanta hipoteses sobre um livro a partir da capa (titulo, imagem, autor), confirma ou ajusta as hipoteses durante a leitura compartilhada e localiza informacoes explicitas no texto lido. ef15lp02 ef15lp03 ef15lp04"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#21",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Ditado e revisão: comparando a minha escrita",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "ditado e revisao: comparando a minha escrita ditado e revisao: comparando a minha escrita — escrever palavras e frases por ditado, comparar a propria escrita com a escrita convencional e revisar com ajuda objetivo da aula ao final da aula, a crianca escreve palavras e frases por ditado, de forma alfabetica, compara a propria escrita com a escrita convencional do quadro e revisa a sua escrita, com ajuda, corrigindo o que for preciso. ef01lp03 ef12lp03 ef15lp06"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#22",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "O livro da turma: uma página por criança",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o livro da turma: uma pagina por crianca o livro da turma — planejar, produzir e editar um livro coletivo, com uma pagina por crianca, e apresentar o livro para outra turma objetivo da aula ao final da aula, a crianca planeja, com a turma, um livro coletivo, produz uma pagina (desenho e frase, com ajuda), participa da revisao e da edicao do livro e apresenta o livro para outra turma, com clareza. ef12lp05 ef15lp05 ef15lp07"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#23",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "A lista de compras da cantina",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a lista de compras da cantina a lista de compras da cantina — planejar e produzir uma lista, descobrindo para que serve e como ela se organiza objetivo da aula ao final da aula, a crianca planeja e produz uma lista de compras com pelo menos 5 itens, escreve cada item numa linha, com ajuda do professor e dos colegas, e explica para que a lista serve. ef01lp17 ef01lp20 ef12lp04"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#24",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "O convite para a festa da leitura",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o convite para a festa da leitura o convite para a festa da leitura — planejar e produzir um convite, descobrindo o que ele precisa dizer e para quem ele vai objetivo da aula ao final da aula, a crianca planeja e produz um convite para a festa da leitura, com as informacoes de o que, quando, onde e para quem, com ajuda do professor e dos colegas, e explica para quem o convite vai. ef01lp17 ef01lp20 ef15lp01"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#25",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "O aviso na porta da sala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o aviso na porta da sala o aviso na porta da sala — planejar e produzir um aviso curto, descobrindo que ele precisa ser lido depressa por quem passa objetivo da aula ao final da aula, a crianca planeja e produz um aviso curto para a porta da sala, com letras grandes e uma informacao clara, com ajuda do professor e dos colegas, e explica para quem o aviso serve. ef01lp17 ef12lp04 ef15lp01"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#26",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "As regras da nossa sala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "as regras da nossa sala as regras da nossa sala — escrever, com a turma, as regras que organizam a vida na sala, descobrindo que regra e um combinado objetivo da aula ao final da aula, a crianca participa da escrita coletiva de uma lista de regras da sala, com pelo menos 4 regras, diz uma regra com as proprias palavras e reconhece que a regra organiza a vida de todo mundo. ef01lp21 ef01lp20 ef12lp04"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#27",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "A receita do suco de laranja",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a receita do suco de laranja a receita do suco de laranja — planejar e produzir uma receita, descobrindo que ela tem ingredientes e passos, e que a ordem importa objetivo da aula ao final da aula, a crianca planeja e produz uma receita de suco de laranja, com a lista de ingredientes e os passos do modo de fazer, em ordem, com ajuda do professor e dos colegas, e explica por que a ordem dos passos importa. ef01lp17 ef01lp20 ef12lp04"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#28",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Como montar um avião de papel",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "como montar um aviao de papel como montar um aviao de papel — planejar e produzir instrucoes de montagem, descobrindo que instrucao boa se le fazendo objetivo da aula ao final da aula, a crianca planeja e produz instrucoes de montagem de um aviao de papel, com os passos numerados e na ordem, com ajuda do professor e dos colegas, e testa as instrucoes montando o aviao. ef01lp17 ef01lp20 ef12lp06"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#29",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "A legenda das fotos da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a legenda das fotos da turma a legenda das fotos da turma — planejar e produzir legendas, descobrindo que a legenda conta o que a foto nao conta sozinha objetivo da aula ao final da aula, a crianca planeja e produz uma legenda para uma foto da turma, com uma frase curta que diz quem esta na foto e o que esta acontecendo, com ajuda do professor e dos colegas, e explica para que a legenda serve. ef01lp17 ef01lp20 ef15lp18"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#30",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "O recado em áudio para a família",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o recado em audio para a familia o recado em audio para a familia — planejar e produzir um recado oral, descobrindo que a fala tambem e um texto, com comeco, meio e fim objetivo da aula ao final da aula, a crianca planeja e produz um recado oral curto para a familia, dizendo o que vai acontecer na escola, com clareza e voz audivel, com ajuda do professor e dos colegas, e explica para quem o recado vai. ef12lp06 ef15lp09 ef15lp13"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#31",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "A entrevista com um colega",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a entrevista com um colega a entrevista com um colega — planejar perguntas, ouvir as respostas e contar para a turma o que descobriu objetivo da aula ao final da aula, a crianca planeja 3 perguntas, entrevista um colega, ouve as respostas com atencao e conta para a turma o que descobriu, com ajuda do professor e dos colegas. ef01lp22 ef01lp23 ef01lp24"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#32",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Curiosidades sobre os bichos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "curiosidades sobre os bichos curiosidades sobre os bichos — planejar e produzir curiosidades, descobrindo que curiosidade e uma informacao que surpreende objetivo da aula ao final da aula, a crianca planeja e produz uma curiosidade sobre um bicho, com uma frase curta que conta uma informacao surpreendente, com ajuda do professor e dos colegas, e le a curiosidade em voz alta para a turma. ef01lp22 ef01lp24 ef12lp04"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#33",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "O relato do fim de semana",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o relato do fim de semana o relato do fim de semana — contar oralmente o que viveu, com comeco, meio e fim, descobrindo que a nossa vida tambem vira texto objetivo da aula ao final da aula, a crianca relata oralmente um fato do fim de semana, com comeco, meio e fim, em ordem, com clareza e voz audivel, escuta o relato dos colegas com atencao e faz uma pergunta sobre o que ouviu. ef15lp13 ef15lp09 ef15lp10"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#34",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Mostrar e contar: meu objeto preferido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "mostrar e contar: meu objeto preferido mostrar e contar: meu objeto preferido — apresentar oralmente um objeto, com voz clara, olhar para a turma e turnos de fala objetivo da aula ao final da aula, a crianca apresenta oralmente o seu objeto preferido para a turma, dizendo o que e, por que gosta dele e uma lembranca ligada a ele, com voz audivel, olhando para os colegas e respeitando os turnos de fala. ef15lp09 ef15lp11 ef15lp12"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#35",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Roda de opinião: o que a turma acha?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "roda de opiniao: o que a turma acha? roda de opiniao: o que a turma acha? — opinar oralmente, dizendo o que pensa e por que, e escutando a opiniao do colega objetivo da aula ao final da aula, a crianca expressa uma opiniao oralmente, dizendo o que pensa e por que, escuta a opiniao de um colega sem interromper e concorda ou discorda com respeito, com ajuda do professor e dos colegas. ef15lp11 ef15lp13 ef15lp10"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#36",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "A notícia da escola para o mural",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a noticia da escola para o mural a noticia da escola para o mural — ler e produzir uma noticia curta, descobrindo que noticia conta um fato de verdade, com o que, quem, quando e onde objetivo da aula ao final da aula, a crianca le uma noticia curta com a ajuda do professor, identifica o que, quem, quando e onde do fato, e produz uma noticia curta sobre a festa da leitura, com ajuda do professor e dos colegas. ef15lp01 ef15lp02 ef15lp03"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#37",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "A história inventada em roda",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a historia inventada em roda a historia inventada em roda — produzir, com o professor como escriba, uma historia imaginada, com personagens, lugar e sequencia objetivo da aula ao final da aula, a crianca participa da producao coletiva de uma historia imaginada, com personagens, lugar e sequencia, dita as suas ideias para o professor escrever, e reconta a historia com as proprias palavras, com apoio dos desenhos. ef01lp25 ef01lp26 ef12lp05"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#38",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "O poema coletivo da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o poema coletivo da turma o poema coletivo da turma — produzir um poema em versos, com ritmo e repeticao, descobrindo que poema e um texto que se ouve objetivo da aula ao final da aula, a crianca participa da producao coletiva de um poema, dizendo um verso com as proprias palavras, percebe o ritmo e a repeticao dos versos e recita o poema em coro, com entonacao, com ajuda do professor e dos colegas. ef12lp05 ef15lp05 ef01lp02"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#39",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Revisar e melhorar o nosso texto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "revisar e melhorar o nosso texto revisar e melhorar o nosso texto — reler o convite da festa com a turma, corrigir e aprimorar, descobrindo que revisar nao e apagar: e melhorar objetivo da aula ao final da aula, a crianca rele um texto produzido pela turma, com a ajuda do professor e dos colegas, identifica o que falta ou o que pode melhorar, e participa da correcao e do aprimoramento do texto, dizendo uma sugestao. ef15lp06 ef15lp05 ef01lp02"
+  },
+  {
+    "id": "1o-ano-lingua-portuguesa#40",
+    "vol": "1o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "O livro da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o livro da turma o livro da turma — editar a versao final dos textos produzidos e montar o livro da turma, com capa, titulo e os textos da turma objetivo da aula ao final da aula, a crianca participa da edicao final dos textos da turma, escolhe um texto para o livro, escreve o seu nome como autora do texto e apresenta o livro da turma, contando o que tem dentro dele. ef15lp07 ef01lp25 ef12lp05"
+  },
+  {
     "id": "1o-ano-matematica#1",
     "vol": "1o-ano-matematica",
     "n": 1,
@@ -1849,6 +2549,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "1º ano",
     "level": "fi",
     "text": "medindo com o corpo: comprimentos, alturas e comparacoes medindo com o corpo — comprimentos e alturas: mais alto, mais baixo, mais comprido, mais curto objetivo da aula ao final da aula, a crianca compara comprimentos e alturas usando o corpo e objetos (palmo, passo, barbante) e ordena 3 objetos do mais curto ao mais comprido, usando as palavras certo: mais alto, mais baixo, mais comprido, mais curto. ef01ma15 ef01ma02"
+  },
+  {
+    "id": "1o-ano-matematica#6",
+    "vol": "1o-ano-matematica",
+    "n": 6,
+    "title": "Números que não contam: o número como código",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "numeros que nao contam: o numero como codigo numeros que nao contam — os numeros como codigo de identificacao no dia a dia objetivo da aula ao final da aula, a crianca reconhece situacoes em que o numero nao indica quantidade nem ordem, mas sim um codigo de identificacao — como o numero da casa, da camiseta do time, do telefone e da placa — e distingue um numero-codigo de um numero que conta quantos tem. ef01ma01"
+  },
+  {
+    "id": "1o-ano-matematica#7",
+    "vol": "1o-ano-matematica",
+    "n": 7,
+    "title": "Primeiro, segundo, terceiro: os números ordinais",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "primeiro, segundo, terceiro: os numeros ordinais primeiro, segundo, terceiro — os numeros ordinais na fila, na corrida e no dia a dia objetivo da aula ao final da aula, a crianca usa os numeros ordinais ate o decimo (primeiro ao decimo) para indicar a posicao de pessoas e objetos numa fila, numa corrida ou numa ordem, e distingue o numero ordinal (a posicao) do numero cardinal (a quantidade). ef01ma01"
+  },
+  {
+    "id": "1o-ano-matematica#8",
+    "vol": "1o-ano-matematica",
+    "n": 8,
+    "title": "Agrupar de 10 em 10: a dezena aparece",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "agrupar de 10 em 10: a dezena aparece agrupar de 10 em 10 — a dezena aparece: contagem por agrupamentos objetivo da aula ao final da aula, a crianca conta colecoes de ate 50 objetos agrupando de 10 em 10, diz quantas dezenas e quantas unidades soltas formam a colecao e registra o resultado com o numeral correspondente. ef01ma02 ef01ma04"
+  },
+  {
+    "id": "1o-ano-matematica#9",
+    "vol": "1o-ano-matematica",
+    "n": 9,
+    "title": "Números até 50: a fila continua",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "numeros ate 50: a fila continua numeros ate 50 — a sequencia continua: ler, escrever, ordenar e comparar objetivo da aula ao final da aula, a crianca le e escreve os numeros ate 50, ordena uma sequencia embaralhada do 21 ao 50 e compara dois numeros ate 50 dizendo qual e o maior e qual e o menor, com e sem o apoio da reta numerica. ef01ma04 ef01ma05"
+  },
+  {
+    "id": "1o-ano-matematica#10",
+    "vol": "1o-ano-matematica",
+    "n": 10,
+    "title": "Antes e depois: antecessor e sucessor",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "antes e depois: antecessor e sucessor antes e depois — antecessor e sucessor na reta numerica ate 50 objetivo da aula ao final da aula, a crianca diz o numero que vem antes (antecessor) e o numero que vem depois (sucessor) de um numero ate 50, localiza um numero na reta numerica e completa sequencias com o numero que falta entre dois vizinhos. ef01ma05"
+  },
+  {
+    "id": "1o-ano-matematica#11",
+    "vol": "1o-ano-matematica",
+    "n": 11,
+    "title": "Dezenas e unidades: o palito e o pacote",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "dezenas e unidades: o palito e o pacote dezenas e unidades — compor e decompor numeros ate 50 com palitos e pacotes objetivo da aula ao final da aula, a crianca compoe e decompoe numeros de ate duas ordens usando pacotes de 10 palitos (dezenas) e palitos soltos (unidades), e representa o numero com uma escrita aditiva (por exemplo, 34 = 30 + 4). ef01ma07"
+  },
+  {
+    "id": "1o-ano-matematica#12",
+    "vol": "1o-ano-matematica",
+    "n": 12,
+    "title": "O mesmo número, vários jeitos: decompor somando",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o mesmo numero, varios jeitos: decompor somando o mesmo numero, varios jeitos — decompor um numero por diferentes adicoes objetivo da aula ao final da aula, a crianca decompoe um numero ate 20 de varios jeitos diferentes (por exemplo, 10 = 5 + 5 = 6 + 4 = 7 + 3), usando tampinhas e desenhos, e usa essas decomposicoes para somar mais rapido. ef01ma07 ef01ma06"
+  },
+  {
+    "id": "1o-ano-matematica#13",
+    "vol": "1o-ano-matematica",
+    "n": 13,
+    "title": "Dobro e metade: o espelho dos números",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "dobro e metade: o espelho dos numeros dobro e metade — o espelho dos numeros: somar duas vezes e repartir em 2 partes iguais objetivo da aula ao final da aula, a crianca calcula o dobro de um numero ate 10 somando o numero com ele mesmo, e acha a metade de um numero par ate 20 repartindo a colecao em 2 partes iguais, usando tampinhas e desenhos. ef01ma06"
+  },
+  {
+    "id": "1o-ano-matematica#14",
+    "vol": "1o-ano-matematica",
+    "n": 14,
+    "title": "Os amigos do 10: as somas que dão 10",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "os amigos do 10: as somas que dao 10 os amigos do 10 — as somas que dao 10: fatos basicos da adicao objetivo da aula ao final da aula, a crianca memoriza os pares de numeros que somam 10 (1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5), usa esses pares para completar somas ate 20 e resolve contas de cabeca usando os amigos do 10 como apoio. ef01ma06"
+  },
+  {
+    "id": "1o-ano-matematica#15",
+    "vol": "1o-ano-matematica",
+    "n": 15,
+    "title": "Quanto falta? Problemas de completar",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "quanto falta? problemas de completar quanto falta? — problemas de completar: achar o numero que falta para chegar ao total objetivo da aula ao final da aula, a crianca resolve problemas de completar (quanto falta para chegar a um total) com numeros ate 20, usando tampinhas e desenhos, e registra a solucao com uma soma com o numero que falta ou com uma subtracao. ef01ma08"
+  },
+  {
+    "id": "1o-ano-matematica#16",
+    "vol": "1o-ano-matematica",
+    "n": 16,
+    "title": "Quantos a mais, quantos a menos? Problemas de comparação",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "quantos a mais, quantos a menos? problemas de comparacao quantos a mais, quantos a menos? — problemas de comparacao aditiva ate 20 objetivo da aula ao final da aula, a crianca resolve problemas de comparacao (“quantos a mais?”, “quantos a menos?”) com numeros ate 20, usando o pareamento de tampinhas e desenhos, e registra a solucao com uma subtracao ou com uma soma. ef01ma08"
+  },
+  {
+    "id": "1o-ano-matematica#17",
+    "vol": "1o-ano-matematica",
+    "n": 17,
+    "title": "Números até 100: o quadro dos números",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "numeros ate 100: o quadro dos numeros numeros ate 100 — o quadro dos numeros: contagem, regularidades e o 100 objetivo da aula ao final da aula, a crianca conta ate 100 com o apoio do quadro de numeros, le e escreve numeros ate 100, identifica regularidades no quadro (as colunas terminam sempre no mesmo algarismo) e forma o 100 como 99 + 1. ef01ma04 ef01ma02"
+  },
+  {
+    "id": "1o-ano-matematica#18",
+    "vol": "1o-ano-matematica",
+    "n": 18,
+    "title": "O que vem depois? Padrões com cores e formas",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o que vem depois? padroes com cores e formas o que vem depois? — padroes com cores e formas: reconhecer a regra e completar a sequencia objetivo da aula ao final da aula, a crianca reconhece o padrao (a regra que se repete) numa sequencia de figuras e cores, diz o que vem depois e completa a sequencia com o elemento que falta, explicando a regra com as proprias palavras. ef01ma10 ef01ma09"
+  },
+  {
+    "id": "1o-ano-matematica#19",
+    "vol": "1o-ano-matematica",
+    "n": 19,
+    "title": "Contar pulando: de 2 em 2 e de 5 em 5",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "contar pulando: de 2 em 2 e de 5 em 5 contar pulando — de 2 em 2 e de 5 em 5: sequencias numericas com regra objetivo da aula ao final da aula, a crianca conta de 2 em 2 e de 5 em 5 ate 50, reconhece a regra da sequencia (somar sempre 2, somar sempre 5) e completa sequencias numericas com os numeros que faltam. ef01ma10"
+  },
+  {
+    "id": "1o-ano-matematica#20",
+    "vol": "1o-ano-matematica",
+    "n": 20,
+    "title": "Separar e organizar: classificar por atributos",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "separar e organizar: classificar por atributos separar e organizar — classificar objetos por cor, forma, tamanho e outros atributos objetivo da aula ao final da aula, a crianca organiza e ordena uma colecao de objetos por um atributo escolhido (cor, forma, tamanho ou medida), explica o criterio que usou e muda o criterio quando o professor pede, reclassificando a mesma colecao de outro jeito. ef01ma09"
+  },
+  {
+    "id": "1o-ano-matematica#21",
+    "vol": "1o-ano-matematica",
+    "n": 21,
+    "title": "Padrões com o corpo: palmas, pulos e sons",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "padroes com o corpo: palmas, pulos e sons padroes com o corpo — palmas, pulos e sons: sequencias de movimentos e ritmos objetivo da aula ao final da aula, a crianca reconhece o padrao numa sequencia de movimentos e sons (palma, pulo, batida na mesa), continua a sequencia com o corpo e inventa um padrao proprio, explicando a regra para a turma. ef01ma10"
+  },
+  {
+    "id": "1o-ano-matematica#22",
+    "vol": "1o-ano-matematica",
+    "n": 22,
+    "title": "O número que falta na sequência",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o numero que falta na sequencia o numero que falta na sequencia — completar sequencias numericas recursivas objetivo da aula ao final da aula, a crianca completa sequencias numericas recursivas com os elementos que faltam (no fim, no meio ou no comeco), diz a regra da sequencia (mais 1, mais 2, menos 1, menos 2) e inventa uma sequencia com um numero escondido para o colega descobrir. ef01ma10"
+  },
+  {
+    "id": "1o-ano-matematica#23",
+    "vol": "1o-ano-matematica",
+    "n": 23,
+    "title": "Mais pesado ou mais leve? A balança da turma",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "mais pesado ou mais leve? a balanca da turma mais pesado ou mais leve? — comparar massas com as maos e com uma balanca simples objetivo da aula ao final da aula, a crianca compara a massa de dois objetos dizendo qual e mais pesado e qual e mais leve, usando as maos e uma balanca de cabide, e ordena 3 objetos do mais leve ao mais pesado. ef01ma15"
+  },
+  {
+    "id": "1o-ano-matematica#24",
+    "vol": "1o-ano-matematica",
+    "n": 24,
+    "title": "Cabe mais ou cabe menos? Copos, garrafas e potes",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "cabe mais ou cabe menos? copos, garrafas e potes cabe mais ou cabe menos? — comparar capacidades com agua, copos, garrafas e potes objetivo da aula ao final da aula, a crianca compara a capacidade de dois recipientes dizendo em qual cabe mais e em qual cabe menos, usando agua e copos como medida, e ordena 3 recipientes do que cabe menos ao que cabe mais. ef01ma15"
+  },
+  {
+    "id": "1o-ano-matematica#25",
+    "vol": "1o-ano-matematica",
+    "n": 25,
+    "title": "Grosso, fino, largo e estreito: comparando do outro jeito",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "grosso, fino, largo e estreito: comparando do outro jeito grosso, fino, largo e estreito — comparar espessuras e larguras de objetos do dia a dia objetivo da aula ao final da aula, a crianca compara dois objetos usando as palavras mais grosso, mais fino, mais largo e mais estreito, e ordena 3 objetos por espessura ou por largura, justificando com o que viu e tocou. ef01ma15"
+  },
+  {
+    "id": "1o-ano-matematica#26",
+    "vol": "1o-ano-matematica",
+    "n": 26,
+    "title": "Direita e esquerda: o jogo do espelho",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "direita e esquerda: o jogo do espelho direita e esquerda — localizar pessoas e objetos em relacao ao proprio corpo objetivo da aula ao final da aula, a crianca identifica a sua mao direita e a sua mao esquerda, usa as palavras a direita, a esquerda, em frente e atras para dizer onde estao pessoas e objetos em relacao a ela, e segue comandos de direcao com o corpo. ef01ma11"
+  },
+  {
+    "id": "1o-ano-matematica#27",
+    "vol": "1o-ano-matematica",
+    "n": 27,
+    "title": "Onde está? Em cima, embaixo, dentro e fora",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "onde esta? em cima, embaixo, dentro e fora onde esta? — em cima, embaixo, dentro, fora e entre, com ponto de referencia objetivo da aula ao final da aula, a crianca descreve onde esta um objeto dizendo em cima, embaixo, dentro, fora e entre, sempre dizendo em relacao a que — por exemplo, “o livro esta em cima da mesa” — e encontra um objeto escondido seguindo pistas de lugar. ef01ma12"
+  },
+  {
+    "id": "1o-ano-matematica#28",
+    "vol": "1o-ano-matematica",
+    "n": 28,
+    "title": "O que rola e o que não rola? Os sólidos em movimento",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o que rola e o que nao rola? os solidos em movimento o que rola e o que nao rola? — solidos geometricos em movimento: rolar, deslizar e empilhar objetivo da aula ao final da aula, a crianca separa os solidos em dois grupos — os que rolam e os que nao rolam —, explica com as maos por que cada um se comporta assim (redondo rola, com canto nao rola) e empilha os que nao rolam para construir uma torre. ef01ma13"
+  },
+  {
+    "id": "1o-ano-matematica#29",
+    "vol": "1o-ano-matematica",
+    "n": 29,
+    "title": "Construindo com caixas: a cidade dos sólidos",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "construindo com caixas: a cidade dos solidos construindo com caixas — a cidade dos solidos: classificar, organizar e ordenar embalagens por forma e tamanho objetivo da aula ao final da aula, a crianca classifica embalagens e objetos pelos solidos que eles lembram (esfera, cilindro, bloco retangular, cone), organiza os solidos por forma e por tamanho e constroi uma cidade com eles, dizendo o nome de cada solido usado. ef01ma13 ef01ma09"
+  },
+  {
+    "id": "1o-ano-matematica#30",
+    "vol": "1o-ano-matematica",
+    "n": 30,
+    "title": "A forma virou? Figuras em posições diferentes",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a forma virou? figuras em posicoes diferentes a forma virou? — reconhecer circulo, quadrado, triangulo e retangulo em diferentes posicoes e tamanhos objetivo da aula ao final da aula, a crianca reconhece e nomeia o circulo, o quadrado, o triangulo e o retangulo mesmo quando estao virados, deitados ou em tamanhos diferentes, e explica que a forma nao muda quando vira — so muda a posicao. ef01ma14"
+  },
+  {
+    "id": "1o-ano-matematica#31",
+    "vol": "1o-ano-matematica",
+    "n": 31,
+    "title": "Padrões que se repetem: o colar de formas e cores",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "padroes que se repetem: o colar de formas e cores padroes que se repetem — sequencias de formas e cores: descobrir a regra e completar objetivo da aula ao final da aula, a crianca descobre a regra de uma sequencia de formas e cores que se repete, diz qual e o proximo elemento e completa sequencias com o elemento que falta, explicando a regra com as proprias palavras. ef01ma10"
+  },
+  {
+    "id": "1o-ano-matematica#32",
+    "vol": "1o-ano-matematica",
+    "n": 32,
+    "title": "Padrões de números: de 2 em 2, de 5 em 5 e de 10 em 10",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "padroes de numeros: de 2 em 2, de 5 em 5 e de 10 em 10 padroes de numeros — sequencias numericas: contar de 2 em 2, de 5 em 5 e de 10 em 10 objetivo da aula ao final da aula, a crianca conta de 2 em 2, de 5 em 5 e de 10 em 10 ate 100, descobre a regra de uma sequencia numerica e completa sequencias com o numero que falta. ef01ma10"
+  },
+  {
+    "id": "1o-ano-matematica#33",
+    "vol": "1o-ano-matematica",
+    "n": 33,
+    "title": "A rotina do meu dia: antes, durante e depois",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a rotina do meu dia: antes, durante e depois a rotina do meu dia — antes, durante e depois: a ordem dos acontecimentos e os horarios objetivo da aula ao final da aula, a crianca conta a sequencia do seu dia usando antes, durante e depois, ordena 4 acontecimentos (acordar, almocar, ir para a escola, dormir) na ordem em que acontecem e diz o horario aproximado de cada um. ef01ma16"
+  },
+  {
+    "id": "1o-ano-matematica#34",
+    "vol": "1o-ano-matematica",
+    "n": 34,
+    "title": "Os dias da semana e os meses do ano",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "os dias da semana e os meses do ano os dias da semana e os meses do ano — manha, tarde e noite no calendario objetivo da aula ao final da aula, a crianca diz os 7 dias da semana em ordem, reconhece os periodos do dia (manha, tarde e noite) e diz o mes em que estamos, usando o calendario da sala. ef01ma17"
+  },
+  {
+    "id": "1o-ano-matematica#35",
+    "vol": "1o-ano-matematica",
+    "n": 35,
+    "title": "Que dia é hoje? Escrevendo a data",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "que dia e hoje? escrevendo a data que dia e hoje? — escrever a data com dia, mes e ano e descobrir o dia da semana no calendario objetivo da aula ao final da aula, a crianca escreve a data de hoje com dia, mes e ano, consulta o calendario para dizer em que dia da semana cai uma data e marca no calendario as datas importantes da turma. ef01ma18"
+  },
+  {
+    "id": "1o-ano-matematica#36",
+    "vol": "1o-ano-matematica",
+    "n": 36,
+    "title": "As horas do nosso dia: o relógio da sala",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "as horas do nosso dia: o relogio da sala as horas do nosso dia — ler as horas exatas no relogio e ligar cada hora a um momento da rotina objetivo da aula ao final da aula, a crianca le as horas exatas no relogio de ponteiros e no digital (7 horas, 12 horas, 19 horas), diz se e manha, tarde ou noite e liga cada hora a um momento da sua rotina. ef01ma16 ef01ma17"
+  },
+  {
+    "id": "1o-ano-matematica#37",
+    "vol": "1o-ano-matematica",
+    "n": 37,
+    "title": "O mercadinho da turma: moedas e cédulas",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "o mercadinho da turma: moedas e cedulas o mercadinho da turma — reconhecer moedas e cedulas do real e comprar com dinheiro de mentirinha objetivo da aula ao final da aula, a crianca reconhece as moedas de 1 real e de 50 centavos e as cedulas de 2, 5 e 10 reais, diz quanto vale cada uma e compra produtos no mercadinho pagando com o valor certo (ou juntando moedas). ef01ma19"
+  },
+  {
+    "id": "1o-ano-matematica#38",
+    "vol": "1o-ano-matematica",
+    "n": 38,
+    "title": "Certeza, talvez ou impossível? O jogo do acaso",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "certeza, talvez ou impossivel? o jogo do acaso certeza, talvez ou impossivel? — classificar eventos do dia a dia pelo acaso objetivo da aula ao final da aula, a crianca classifica eventos do dia a dia em 3 grupos — vai acontecer com certeza, talvez aconteca e e impossivel acontecer — e explica o porque com as proprias palavras. ef01ma20"
+  },
+  {
+    "id": "1o-ano-matematica#39",
+    "vol": "1o-ano-matematica",
+    "n": 39,
+    "title": "A tabela da turma: lendo dados",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a tabela da turma: lendo dados a tabela da turma — ler dados em tabelas simples e em graficos de colunas objetivo da aula ao final da aula, a crianca le uma tabela simples e um grafico de colunas, responde perguntas sobre os dados (qual tem mais, qual tem menos, quantos ao todo) e marca os dados com desenhos e cores. ef01ma21"
+  },
+  {
+    "id": "1o-ano-matematica#40",
+    "vol": "1o-ano-matematica",
+    "n": 40,
+    "title": "A pesquisa da turma: nosso gráfico de colunas",
+    "subject": "Matemática",
+    "yearLabel": "1º ano",
+    "level": "fi",
+    "text": "a pesquisa da turma: nosso grafico de colunas a pesquisa da turma — coletar dados, organizar numa tabela e montar um grafico de colunas objetivo da aula ao final da aula, a crianca participa de uma pesquisa na turma (qual e o animal favorito?), vota, conta os votos, organiza os dados numa tabela e monta um grafico de colunas com os resultados, dizendo qual animal ganhou. ef01ma22 ef01ma21"
   },
   {
     "id": "1o-ano-projeto-de-vida#1",
@@ -3301,6 +4351,356 @@ PACK_DATA.searchIndex = [
     "text": "grafismo indigena e arte afro-brasileira: padroes, cores da terra e matrizes do brasil grafismo indigena e arte afro-brasileira — as matrizes do brasil: padroes, linhas, cores da terra e tecidos objetivo da aula ao final da aula, a crianca reconhece o grafismo indigena e os padroes da arte afro-brasileira como parte da cultura do brasil, identifica um padrao (linha repetida, forma geometrica, cor da terra) em uma imagem e produz um painel com um padrao proprio, usando linhas, formas e cores da terra. ef15ar03 ef15ar25 ef15ar02"
   },
   {
+    "id": "2o-ano-arte#6",
+    "vol": "2o-ano-arte",
+    "n": 6,
+    "title": "Cores quentes e cores frias: o sol e a água",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "cores quentes e cores frias: o sol e a agua cores quentes e cores frias — o sol e a agua: amarelo, laranja e vermelho; azul e verde objetivo da aula ao final da aula, a crianca reconhece a diferenca entre cores quentes e cores frias, nomeia pelo menos uma cor quente e uma cor fria e produz uma pintura dividida em dois lados — um lado quente, como o sol, e um lado frio, como a agua — usando tinta guache. ef15ar02 ef15ar04 ef15ar01"
+  },
+  {
+    "id": "2o-ano-arte#7",
+    "vol": "2o-ano-arte",
+    "n": 7,
+    "title": "Meu corpo dança: as partes do corpo em movimento",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "meu corpo danca: as partes do corpo em movimento meu corpo danca — as partes do corpo em movimento: cabeca, bracos, pernas, quadril e pes objetivo da aula ao final da aula, a crianca reconhece as partes do corpo que se mexem na danca, experimenta mover uma parte do corpo de cada vez e depois o corpo inteiro e participa de uma danca curta em roda, usando pelo menos dois movimentos diferentes. ef15ar09 ef15ar08"
+  },
+  {
+    "id": "2o-ano-arte#8",
+    "vol": "2o-ano-arte",
+    "n": 8,
+    "title": "Desenho de observação: o que eu vejo da janela",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "desenho de observacao: o que eu vejo da janela desenho de observacao — o que eu vejo da janela: olhar devagar, desenhar o que existe objetivo da aula ao final da aula, a crianca observa com atencao o que ve da janela da sala, identifica pelo menos tres coisas que existem de verdade la fora e produz um desenho de observacao com lapis e lapis de cor, tentando desenhar o que viu, e nao o que imaginou. ef15ar02 ef15ar01 ef15ar06"
+  },
+  {
+    "id": "2o-ano-arte#9",
+    "vol": "2o-ano-arte",
+    "n": 9,
+    "title": "Dança no espaço: andar, girar e parar",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "danca no espaco: andar, girar e parar danca no espaco — andar, girar e parar: deslocamentos, direcoes e ritmos lento, moderado e rapido objetivo da aula ao final da aula, a crianca experimenta andar, girar e parar em diferentes direcoes e ritmos — lento, moderado e rapido — e participa de uma danca curta em grupo, mudando o ritmo quando a musica muda. ef15ar10 ef15ar08 ef15ar12"
+  },
+  {
+    "id": "2o-ano-arte#10",
+    "vol": "2o-ano-arte",
+    "n": 10,
+    "title": "Colagem: meu lugar favorito com recortes",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "colagem: meu lugar favorito com recortes colagem — meu lugar favorito com recortes: revista, papel colorido e tesoura objetivo da aula ao final da aula, a crianca reconhece a colagem como uma forma de fazer arte com pedacos de papel, escolhe recortes que lembram o seu lugar favorito e produz uma colagem em folha a4, juntando pelo menos 3 recortes diferentes. ef15ar04 ef15ar05 ef15ar02"
+  },
+  {
+    "id": "2o-ano-arte#11",
+    "vol": "2o-ano-arte",
+    "n": 11,
+    "title": "Dança de roda: o samba de roda",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "danca de roda: o samba de roda danca de roda — o samba de roda: palmas, passos e a roda que gira objetivo da aula ao final da aula, a crianca reconhece o samba de roda como uma danca popular brasileira feita em roda, participa batendo palma no ritmo e fazendo os passos basicos e entra na roda para dancar, pelo menos uma vez, no meio do circulo. ef15ar08 ef15ar24 ef15ar12"
+  },
+  {
+    "id": "2o-ano-arte#12",
+    "vol": "2o-ano-arte",
+    "n": 12,
+    "title": "Escultura com sucata: bichos do Brasil",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "escultura com sucata: bichos do brasil escultura com sucata — bichos do brasil: garrafa, caixa e rolo que viram bicho objetivo da aula ao final da aula, a crianca reconhece a escultura como uma arte que ocupa espaco e pode ser vista de todos os lados, identifica pelo menos dois materiais de sucata que podem virar arte e produz um bicho brasileiro com sucata — garrafa, caixa, rolo ou tampa — com pelo menos 3 partes montadas. ef15ar04 ef15ar05 ef15ar01"
+  },
+  {
+    "id": "2o-ano-arte#13",
+    "vol": "2o-ano-arte",
+    "n": 13,
+    "title": "Dança da natureza: vento, chuva e rio",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "danca da natureza: vento, chuva e rio danca da natureza — vento, chuva e rio: imitar e criar movimentos com o corpo objetivo da aula ao final da aula, a crianca reconhece que o corpo pode imitar a natureza, experimenta pelo menos 3 movimentos inspirados no vento, na chuva e no rio e participa de uma danca curta em grupo, com uma sequencia de movimentos da natureza. ef15ar11 ef15ar09 ef15ar12"
+  },
+  {
+    "id": "2o-ano-arte#14",
+    "vol": "2o-ano-arte",
+    "n": 14,
+    "title": "Carimbo e impressão: a monotipia",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "carimbo e impressao: a monotipia carimbo e impressao — a monotipia: pintar de um lado e imprimir do outro objetivo da aula ao final da aula, a crianca reconhece a impressao como uma forma de fazer arte — o que se pinta de um lado aparece do outro — experimenta carimbar com as maos, com folhas e com objetos e produz uma monotipia, dobrando a folha para imprimir a pintura. ef15ar04 ef15ar02 ef15ar06"
+  },
+  {
+    "id": "2o-ano-arte#15",
+    "vol": "2o-ano-arte",
+    "n": 15,
+    "title": "Frevo: a dança que pula e gira",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "frevo: a danca que pula e gira frevo — a danca que pula e gira: passos rapidos, sombrinha e alegria de pernambuco objetivo da aula ao final da aula, a crianca reconhece o frevo como uma danca popular brasileira de pernambuco, experimenta os passos basicos — pular, girar e abrir os bracos — com uma sombrinha de papel e participa de uma danca curta em grupo, com pelo menos dois passos diferentes. ef15ar08 ef15ar24 ef15ar10"
+  },
+  {
+    "id": "2o-ano-arte#16",
+    "vol": "2o-ano-arte",
+    "n": 16,
+    "title": "Autorretrato: eu me desenho",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "autorretrato: eu me desenho autorretrato — eu me desenho: rosto, cabelo, roupa e o que eu gosto objetivo da aula ao final da aula, a crianca reconhece o autorretrato como um desenho que o artista faz de si mesmo, identifica pelo menos tres caracteristicas do proprio rosto e produz um autorretrato com lapis de cor, tentando desenhar o que ve no espelho. ef15ar02 ef15ar01 ef15ar06"
+  },
+  {
+    "id": "2o-ano-arte#17",
+    "vol": "2o-ano-arte",
+    "n": 17,
+    "title": "Jongo e capoeira: danças afro-brasileiras",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "jongo e capoeira: dancas afro-brasileiras jongo e capoeira — dancas afro-brasileiras: roda, ginga, palmas e memoria objetivo da aula ao final da aula, a crianca reconhece o jongo e a capoeira como dancas afro-brasileiras feitas em roda, experimenta a ginga e as palmas no ritmo e participa da roda, entrando no meio pelo menos uma vez para dancar ou gingar. ef15ar24 ef15ar08 ef15ar25"
+  },
+  {
+    "id": "2o-ano-arte#18",
+    "vol": "2o-ano-arte",
+    "n": 18,
+    "title": "Fotografia: fotografar com o olhar",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "fotografia: fotografar com o olhar fotografia — fotografar com o olhar: enquadrar, escolher e registrar objetivo da aula ao final da aula, a crianca reconhece a fotografia como uma forma de arte, experimenta enquadrar o que ve com uma moldura de papel e produz pelo menos 2 fotografias com o celular do professor, escolhendo o que fotografar e por que. ef15ar26 ef15ar01 ef15ar04"
+  },
+  {
+    "id": "2o-ano-arte#19",
+    "vol": "2o-ano-arte",
+    "n": 19,
+    "title": "O museu vem à escola: o que é um museu",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o museu vem a escola: o que e um museu o museu vem a escola — o que e um museu: galeria, artista, obra e visitante objetivo da aula ao final da aula, a crianca reconhece o museu como um lugar onde se guarda e se mostra arte, identifica pelo menos tres coisas que existem num museu — obra, artista, visitante — e produz um trabalho para a galeria da turma, escolhendo onde e como expor. ef15ar07 ef15ar01 ef15ar06"
+  },
+  {
+    "id": "2o-ano-arte#20",
+    "vol": "2o-ano-arte",
+    "n": 20,
+    "title": "Dobradura: o papel que vira bicho",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "dobradura: o papel que vira bicho dobradura — o papel que vira bicho: dobrar, vincar e transformar objetivo da aula ao final da aula, a crianca reconhece a dobradura como uma forma de fazer arte so dobrando papel, sem cortar e sem colar, segue pelo menos 3 dobras de um modelo simples e produz um bicho de papel dobrado, completando com desenho o que faltar. ef15ar04 ef15ar05 ef15ar02"
+  },
+  {
+    "id": "2o-ano-arte#21",
+    "vol": "2o-ano-arte",
+    "n": 21,
+    "title": "Dança em grupo: nossa coreografia",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "danca em grupo: nossa coreografia danca em grupo — nossa coreografia: inventar, ensaiar e apresentar objetivo da aula ao final da aula, a crianca participa da criacao de uma coreografia em grupo, inventa pelo menos um movimento para a coreografia e apresenta a danca do grupo para a turma, respeitando o tempo e o espaco dos colegas. ef15ar11 ef15ar12 ef15ar10"
+  },
+  {
+    "id": "2o-ano-arte#22",
+    "vol": "2o-ano-arte",
+    "n": 22,
+    "title": "Arte na rua: grafite e lambe-lambe",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "arte na rua: grafite e lambe-lambe arte na rua — grafite e lambe-lambe: a arte que mora no muro objetivo da aula ao final da aula, a crianca reconhece o grafite e o lambe-lambe como formas de arte que moram na rua, identifica pelo menos duas caracteristicas da arte de rua — cor forte, letra grande, desenho grande — e produz um lambe-lambe em folha a3, com um desenho grande e uma palavra curta, para expor na parede da escola. ef15ar01 ef15ar03 ef15ar04"
+  },
+  {
+    "id": "2o-ano-arte#23",
+    "vol": "2o-ano-arte",
+    "n": 23,
+    "title": "Alto e baixo, forte e fraco: os elementos do som",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "alto e baixo, forte e fraco: os elementos do som alto e baixo, forte e fraco — altura e intensidade: o som sobe, desce, fica forte e fica fraco objetivo da aula ao final da aula, a crianca percebe a diferenca entre som alto e som baixo (altura) e entre som forte e som fraco (intensidade), representa essa diferenca com o corpo e com a voz e participa de um jogo de escuta em que acerta qual e o som ouvido. ef15ar14 ef15ar15"
+  },
+  {
+    "id": "2o-ano-arte#24",
+    "vol": "2o-ano-arte",
+    "n": 24,
+    "title": "Que som é esse? O timbre dos instrumentos",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "que som e esse? o timbre dos instrumentos que som e esse? — o timbre: cada instrumento tem a sua voz, e o ouvido aprende a reconhecer objetivo da aula ao final da aula, a crianca reconhece que cada instrumento tem um som proprio (o timbre), identifica pelo menos tres instrumentos so pelo som — sem ver — e diz o que ha de diferente entre dois sons ouvidos. ef15ar14 ef15ar15"
+  },
+  {
+    "id": "2o-ano-arte#25",
+    "vol": "2o-ano-arte",
+    "n": 25,
+    "title": "Sons da natureza e da rua: a paisagem sonora",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "sons da natureza e da rua: a paisagem sonora sons da natureza e da rua — a paisagem sonora: ouvir o mundo com atencao e desenhar o que se ouve objetivo da aula ao final da aula, a crianca reconhece que o mundo ao redor e cheio de sons — da natureza, da rua, da casa e da escola —, identifica pelo menos tres sons do ambiente e representa um deles com a voz, com o corpo ou com um desenho. ef15ar15 ef15ar13"
+  },
+  {
+    "id": "2o-ano-arte#26",
+    "vol": "2o-ano-arte",
+    "n": 26,
+    "title": "Desenhar o som: a nossa partitura inventada",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "desenhar o som: a nossa partitura inventada desenhar o som — o registro musical nao convencional: partitura criativa com linhas, pontos e formas objetivo da aula ao final da aula, a crianca reconhece que o som pode ser desenhado — nao so escrito com notas —, cria um desenho que representa um som (linha comprida para som comprido, ponto para som curto, linha no alto para som agudo) e le a partitura inventada de um colega, tocando o que o desenho mostra. ef15ar16 ef15ar14"
+  },
+  {
+    "id": "2o-ano-arte#27",
+    "vol": "2o-ano-arte",
+    "n": 27,
+    "title": "Faz de conta: imitar bichos, pessoas e objetos",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "faz de conta: imitar bichos, pessoas e objetos faz de conta — a imitacao: bichos, pessoas e objetos ganham vida no corpo da crianca objetivo da aula ao final da aula, a crianca reconhece o faz de conta como o comeco do teatro, imita pelo menos dois seres diferentes — um bicho e uma pessoa — com o corpo e com a voz e participa de um jogo de imitacao em dupla, adivinhando o que o colega esta imitando. ef15ar21 ef15ar19"
+  },
+  {
+    "id": "2o-ano-arte#28",
+    "vol": "2o-ano-arte",
+    "n": 28,
+    "title": "Teatro na vida: as cenas do dia a dia",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "teatro na vida: as cenas do dia a dia teatro na vida — as cenas do dia a dia: a feira, a escola e a casa viram palco objetivo da aula ao final da aula, a crianca reconhece que o dia a dia e cheio de teatralidade — gente falando, gesticulando e vivendo cenas —, escolhe uma cena do cotidiano e a representa em dupla, com voz e gesto, e assiste a cena dos colegas como plateia. ef15ar19 ef15ar20"
+  },
+  {
+    "id": "2o-ano-arte#29",
+    "vol": "2o-ano-arte",
+    "n": 29,
+    "title": "O corpo fala: mímica e gesto sem palavra",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o corpo fala: mimica e gesto sem palavra o corpo fala — a mimica: contar uma historia so com gestos, sem nenhuma palavra objetivo da aula ao final da aula, a crianca reconhece que o corpo conta historias sem precisar de palavra, representa pelo menos duas acoes com mimica — como comer, nadar, dormir e voar — e participa de um jogo em que adivinha a acao que o colega esta mimando. ef15ar20 ef15ar22"
+  },
+  {
+    "id": "2o-ano-arte#30",
+    "vol": "2o-ano-arte",
+    "n": 30,
+    "title": "O pulso da música: andar, bater e parar no ritmo",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o pulso da musica: andar, bater e parar no ritmo o pulso da musica — o ritmo: andar, bater palma e parar no tempo certo objetivo da aula ao final da aula, a crianca percebe o pulso — a batida regular da musica —, acompanha o pulso batendo palma e andando no tempo e participa de uma roda em que o grupo mantem o mesmo pulso junto, sem acelerar nem atrasar. ef15ar14 ef15ar17"
+  },
+  {
+    "id": "2o-ano-arte#31",
+    "vol": "2o-ano-arte",
+    "n": 31,
+    "title": "Sons do corpo: palmas, estalos e batidas",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "sons do corpo: palmas, estalos e batidas sons do corpo — a percussao corporal: palmas, estalos de dedos, batidas no peito e no joelho objetivo da aula ao final da aula, a crianca reconhece o proprio corpo como fonte de sons musicais, produz pelo menos tres sons corporais diferentes (palma, estalo, batida) e participa de uma sequencia ritmica coletiva, ouvindo e respondendo aos sons dos colegas. ef15ar15 ef15ar14"
+  },
+  {
+    "id": "2o-ano-arte#32",
+    "vol": "2o-ano-arte",
+    "n": 32,
+    "title": "A voz do personagem: falar grosso, fino e devagar",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a voz do personagem: falar grosso, fino e devagar a voz do personagem — a entonacao: a voz muda de tamanho, de velocidade e de sentimento objetivo da aula ao final da aula, a crianca reconhece que a voz muda conforme o personagem, experimenta pelo menos tres vozes diferentes — grossa, fina e devagar — e usa uma voz inventada para dizer uma frase curta de um personagem. ef15ar22 ef15ar19"
+  },
+  {
+    "id": "2o-ano-arte#33",
+    "vol": "2o-ano-arte",
+    "n": 33,
+    "title": "Tambor, pandeiro e berimbau: os instrumentos do Brasil",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "tambor, pandeiro e berimbau: os instrumentos do brasil tambor, pandeiro e berimbau — os instrumentos do brasil: som, material e festa objetivo da aula ao final da aula, a crianca reconhece pelo menos tres instrumentos brasileiros — tambor, pandeiro e berimbau —, identifica de que material cada um e feito e em que festa ou brincadeira ele aparece e experimenta o som de um deles com as maos. ef15ar13 ef15ar15 ef15ar25"
+  },
+  {
+    "id": "2o-ano-arte#34",
+    "vol": "2o-ano-arte",
+    "n": 34,
+    "title": "Quem é o personagem? Roupa, gesto e voz",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "quem e o personagem? roupa, gesto e voz quem e o personagem? — a criacao do personagem: roupa, gesto e voz juntos objetivo da aula ao final da aula, a crianca reconhece que um personagem nasce da juncao de roupa, gesto e voz, cria um personagem proprio — com nome, roupa e jeito de falar — e o apresenta para a turma em uma frase curta. ef15ar22 ef15ar20"
+  },
+  {
+    "id": "2o-ano-arte#35",
+    "vol": "2o-ano-arte",
+    "n": 35,
+    "title": "Teatro de sombras: luz, sombra e história",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "teatro de sombras: luz, sombra e historia teatro de sombras — a sombra conta a historia: luz, lencol e silhueta objetivo da aula ao final da aula, a crianca reconhece o teatro de sombras como uma forma de teatro, percebe que a sombra muda conforme a distancia da luz e produz uma silhueta simples — de papel ou com as maos — para contar uma cena curta atras do lencol. ef15ar18 ef15ar20"
+  },
+  {
+    "id": "2o-ano-arte#36",
+    "vol": "2o-ano-arte",
+    "n": 36,
+    "title": "A história encenada: contar um conto com o corpo",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a historia encenada: contar um conto com o corpo a historia encenada — o conto contado com o corpo: a turma vira a historia objetivo da aula ao final da aula, a crianca reconhece que uma historia pode ser contada com o corpo e com a voz — sem livro e sem fantoche —, participa da encenacao de um conto curto em grupo, com comeco, meio e fim, e assiste a encenacao dos colegas como plateia. ef15ar18 ef15ar21"
+  },
+  {
+    "id": "2o-ano-arte#37",
+    "vol": "2o-ano-arte",
+    "n": 37,
+    "title": "A música conta a história: sonorizar um conto",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a musica conta a historia: sonorizar um conto a musica conta a historia — a sonorizacao de um conto: cada parte da historia tem um som objetivo da aula ao final da aula, a crianca reconhece que a musica pode contar uma historia sem palavras, escolhe um som para cada parte de um conto curto — comeco, susto e final feliz — e participa da sonorizacao coletiva, tocando o som na hora certa. ef15ar17 ef15ar24"
+  },
+  {
+    "id": "2o-ano-arte#38",
+    "vol": "2o-ano-arte",
+    "n": 38,
+    "title": "Inventar uma música: a composição da turma",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "inventar uma musica: a composicao da turma inventar uma musica — a composicao coletiva: vozes, sons do corpo e objetos viram cancao objetivo da aula ao final da aula, a crianca reconhece que uma musica pode ser inventada por qualquer pessoa, participa da criacao de uma cancao coletiva — com comeco, meio e fim — usando voz, sons do corpo e objetos e apresenta a cancao para a turma. ef15ar17 ef15ar14"
+  },
+  {
+    "id": "2o-ano-arte#39",
+    "vol": "2o-ano-arte",
+    "n": 39,
+    "title": "Palco, plateia e figurino: montar a peça da turma",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "palco, plateia e figurino: montar a peca da turma palco, plateia e figurino — montar a peca da turma: cenario, roupa e lugar de cada um objetivo da aula ao final da aula, a crianca reconhece os elementos de uma peca — palco, plateia, cenario e figurino —, participa da montagem de uma peca curta da turma, com um papel para cada um, e apresenta a peca para uma plateia de verdade. ef15ar20 ef15ar23"
+  },
+  {
+    "id": "2o-ano-arte#40",
+    "vol": "2o-ano-arte",
+    "n": 40,
+    "title": "Música e teatro juntos: a festa final da turma",
+    "subject": "Arte",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "musica e teatro juntos: a festa final da turma musica e teatro juntos — a festa final da turma: cancao, cena e som no mesmo palco objetivo da aula ao final da aula, a crianca reconhece que musica e teatro podem acontecer juntos na mesma apresentacao, participa da festa final da turma — cantando a cancao inventada, representando uma cena e tocando os sons da historia — e assiste aos colegas como plateia, celebrando o trabalho do ano. ef15ar23 ef15ar24 ef15ar17"
+  },
+  {
     "id": "2o-ano-ciencias#1",
     "vol": "2o-ano-ciencias",
     "n": 1,
@@ -3701,6 +5101,356 @@ PACK_DATA.searchIndex = [
     "text": "pontuacao: ponto, interrogacao e exclamacao pontuacao: ponto, interrogacao e exclamacao — o sinal que muda a voz e o sentido da frase objetivo da aula ao final da aula, a crianca usa adequadamente ponto final, ponto de interrogacao e ponto de exclamacao, le frases com a entonacao que o sinal indica e identifica o sinal que falta no fim de uma frase. ef02lp09 ef01lp14 ef02lp01"
   },
   {
+    "id": "2o-ano-lingua-portuguesa#6",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "Cantigas, rimas e trava-línguas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "cantigas, rimas e trava-linguas cantigas, rimas e trava-linguas — ouvir o som das palavras, achar as rimas e brincar com a lingua objetivo da aula ao final da aula, a crianca identifica rimas e repeticoes de sons em cantigas, quadrinhas e trava-linguas, canta uma cantiga obedecendo ao ritmo e a melodia e cria uma quadrinha com rima. ef12lp07 ef02lp15 ef12lp19"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#7",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "A tirinha e a história em quadrinhos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a tirinha e a historia em quadrinhos a tirinha e a historia em quadrinhos — ler imagem e palavra juntas, entender os baloes e as onomatopeias objetivo da aula ao final da aula, a crianca le uma tirinha com ajuda, relaciona as imagens com as palavras, identifica quem fala em cada balao e interpreta onomatopeias e expressoes dos personagens. ef15lp14 ef15lp18 ef12lp05"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#8",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "O conto: o problema e a solução",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o conto: o problema e a solucao o conto: o problema e a solucao — reconhecer o conflito da historia, como ele se resolve e quem sao os personagens objetivo da aula ao final da aula, a crianca ouve e le um conto curto com ajuda, reconhece o conflito gerador da historia e a sua resolucao e identifica palavras que caracterizam os personagens e o lugar onde a historia acontece. ef02lp28 ef15lp16 ef02lp26"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#9",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "O poema visual: ler o formato do poema",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o poema visual: ler o formato do poema o poema visual — o formato do texto na pagina, as ilustracoes e o desenho das letras tambem dizem alguma coisa objetivo da aula ao final da aula, a crianca observa poemas visuais, percebe como o formato do texto na pagina, as ilustracoes e o tamanho das letras criam sentido e produz um poema visual simples, com as palavras formando um desenho. ef02lp29 ef15lp17 ef12lp18"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#10",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Palavras com som de nariz: ã, m, n",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "palavras com som de nariz: a, m, n palavras com som de nariz: a, m, n — ler e escrever palavras com marcas de nasalidade (til, m, n) objetivo da aula ao final da aula, a crianca le e escreve palavras com marcas de nasalidade (til, m, n), percebe o som nasal com a mao no nariz e classifica palavras pelo jeito de escrever o som nasal. ef02lp05 ef02lp04 ef12lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#11",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Sílabas com encontro: duas consoantes juntas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "silabas com encontro: duas consoantes juntas silabas com encontro: duas consoantes juntas — ler e escrever palavras com silabas ccv (prato, flor, trem) e cvc (porta, festa) objetivo da aula ao final da aula, a crianca le e escreve palavras com silabas ccv e cvc, segmenta essas palavras em silabas, percebe que toda silaba tem uma vogal e monta palavras novas juntando silabas com encontros. ef02lp04 ef02lp02 ef02lp08"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#12",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Palavras parecidas, sentidos diferentes: sinônimos e antônimos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "palavras parecidas, sentidos diferentes: sinonimos e antonimos palavras parecidas, sentidos diferentes: sinonimos e antonimos — trocar a palavra sem trocar o sentido, e virar o sentido com in- e im- objetivo da aula ao final da aula, a crianca identifica sinonimos de palavras de um texto lido, percebe a diferenca de sentido entre eles e forma antonimos com os prefixos in- e im-. ef02lp10 ef15lp03 ef12lp19"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#13",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Grande e pequeno: aumentativo e diminutivo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "grande e pequeno: aumentativo e diminutivo grande e pequeno: aumentativo e diminutivo — formar palavras com -ao e -inho/-zinho e perceber o carinho e o exagero no sentido objetivo da aula ao final da aula, a crianca forma o aumentativo e o diminutivo de palavras com os sufixos -ao e -inho/-zinho, percebe a diferenca de sentido entre a palavra e a sua forma aumentada ou diminuida e usa as formas novas em frases curtas. ef02lp11 ef12lp01 ef02lp02"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#14",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "A receita: ler para fazer",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a receita: ler para fazer a receita: ler para fazer — ler e compreender uma receita, seguir o modo de fazer passo a passo e escrever uma receita simples objetivo da aula ao final da aula, a crianca le e compreende uma receita, identifica os ingredientes e o modo de fazer, segue os passos na ordem e produz uma receita simples, com ingredientes e modo de fazer. ef12lp04 ef12lp06 ef02lp16"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#15",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Contar o que aconteceu: o relato",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "contar o que aconteceu: o relato contar o que aconteceu: o relato — contar uma experiencia pessoal na ordem em que aconteceu, com as palavras do tempo objetivo da aula ao final da aula, a crianca planeja e produz um pequeno relato de uma experiencia pessoal, mantendo a sequencia dos fatos com expressoes que marcam a passagem do tempo (antes, depois, ontem, hoje, amanha, outro dia) e conta o relato oralmente com clareza. ef02lp14 ef02lp17 ef15lp09"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#16",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "A notícia para criança: manchete e foto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a noticia para crianca: manchete e foto a noticia para crianca: manchete e foto — ler uma noticia curta, achar a manchete e a fotolegenda e entender para que a noticia serve objetivo da aula ao final da aula, a crianca le uma noticia curta para publico infantil com ajuda, identifica a manchete, a fotolegenda e a informacao principal e escreve uma manchete e uma fotolegenda para uma noticia da escola. ef12lp11 ef12lp14 ef15lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#17",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "O anúncio que convence: slogan e cartaz",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o anuncio que convence: slogan e cartaz o anuncio que convence: slogan e cartaz — ler anuncios, achar o slogan e entender como a imagem e a palavra juntas convencem objetivo da aula ao final da aula, a crianca le anuncios publicitarios para publico infantil com ajuda, identifica o slogan e a sua forma de composicao, percebe o efeito das imagens e das cores e produz um anuncio com slogan para uma campanha da escola. ef12lp12 ef12lp15 ef15lp04"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#18",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "O verbete: pesquisar como um detetive",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o verbete: pesquisar como um detetive o verbete: pesquisar como um detetive — ler verbetes de enciclopedia infantil, achar a informacao e registrar o que descobriu objetivo da aula ao final da aula, a crianca le e compreende verbetes de enciclopedia infantil com ajuda, reconhece a funcao de textos de pesquisa, localiza uma informacao pedida no verbete e registra o que descobriu num pequeno registro de observacao. ef12lp17 ef02lp20 ef02lp21"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#19",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Recontar a história com as minhas palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "recontar a historia com as minhas palavras recontar a historia com as minhas palavras — recontar oralmente e reescrever um texto narrativo lido pelo professor, mantendo o comeco, o problema e a solucao objetivo da aula ao final da aula, a crianca reconta oralmente, com e sem apoio de imagem, um texto literario lido pelo professor, reescreve a historia com as proprias palavras, mantendo o comeco, o problema e a solucao, e usa as palavras do tempo para marcar a ordem. ef02lp27 ef15lp19 ef12lp05"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#20",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "A letra cursiva: escrever de outro jeito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a letra cursiva: escrever de outro jeito a letra cursiva: escrever de outro jeito — escrever palavras, frases e textos curtos nas formas imprensa e cursiva, percebendo que a letra muda e a palavra fica a mesma objetivo da aula ao final da aula, a crianca escreve palavras, frases e textos curtos nas formas imprensa e cursiva, copia um texto breve mantendo as suas caracteristicas e percebe que o nome de cada letra comeca com o som que ela representa. ef02lp07 ef12lp03 ef02lp06"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#21",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Ler em voz alta com ritmo e pausa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "ler em voz alta com ritmo e pausa ler em voz alta com ritmo e pausa — ler com fluencia, respeitando a pontuacao, e escutar a leitura do colega com atencao objetivo da aula ao final da aula, a crianca le um texto curto em voz alta com ritmo e pausa, respeitando a pontuacao, escuta a leitura do colega com atencao, fazendo perguntas sobre o que ouviu, e expressa-se oralmente com clareza, voz audivel e boa articulacao. ef12lp01 ef15lp09 ef15lp10"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#22",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "O cartaz: texto e imagem juntos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o cartaz: texto e imagem juntos o cartaz: texto e imagem juntos — ler cartazes, perceber o efeito das cores e das letras grandes e produzir um cartaz para a escola objetivo da aula ao final da aula, a crianca le cartazes com ajuda, identifica o efeito de sentido das cores, do tamanho das letras e das imagens, relaciona o texto com as ilustracoes e produz um cartaz para a escola, com texto curto e imagem. ef15lp04 ef15lp18 ef12lp02"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#23",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "O relato de ontem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o relato de ontem o relato de ontem — contar uma experiencia pessoal na ordem em que aconteceu, usando palavras que marcam o tempo objetivo da aula ao final da aula, a crianca planeja e produz um pequeno relato de uma experiencia pessoal, mantendo a sequencia dos fatos e usando expressoes que marcam a passagem do tempo (“antes”, “depois”, “ontem”, “hoje”, “amanha”). ef02lp14 ef02lp17 ef02lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#24",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "O cartaz da festa da escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o cartaz da festa da escola o cartaz da festa da escola — planejar e produzir um cartaz com linguagem persuasiva, letra grande e desenho que chama a atencao objetivo da aula ao final da aula, a crianca planeja e produz um cartaz para divulgar um evento da escola, usando linguagem persuasiva, letra grande, cores e desenho, e identifica a funcao dos cartazes que organizam a vida na escola. ef02lp18 ef12lp10 ef02lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#25",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "A notícia da turma e o jornal falado",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a noticia da turma e o jornal falado a noticia da turma e o jornal falado — escrever uma noticia curta com o que aconteceu, quando e onde, e apresenta-la em voz alta objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, uma noticia curta para o publico infantil, com o que aconteceu, quando e onde, e a apresenta oralmente no jornal falado da turma. ef02lp19 ef12lp08 ef12lp11"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#26",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Cantigas, parlendas e rimas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "cantigas, parlendas e rimas cantigas, parlendas e rimas — cantar no ritmo, achar as palavras que rimam e brincar com os sons da lingua objetivo da aula ao final da aula, a crianca canta cantigas e parlendas obedecendo ao ritmo e a melodia, identifica rimas e sonoridades em textos versificados e cria uma parlenda nova trocando as palavras que rimam. ef02lp15 ef12lp07 ef12lp19"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#27",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "A receita do lanche",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a receita do lanche a receita do lanche — ler e produzir uma receita com ingredientes e modo de fazer, na ordem certa objetivo da aula ao final da aula, a crianca le e compreende uma receita, identifica a sua formatacao (ingredientes e modo de fazer) e produz uma receita simples de lanche, com os passos na ordem certa. ef12lp06 ef02lp16 ef12lp04"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#28",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Recontar uma história ouvida",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "recontar uma historia ouvida recontar uma historia ouvida — contar de novo, com as proprias palavras, sem perder o comeco, o problema e o fim objetivo da aula ao final da aula, a crianca reconta oralmente, com e sem apoio de imagem, um conto lido pelo professor, mantendo os personagens, o conflito e a resolucao, e reconhece o conflito gerador da narrativa. ef15lp19 ef15lp16 ef02lp28"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#29",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "A entrevista com um convidado",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a entrevista com um convidado a entrevista com um convidado — preparar perguntas, escutar com atencao e registrar as respostas objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, uma entrevista com um convidado da escola ou da comunidade, preparando perguntas, escutando com atencao e registrando as respostas. ef02lp24 ef02lp25 ef15lp10"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#30",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "O verbete da nossa enciclopédia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o verbete da nossa enciclopedia o verbete da nossa enciclopedia — escrever um texto curto que explica o que uma coisa e, para quem quer saber objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, um verbete de enciclopedia infantil sobre um tema investigado, com a formatacao propria do genero (palavra, definicao e uma curiosidade), e reconhece a funcao dos textos que apresentam informacoes de pesquisa. ef02lp22 ef02lp25 ef02lp20"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#31",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "A fotolegenda do álbum da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a fotolegenda do album da turma a fotolegenda do album da turma — escrever uma frase curta que explica o que a foto mostra objetivo da aula ao final da aula, a crianca identifica e produz fotolegendas para o album de fotos da turma, relacionando texto e imagem, e escrevendo uma frase curta que diz quem esta na foto, onde e quando. ef12lp14 ef15lp18 ef12lp11"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#32",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "O slogan da campanha",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o slogan da campanha o slogan da campanha — criar uma frase curta e forte para convencer a turma a cuidar de uma coisa importante objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, um slogan e uma peca de campanha de conscientizacao para o publico infantil, usando linguagem persuasiva e imagens, e le e compreende slogans e anuncios. ef12lp12 ef12lp13 ef12lp09"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#33",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "O poema visual",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o poema visual o poema visual — escrever poucas palavras no formato de um desenho, para o poema se ler com os olhos e com o ouvido objetivo da aula ao final da aula, a crianca aprecia poemas visuais, observa o formato do texto na pagina, as ilustracoes e outros efeitos visuais, e produz um poema visual curto, com poucas palavras dispostas no formato do tema. ef02lp29 ef15lp17 ef12lp18"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#34",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "A história em quadrinhos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a historia em quadrinhos a historia em quadrinhos — contar uma historia com desenho e balao de fala, lendo imagens e palavras juntas objetivo da aula ao final da aula, a crianca constroi o sentido de uma historia em quadrinhos, relacionando imagens e palavras e interpretando baloes, letras e onomatopeias, e planeja e produz uma tira curta em 3 quadrinhos. ef15lp14 ef12lp05 ef15lp04"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#35",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "O recado gravado",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o recado gravado o recado gravado — planejar um recado curto, falar com clareza e gravar em audio para quem precisa ouvir objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, um recado oral curto para ser repassado em audio, expressando-se com clareza, tom de voz audivel e ritmo adequado, e identifica a finalidade da interacao oral. ef12lp06 ef15lp09 ef15lp13"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#36",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "A roda de conversa: falar e escutar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a roda de conversa: falar e escutar a roda de conversa: falar e escutar — respeitar o turno de fala, olhar para quem fala e entender o que o corpo diz objetivo da aula ao final da aula, a crianca participa de uma roda de conversa respeitando os turnos de fala, usando formas de tratamento adequadas, escuta com atencao formulando perguntas pertinentes e atribui significado a aspectos nao linguisticos da fala (olhar, gestos, tom de voz). ef15lp11 ef15lp12 ef15lp10"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#37",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "O registro da nossa pesquisa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o registro da nossa pesquisa o registro da nossa pesquisa — observar, anotar o que aconteceu e escrever o resultado com as proprias palavras objetivo da aula ao final da aula, a crianca planeja e produz, com certa autonomia, um pequeno registro de observacao dos resultados de uma pesquisa, explora textos informativos com a mediacao do professor e reconhece a funcao dos textos que apresentam informacoes coletadas. ef02lp23 ef02lp20 ef02lp21"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#38",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Defender uma ideia em 2 minutos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "defender uma ideia em 2 minutos defender uma ideia em 2 minutos — dizer o que eu acho, dar um motivo e escutar quem pensa diferente objetivo da aula ao final da aula, a crianca apresenta uma opiniao em situacao de intercambio oral, com clareza e com um motivo, identifica a finalidade da interacao oral (apresentar opinioes) e escreve a sua opiniao em 2 frases. ef15lp13 ef15lp09 ef02lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#39",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Reescrever o final da história",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "reescrever o final da historia reescrever o final da historia — mudar o fim de um conto conhecido, mantendo os personagens e o problema objetivo da aula ao final da aula, a crianca reescreve o final de um texto narrativo literario lido pelo professor, mantendo os personagens e o conflito, e reconhecendo o conflito gerador e a sua resolucao. ef02lp27 ef02lp28 ef02lp01"
+  },
+  {
+    "id": "2o-ano-lingua-portuguesa#40",
+    "vol": "2o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "O livro da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o livro da turma o livro da turma — escolher os melhores textos do ano, montar um livro de verdade e apresenta-lo para outra turma objetivo da aula ao final da aula, a crianca busca, seleciona e le textos produzidos pela turma, escolhe os melhores para compor o livro da turma, le e compreende textos literarios com certa autonomia e reconhece os textos literarios como parte do mundo do imaginario. ef12lp02 ef02lp26 ef15lp15"
+  },
+  {
     "id": "2o-ano-matematica#1",
     "vol": "2o-ano-matematica",
     "n": 1,
@@ -3749,6 +5499,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "2º ano",
     "level": "fi",
     "text": "dinheiro: moedas, cedulas e troco dinheiro — moedas e cedulas do real, equivalencia de valores e troco objetivo da aula ao final da aula, a crianca reconhece as moedas e cedulas do real, estabelece equivalencias (2 moedas de 50 centavos = 1 real; 2 notas de 5 = 10 reais) e resolve problemas de compra e troco ate 20 reais com dinheirinho de mentira. ef02ma20 ef02ma06"
+  },
+  {
+    "id": "2o-ano-matematica#6",
+    "vol": "2o-ano-matematica",
+    "n": 6,
+    "title": "Centenas exatas: 100, 200, 300... até 900",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "centenas exatas: 100, 200, 300... ate 900 numeros ate 1000 — as centenas exatas (100, 200, 300... 900) objetivo da aula ao final da aula, a crianca le, escreve e ordena as centenas exatas ate 900, compreende que cada centena vale 10 dezenas (100 unidades) e compara centenas exatas usando o valor posicional. ef02ma01 ef02ma04"
+  },
+  {
+    "id": "2o-ano-matematica#7",
+    "vol": "2o-ano-matematica",
+    "n": 7,
+    "title": "Compor e decompor números até 1000 com material dourado",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "compor e decompor numeros ate 1000 com material dourado composicao e decomposicao de numeros ate 1000 — centenas, dezenas e unidades com material dourado objetivo da aula ao final da aula, a crianca compoe e decompoe numeros ate 1000 em centenas, dezenas e unidades com o material dourado (placa, barra e cubinho), escreve o numero por extenso e reconhece o valor posicional de cada algarismo. ef02ma04 ef02ma01"
+  },
+  {
+    "id": "2o-ano-matematica#8",
+    "vol": "2o-ano-matematica",
+    "n": 8,
+    "title": "Números ordinais: quem chega primeiro?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "numeros ordinais: quem chega primeiro? numeros ordinais — primeiro, segundo, terceiro... ate decimo, em corridas, filas e jogos objetivo da aula ao final da aula, a crianca usa os numeros ordinais ate decimo (primeiro ao decimo) para indicar a ordem de chegada numa corrida, a posicao numa fila e a colocacao num jogo, e escreve os ordinais com algarismos (1o, 2o, 3o...). ef02ma01"
+  },
+  {
+    "id": "2o-ano-matematica#9",
+    "vol": "2o-ano-matematica",
+    "n": 9,
+    "title": "Estimar e conferir: quantos tem na coleção?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "estimar e conferir: quantos tem na colecao? estimativa — chutar, agrupar e conferir a quantidade de objetos de colecoes ate 1000 objetivo da aula ao final da aula, a crianca faz estimativas da quantidade de objetos de uma colecao antes de contar, usa agrupamentos de 10 e de 100 para conferir o palpite e registra o palpite e o resultado da contagem. ef02ma02"
+  },
+  {
+    "id": "2o-ano-matematica#10",
+    "vol": "2o-ano-matematica",
+    "n": 10,
+    "title": "Tem mais, tem menos: comparar duas coleções",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "tem mais, tem menos: comparar duas colecoes comparacao de quantidades — tem mais, tem menos, tem a mesma quantidade, quantos a mais e quantos a menos objetivo da aula ao final da aula, a crianca compara as quantidades de dois conjuntos por correspondencia um a um e por contagem, diz qual tem mais, qual tem menos ou se tem a mesma quantidade, e calcula quantos a mais ou quantos a menos. ef02ma03 ef02ma02"
+  },
+  {
+    "id": "2o-ano-matematica#11",
+    "vol": "2o-ano-matematica",
+    "n": 11,
+    "title": "Adição com três parcelas: somar três números de uma vez",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "adicao com tres parcelas: somar tres numeros de uma vez adicao com tres parcelas — somar tres numeros, juntando primeiro os que formam 10 objetivo da aula ao final da aula, a crianca resolve adicoes com tres parcelas ate 100, usando a estrategia de juntar primeiro as parcelas que formam 10 ou uma dezena exata, e registra a conta com o material de apoio. ef02ma05 ef02ma06"
+  },
+  {
+    "id": "2o-ano-matematica#12",
+    "vol": "2o-ano-matematica",
+    "n": 12,
+    "title": "Cálculo mental: fatos básicos e truques da soma",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "calculo mental: fatos basicos e truques da soma calculo mental — fatos basicos da adicao e da subtracao e estrategias (dobro + 1, completar 10, contar de 10 em 10) objetivo da aula ao final da aula, a crianca resolve adicoes e subtracoes de cabeca, sem o algoritmo, usando os fatos basicos (somas ate 10, dobro ate 10 + 10) e as estrategias de completar 10, usar o dobro e contar de 10 em 10. ef02ma05"
+  },
+  {
+    "id": "2o-ano-matematica#13",
+    "vol": "2o-ano-matematica",
+    "n": 13,
+    "title": "Problemas com os quatro significados: juntar, acrescentar, separar e retirar",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "problemas com os quatro significados: juntar, acrescentar, separar e retirar problemas de adicao e subtracao — os quatro significados (juntar, acrescentar, separar e retirar) objetivo da aula ao final da aula, a crianca resolve e elabora problemas de adicao e subtracao ate 100, reconhecendo os quatro significados (juntar, acrescentar, separar e retirar), e explica com as proprias palavras por que escolheu somar ou subtrair. ef02ma06"
+  },
+  {
+    "id": "2o-ano-matematica#14",
+    "vol": "2o-ano-matematica",
+    "n": 14,
+    "title": "Quantos faltam? A subtração como comparação",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "quantos faltam? a subtracao como comparacao subtracao como comparacao — quantos faltam para chegar, quantos a mais e quantos a menos objetivo da aula ao final da aula, a crianca resolve problemas de “quantos faltam” e de comparacao usando a subtracao, representa a diferenca com material concreto e explica que subtrair tambem serve para comparar dois numeros, nao so para tirar. ef02ma06 ef02ma03"
+  },
+  {
+    "id": "2o-ano-matematica#15",
+    "vol": "2o-ano-matematica",
+    "n": 15,
+    "title": "Metade e terça parte: dividir em partes iguais",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "metade e terca parte: dividir em partes iguais metade e terca parte — dividir uma quantidade em 2 ou 3 partes iguais objetivo da aula ao final da aula, a crianca calcula a metade e a terca parte de numeros ate 30, repartindo tampinhas em 2 ou 3 grupos iguais, e resolve problemas do dia a dia com metade e terca parte. ef02ma08"
+  },
+  {
+    "id": "2o-ano-matematica#16",
+    "vol": "2o-ano-matematica",
+    "n": 16,
+    "title": "Divisão: repartir em partes iguais",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "divisao: repartir em partes iguais divisao como reparticao — distribuir uma quantidade em partes iguais (por 2, 3, 4 e 5) objetivo da aula ao final da aula, a crianca divide quantidades ate 20 em 2, 3, 4 e 5 partes iguais, repartindo tampinhas em pratinhos, escreve a divisao (12 ÷ 3 = 4) e resolve problemas de reparticao do dia a dia."
+  },
+  {
+    "id": "2o-ano-matematica#17",
+    "vol": "2o-ano-matematica",
+    "n": 17,
+    "title": "Divisão: quantos grupos cabem? (e o que sobra)",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "divisao: quantos grupos cabem? (e o que sobra) divisao como medida — quantos grupos de um tamanho cabem numa quantidade, e o que sobra (resto) objetivo da aula ao final da aula, a crianca descobre quantos grupos de 2, 3, 4 ou 5 cabem numa quantidade ate 20, formando os grupos com tampinhas, escreve a divisao e diz o que sobrou (resto), distinguindo a divisao exata da divisao com resto."
+  },
+  {
+    "id": "2o-ano-matematica#18",
+    "vol": "2o-ano-matematica",
+    "n": 18,
+    "title": "Sequências crescentes e decrescentes: de 2 em 2, de 5 em 5, de 10 em 10",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "sequencias crescentes e decrescentes: de 2 em 2, de 5 em 5, de 10 em 10 sequencias numericas crescentes e decrescentes — contar de 2 em 2, de 5 em 5 e de 10 em 10 objetivo da aula ao final da aula, a crianca constroi sequencias de numeros naturais em ordem crescente e decrescente a partir de um numero qualquer, usando uma regularidade estabelecida (de 2 em 2, de 5 em 5, de 10 em 10), e diz qual e a regra da sequencia. ef02ma09"
+  },
+  {
+    "id": "2o-ano-matematica#19",
+    "vol": "2o-ano-matematica",
+    "n": 19,
+    "title": "Sequências repetitivas: o padrão que se repete",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "sequencias repetitivas: o padrao que se repete sequencias repetitivas — padroes com cores, formas e sons que se repetem objetivo da aula ao final da aula, a crianca descreve o padrao de sequencias repetitivas com palavras, simbolos ou desenhos, continua o padrao e cria os seus proprios padroes com tampinhas, cores e formas. ef02ma10"
+  },
+  {
+    "id": "2o-ano-matematica#20",
+    "vol": "2o-ano-matematica",
+    "n": 20,
+    "title": "Sequências recursivas: o que vem depois?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "sequencias recursivas: o que vem depois? sequencias recursivas — cada numero depende do anterior (somar 3, tirar 2, dobrar) objetivo da aula ao final da aula, a crianca descreve o padrao de sequencias recursivas com palavras, simbolos ou desenhos, continua a sequencia aplicando a regra ao ultimo numero e cria as suas proprias sequencias recursivas. ef02ma10 ef02ma09"
+  },
+  {
+    "id": "2o-ano-matematica#21",
+    "vol": "2o-ano-matematica",
+    "n": 21,
+    "title": "O que falta na sequência?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o que falta na sequencia? elementos ausentes — descobrir o numero, a figura ou a letra que falta numa sequencia objetivo da aula ao final da aula, a crianca descobre os elementos ausentes em sequencias repetitivas e recursivas de numeros, objetos e figuras, usando a regra do padrao, e explica como descobriu o que faltava. ef02ma11"
+  },
+  {
+    "id": "2o-ano-matematica#22",
+    "vol": "2o-ano-matematica",
+    "n": 22,
+    "title": "Padrões no quadro dos números",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "padroes no quadro dos numeros padroes no quadro dos numeros — regularidades nas linhas, nas colunas e nas diagonais da tabela 1–100 objetivo da aula ao final da aula, a crianca identifica e descreve padroes no quadro dos numeros de 1 a 100 (o que muda ao andar para o lado, para baixo e na diagonal), completa quadros com numeros faltando e explica a regularidade com palavras. ef02ma10 ef02ma09"
+  },
+  {
+    "id": "2o-ano-matematica#23",
+    "vol": "2o-ano-matematica",
+    "n": 23,
+    "title": "Localização no espaço: onde está?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "localizacao no espaco: onde esta? geometria — localizacao no espaco: em cima, embaixo, a esquerda, a direita, entre, perto e longe objetivo da aula ao final da aula, a crianca localiza pessoas e objetos no espaco usando palavras como em cima, embaixo, a esquerda, a direita, entre, perto e longe, e registra a localizacao com desenho e palavras, usando mais de um ponto de referencia. ef02ma12"
+  },
+  {
+    "id": "2o-ano-matematica#24",
+    "vol": "2o-ano-matematica",
+    "n": 24,
+    "title": "Deslocamentos: seguir em frente, virar e chegar",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "deslocamentos: seguir em frente, virar e chegar geometria — deslocamentos no espaco: seguir em frente, virar a direita, virar a esquerda e mudancas de direcao e sentido objetivo da aula ao final da aula, a crianca descreve e segue deslocamentos no espaco indicando as mudancas de direcao e de sentido (seguir em frente, virar a direita, virar a esquerda, voltar), usando pontos de referencia do caminho. ef02ma12"
+  },
+  {
+    "id": "2o-ano-matematica#25",
+    "vol": "2o-ano-matematica",
+    "n": 25,
+    "title": "A planta da nossa sala",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a planta da nossa sala geometria — esboco de planta simples: a planta da sala de aula, com entradas, saidas e pontos de referencia objetivo da aula ao final da aula, a crianca esboca a planta da sala de aula vista de cima, assinalando a porta (entrada e saida), o quadro, as carteiras e a mesa da professora, e usa a planta para localizar objetos e explicar caminhos. ef02ma13"
+  },
+  {
+    "id": "2o-ano-matematica#26",
+    "vol": "2o-ano-matematica",
+    "n": 26,
+    "title": "O mapa do tesouro: roteiro com pontos de referência",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o mapa do tesouro: roteiro com pontos de referencia geometria — roteiro a ser seguido: o mapa do tesouro da escola, com entradas, saidas e pontos de referencia objetivo da aula ao final da aula, a crianca esboca um roteiro a ser seguido (o mapa do tesouro), assinalando a entrada, a saida e os pontos de referencia do caminho, e segue um roteiro desenhado por outra pessoa ate chegar ao destino. ef02ma13"
+  },
+  {
+    "id": "2o-ano-matematica#27",
+    "vol": "2o-ano-matematica",
+    "n": 27,
+    "title": "Figuras planas na malha quadriculada: desenhar e contar quadradinhos",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "figuras planas na malha quadriculada: desenhar e contar quadradinhos geometria — figuras planas na malha quadriculada: desenhar quadrado, retangulo e triangulo e contar quadradinhos objetivo da aula ao final da aula, a crianca desenha figuras planas (quadrado, retangulo e triangulo) na malha quadriculada, conta os quadradinhos do contorno e do interior, e compara figuras pelo tamanho, dizendo qual e maior e qual e menor. ef02ma15"
+  },
+  {
+    "id": "2o-ano-matematica#28",
+    "vol": "2o-ano-matematica",
+    "n": 28,
+    "title": "Medir com o corpo: palmo, passo e pé",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "medir com o corpo: palmo, passo e pe grandezas e medidas — comprimento com medidas nao padronizadas: palmo, passo, pe e barbante objetivo da aula ao final da aula, a crianca estima, mede e compara comprimentos usando medidas do corpo (palmo, passo, pe) e o barbante, e descobre que medir com o corpo da resultados diferentes — por isso existe uma medida igual para todo mundo. ef02ma16"
+  },
+  {
+    "id": "2o-ano-matematica#29",
+    "vol": "2o-ano-matematica",
+    "n": 29,
+    "title": "A régua: quantos centímetros?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "a regua: quantos centimetros? grandezas e medidas — comprimento com a regua: o centimetro e a medida igual para todo mundo objetivo da aula ao final da aula, a crianca mede comprimentos com a regua em centimetros, registra as medidas em numeros e compara objetos pelo comprimento, explicando que a regua da o mesmo numero para todo mundo. ef02ma16"
+  },
+  {
+    "id": "2o-ano-matematica#30",
+    "vol": "2o-ano-matematica",
+    "n": 30,
+    "title": "O metro e o contorno da sala",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o metro e o contorno da sala grandezas e medidas — o metro: medir lados e o contorno da sala e de poligonos com a fita metrica objetivo da aula ao final da aula, a crianca estima, mede e compara comprimentos maiores com a fita metrica em metros e centimetros, mede os lados e o contorno da sala e de poligonos desenhados no chao, e descobre que 1 metro tem 100 centimetros. ef02ma16"
+  },
+  {
+    "id": "2o-ano-matematica#31",
+    "vol": "2o-ano-matematica",
+    "n": 31,
+    "title": "Mais pesado, mais leve: a balança",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "mais pesado, mais leve: a balanca grandezas e medidas — massa: mais pesado, mais leve, a balanca, o quilograma e o grama objetivo da aula ao final da aula, a crianca estima, mede e compara massas usando as maos e a balanca, reconhece o quilograma e o grama, e diz qual objeto e mais pesado e qual e mais leve, com numeros. ef02ma17"
+  },
+  {
+    "id": "2o-ano-matematica#32",
+    "vol": "2o-ano-matematica",
+    "n": 32,
+    "title": "Cabe mais, cabe menos: capacidade",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "cabe mais, cabe menos: capacidade grandezas e medidas — capacidade: cabe mais, cabe menos, o litro, o mililitro e o copo medidor objetivo da aula ao final da aula, a crianca estima, mede e compara capacidades usando copos, garrafas e o copo medidor, reconhece o litro e o mililitro, e diz qual recipiente cabe mais e qual cabe menos, com numeros. ef02ma17"
+  },
+  {
+    "id": "2o-ano-matematica#33",
+    "vol": "2o-ano-matematica",
+    "n": 33,
+    "title": "O calendário: dias, semanas e meses",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o calendario: dias, semanas e meses grandezas e medidas — tempo: o calendario, os dias da semana, os meses do ano e a duracao entre duas datas objetivo da aula ao final da aula, a crianca usa o calendario para dizer o dia da semana, o mes e a data, conta quantos dias faltam para um evento e indica a duracao de intervalos de tempo entre duas datas, em dias e em semanas. ef02ma18"
+  },
+  {
+    "id": "2o-ano-matematica#34",
+    "vol": "2o-ano-matematica",
+    "n": 34,
+    "title": "Que horas são? O relógio digital",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "que horas sao? o relogio digital grandezas e medidas — tempo: o relogio digital, a leitura das horas e a duracao de intervalos objetivo da aula ao final da aula, a crianca le as horas no relogio digital (horas exatas e meia hora), registra o horario do inicio e do fim de uma atividade e mede a duracao de intervalos de tempo em minutos e em horas. ef02ma19"
+  },
+  {
+    "id": "2o-ano-matematica#35",
+    "vol": "2o-ano-matematica",
+    "n": 35,
+    "title": "O sorteio: o que pode acontecer?",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "o sorteio: o que pode acontecer? probabilidade e estatistica — ideia de aleatorio: o sorteio, o que pode acontecer e o que nao pode acontecer objetivo da aula ao final da aula, a crianca participa de sorteios e jogos de azar simples, lista os resultados possiveis de um evento cotidiano e diz o que pode acontecer e o que nao pode acontecer — sem adivinhar o resultado antes dele acontecer. ef02ma21"
+  },
+  {
+    "id": "2o-ano-matematica#36",
+    "vol": "2o-ano-matematica",
+    "n": 36,
+    "title": "Pouco provável, muito provável, impossível",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "pouco provavel, muito provavel, impossivel probabilidade e estatistica — classificar eventos: pouco provavel, muito provavel, improvavel e impossivel objetivo da aula ao final da aula, a crianca classifica resultados de eventos cotidianos aleatorios como pouco provaveis, muito provaveis, improvaveis e impossiveis, explicando a classificacao com a quantidade de cada resultado. ef02ma21"
+  },
+  {
+    "id": "2o-ano-matematica#37",
+    "vol": "2o-ano-matematica",
+    "n": 37,
+    "title": "Pesquisa na turma: a nossa pergunta",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "pesquisa na turma: a nossa pergunta probabilidade e estatistica — pesquisa na turma: escolher a pergunta, votar e organizar os dados em lista e tabela objetivo da aula ao final da aula, a crianca participa de uma pesquisa com a turma (ate 30 elementos), escolhe a pergunta, vota, conta os votos e organiza os dados coletados em lista e em tabela simples. ef02ma23"
+  },
+  {
+    "id": "2o-ano-matematica#38",
+    "vol": "2o-ano-matematica",
+    "n": 38,
+    "title": "Tabela de dupla entrada: lendo a tabela",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "tabela de dupla entrada: lendo a tabela probabilidade e estatistica — tabela de dupla entrada: ler e comparar informacoes com duas variaveis objetivo da aula ao final da aula, a crianca le e compara informacoes em uma tabela de dupla entrada (por exemplo, meninos e meninas que preferem cada lanche), encontra o numero no cruzamento da linha com a coluna e responde perguntas sobre a tabela. ef02ma22"
+  },
+  {
+    "id": "2o-ano-matematica#39",
+    "vol": "2o-ano-matematica",
+    "n": 39,
+    "title": "Gráfico de colunas: o nosso gráfico",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "grafico de colunas: o nosso grafico probabilidade e estatistica — grafico de colunas simples: construir o grafico da pesquisa e ler o resultado objetivo da aula ao final da aula, a crianca constroi um grafico de colunas simples com os dados da pesquisa da turma, pinta as colunas com a altura certa e le o grafico para dizer qual opcao ganhou, qual perdeu e por quantos votos. ef02ma23"
+  },
+  {
+    "id": "2o-ano-matematica#40",
+    "vol": "2o-ano-matematica",
+    "n": 40,
+    "title": "Gráfico de barras: o que o gráfico conta",
+    "subject": "Matemática",
+    "yearLabel": "2º ano",
+    "level": "fi",
+    "text": "grafico de barras: o que o grafico conta probabilidade e estatistica — grafico de barras: ler e comparar informacoes de pesquisas em graficos de barras objetivo da aula ao final da aula, a crianca le e compara informacoes em graficos de barras, diz qual barra e maior e qual e menor, calcula diferencas entre as barras e explica o que o grafico conta sobre a realidade da turma. ef02ma22"
   },
   {
     "id": "2o-ano-projeto-de-vida#1",
@@ -5201,6 +7301,356 @@ PACK_DATA.searchIndex = [
     "text": "arte e meio ambiente: a instalacao coletiva da turma arte, meio ambiente e instalacao coletiva — montar uma obra da turma com as esculturas, os quadrinhos e as paisagens produzidos no ano, usando material reutilizado objetivo da aula ao final da aula, a crianca reconhece a instalacao como uma arte que ocupa um espaco e que a gente pode entrar e olhar de varios lados, participa da montagem coletiva de uma obra com os trabalhos da turma e explica, em uma frase, o que a instalacao da turma quer mostrar sobre o lugar onde vive. ef15ar05 ef15ar04 ef15ar25"
   },
   {
+    "id": "3o-ano-arte#6",
+    "vol": "3o-ano-arte",
+    "n": 6,
+    "title": "A linha que dança: ponto, linha e movimento no desenho",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a linha que danca: ponto, linha e movimento no desenho ponto, linha e movimento — desenhar linhas de varios tipos e transformar um traco em movimento objetivo da aula ao final da aula, a crianca reconhece o ponto e a linha como elementos do desenho, diferencia pelo menos tres tipos de linha (reta, curva, quebrada, ondulada) e produz um desenho em que as linhas mostram movimento — como vento, agua, danca ou corrida. ef15ar02 ef15ar04"
+  },
+  {
+    "id": "3o-ano-arte#7",
+    "vol": "3o-ano-arte",
+    "n": 7,
+    "title": "Cores primárias que viram secundárias: a mistura mágica",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "cores primarias que viram secundarias: a mistura magica cores primarias e secundarias — misturar tinta para descobrir que amarelo com azul vira verde, azul com vermelho vira roxo e vermelho com amarelo vira laranja objetivo da aula ao final da aula, a crianca identifica as tres cores primarias (amarelo, azul e vermelho), descobre por experimentacao as tres cores secundarias (verde, roxo e laranja) e produz uma pintura usando uma cor secundaria que ela mesma misturou, dizendo de quais primarias ela nasceu. ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "3o-ano-arte#8",
+    "vol": "3o-ano-arte",
+    "n": 8,
+    "title": "Círculo cromático: cores quentes, cores frias e cores vizinhas",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "circulo cromatico: cores quentes, cores frias e cores vizinhas circulo cromatico — organizar as cores em roda, separar as quentes das frias e descobrir as cores vizinhas objetivo da aula ao final da aula, a crianca monta um circulo cromatico com as seis cores (tres primarias e tres secundarias), separa as cores quentes das cores frias dizendo uma de cada grupo e produz uma composicao usando so cores quentes ou so cores frias, explicando a sensacao que escolheu. ef15ar01 ef15ar02 ef15ar04"
+  },
+  {
+    "id": "3o-ano-arte#9",
+    "vol": "3o-ano-arte",
+    "n": 9,
+    "title": "Luz e cor: branco, preto, cinza e gradação tonal",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "luz e cor: branco, preto, cinza e gradacao tonal luz e cor — clarear e escurecer uma cor com branco e preto, descobrir o cinza e montar uma escala de tons objetivo da aula ao final da aula, a crianca explica que o branco clareia e o preto escurece uma cor, monta uma escala com pelo menos tres tons da mesma cor (claro, medio e escuro) e produz uma pintura usando a escala de tons para mostrar luz e sombra. ef15ar01 ef15ar02"
+  },
+  {
+    "id": "3o-ano-arte#10",
+    "vol": "3o-ano-arte",
+    "n": 10,
+    "title": "Padrões africanos: estampar um tecido",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "padroes africanos: estampar um tecido arte africana e estamparia — observar padroes de tecidos africanos e criar uma estampa repetida com carimbo objetivo da aula ao final da aula, a crianca reconhece o padrao repetido como marca da estamparia africana, identifica pelo menos dois motivos (formas geometricas, figuras de animais ou plantas) e cria uma estampa para um tecido de papel, repetindo o mesmo motivo com carimbo em pelo menos tres cores. ef15ar03 ef15ar04 ef15ar24"
+  },
+  {
+    "id": "3o-ano-arte#11",
+    "vol": "3o-ano-arte",
+    "n": 11,
+    "title": "Reinata Sadimba: modelar em barro como a ceramista",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "reinata sadimba: modelar em barro como a ceramista ceramica africana e modelagem — conhecer a ceramista mocambicana reinata sadimba e modelar uma peca em barro ou massinha objetivo da aula ao final da aula, a crianca reconhece a ceramica como arte africana feita com as maos e com a terra, identifica pelo menos uma caracteristica das pecas de reinata sadimba e modela uma peca em barro ou massinha, com forma reconhecivel e um detalhe feito com os dedos ou com um palito. ef15ar03 ef15ar04 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#12",
+    "vol": "3o-ano-arte",
+    "n": 12,
+    "title": "Grafite: a arte que colore a rua",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "grafite: a arte que colore a rua grafite e arte urbana — conhecer o grafite como arte de rua, comparar com a pichacao e criar um painel coletivo com letras e figuras objetivo da aula ao final da aula, a crianca reconhece o grafite como uma arte que ocupa muros e paredes da cidade, diferencia o grafite da pichacao em uma frase simples e participa da criacao de um painel coletivo com letras grandes e coloridas e pelo menos uma figura. ef15ar01 ef15ar04 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#13",
+    "vol": "3o-ano-arte",
+    "n": 13,
+    "title": "Dança africana: ritmo, corpo e roda",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "danca africana: ritmo, corpo e roda danca africana — ritmo marcado, corpo inteiro e roda: experimentar passos e percussao corporal objetivo da aula ao final da aula, a crianca reconhece a danca africana como uma danca de ritmo marcado e de corpo inteiro, experimenta em grupo um passo com percussao corporal e participa de uma roda dizendo, com o corpo e com palavras, qual parte do corpo comandou o movimento. ef15ar08 ef15ar24 ef15ar10"
+  },
+  {
+    "id": "3o-ano-arte#14",
+    "vol": "3o-ano-arte",
+    "n": 14,
+    "title": "Circo: o personagem do picadeiro",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "circo: o personagem do picadeiro artes circenses e construcao de personagem — criar um personagem de circo (palhaco, malabarista ou domador) em desenho e colagem e apresenta-lo objetivo da aula ao final da aula, a crianca reconhece o circo como uma arte de espetaculo com personagens proprios, identifica pelo menos dois personagens do circo e cria o seu personagem em desenho e colagem, com nome, roupa colorida e um numero — e o apresenta em uma frase. ef15ar01 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "3o-ano-arte#15",
+    "vol": "3o-ano-arte",
+    "n": 15,
+    "title": "A maquete do circo: o picadeiro em miniatura",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a maquete do circo: o picadeiro em miniatura maquete — construir o circo em miniatura, com lona, picadeiro e plateia, em trabalho coletivo objetivo da aula ao final da aula, a crianca reconhece a maquete como uma construcao em miniatura de um lugar de verdade, identifica as partes de um circo (lona, picadeiro, plateia) e participa da construcao coletiva da maquete do circo, colocando pelo menos um elemento no lugar certo. ef15ar04 ef15ar05 ef15ar01"
+  },
+  {
+    "id": "3o-ano-arte#16",
+    "vol": "3o-ano-arte",
+    "n": 16,
+    "title": "Festa junina em recorte e colagem",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "festa junina em recorte e colagem festa junina e colagem — criar um painel da festa com bandeirinhas, fogueira e balao em recorte e colagem objetivo da aula ao final da aula, a crianca reconhece a festa junina como uma festa popular brasileira com cores, comidas e dancas proprias, identifica pelo menos tres elementos visuais da festa e cria, em grupo, um painel em recorte e colagem com bandeirinhas, fogueira e balao. ef15ar04 ef15ar24 ef15ar05"
+  },
+  {
+    "id": "3o-ano-arte#17",
+    "vol": "3o-ano-arte",
+    "n": 17,
+    "title": "Danças regionais do Brasil: carimbó, boi-bumbá e forró",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "dancas regionais do brasil: carimbo, boi-bumba e forro dancas regionais brasileiras — carimbo, boi-bumba e forro: ritmo, roda e par objetivo da aula ao final da aula, a crianca reconhece o carimbo, o boi-bumba e o forro como dancas de regioes diferentes do brasil, experimenta em grupo um passo de cada uma e compara dois ritmos dizendo qual e mais solto e qual e mais marcado, com o corpo e com palavras. ef15ar08 ef15ar24 ef15ar11"
+  },
+  {
+    "id": "3o-ano-arte#18",
+    "vol": "3o-ano-arte",
+    "n": 18,
+    "title": "O corpo no espaço: direções, planos e ritmos",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "o corpo no espaco: direcoes, planos e ritmos danca e corpo no espaco — deslocar-se em direcoes, planos e ritmos diferentes, em movimento dancado objetivo da aula ao final da aula, a crianca experimenta deslocar-se em pelo menos tres direcoes (para frente, para tras, para o lado) e em dois planos (baixo e alto), muda o ritmo do movimento de lento para rapido quando a musica muda e diz, com palavras e com o corpo, a diferenca entre um movimento lento e um rapido. ef15ar09 ef15ar10 ef15ar11"
+  },
+  {
+    "id": "3o-ano-arte#19",
+    "vol": "3o-ano-arte",
+    "n": 19,
+    "title": "Criar uma coreografia em grupo",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "criar uma coreografia em grupo coreografia coletiva — criar, ensaiar e apresentar uma danca curta em grupo, com comeco, meio e fim objetivo da aula ao final da aula, a crianca participa da criacao de uma coreografia curta em grupo — com comeco, meio e fim —, apresenta a danca com o grupo e diz, na roda de conversa, uma coisa que gostou na danca do seu grupo e uma coisa que gostou na danca de outro grupo, com respeito. ef15ar11 ef15ar12 ef15ar08"
+  },
+  {
+    "id": "3o-ano-arte#20",
+    "vol": "3o-ano-arte",
+    "n": 20,
+    "title": "Museu na escola: quem faz a arte acontecer",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "museu na escola: quem faz a arte acontecer o sistema das artes visuais — o que e um museu, uma galeria e uma exposicao, e quem trabalha com arte (artista, artesao, curador) objetivo da aula ao final da aula, a crianca reconhece o museu e a galeria como lugares onde a arte e guardada e mostrada, identifica pelo menos tres pessoas que trabalham com arte (artista, artesao e curador) e monta, em grupo, uma mini-exposicao com os trabalhos da turma, com titulo e legenda. ef15ar07 ef15ar01 ef15ar06"
+  },
+  {
+    "id": "3o-ano-arte#21",
+    "vol": "3o-ano-arte",
+    "n": 21,
+    "title": "A galeria da turma: olhar, falar e ouvir sobre arte",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a galeria da turma: olhar, falar e ouvir sobre arte conversar sobre arte — olhar uma obra com atencao, dizer o que se ve e ouvir o que o colega ve objetivo da aula ao final da aula, a crianca olha uma obra com atencao e diz pelo menos duas coisas que ve nela, ouve a leitura do colega sem interromper e compara duas leituras diferentes da mesma obra, dizendo o que mudou no seu olhar depois de ouvir o colega. ef15ar06 ef15ar01 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#22",
+    "vol": "3o-ano-arte",
+    "n": 22,
+    "title": "A mostra da turma: exposição e dança de encerramento",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a mostra da turma: exposicao e danca de encerramento mostra de encerramento — montar a exposicao com tudo o que a turma produziu e apresentar as coreografias para outra turma objetivo da aula ao final da aula, a crianca participa da montagem da mostra com os trabalhos produzidos, apresenta um trabalho ou uma danca para outra turma e explica, em uma frase, o que aprendeu em arte neste ano. ef15ar05 ef15ar06 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#23",
+    "vol": "3o-ano-arte",
+    "n": 23,
+    "title": "Som e silêncio: a escuta que abre a música",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "som e silencio: a escuta que abre a musica som e silencio — escutar os sons da escola, do corpo e da rua para descobrir que a musica comeca na escuta objetivo da aula ao final da aula, a crianca reconhece a diferenca entre som e silencio, identifica pelo menos tres sons do ambiente da escola dizendo de onde cada um vem e explica, com as proprias palavras, que a musica e feita de sons organizados — e que o silencio tambem faz parte dela. ef15ar14 ef15ar13"
+  },
+  {
+    "id": "3o-ano-arte#24",
+    "vol": "3o-ano-arte",
+    "n": 24,
+    "title": "Percussão corporal: o corpo vira instrumento",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "percussao corporal: o corpo vira instrumento percussao corporal — produzir sons com palmas, estalos, batidas no peito e nas pernas e criar uma sequencia ritmica em grupo objetivo da aula ao final da aula, a crianca reconhece o proprio corpo como fonte sonora, produz pelo menos quatro sons corporais diferentes (palma, estalo, batida no peito, batida na perna) e executa em grupo uma sequencia ritmica simples, mantendo o pulso junto com os colegas. ef15ar15 ef15ar17"
+  },
+  {
+    "id": "3o-ano-arte#25",
+    "vol": "3o-ano-arte",
+    "n": 25,
+    "title": "Sons da casa e da rua: fontes sonoras do cotidiano",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "sons da casa e da rua: fontes sonoras do cotidiano fontes sonoras do cotidiano — explorar os sons de objetos da casa e da rua, da natureza e da cozinha, e descobrir que qualquer objeto pode virar instrumento objetivo da aula ao final da aula, a crianca identifica pelo menos quatro objetos do cotidiano que produzem som, compara dois sons dizendo qual e mais agudo e qual e mais grave, e usa objetos da sala para acompanhar uma cantiga com ritmo. ef15ar15 ef15ar14"
+  },
+  {
+    "id": "3o-ano-arte#26",
+    "vol": "3o-ano-arte",
+    "n": 26,
+    "title": "Alto, baixo, forte e fraco: altura e intensidade do som",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "alto, baixo, forte e fraco: altura e intensidade do som altura e intensidade do som — descobrir o que e som agudo e grave, forte e fraco, com a voz, o corpo e objetos da sala objetivo da aula ao final da aula, a crianca diferencia som agudo de som grave e som forte de som fraco, produz com a voz e com objetos pelo menos um som de cada tipo e ordena tres sons do mais agudo para o mais grave. ef15ar14 ef15ar17"
+  },
+  {
+    "id": "3o-ano-arte#27",
+    "vol": "3o-ano-arte",
+    "n": 27,
+    "title": "O pulso da música: ritmo com palmas e passos",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "o pulso da musica: ritmo com palmas e passos ritmo e pulso — marcar o tempo da musica com palmas, passos e batidas, e reconhecer o ritmo de musicas brasileiras como o samba, o forro e o baiao objetivo da aula ao final da aula, a crianca marca o pulso de uma musica com palmas ou passos, reconhece a diferenca entre o ritmo do samba e o do forro ouvindo dois trechos e cria em grupo um padrao ritmico de 4 tempos para acompanhar uma musica. ef15ar14 ef15ar17 ef15ar24"
+  },
+  {
+    "id": "3o-ano-arte#28",
+    "vol": "3o-ano-arte",
+    "n": 28,
+    "title": "Instrumentos brasileiros: conhecer o timbre do pandeiro, do berimbau e da cuíca",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "instrumentos brasileiros: conhecer o timbre do pandeiro, do berimbau e da cuica instrumentos musicais brasileiros — conhecer o timbre, o material e a origem do pandeiro, do berimbau, da cuica, do reco-reco e do agogo, e construir um instrumento simples com material reutilizado objetivo da aula ao final da aula, a crianca reconhece pelo timbre pelo menos tres instrumentos brasileiros (pandeiro, berimbau e cuica), diz de que material cada um e feito e constroi um instrumento simples com material reutilizado que produz um som claro e repetivel. ef15ar15 ef15ar13 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#29",
+    "vol": "3o-ano-arte",
+    "n": 29,
+    "title": "Partitura criativa: desenhar os sons que a gente ouve",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "partitura criativa: desenhar os sons que a gente ouve notacao e registro musical — criar uma partitura criativa com desenhos, cores e simbolos para registrar sons e ritmos, e tocar a partitura do colega objetivo da aula ao final da aula, a crianca reconhece que a musica pode ser registrada com desenhos e simbolos, cria uma partitura criativa com pelo menos quatro simbolos diferentes e le (toca) a partitura de um colega, seguindo os simbolos na ordem. ef15ar16 ef15ar14"
+  },
+  {
+    "id": "3o-ano-arte#30",
+    "vol": "3o-ano-arte",
+    "n": 30,
+    "title": "Cantiga de roda e ciranda: cantar junto a música do povo",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "cantiga de roda e ciranda: cantar junto a musica do povo cancao popular brasileira — cantar e brincar cantigas de roda e ciranda, reconhecendo a musica como brincadeira e memoria do povo objetivo da aula ao final da aula, a crianca canta em grupo pelo menos uma cantiga de roda inteira, reconhece a ciranda como uma danca-cantada do povo brasileiro e explica, com as proprias palavras, que a cantiga e uma musica que passa de geracao em geracao, sem dono. ef15ar13 ef15ar24 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#31",
+    "vol": "3o-ano-arte",
+    "n": 31,
+    "title": "A música da turma: compor uma canção coletiva",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a musica da turma: compor uma cancao coletiva composicao coletiva — inventar letra, ritmo e acompanhamento para uma cancao da turma, com vozes, sons corporais e instrumentos construidos objetivo da aula ao final da aula, a crianca participa da criacao de uma cancao coletiva, sugere pelo menos uma palavra ou um som para a musica e canta e toca a cancao da turma do comeco ao fim, junto com os colegas. ef15ar17 ef15ar13"
+  },
+  {
+    "id": "3o-ano-arte#32",
+    "vol": "3o-ano-arte",
+    "n": 32,
+    "title": "A voz que muda: teatralidades do dia a dia",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a voz que muda: teatralidades do dia a dia teatralidades na vida cotidiana — descobrir que a voz, o gesto e o corpo mudam quando a gente conta uma novidade, chama alguem ou faz de conta que e outra pessoa objetivo da aula ao final da aula, a crianca identifica pelo menos tres elementos teatrais do cotidiano (entonacao de voz, gesto e expressao do rosto), muda a voz para dizer a mesma frase de tres jeitos diferentes e explica, com as proprias palavras, que teatro tambem mora nas coisas que a gente faz todo dia. ef15ar19 ef15ar18"
+  },
+  {
+    "id": "3o-ano-arte#33",
+    "vol": "3o-ano-arte",
+    "n": 33,
+    "title": "Faz de conta: imitar, transformar e brincar de ser outro",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "faz de conta: imitar, transformar e brincar de ser outro imitacao e faz de conta — ressignificar objetos e fatos, experimentar-se no lugar do outro e compor uma cena curta a partir de uma musica ou de uma imagem objetivo da aula ao final da aula, a crianca imita um personagem, um animal ou uma profissao com corpo e voz, transforma um objeto comum em outro objeto na brincadeira (uma vassoura vira cavalo, uma caixa vira carro) e compoe em grupo uma cena curta de faz de conta com comeco, meio e fim. ef15ar21 ef15ar19"
+  },
+  {
+    "id": "3o-ano-arte#34",
+    "vol": "3o-ano-arte",
+    "n": 34,
+    "title": "Criar um personagem: corpo, voz e jeito de andar",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "criar um personagem: corpo, voz e jeito de andar criacao de personagem teatral — experimentar corpo, voz, jeito de andar e emocao para criar um personagem, conversando sobre o que e estereotipo objetivo da aula ao final da aula, a crianca cria um personagem com nome, jeito de andar e voz proprios, apresenta o personagem para a turma em uma frase e explica, com as proprias palavras, que um personagem nao precisa ser igual a todo mundo — cada um e de um jeito. ef15ar22 ef15ar20"
+  },
+  {
+    "id": "3o-ano-arte#35",
+    "vol": "3o-ano-arte",
+    "n": 35,
+    "title": "Teatro de sombras: contar uma lenda com luz e sombra",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "teatro de sombras: contar uma lenda com luz e sombra teatro de sombras — contar uma lenda brasileira com silhuetas de papel, luz e voz, em grupo objetivo da aula ao final da aula, a crianca reconhece o teatro de sombras como uma forma de contar historia com luz e silhueta, manipula uma silhueta de papel atras de um lencol para contar um trecho de uma lenda e participa da apresentacao em grupo, com voz e movimento. ef15ar20 ef15ar18"
+  },
+  {
+    "id": "3o-ano-arte#36",
+    "vol": "3o-ano-arte",
+    "n": 36,
+    "title": "Improviso: o jogo do \"sim, e...\" no palco da sala",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "improviso: o jogo do \"sim, e...\" no palco da sala improvisacao teatral — jogar o “sim, e...”, aceitar a ideia do colega e construir uma cena na hora, sem texto decorado objetivo da aula ao final da aula, a crianca participa de um jogo de improviso aceitando a ideia do colega com “sim, e...”, constroi em grupo uma cena curta inventada na hora e explica, com as proprias palavras, que no improviso nao existe erro — existe ideia nova. ef15ar20 ef15ar21"
+  },
+  {
+    "id": "3o-ano-arte#37",
+    "vol": "3o-ano-arte",
+    "n": 37,
+    "title": "A lenda encenada: dramatizar uma história popular brasileira",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a lenda encenada: dramatizar uma historia popular brasileira dramatizacao de lenda popular — encenar a lenda do boto cor-de-rosa em grupo, com personagens, narracao e sonorizacao objetivo da aula ao final da aula, a crianca encena em grupo um trecho da lenda do boto cor-de-rosa, interpreta um personagem com corpo e voz, e explica, com as proprias palavras, que a lenda e uma historia do povo que explica o mundo e passa de geracao em geracao. ef15ar21 ef15ar20 ef15ar24"
+  },
+  {
+    "id": "3o-ano-arte#38",
+    "vol": "3o-ano-arte",
+    "n": 38,
+    "title": "Ver teatro: aprender a assistir a uma peça",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "ver teatro: aprender a assistir a uma peca apreciacao teatral — assistir a uma peca gravada, aprender como a plateia se comporta e dizer o que gostou e o que nao entendeu, com respeito objetivo da aula ao final da aula, a crianca assiste a uma peca gravada do comeco ao fim, identifica os personagens, o lugar e o problema da historia, e diz, com as proprias palavras, uma coisa que gostou na peca e uma coisa que nao entendeu. ef15ar18 ef15ar25"
+  },
+  {
+    "id": "3o-ano-arte#39",
+    "vol": "3o-ano-arte",
+    "n": 39,
+    "title": "Figurino e cenário: vestir a peça com material simples",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "figurino e cenario: vestir a peca com material simples figurino e cenario — criar roupas, aderecos e cenario para os personagens da turma com papel, tecido e material reutilizado, sem comprar nada objetivo da aula ao final da aula, a crianca reconhece o figurino e o cenario como partes da peca, cria um adereco ou uma peca de figurino simples para o seu personagem e explica, com as proprias palavras, como a roupa e o cenario ajudam a contar a historia. ef15ar20 ef15ar23"
+  },
+  {
+    "id": "3o-ano-arte#40",
+    "vol": "3o-ano-arte",
+    "n": 40,
+    "title": "A peça da turma: música e teatro no palco da escola",
+    "subject": "Arte",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a peca da turma: musica e teatro no palco da escola peca final da turma — juntar musica e teatro num espetaculo curto para outra turma, com a cancao da turma, a lenda encenada, figurino e cenario objetivo da aula ao final da aula, a crianca participa da apresentacao de uma peca curta para outra turma, canta a cancao da turma e interpreta um papel — personagem, narrador, musico ou sonoplasta — e explica, com as proprias palavras, que a peca juntou tudo o que a turma aprendeu em musica e teatro. ef15ar23 ef15ar20 ef15ar17"
+  },
+  {
     "id": "3o-ano-ciencias#1",
     "vol": "3o-ano-ciencias",
     "n": 1,
@@ -5601,6 +8051,356 @@ PACK_DATA.searchIndex = [
     "text": "sinonimos e antonimos sinonimos e antonimos — trocar palavras sem mudar o sentido, e dizer o contrario com a palavra certa objetivo da aula ao final da aula, a crianca identifica sinonimos de palavras de um texto lido, forma antonimos com o prefixo de negacao, infere o sentido de palavras desconhecidas pelo contexto e usa substituicoes lexicais para nao repetir a mesma palavra no texto. ef02lp10 ef35lp05 ef35lp06"
   },
   {
+    "id": "3o-ano-lingua-portuguesa#6",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "O poema: rimas, ritmo e sons",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "o poema: rimas, ritmo e sons o poema: rimas, ritmo e sons — ler um poema em voz alta, achar as rimas, sentir o ritmo e dizer o que as imagens poeticas querem dizer objetivo da aula ao final da aula, a crianca le e compreende um poema curto, identifica rimas e repeticoes de sons, percebe imagens poeticas e relaciona o texto com a ilustracao que o acompanha. ef35lp23 ef35lp27 ef15lp18"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#7",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "Tirinha e história em quadrinhos: imagem e palavra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "tirinha e historia em quadrinhos: imagem e palavra tirinha e historia em quadrinhos: imagem e palavra — ler uma tirinha, relacionar imagem e palavra e interpretar baloes, letras e onomatopeias objetivo da aula ao final da aula, a crianca le e compreende uma tirinha, constroi o sentido relacionando imagens e palavras, identifica os tipos de balao e interpreta onomatopeias e recursos graficos. ef15lp14 ef15lp04 ef15lp18"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#8",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "A notícia: manchete, lide e corpo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a noticia: manchete, lide e corpo a noticia: manchete, lide e corpo — ler uma noticia para criancas, localizar informacoes explicitas e reconhecer a formatacao do genero objetivo da aula ao final da aula, a crianca le e compreende uma noticia simples para o publico infantil, localiza informacoes explicitas (quem, o que, onde, quando), identifica manchete, lide e corpo e reconhece a formatacao do genero. ef03lp18 ef35lp16 ef15lp03"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#9",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Carta pessoal e diário: ler a vida dos outros",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "carta pessoal e diario: ler a vida dos outros carta pessoal e diario: ler a vida dos outros — ler cartas pessoais e diarios, reconhecer a formatacao do genero e identificar sentimentos e opinioes objetivo da aula ao final da aula, a crianca le e compreende cartas pessoais e trechos de diario, identifica a formatacao propria desses generos (data, saudacao, corpo, despedida, assinatura) e reconhece sentimentos e opinioes expressos no texto. ef03lp12 ef03lp17 ef15lp01"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#10",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Texto instrucional: receita e modo de fazer",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "texto instrucional: receita e modo de fazer texto instrucional: receita e modo de fazer — ler receitas e instrucoes de montagem, reconhecer verbos no imperativo e seguir passos em ordem objetivo da aula ao final da aula, a crianca le e compreende textos injuntivos instrucionais (receitas e instrucoes de montagem), identifica a estrutura propria do genero (lista de ingredientes ou materiais e modo de fazer), reconhece verbos no imperativo e segue os passos em ordem. ef03lp11 ef03lp16 ef15lp02"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#11",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Pontuação: o ponto, a pergunta e o grito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "pontuacao: o ponto, a pergunta e o grito pontuacao: o ponto, a pergunta e o grito — identificar a funcao do ponto final, do ponto de interrogacao e do ponto de exclamacao e usar dois-pontos e travessao no dialogo objetivo da aula ao final da aula, a crianca identifica a funcao do ponto final, do ponto de interrogacao e do ponto de exclamacao na leitura, usa os sinais na escrita e reconhece dois-pontos e travessao em dialogos. ef03lp07 ef35lp07 ef15lp03"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#12",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "Substantivos e verbos: quem faz e o que faz",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "substantivos e verbos: quem faz e o que faz substantivos e verbos: quem faz e o que faz — identificar e diferenciar substantivos e verbos em textos e reconhecer suas funcoes: agente, acao e objeto da acao objetivo da aula ao final da aula, a crianca identifica e diferencia substantivos e verbos em textos, reconhece as funcoes de agente, acao e objeto da acao e le com autonomia e fluencia um texto curto. ef03lp08 ef35lp01 ef15lp03"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#13",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Adjetivos: a palavra que dá cor ao nome",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "adjetivos: a palavra que da cor ao nome adjetivos: a palavra que da cor ao nome — identificar adjetivos em textos, reconhecer sua funcao de atribuir propriedades aos substantivos e analisar o uso de adjetivos em cartas objetivo da aula ao final da aula, a crianca identifica adjetivos em textos, reconhece sua funcao de atribuir propriedades aos substantivos, infere o sentido de palavras desconhecidas pelo contexto e analisa o uso de adjetivos em cartas. ef03lp09 ef03lp23 ef35lp05"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#14",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Sílaba tônica: oxítona, paroxítona e proparoxítona",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "silaba tonica: oxitona, paroxitona e proparoxitona silaba tonica: oxitona, paroxitona e proparoxitona — identificar o numero de silabas das palavras, achar a silaba forte e classificar as palavras objetivo da aula ao final da aula, a crianca identifica o numero de silabas de palavras, classificando-as em monossilabas, dissilabas, trissilabas e polissilabas, identifica a silaba tonica e classifica as palavras em oxitonas, paroxitonas e proparoxitonas. ef03lp06 ef03lp05 ef03lp02"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#15",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Prefixos e sufixos: palavras que nascem de palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "prefixos e sufixos: palavras que nascem de palavras prefixos e sufixos: palavras que nascem de palavras — reconhecer prefixos e sufixos produtivos, formar palavras novas e usar o dicionario para esclarecer duvidas objetivo da aula ao final da aula, a crianca reconhece prefixos e sufixos produtivos na formacao de palavras, usa-os para compreender palavras e formar palavras novas e recorre ao dicionario para esclarecer duvidas sobre a escrita. ef03lp10 ef35lp12 ef35lp13"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#16",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Poema visual e concreto: o formato também fala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "poema visual e concreto: o formato tambem fala poema visual e concreto: o formato tambem fala — apreciar poemas visuais e concretos, observar os efeitos de sentido do formato e identificar recursos ritmicos, sonoros e metaforicos objetivo da aula ao final da aula, a crianca aprecia poemas visuais e concretos, observa os efeitos de sentido criados pelo formato do texto na pagina e identifica efeitos de sentido de recursos ritmicos, sonoros e metaforas. ef15lp17 ef35lp31 ef15lp04"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#17",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Propaganda: como o anúncio convence",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "propaganda: como o anuncio convence propaganda: como o anuncio convence — identificar o proposito do uso de recursos de persuasao em textos publicitarios e reconhecer a funcao social do anuncio objetivo da aula ao final da aula, a crianca identifica e discute o proposito do uso de recursos de persuasao (cores, imagens, escolha de palavras, jogo de palavras, tamanho de letras) em textos publicitarios, identifica o efeito de sentido de recursos grafico-visuais e reconhece a funcao social do anuncio. ef03lp19 ef15lp04 ef15lp01"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#18",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Relato de pesquisa: ler para descobrir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "relato de pesquisa: ler para descobrir relato de pesquisa: ler para descobrir — ler e ouvir relatos de observacoes e pesquisas, buscar informacoes em textos informativos e recuperar as ideias principais objetivo da aula ao final da aula, a crianca le e ouve relatos de observacoes e de pesquisas, busca e seleciona informacoes de interesse em textos informativos impressos ou digitais e recupera as ideias principais em situacoes de escuta. ef03lp24 ef35lp17 ef35lp19"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#19",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Cordel e parlenda: rima, ritmo e voz",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "cordel e parlenda: rima, ritmo e voz cordel e parlenda: rima, ritmo e voz — recitar cordel, cantar parlendas, declamar poemas e ouvir diferentes variedades da fala objetivo da aula ao final da aula, a crianca recita cordel e canta parlendas observando rimas, ritmo e melodia, declama poemas com entonacao e postura adequadas e ouve textos falados em diferentes variedades linguisticas, respeitando as diferencas. ef03lp27 ef35lp28 ef35lp11"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#20",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Discurso direto e indireto: quem está falando?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "discurso direto e indireto: quem esta falando? discurso direto e indireto: quem esta falando? — diferenciar discurso direto e indireto, perceber dialogos e identificar cenario, personagem central, conflito e ponto de vista objetivo da aula ao final da aula, a crianca diferencia discurso direto e indireto, percebe dialogos em textos narrativos observando o efeito de sentido de verbos de enunciacao e identifica cenario, personagem central, conflito gerador, resolucao e ponto de vista. ef35lp30 ef35lp22 ef35lp29"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#21",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Escutar bem: variedades da fala e turnos de conversa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "escutar bem: variedades da fala e turnos de conversa escutar bem: variedades da fala e turnos de conversa — escutar com atencao, respeitar os turnos de fala, formular perguntas e atribuir significado a gestos, olhares e tom de voz objetivo da aula ao final da aula, a crianca escuta com atencao apresentacoes de colegas, formulando perguntas pertinentes e solicitando esclarecimentos, escuta falas de professores e colegas, reconhece caracteristicas da conversacao e atribui significado a aspectos nao linguisticos da fala. ef35lp18 ef15lp10 ef15lp12"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#22",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Recontar histórias e escolher livros",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "recontar historias e escolher livros recontar historias e escolher livros — recontar textos literarios lidos pelo professor, selecionar livros na biblioteca e compartilhar opinioes sobre a leitura objetivo da aula ao final da aula, a crianca reconta oralmente textos literarios lidos pelo professor, com ou sem apoio de imagem, seleciona livros da biblioteca justificando a escolha e compartilha sua opiniao apos a leitura. ef35lp02 ef15lp19 ef35lp21"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#23",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "Carta pessoal para alguém querido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "carta pessoal para alguem querido carta pessoal — planejar e produzir uma carta para alguem querido, com data, saudacao, corpo do texto, despedida e assinatura objetivo da aula ao final da aula, a crianca planeja e produz uma carta pessoal para alguem querido, com expressao de sentimentos e opinioes, seguindo as convencoes do genero (data, saudacao, corpo do texto, despedida e assinatura). ef03lp13 ef03lp17 ef15lp01"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#24",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Diário pessoal: o dia em palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "diario pessoal: o dia em palavras diario pessoal — escrever o registro de um dia, com data, relato de acontecimentos e expressao de vivencias e emocoes objetivo da aula ao final da aula, a crianca le um trecho de diario, planeja e produz o registro de um dia no formato de diario, com data, relato de acontecimentos e expressao de sentimentos e opinioes. ef03lp13 ef03lp17 ef03lp12"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#25",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "Receita: escrever e gravar o modo de fazer",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "receita: escrever e gravar o modo de fazer receita culinaria — ler uma receita, produzir uma receita escrita e planejar a sua versao em audio ou video objetivo da aula ao final da aula, a crianca le e compreende uma receita, planeja e produz uma receita escrita com lista de ingredientes e modo de fazer, e planeja a sua versao em audio ou video. ef03lp14 ef03lp16 ef03lp15"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#26",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Regras da brincadeira: escrever para jogar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "regras da brincadeira: escrever para jogar regras de brincadeira — ler e produzir instrucoes de um jogo, com materiais e passos numerados objetivo da aula ao final da aula, a crianca le e compreende as regras de uma brincadeira, planeja e produz as instrucoes de um jogo, com lista de materiais e passos numerados, usando verbos no imperativo. ef03lp14 ef03lp16 ef03lp11"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#27",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Recontar a história com a minha voz",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "recontar a historia com a minha voz reconto oral — recontar oralmente, com e sem apoio de imagem, um texto literario lido pelo professor objetivo da aula ao final da aula, a crianca reconta oralmente, com e sem apoio de imagem, um texto literario lido pelo professor, com clareza, tom de voz audivel e boa articulacao, e escuta os colegas formulando perguntas pertinentes. ef15lp19 ef15lp09 ef15lp10"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#28",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "Relato oral: um fato da minha vida",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "relato oral: um fato da minha vida relato oral de experiencia — contar um fato vivido, com comeco, meio e fim, adequando a fala a situacao objetivo da aula ao final da aula, a crianca relata oralmente uma experiencia vivida, identificando a finalidade da fala (relatar uma experiencia), com clareza e tom de voz audivel, respeitando os turnos de fala na roda. ef15lp13 ef15lp09 ef35lp11"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#29",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Entrevista: perguntar para descobrir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "entrevista: perguntar para descobrir entrevista — preparar perguntas, entrevistar um colega e apresentar o que descobriu objetivo da aula ao final da aula, a crianca identifica as caracteristicas da entrevista como genero do discurso oral, prepara um roteiro de perguntas, entrevista um colega e apresenta oralmente o que descobriu. ef35lp10 ef15lp13 ef15lp10"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#30",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Debate: eu penso assim, e você?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "debate: eu penso assim, e voce? debate — opinar e defender um ponto de vista sobre um tema da escola, com registro formal e escuta do outro objetivo da aula ao final da aula, a crianca opina e defende um ponto de vista sobre um tema da escola, utilizando registro formal e estrutura adequada a argumentacao, escutando os colegas e respeitando os turnos de fala. ef35lp15 ef15lp13 ef15lp11"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#31",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "Poema: rima, ritmo e imaginação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "poema: rima, ritmo e imaginacao poema — ler e apreciar poemas, criar versos com rima e declamar com entonacao objetivo da aula ao final da aula, a crianca le e aprecia poemas, observando rimas e sons, cria versos com rima e declama um poema com entonacao, postura e interpretacao adequadas. ef35lp23 ef35lp27 ef35lp28"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#32",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Cordel e repente: a palavra cantada",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "cordel e repente: a palavra cantada cordel e repente — recitar cordel e cantar repentes, observando rimas, ritmo e melodia objetivo da aula ao final da aula, a crianca recita um cordel e canta repentes e emboladas, observando as rimas e obedecendo ao ritmo e a melodia, e aprecia um poema versificado com rimas e sons. ef03lp27 ef35lp11 ef35lp23"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#33",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Tirinha: imagem, palavra e balão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "tirinha: imagem, palavra e balao tirinha e historia em quadrinhos — construir o sentido relacionando imagens e palavras, e produzir uma tirinha em 3 quadrinhos objetivo da aula ao final da aula, a crianca constroi o sentido de tirinhas, relacionando imagens e palavras e interpretando baloes e onomatopeias, e produz uma tirinha em 3 quadrinhos, editando a versao final com ilustracao. ef15lp14 ef15lp18 ef15lp07"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#34",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Teatro de fantoches: o texto que se encena",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "teatro de fantoches: o texto que se encena texto dramatico — ler um texto escrito para ser encenado e apresentar uma cena com fantoches, com dialogos e marcadores de fala objetivo da aula ao final da aula, a crianca identifica as funcoes do texto dramatico e sua organizacao por dialogos e marcadores de fala, percebe os dialogos em textos narrativos e apresenta uma cena com fantoches, com clareza e entonacao. ef35lp24 ef35lp22 ef15lp09"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#35",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "Telejornal da turma: a notícia em vídeo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "telejornal da turma: a noticia em video telejornal infantil — planejar e produzir um telejornal com noticias e campanha, para apresentar oralmente ou em audio ou video objetivo da aula ao final da aula, a crianca planeja e produz, em colaboracao com os colegas, um telejornal para publico infantil com noticias e um texto de campanha, e apresenta oralmente ou em audio ou video, com clareza. ef03lp22 ef35lp16 ef35lp19"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#36",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "Anúncio: convencer com palavra e imagem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "anuncio: convencer com palavra e imagem anuncio publicitario — produzir anuncios e textos de campanhas de conscientizacao para o publico infantil, com recursos de persuasao objetivo da aula ao final da aula, a crianca identifica os recursos de persuasao em textos publicitarios, produz um anuncio publicitario e um texto de campanha de conscientizacao para o publico infantil, e edita a versao final ilustrada. ef03lp21 ef03lp19 ef15lp07"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#37",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "Carta de leitor: minha opinião por escrito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "carta de leitor: minha opiniao por escrito carta de leitor e de reclamacao — produzir uma carta com opiniao e critica, usando adjetivos para argumentar objetivo da aula ao final da aula, a crianca le e compreende uma carta de leitor, produz uma carta dirigida a um veiculo de midia ou a escola, com opiniao e critica, e analisa o uso de adjetivos na argumentacao. ef03lp20 ef03lp18 ef03lp23"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#38",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Relatório de pesquisa: o que eu descobri",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "relatorio de pesquisa: o que eu descobri relatorio de observacao e pesquisa — planejar e produzir um relatorio simples, com passos, tabela e resumo dos resultados objetivo da aula ao final da aula, a crianca le e compreende relatos de observacoes e pesquisas, planeja e produz um relatorio simples com formatacao propria (passos, tabela e resumo dos resultados) e apresenta os resultados oralmente. ef03lp25 ef03lp26 ef03lp24"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#39",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Diálogo no conto: quem fala, como fala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "dialogo no conto: quem fala, como fala dialogo na narrativa — criar uma narrativa ficcional com dialogo direto, travessao e dois-pontos, e diferenciar discurso direto e indireto objetivo da aula ao final da aula, a crianca cria uma narrativa ficcional com detalhes descritivos e marcadores de tempo e espaco, usa o dialogo direto com travessao e dois-pontos, e diferencia discurso direto e indireto. ef35lp25 ef35lp22 ef03lp07"
+  },
+  {
+    "id": "3o-ano-lingua-portuguesa#40",
+    "vol": "3o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra de trabalhos: apresentar o que eu aprendi",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "mostra de trabalhos: apresentar o que eu aprendi exposicao oral de trabalhos — expor pesquisas e producoes em sala de aula, com roteiro escrito, recursos de apoio e tempo de fala planejado objetivo da aula ao final da aula, a crianca expoe um trabalho ou pesquisa escolar em sala de aula, com apoio de recursos (imagens, tabela, cartaz), orientando-se por roteiro escrito, planejando o tempo de fala e escutando as apresentacoes dos colegas com perguntas pertinentes. ef35lp20 ef35lp19 ef35lp18"
+  },
+  {
     "id": "3o-ano-matematica#1",
     "vol": "3o-ano-matematica",
     "n": 1,
@@ -5649,6 +8449,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "3º ano",
     "level": "fi",
     "text": "graficos e tabelas: o que os dados contam graficos e tabelas — ler, interpretar e construir graficos de barras e de colunas objetivo da aula ao final da aula, a crianca le e interpreta dados em tabelas de dupla entrada e em graficos de barras e de colunas, resolve problemas com esses dados e constroi um grafico simples com os dados de uma pesquisa da turma. ef03ma26 ef03ma27"
+  },
+  {
+    "id": "3o-ano-matematica#6",
+    "vol": "3o-ano-matematica",
+    "n": 6,
+    "title": "Fatos básicos da adição: dobros e quase-dobros",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "fatos basicos da adicao: dobros e quase-dobros fatos basicos da adicao — dobros (2 + 2, 5 + 5, 8 + 8) e quase-dobros (5 + 6, 7 + 8) para o calculo mental objetivo da aula ao final da aula, a crianca resolve de cabeca somas de dois numeros iguais (dobros) e de numeros vizinhos (quase-dobros) ate 20, e usa os dobros como apoio para somar mais rapido. ef03ma03"
+  },
+  {
+    "id": "3o-ano-matematica#7",
+    "vol": "3o-ano-matematica",
+    "n": 7,
+    "title": "Fatos básicos da multiplicação: a tabuada do 2, do 5 e do 10",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "fatos basicos da multiplicacao: a tabuada do 2, do 5 e do 10 fatos basicos da multiplicacao — tabuada do 2, do 5 e do 10, com contagem de 2 em 2, de 5 em 5 e de 10 em 10 objetivo da aula ao final da aula, a crianca recita e escreve os fatos da multiplicacao por 2, por 5 e por 10 ate 10 × 10, e usa a contagem de 2 em 2, de 5 em 5 e de 10 em 10 para achar o resultado sem contar um a um. ef03ma03"
+  },
+  {
+    "id": "3o-ano-matematica#8",
+    "vol": "3o-ano-matematica",
+    "n": 8,
+    "title": "Adição com reagrupamento: a troca da dezena e da centena",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "adicao com reagrupamento: a troca da dezena e da centena adicao com reagrupamento — somar numeros ate 1000 trocando 10 unidades por 1 dezena e 10 dezenas por 1 centena, com o algoritmo objetivo da aula ao final da aula, a crianca soma dois numeros ate 1000 com reagrupamento, usando material concreto e o algoritmo escrito, e explica onde acontece a troca (10 unidades viram 1 dezena, 10 dezenas viram 1 centena). ef03ma05"
+  },
+  {
+    "id": "3o-ano-matematica#9",
+    "vol": "3o-ano-matematica",
+    "n": 9,
+    "title": "Subtração com reagrupamento: pedir emprestado",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "subtracao com reagrupamento: pedir emprestado subtracao com reagrupamento — subtrair numeros ate 1000 pedindo 1 dezena emprestada (e 1 centena), com o algoritmo objetivo da aula ao final da aula, a crianca subtrai dois numeros ate 1000 com reagrupamento, usando material concreto e o algoritmo escrito, e explica o emprestimo (1 dezena vira 10 unidades, 1 centena vira 10 dezenas). ef03ma05"
+  },
+  {
+    "id": "3o-ano-matematica#10",
+    "vol": "3o-ano-matematica",
+    "n": 10,
+    "title": "Cálculo mental: arredondar para somar e subtrair",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "calculo mental: arredondar para somar e subtrair calculo mental — arredondar para a dezena mais proxima, somar ou subtrair e compensar objetivo da aula ao final da aula, a crianca soma e subtrai de cabeca usando o arredondamento (298 + 47 = 300 + 47 − 2) e a compensacao, e explica o ajuste que fez no final. ef03ma05"
+  },
+  {
+    "id": "3o-ano-matematica#11",
+    "vol": "3o-ano-matematica",
+    "n": 11,
+    "title": "Problemas de juntar e acrescentar",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "problemas de juntar e acrescentar problemas de adicao — juntar duas quantidades e acrescentar uma quantidade a outra objetivo da aula ao final da aula, a crianca resolve e elabora problemas de adicao com os significados de juntar e acrescentar, escolhe a operacao certa e explica a estrategia de calculo que usou. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#12",
+    "vol": "3o-ano-matematica",
+    "n": 12,
+    "title": "Problemas de separar e retirar",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "problemas de separar e retirar problemas de subtracao — separar uma parte de um todo e retirar uma quantidade objetivo da aula ao final da aula, a crianca resolve e elabora problemas de subtracao com os significados de separar e retirar, escolhe a operacao certa e explica a estrategia de calculo que usou. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#13",
+    "vol": "3o-ano-matematica",
+    "n": 13,
+    "title": "Problemas de comparar: quantos a mais, quantos a menos",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "problemas de comparar: quantos a mais, quantos a menos problemas de comparacao — quantos a mais, quantos a menos e qual e a diferenca entre duas quantidades objetivo da aula ao final da aula, a crianca resolve problemas de comparacao entre duas quantidades, descobre a diferenca com a subtracao e explica quem tem mais, quem tem menos e quanto a mais ou a menos. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#14",
+    "vol": "3o-ano-matematica",
+    "n": 14,
+    "title": "Problemas de completar: quantos faltam",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "problemas de completar: quantos faltam problemas de completar — quantos faltam para chegar a uma quantidade, com a ideia de completar e de troco objetivo da aula ao final da aula, a crianca resolve problemas de completar (quantos faltam para chegar a um total), usando a subtracao ou contando para frente, e explica a estrategia que usou. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#15",
+    "vol": "3o-ano-matematica",
+    "n": 15,
+    "title": "Estimativa: quanto dá, mais ou menos?",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "estimativa: quanto da, mais ou menos? estimativa — arredondar os numeros para estimar o resultado de somas e subtracoes antes de calcular objetivo da aula ao final da aula, a crianca estima o resultado de somas e subtracoes arredondando os numeros para a dezena ou centena mais proxima, e usa a estimativa para conferir se o resultado exato faz sentido. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#16",
+    "vol": "3o-ano-matematica",
+    "n": 16,
+    "title": "Problemas com duas operações: somar e subtrair no mesmo problema",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "problemas com duas operacoes: somar e subtrair no mesmo problema problemas com duas operacoes — resolver problemas que pedem uma adicao e uma subtracao na mesma historia objetivo da aula ao final da aula, a crianca resolve problemas com duas operacoes (primeiro somar, depois subtrair — ou o contrario), escreve as duas contas na ordem certa e explica por que cada parte pede aquela operacao. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#17",
+    "vol": "3o-ano-matematica",
+    "n": 17,
+    "title": "Inventar problemas: eu crio, você resolve",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "inventar problemas: eu crio, voce resolve elaboracao de problemas — inventar problemas de adicao e subtracao com os significados ja aprendidos e trocar com os colegas objetivo da aula ao final da aula, a crianca elabora problemas de adicao e subtracao com os significados de juntar, acrescentar, separar, retirar, comparar e completar, resolve os problemas inventados pelos colegas e confere se o problema tem todos os dados necessarios. ef03ma06"
+  },
+  {
+    "id": "3o-ano-matematica#18",
+    "vol": "3o-ano-matematica",
+    "n": 18,
+    "title": "Sequências numéricas: somar sempre o mesmo número",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "sequencias numericas: somar sempre o mesmo numero regularidades em sequencias numericas — somar sempre o mesmo numero, descobrir a regra e achar os proximos elementos objetivo da aula ao final da aula, a crianca identifica a regularidade em sequencias numericas formadas por adicoes sucessivas do mesmo numero, descreve a regra de formacao e determina os proximos elementos. ef03ma10"
+  },
+  {
+    "id": "3o-ano-matematica#19",
+    "vol": "3o-ano-matematica",
+    "n": 19,
+    "title": "Sequências numéricas: subtrair sempre o mesmo número e achar o que falta",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "sequencias numericas: subtrair sempre o mesmo numero e achar o que falta regularidades em sequencias numericas decrescentes — subtrair sempre o mesmo numero e determinar os elementos faltantes objetivo da aula ao final da aula, a crianca identifica a regularidade em sequencias numericas formadas por subtracoes sucessivas do mesmo numero, descreve a regra de formacao e determina os elementos faltantes e os seguintes. ef03ma10"
+  },
+  {
+    "id": "3o-ano-matematica#20",
+    "vol": "3o-ano-matematica",
+    "n": 20,
+    "title": "Sequências dos múltiplos: 2, 5 e 10 na tabela",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "sequencias dos multiplos: 2, 5 e 10 na tabela sequencias dos multiplos de 2, 5 e 10 — montar a tabela, pintar os multiplos e descobrir a regra de cada sequencia objetivo da aula ao final da aula, a crianca constroi as sequencias dos multiplos de 2, de 5 e de 10 ate 100, identifica a regra de cada uma e usa a tabela para achar multiplos e resolver problemas. ef03ma10"
+  },
+  {
+    "id": "3o-ano-matematica#21",
+    "vol": "3o-ano-matematica",
+    "n": 21,
+    "title": "Igualdade: sentenças diferentes, mesmo resultado",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "igualdade: sentencas diferentes, mesmo resultado relacao de igualdade — escrever diferentes sentencas de adicao e de subtracao que resultam na mesma soma ou diferenca objetivo da aula ao final da aula, a crianca compreende a ideia de igualdade e escreve diferentes sentencas de adicao e de subtracao de dois numeros naturais que resultam na mesma soma ou diferenca. ef03ma11"
+  },
+  {
+    "id": "3o-ano-matematica#22",
+    "vol": "3o-ano-matematica",
+    "n": 22,
+    "title": "Igualdade: o número que falta na balança",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "igualdade: o numero que falta na balanca relacao de igualdade — descobrir o numero desconhecido que equilibra uma sentenca de adicao ou de subtracao objetivo da aula ao final da aula, a crianca descobre o numero desconhecido que torna uma sentenca de adicao ou de subtracao verdadeira (7 + ? = 15; ? − 6 = 9), usando a ideia de igualdade e a operacao inversa. ef03ma11"
+  },
+  {
+    "id": "3o-ano-matematica#23",
+    "vol": "3o-ano-matematica",
+    "n": 23,
+    "title": "Localização e pontos de referência: onde estou na sala?",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "localizacao e pontos de referencia: onde estou na sala? localizacao e movimentacao — pontos de referencia, direcoes e sentidos no espaco da sala objetivo da aula ao final da aula, a crianca descreve a localizacao de pessoas e objetos usando pontos de referencia (a direita, a esquerda, em cima, embaixo, na frente, atras, perto, longe) e indica mudancas de direcao e de sentido. ef03ma12"
+  },
+  {
+    "id": "3o-ano-matematica#24",
+    "vol": "3o-ano-matematica",
+    "n": 24,
+    "title": "Trajetos e croquis: o caminho até a escola",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "trajetos e croquis: o caminho ate a escola localizacao e movimentacao — esboco de trajetos, croquis, mudancas de direcao e sentido objetivo da aula ao final da aula, a crianca descreve e representa trajetos por meio de esbocos e croquis, indicando pontos de referencia, mudancas de direcao e de sentido (virar a direita, virar a esquerda, seguir em frente, voltar). ef03ma12"
+  },
+  {
+    "id": "3o-ano-matematica#25",
+    "vol": "3o-ano-matematica",
+    "n": 25,
+    "title": "Sólidos geométricos: cubo, pirâmide, cone, cilindro e esfera",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "solidos geometricos: cubo, piramide, cone, cilindro e esfera figuras geometricas espaciais — cubo, bloco retangular, piramide, cone, cilindro e esfera associados a objetos do mundo fisico objetivo da aula ao final da aula, a crianca reconhece e nomeia as figuras geometricas espaciais (cubo, bloco retangular, piramide, cone, cilindro e esfera) e associa cada uma a objetos do mundo fisico. ef03ma13"
+  },
+  {
+    "id": "3o-ano-matematica#26",
+    "vol": "3o-ano-matematica",
+    "n": 26,
+    "title": "Faces, arestas e vértices: o que tem cada sólido?",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "faces, arestas e vertices: o que tem cada solido? figuras geometricas espaciais — faces, arestas e vertices de prismas retos, piramides, cilindros e cones objetivo da aula ao final da aula, a crianca descreve as caracteristicas de alguns solidos (quantas faces, arestas e vertices tem) e relaciona cada solido com a sua planificacao. ef03ma14"
+  },
+  {
+    "id": "3o-ano-matematica#27",
+    "vol": "3o-ano-matematica",
+    "n": 27,
+    "title": "Planificações: desmontar e montar os sólidos",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "planificacoes: desmontar e montar os solidos figuras geometricas espaciais — planificacoes de prismas retos, piramides, cilindros e cones objetivo da aula ao final da aula, a crianca reconhece a planificacao de um solido, monta solidos a partir de planificacoes e diz quais figuras planas formam cada solido. ef03ma14"
+  },
+  {
+    "id": "3o-ano-matematica#28",
+    "vol": "3o-ano-matematica",
+    "n": 28,
+    "title": "Figuras planas: triângulo, quadrado e retângulo",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "figuras planas: triangulo, quadrado e retangulo figuras geometricas planas — triangulo, quadrado e retangulo: lados e vertices objetivo da aula ao final da aula, a crianca reconhece, classifica e compara triangulo, quadrado e retangulo em relacao a quantidade de lados, ao comprimento dos lados e a quantidade de vertices. ef03ma15"
+  },
+  {
+    "id": "3o-ano-matematica#29",
+    "vol": "3o-ano-matematica",
+    "n": 29,
+    "title": "Quadriláteros: trapézio e paralelogramo",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "quadrilateros: trapezio e paralelogramo figuras geometricas planas — trapezio e paralelogramo: lados paralelos e comparacao entre quadrilateros objetivo da aula ao final da aula, a crianca reconhece trapezio e paralelogramo, compara os quadrilateros (quadrado, retangulo, trapezio e paralelogramo) pela quantidade e posicao dos lados e diz quais lados sao paralelos. ef03ma15"
+  },
+  {
+    "id": "3o-ano-matematica#30",
+    "vol": "3o-ano-matematica",
+    "n": 30,
+    "title": "Figuras congruentes: iguais no tamanho e na forma",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "figuras congruentes: iguais no tamanho e na forma congruencia de figuras geometricas planas — sobreposicao e desenhos em malhas quadriculadas objetivo da aula ao final da aula, a crianca reconhece figuras congruentes (mesmo tamanho e mesma forma) usando sobreposicao e desenhos em malhas quadriculadas, e distingue figuras congruentes de figuras parecidas mas de tamanhos diferentes. ef03ma16"
+  },
+  {
+    "id": "3o-ano-matematica#31",
+    "vol": "3o-ano-matematica",
+    "n": 31,
+    "title": "Medir depende da unidade: palmo, pé e passo",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "medir depende da unidade: palmo, pe e passo significado de medida e de unidade de medida — medir a mesma coisa com unidades diferentes objetivo da aula ao final da aula, a crianca reconhece que o resultado de uma medida depende da unidade de medida utilizada e compara medidas feitas com unidades nao padronizadas (palmo, pe, passo, barbante). ef03ma17"
+  },
+  {
+    "id": "3o-ano-matematica#32",
+    "vol": "3o-ano-matematica",
+    "n": 32,
+    "title": "Comprimento: estimar e medir com a régua",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "comprimento: estimar e medir com a regua medidas de comprimento — estimar, medir e comparar com unidades nao padronizadas e padronizadas (metro, centimetro e milimetro) objetivo da aula ao final da aula, a crianca estima, mede e compara comprimentos usando unidades nao padronizadas e padronizadas (metro, centimetro e milimetro) e registra as medidas com o instrumento certo. ef03ma19"
+  },
+  {
+    "id": "3o-ano-matematica#33",
+    "vol": "3o-ano-matematica",
+    "n": 33,
+    "title": "Metro, centímetro e milímetro: escolher o instrumento certo",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "metro, centimetro e milimetro: escolher o instrumento certo medidas de comprimento — escolher a unidade e o instrumento mais apropriado para cada medicao objetivo da aula ao final da aula, a crianca escolhe a unidade de medida e o instrumento mais apropriado para medicoes de comprimento (regua, fita metrica, trena) e mede e compara comprimentos em metro, centimetro e milimetro. ef03ma18 ef03ma19"
+  },
+  {
+    "id": "3o-ano-matematica#34",
+    "vol": "3o-ano-matematica",
+    "n": 34,
+    "title": "Capacidade: litro e mililitro",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "capacidade: litro e mililitro medidas de capacidade — estimar e medir capacidade com litro e mililitro, lendo rotulos e embalagens objetivo da aula ao final da aula, a crianca estima e mede capacidade usando litro e mililitro, reconhece essas unidades em rotulos e embalagens e compara capacidades de recipientes diferentes. ef03ma20"
+  },
+  {
+    "id": "3o-ano-matematica#35",
+    "vol": "3o-ano-matematica",
+    "n": 35,
+    "title": "Massa: quilograma e grama",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "massa: quilograma e grama medidas de massa — estimar e medir massa com quilograma e grama, lendo rotulos e embalagens objetivo da aula ao final da aula, a crianca estima e mede massa usando quilograma e grama, reconhece essas unidades em rotulos e embalagens e compara massas de objetos diferentes. ef03ma20"
+  },
+  {
+    "id": "3o-ano-matematica#36",
+    "vol": "3o-ano-matematica",
+    "n": 36,
+    "title": "O dinheiro: cédulas e moedas do real",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "o dinheiro: cedulas e moedas do real sistema monetario brasileiro — cedulas e moedas, equivalencias de um mesmo valor objetivo da aula ao final da aula, a crianca reconhece as cedulas e moedas do real, estabelece equivalencias de um mesmo valor usando cedulas e moedas diferentes e compara valores monetarios. ef03ma24"
+  },
+  {
+    "id": "3o-ano-matematica#37",
+    "vol": "3o-ano-matematica",
+    "n": 37,
+    "title": "A feirinha: comprar, vender e trocar",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a feirinha: comprar, vender e trocar sistema monetario brasileiro — problemas de compra, venda e troca com troco objetivo da aula ao final da aula, a crianca resolve e elabora problemas de compra, venda e troca com o sistema monetario brasileiro, calculando o troco e comparando valores. ef03ma24"
+  },
+  {
+    "id": "3o-ano-matematica#38",
+    "vol": "3o-ano-matematica",
+    "n": 38,
+    "title": "O que pode acontecer? Todos os resultados possíveis",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "o que pode acontecer? todos os resultados possiveis probabilidade — analise da ideia de acaso: espaco amostral em eventos familiares aleatorios objetivo da aula ao final da aula, a crianca identifica, em eventos familiares aleatorios (sorteio, dado, moeda, roleta), todos os resultados possiveis e lista o espaco amostral de cada evento. ef03ma25"
+  },
+  {
+    "id": "3o-ano-matematica#39",
+    "vol": "3o-ano-matematica",
+    "n": 39,
+    "title": "Mais provável, menos provável e impossível",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "mais provavel, menos provavel e impossivel probabilidade — estimar chances de ocorrencia: mais provavel, menos provavel, igualmente provavel e impossivel objetivo da aula ao final da aula, a crianca estima, em eventos familiares aleatorios, quais resultados tem maiores ou menores chances de ocorrencia e classifica eventos como mais provaveis, menos provaveis, igualmente provaveis e impossiveis. ef03ma25"
+  },
+  {
+    "id": "3o-ano-matematica#40",
+    "vol": "3o-ano-matematica",
+    "n": 40,
+    "title": "A pesquisa da turma: perguntar, organizar e mostrar",
+    "subject": "Matemática",
+    "yearLabel": "3º ano",
+    "level": "fi",
+    "text": "a pesquisa da turma: perguntar, organizar e mostrar probabilidade e estatistica — pesquisa com variaveis categoricas: coleta, organizacao em tabelas e representacao em graficos de colunas objetivo da aula ao final da aula, a crianca realiza uma pesquisa com a turma (variavel categorica, ate 50 elementos), organiza os dados coletados em listas e tabelas e representa os dados em um grafico de colunas simples. ef03ma28"
   },
   {
     "id": "3o-ano-projeto-de-vida#1",
@@ -5749,6 +8899,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "4º ano",
     "level": "fi",
     "text": "arte urbana e grafite: a cidade e a nossa tela arte urbana e grafite — ler a cidade como galeria a ceu aberto e criar um mural coletivo (ou lambe-lambe) para a escola, com as fotos, os personagens e as cantigas do ano objetivo da aula ao final da aula, a crianca reconhece o grafite e o lambe-lambe como formas de arte urbana que ocupam o espaco publico, compara uma obra de rua com uma obra de museu dizendo uma semelhanca e uma diferenca, e participa da criacao de um mural coletivo para a escola, defendendo em uma frase por que o mural merece estar naquele lugar. ef15ar05 ef15ar04 ef15ar01 ef15ar06 ef15ar23"
+  },
+  {
+    "id": "4o-ano-arte#6",
+    "vol": "4o-ano-arte",
+    "n": 6,
+    "title": "Arte Pop: a cor que repete",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "arte pop: a cor que repete arte pop — cores fortes, repeticao e o objeto do dia a dia virando obra de arte: olhar uma lata, uma fruta ou um brinquedo e transformar em imagem pop objetivo da aula ao final da aula, a crianca reconhece a arte pop como uma forma de arte que usa objetos do dia a dia, cores fortes e repeticao, compara duas imagens pop dizendo uma semelhanca e uma diferenca, e cria uma imagem pop de um objeto comum, repetindo o desenho em pelo menos 4 quadros com cores diferentes em cada um. ef15ar01 ef15ar02 ef15ar03 ef15ar04"
+  },
+  {
+    "id": "4o-ano-arte#7",
+    "vol": "4o-ano-arte",
+    "n": 7,
+    "title": "Xilogravura e cordel: o traço do sertão",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "xilogravura e cordel: o traco do sertao xilogravura e cordel — o traco forte em preto e branco, a historia rimada do povo e a capa de folheto: desenhar como quem grava na madeira objetivo da aula ao final da aula, a crianca reconhece a xilogravura como a imagem da capa do cordel, compara uma xilogravura com um desenho comum dizendo uma semelhanca e uma diferenca, e cria a capa de um cordel — um desenho de traco grosso em preto e branco sobre um tema da vida do povo — com um titulo rimado de uma frase. ef15ar01 ef15ar03 ef15ar04 ef15ar24 ef15ar25"
+  },
+  {
+    "id": "4o-ano-arte#8",
+    "vol": "4o-ano-arte",
+    "n": 8,
+    "title": "Colagem: uma história feita de pedaços",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "colagem: uma historia feita de pedacos colagem — recortar, rasgar e juntar pedacos de papel para contar uma historia em imagem: a colagem como desenho feito de partes objetivo da aula ao final da aula, a crianca reconhece a colagem como uma forma de arte feita de pedacos, cria uma imagem em colagem com pelo menos 5 pedacos de materiais diferentes contando uma historia com comeco, meio e fim, e apresenta a colagem dizendo o que cada parte representa. ef15ar02 ef15ar04 ef15ar05 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#9",
+    "vol": "4o-ano-arte",
+    "n": 9,
+    "title": "Aquarela: pintar com água e luz",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "aquarela: pintar com agua e luz aquarela — pintar com agua: a cor que se espalha, o claro e o escuro, e a transparencia como linguagem objetivo da aula ao final da aula, a crianca reconhece a aquarela como uma pintura feita com agua e transparencia, experimenta pelo menos 3 efeitos — cor espalhada no papel molhado, cor clara com muita agua, cor escura com pouca agua — e pinta uma imagem em aquarela dizendo onde usou cada efeito. ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#10",
+    "vol": "4o-ano-arte",
+    "n": 10,
+    "title": "Mosaico e azulejo: o desenho que se repete",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "mosaico e azulejo: o desenho que se repete mosaico e azulejo — o modulo que se repete: desenhar um pedacinho e multiplicar para formar um painel, como os azulejos portugueses e os mosaicos das igrejas e das pracas objetivo da aula ao final da aula, a crianca reconhece o mosaico e o azulejo como arte feita de um desenho pequeno repetido, cria um modulo — um quadradinho com um desenho simples — e monta um painel coletivo repetindo o modulo pelo menos 4 vezes, com rotacao ou troca de cor, dizendo o que se repete e o que muda. ef15ar02 ef15ar03 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "4o-ano-arte#11",
+    "vol": "4o-ano-arte",
+    "n": 11,
+    "title": "Arte na natureza: o pátio vira obra",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "arte na natureza: o patio vira obra arte na natureza — land art: criar uma obra no chao do patio com folhas, pedras, galhos e flores, que existe por um tempo e depois se desfaz objetivo da aula ao final da aula, a crianca reconhece a arte na natureza como uma obra feita com materiais do lugar e que se desfaz com o tempo, cria em grupo uma obra no chao do patio com pelo menos 3 materiais naturais diferentes, e apresenta a obra dizendo o que cada material representa e por que ela nao dura para sempre. ef15ar04 ef15ar05 ef15ar06 ef15ar23"
+  },
+  {
+    "id": "4o-ano-arte#12",
+    "vol": "4o-ano-arte",
+    "n": 12,
+    "title": "Desenho de observação: a natureza-morta na mesa",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "desenho de observacao: a natureza-morta na mesa desenho de observacao — natureza-morta: olhar com atencao uma mesa com objetos, desenhar o que se ve — e nao o que se imagina — e descobrir a luz e a sombra objetivo da aula ao final da aula, a crianca reconhece o desenho de observacao como um desenho feito olhando o objeto de verdade, desenha uma natureza-morta com pelo menos 3 objetos da mesa, na posicao e no tamanho que ve, e aponta no proprio desenho onde esta a luz e onde esta a sombra. ef15ar01 ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#13",
+    "vol": "4o-ano-arte",
+    "n": 13,
+    "title": "Arte e tecnologia: animação quadro a quadro",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "arte e tecnologia: animacao quadro a quadro arte e tecnologia — animacao quadro a quadro: desenhar a mesma figura mudando um pouquinho em cada pagina e folhear para ela se mexer objetivo da aula ao final da aula, a crianca reconhece a animacao como uma sequencia de desenhos que cria movimento, cria um livrinho de animacao com pelo menos 8 quadros do mesmo personagem mudando de posicao pouco a pouco, e folheia o livrinho mostrando o movimento e dizendo o que muda de um quadro para o outro. ef15ar26 ef15ar04 ef15ar05 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#14",
+    "vol": "4o-ano-arte",
+    "n": 14,
+    "title": "Perspectiva: o desenho que tem fundo",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "perspectiva: o desenho que tem fundo perspectiva — a ilusao do espaco no desenho: o que esta perto e grande, o que esta longe e pequeno, e o caminho some no horizonte objetivo da aula ao final da aula, a crianca reconhece a perspectiva como o jeito de desenhar a profundidade — o perto grande e o longe pequeno — desenha uma rua ou um caminho com pelo menos 3 elementos em tamanhos diferentes (um perto e grande, um no meio, um longe e pequeno) e um ponto onde o caminho some, e aponta no proprio desenho o que esta perto e o que esta longe. ef15ar01 ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#15",
+    "vol": "4o-ano-arte",
+    "n": 15,
+    "title": "Danças circulares: a roda que dança",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "dancas circulares: a roda que danca dancas circulares — a roda como forma de dancar junto: dar as maos, andar em circulo, mudar de direcao e de ritmo, sem sair da roda objetivo da aula ao final da aula, a crianca reconhece a danca circular como uma danca feita em roda, de maos dadas, experimenta pelo menos 3 movimentos na roda — andar para um lado, andar para o outro e girar — e participa de uma danca circular em grupo, dizendo uma coisa que sentiu dancando junto. ef15ar08 ef15ar11 ef15ar12 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#16",
+    "vol": "4o-ano-arte",
+    "n": 16,
+    "title": "Samba de roda: o corpo que responde",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "samba de roda: o corpo que responde samba de roda — a danca do reconcavo baiano: a roda, o canto, a palma e o corpo que responde no meio da roda objetivo da aula ao final da aula, a crianca reconhece o samba de roda como uma danca brasileira de roda, de matriz africana, experimenta pelo menos 3 movimentos — o passo miudinho, o giro e a resposta no meio da roda — e participa do samba de roda em grupo, dizendo uma coisa que aprendeu sobre a danca. ef15ar08 ef15ar09 ef15ar11 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#17",
+    "vol": "4o-ano-arte",
+    "n": 17,
+    "title": "Carimbó: a saia que gira",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "carimbo: a saia que gira carimbo — a danca do para: a saia rodada, o passo marcado e o giro que desenha um circulo no chao objetivo da aula ao final da aula, a crianca reconhece o carimbo como uma danca brasileira do para, experimenta pelo menos 3 movimentos — o passo marcado, o giro com a saia e o deslocamento em circulo — e participa do carimbo em grupo, dizendo uma coisa que aprendeu sobre a danca. ef15ar08 ef15ar10 ef15ar11 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#18",
+    "vol": "4o-ano-arte",
+    "n": 18,
+    "title": "Boi-bumbá: a festa que dança",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "boi-bumba: a festa que danca boi-bumba — a festa do boi: a roda, o ritmo, o giro do boi e a historia contada com o corpo objetivo da aula ao final da aula, a crianca reconhece o boi-bumba como uma festa brasileira que se danca, experimenta pelo menos 3 movimentos — o passo marcado da batucada, o giro do boi e a roda que acompanha — e participa do boi-bumba em grupo, contando em uma frase o que acontece na historia do boi. ef15ar08 ef15ar11 ef15ar12 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#19",
+    "vol": "4o-ano-arte",
+    "n": 19,
+    "title": "Dança de rua: hip-hop e o corpo da cidade",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "danca de rua: hip-hop e o corpo da cidade danca de rua — hip-hop: o corpo da cidade, o passo marcado no chao, o giro e o freeze, dancados em roda, sem palco objetivo da aula ao final da aula, a crianca reconhece a danca de rua como uma danca que nasceu nas ruas da cidade, experimenta pelo menos 3 movimentos — o passo marcado, o giro e o freeze — e participa de uma roda de danca de rua em grupo, dizendo uma coisa que aprendeu sobre a danca. ef15ar08 ef15ar09 ef15ar10 ef15ar11"
+  },
+  {
+    "id": "4o-ano-arte#20",
+    "vol": "4o-ano-arte",
+    "n": 20,
+    "title": "Proporção: o grande e o pequeno",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "proporcao: o grande e o pequeno proporcao — o tamanho certo das coisas: desenhar uma pessoa, um animal ou uma casa com as partes no tamanho certo umas em relacao as outras objetivo da aula ao final da aula, a crianca reconhece a proporcao como a relacao de tamanho entre as partes de um desenho, desenha uma figura — uma pessoa, um animal ou uma casa — com pelo menos 3 partes em proporcao (a cabeca menor que o corpo, a porta menor que a casa, a pata menor que o cachorro) e compara o proprio desenho com um modelo, dizendo uma parte que ficou no tamanho certo e uma que precisa ajustar. ef15ar01 ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#21",
+    "vol": "4o-ano-arte",
+    "n": 21,
+    "title": "Planos, ângulos e dimensões: o olhar que muda o desenho",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "planos, angulos e dimensoes: o olhar que muda o desenho planos, angulos e dimensoes — o primeiro plano e o fundo, o olhar de cima, de frente e de baixo, e o desenho que ganha volume com relevo de papel objetivo da aula ao final da aula, a crianca reconhece que o plano e o angulo mudam o desenho — o que esta no primeiro plano e grande, o que esta no fundo e pequeno, e o mesmo objeto visto de cima e diferente de visto de frente — e cria um relevo de papel com pelo menos 3 camadas (primeiro plano, meio e fundo), dizendo o que esta em cada plano. ef15ar01 ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "4o-ano-arte#22",
+    "vol": "4o-ano-arte",
+    "n": 22,
+    "title": "Mostra da turma: exposição de artes visuais e dança",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "mostra da turma: exposicao de artes visuais e danca mostra da turma — exposicao de artes visuais e danca: montar uma exposicao com as obras guardadas do ano, receber outra turma como visita e dancar para ela objetivo da aula ao final da aula, a crianca reconhece a exposicao como o lugar onde a arte e mostrada — como o museu e a galeria — participa da montagem da mostra com pelo menos uma obra sua, apresenta a sua obra para a turma visitante dizendo o que fez e por que, e participa da danca de encerramento em grupo. ef15ar23 ef15ar05 ef15ar06 ef15ar07 ef15ar12"
+  },
+  {
+    "id": "4o-ano-arte#23",
+    "vol": "4o-ano-arte",
+    "n": 23,
+    "title": "Música e escuta: altura, intensidade e timbre — o jogo dos sons",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e escuta: altura, intensidade e timbre — o jogo dos sons musica e escuta — os elementos constitutivos da musica (altura, intensidade, timbre, ritmo e melodia): ouvir, comparar e nomear o que muda no som objetivo da aula ao final da aula, a crianca reconhece pelo menos tres elementos constitutivos da musica — altura (som agudo ou grave), intensidade (som forte ou fraco) e timbre (a voz propria de cada som) — compara dois sons dizendo o que muda entre eles e participa de um jogo de escuta em que identifica um som so pelo ouvido, sem ver a fonte. ef15ar14 ef15ar15 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#24",
+    "vol": "4o-ano-arte",
+    "n": 24,
+    "title": "Teatro de sombras: contar história com luz e silhueta",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro de sombras: contar historia com luz e silhueta teatro de sombras — contar uma historia com luz, silhueta e voz: a sombra como personagem, sem fantasia e sem cenario objetivo da aula ao final da aula, a crianca reconhece o teatro de sombras como uma forma de teatro presente em diferentes culturas, cria pelo menos uma silhueta (de papelao ou com as maos) com movimento e voz, e apresenta em grupo uma cena curta de 1 minuto atras do lencol, com comeco e fim, que a plateia consegue entender sem ver os atores. ef15ar18 ef15ar20 ef15ar23"
+  },
+  {
+    "id": "4o-ano-arte#25",
+    "vol": "4o-ano-arte",
+    "n": 25,
+    "title": "Música e paisagem sonora: os sons da escola e da rua",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e paisagem sonora: os sons da escola e da rua musica e paisagem sonora — ouvir o lugar onde a gente vive como musica: mapear, gravar e desenhar os sons da escola, da rua e da casa objetivo da aula ao final da aula, a crianca reconhece que todo lugar tem uma paisagem sonora — um conjunto de sons que diz quem vive ali — identifica pelo menos tres fontes sonoras do ambiente (corpo, natureza, objetos, maquinas), compara os sons de dois lugares da escola dizendo uma semelhanca e uma diferenca, e registra os sons ouvidos num mapa sonoro desenhado. ef15ar15 ef15ar26 ef15ar16"
+  },
+  {
+    "id": "4o-ano-arte#26",
+    "vol": "4o-ano-arte",
+    "n": 26,
+    "title": "Teatro e máscara: quem eu sou quando uso uma máscara",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e mascara: quem eu sou quando uso uma mascara teatro e mascara — a mascara teatral: criar um personagem que muda a voz, o gesto e o jeito de andar, e descobrir o que a mascara esconde e o que ela mostra objetivo da aula ao final da aula, a crianca reconhece a mascara como um elemento teatral presente em diferentes culturas, cria uma mascara de papel com pelo menos duas caracteristicas visuais do personagem, e apresenta em dupla uma cena curta de 1 minuto com a mascara, mudando voz e gesto, sem mostrar o proprio rosto. ef15ar22 ef15ar19 ef15ar20"
+  },
+  {
+    "id": "4o-ano-arte#27",
+    "vol": "4o-ano-arte",
+    "n": 27,
+    "title": "Música e registro: partitura criativa — desenhar o som que a gente ouve",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e registro: partitura criativa — desenhar o som que a gente ouve musica e registro — partitura criativa: inventar um jeito de desenhar os sons para que outra pessoa consiga tocar a mesma musica so olhando o desenho objetivo da aula ao final da aula, a crianca reconhece que a musica pode ser registrada sem palavras — com desenhos, simbolos e cores — cria uma partitura criativa para uma sequencia curta de sons, com uma legenda que explica o codigo, e toca a partitura de um colega seguindo o desenho, sem ouvir antes. ef15ar16 ef15ar14 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#28",
+    "vol": "4o-ano-arte",
+    "n": 28,
+    "title": "Teatro e faz de conta: imitar, trocar de lugar e ressignificar objetos",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e faz de conta: imitar, trocar de lugar e ressignificar objetos teatro e faz de conta — imitacao e ressignificacao: experimentar-se no lugar do outro e transformar um objeto comum num objeto de cena objetivo da aula ao final da aula, a crianca reconhece o faz de conta como uma forma de teatro, imita pelo menos duas figuras diferentes (uma pessoa e um animal, ou uma pessoa e um objeto), ressignifica um objeto comum da sala transformando-o num objeto de cena, e compoe em grupo um acontecimento cenico curto a partir de uma musica, de uma imagem ou de um texto, experimentando-se no lugar do outro. ef15ar21 ef15ar19 ef15ar22"
+  },
+  {
+    "id": "4o-ano-arte#29",
+    "vol": "4o-ano-arte",
+    "n": 29,
+    "title": "Música e construção: a orquestra de sucata — instrumentos de objetos",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e construcao: a orquestra de sucata — instrumentos de objetos musica e construcao — instrumentos de objetos: construir instrumentos com material reutilizado, descobrir como cada um soa e tocar junto numa orquestra objetivo da aula ao final da aula, a crianca reconhece que um instrumento musical pode ser feito de objetos do cotidiano, constroi pelo menos um instrumento com material reutilizado, identifica as caracteristicas sonoras do instrumento que construiu (agudo ou grave, forte ou fraco, o timbre dele) e toca junto com a turma numa orquestra, mantendo um ritmo combinado. ef15ar15 ef15ar17 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#30",
+    "vol": "4o-ano-arte",
+    "n": 30,
+    "title": "Teatro de rua e circo: o palhaço, o malabarista e a praça como palco",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro de rua e circo: o palhaco, o malabarista e a praca como palco teatro de rua e circo — o teatro fora do teatro: palhaco, malabarista e contador de rua, e a praca como palco objetivo da aula ao final da aula, a crianca reconhece o teatro de rua e o circo como formas de teatro presentes em diferentes contextos, cria um numero curto de circo — palhaco, malabarista ou equilibrista de faz de conta — com pelo menos duas caracteristicas de movimento e voz, e apresenta o numero no “picadeiro” da turma, com comeco e fim, para uma plateia que pode rir e aplaudir. ef15ar18 ef15ar20 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#31",
+    "vol": "4o-ano-arte",
+    "n": 31,
+    "title": "Música e repertório: os gêneros musicais do Brasil — samba, forró e maracatu",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e repertorio: os generos musicais do brasil — samba, forro e maracatu musica e repertorio — generos musicais do brasil: ouvir samba, forro e maracatu, comparar os ritmos e descobrir de onde vem cada um objetivo da aula ao final da aula, a crianca reconhece pelo menos tres generos musicais brasileiros — samba, forro e maracatu — compara dois generos dizendo uma semelhanca e uma diferenca (no ritmo, nos instrumentos ou na funcao), e identifica de onde vem cada genero — qual regiao, qual festa, qual povo — com uma frase. ef15ar13 ef15ar24 ef15ar14"
+  },
+  {
+    "id": "4o-ano-arte#32",
+    "vol": "4o-ano-arte",
+    "n": 32,
+    "title": "Teatro e contação: o contador que vira personagem",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e contacao: o contador que vira personagem teatro e contacao — contacao de historia dramatizada: o contador que usa a voz, o gesto e o silencio para virar cada personagem da historia objetivo da aula ao final da aula, a crianca reconhece a contacao de historia dramatizada como uma forma de teatro, conta uma historia curta mudando a voz e o gesto para cada personagem, usa pelo menos um silencio ou uma pausa para criar suspense, e assiste a contacao dos colegas dizendo uma coisa que entendeu da historia. ef15ar18 ef15ar20 ef15ar21"
+  },
+  {
+    "id": "4o-ano-arte#33",
+    "vol": "4o-ano-arte",
+    "n": 33,
+    "title": "Música e canto: cantar junto — o coro e o cânone",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e canto: cantar junto — o coro e o canone musica e canto — cantar junto: o coro, a resposta e o canone — ouvir o outro enquanto canta objetivo da aula ao final da aula, a crianca reconhece o canto em coro como uma forma de fazer musica em grupo, canta uma cantiga conhecida em coro mantendo o ritmo e a afinacao do grupo, participa de um canto em pergunta e resposta e de um canone simples, e diz em uma frase o que muda quando se canta junto em vez de sozinho. ef15ar14 ef15ar17 ef15ar24"
+  },
+  {
+    "id": "4o-ano-arte#34",
+    "vol": "4o-ano-arte",
+    "n": 34,
+    "title": "Teatro e cenografia: o cenário conta a história",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e cenografia: o cenario conta a historia teatro e cenografia — cenario e figurino: o lugar e a roupa que contam a historia antes de qualquer palavra objetivo da aula ao final da aula, a crianca reconhece a cenografia e o figurino como elementos teatrais, cria em grupo um cenario simples com materiais da sala para uma cena conhecida, escolhe um figurino ou um adereco que diga quem e o personagem, e apresenta a cena com o cenario montado, dizendo em uma frase o que o cenario conta sobre a historia. ef15ar23 ef15ar20 ef15ar06"
+  },
+  {
+    "id": "4o-ano-arte#35",
+    "vol": "4o-ano-arte",
+    "n": 35,
+    "title": "Música e sonorização: dar som a uma história",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e sonorizacao: dar som a uma historia musica e sonorizacao — sonorizar uma historia: criar os sons de uma lenda brasileira com vozes, sons do corpo e instrumentos de objetos, e apresentar a historia contada com trilha ao vivo objetivo da aula ao final da aula, a crianca reconhece a sonorizacao como uma forma de criar musica para uma historia, cria pelo menos dois efeitos sonoros com vozes, sons do corpo ou instrumentos de objetos para momentos diferentes de uma lenda, e apresenta em grupo uma historia sonorizada de 2 minutos, com os sons entrando na hora certa. ef15ar17 ef15ar15 ef15ar23"
+  },
+  {
+    "id": "4o-ano-arte#36",
+    "vol": "4o-ano-arte",
+    "n": 36,
+    "title": "Teatro e roteiro: escrever a nossa peça em 3 cenas",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e roteiro: escrever a nossa peca em 3 cenas teatro e roteiro — escrever uma peca: transformar uma historia conhecida num roteiro em 3 cenas, com falas, marcacoes e cenario objetivo da aula ao final da aula, a crianca reconhece o roteiro como o texto que organiza uma peca, escreve em grupo uma cena curta com falas, marcacoes de entrada e saida e indicacao de cenario, e le o roteiro em voz alta para a turma, dizendo em uma frase o que acontece na cena. ef15ar20 ef15ar21 ef15ar23"
+  },
+  {
+    "id": "4o-ano-arte#37",
+    "vol": "4o-ano-arte",
+    "n": 37,
+    "title": "Música das matrizes: cantos indígenas e africanos no Brasil",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica das matrizes: cantos indigenas e africanos no brasil musica das matrizes — cantos e ritmos das matrizes indigenas e africanas: ouvir, cantar e tocar a musica que formou o brasil objetivo da aula ao final da aula, a crianca reconhece que a musica brasileira nasce das matrizes indigenas, africanas e europeias, ouve e compara um canto indigena e um canto de matriz africana dizendo uma semelhanca e uma diferenca, canta em grupo um refrao de cada um, e diz em uma frase por que essa musica e patrimonio do brasil. ef15ar24 ef15ar13 ef15ar25"
+  },
+  {
+    "id": "4o-ano-arte#38",
+    "vol": "4o-ano-arte",
+    "n": 38,
+    "title": "Teatro e pantomima: falar sem palavras — o corpo conta tudo",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro e pantomima: falar sem palavras — o corpo conta tudo teatro e pantomima — mimica e pantomima: contar uma historia so com o corpo, sem voz e sem objeto, e descobrir que o gesto tambem e palavra objetivo da aula ao final da aula, a crianca reconhece a pantomima como uma forma de teatro, cria em grupo uma cena curta de 1 minuto contada so com gestos — sem voz e sem objeto — com comeco e fim, e assiste a cena dos colegas dizendo uma coisa que entendeu so pelo corpo. ef15ar22 ef15ar19 ef15ar20"
+  },
+  {
+    "id": "4o-ano-arte#39",
+    "vol": "4o-ano-arte",
+    "n": 39,
+    "title": "Música e tecnologia: gravar a nossa trilha sonora — o programa de rádio da turma",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "musica e tecnologia: gravar a nossa trilha sonora — o programa de radio da turma musica e tecnologia — gravar a nossa trilha sonora: juntar os mapas sonoros, as partituras, os instrumentos e os cantos do ano num programa de radio gravado com o celular objetivo da aula ao final da aula, a crianca reconhece a gravacao em audio como uma forma de registrar e compartilhar musica, participa da gravacao de um programa de radio de 5 minutos com os sons, as cantigas e as historias do ano, ouve a gravacao e diz uma coisa que ficou boa e uma coisa que mudaria, e reconhece o radio como um meio de circulacao da musica brasileira. ef15ar26 ef15ar16 ef15ar17"
+  },
+  {
+    "id": "4o-ano-arte#40",
+    "vol": "4o-ano-arte",
+    "n": 40,
+    "title": "A peça da turma: montar, ensaiar e apresentar para outra turma",
+    "subject": "Arte",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "a peca da turma: montar, ensaiar e apresentar para outra turma teatro e musica juntos — a peca da turma: juntar roteiro, cenario, mascara, som e musica numa apresentacao para outra turma, e fechar o ano de arte objetivo da aula ao final da aula, a crianca reconhece a peca como uma obra que junta teatro e musica, participa da montagem e da apresentacao de uma peca curta para outra turma, usando roteiro, cenario, figurino e sonorizacao, e avalia a apresentacao dizendo uma coisa que ficou boa e uma coisa que mudaria. ef15ar20 ef15ar23 ef15ar18"
   },
   {
     "id": "4o-ano-ciencias#1",
@@ -6151,6 +9651,356 @@ PACK_DATA.searchIndex = [
     "text": "leitura critica: o que o texto quer me convencer? leitura critica: o que o texto quer me convencer? — comparar um anuncio e uma noticia sobre o mesmo assunto e inferir a intencao de quem escreveu objetivo da aula ao final da aula, a crianca compara um anuncio e uma noticia sobre o mesmo assunto, identifica o efeito de sentido dos recursos expressivos grafico-visuais, infere informacoes implicitas e diz qual e a intencao de quem escreveu cada texto. ef15lp04 ef35lp04 ef15lp02"
   },
   {
+    "id": "4o-ano-lingua-portuguesa#6",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "A fábula: a moral da história",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "a fabula: a moral da historia a fabula: a moral da historia — ler fabulas, reconhecer os elementos da narrativa e descobrir o ensinamento objetivo da aula ao final da aula, a crianca le e compreende, com certa autonomia, fabulas, observando os elementos da estrutura narrativa (cenario, personagem central, conflito gerador, resolucao e ponto de vista), identifica o ensinamento da fabula e escolhe fabulas para ler, justificando a escolha. ef35lp26 ef35lp29 ef35lp21"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#7",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "História em quadrinhos: balões, onomatopeias e imagens",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "historia em quadrinhos: baloes, onomatopeias e imagens historia em quadrinhos: baloes, onomatopeias e imagens — ler quadrinhos com fluencia, percebendo o que a imagem diz e o que o texto diz objetivo da aula ao final da aula, a crianca le e compreende, com autonomia e fluencia, historias em quadrinhos, identifica o efeito de sentido dos recursos expressivos grafico-visuais (baloes, onomatopeias, expressoes, cores) e identifica a ideia central da historia. ef15lp04 ef35lp01 ef35lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#8",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "O poema: rima, som e imagem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o poema: rima, som e imagem o poema: rima, som e imagem — ler e apreciar poemas, percebendo rimas, sons, jogos de palavras e imagens poeticas objetivo da aula ao final da aula, a crianca le e compreende, com certa autonomia, poemas, explorando rimas, sons e jogos de palavras, imagens poeticas e recursos visuais e sonoros, aprecia poemas observando rimas, aliteracoes e os modos de divisao dos versos e estrofes, e declama um poema com entonacao e postura adequadas. ef35lp27 ef35lp23 ef35lp28"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#9",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "Poema concreto: a forma também diz alguma coisa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "poema concreto: a forma tambem diz alguma coisa poema concreto: a forma tambem diz alguma coisa — observar o formato, a distribuicao e a diagramacao das letras do poema na pagina objetivo da aula ao final da aula, a crianca observa, em poemas concretos, o formato, a distribuicao e a diagramacao das letras do texto na pagina, identifica os efeitos de sentido dos recursos ritmicos e sonoros e das metaforas e percebe como a forma do poema ajuda a dizer o que ele diz. ef04lp26 ef35lp31 ef15lp04"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#10",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "Texto dramático: falas, rubricas e palco",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "texto dramatico: falas, rubricas e palco texto dramatico: falas, rubricas e palco — ler textos escritos para serem encenados, reconhecendo falas das personagens e marcadores de cena objetivo da aula ao final da aula, a crianca identifica as funcoes do texto dramatico e sua organizacao por meio de dialogos entre personagens e marcadores das falas das personagens e de cena, representa cenas de textos dramaticos, reproduzindo as falas das personagens de acordo com as rubricas, e identifica os marcadores das falas e de cena. ef35lp24 ef04lp27 ef04lp25"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#11",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Discurso direto e indireto: quem está falando?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "discurso direto e indireto: quem esta falando? discurso direto e indireto: quem esta falando? — perceber os dialogos nas narrativas, o efeito dos verbos de enunciacao e a diferenca entre falar direto e ser contado objetivo da aula ao final da aula, a crianca diferencia discurso indireto e discurso direto, determinando o efeito de sentido de verbos de enunciacao, percebe dialogos em textos narrativos, observando o efeito de sentido de verbos de enunciacao e localiza informacoes explicitas nos dialogos lidos. ef35lp30 ef35lp22 ef15lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#12",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "O dicionário: a palavra tem mais de um sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o dicionario: a palavra tem mais de um sentido o dicionario: a palavra tem mais de um sentido — localizar palavras no dicionario, reconhecer a polissemia e inferir o sentido de palavras desconhecidas pelo contexto objetivo da aula ao final da aula, a crianca localiza palavras no dicionario para esclarecer significados, reconhecendo o significado mais plausivel para o contexto, infere o sentido de palavras ou expressoes desconhecidas com base no contexto da frase ou do texto e recorre ao dicionario para esclarecer duvidas sobre a escrita de palavras. ef04lp03 ef35lp05 ef35lp12"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#13",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Acentuação: paroxítonas com acento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "acentuacao: paroxitonas com acento acentuacao: paroxitonas com acento — usar acento grafico (agudo ou circunflexo) em paroxitonas terminadas em -i(s), -l, -r, -ao(s) objetivo da aula ao final da aula, a crianca usa acento grafico (agudo ou circunflexo) em paroxitonas terminadas em -i(s), -l, -r, -ao(s), memoriza a grafia de palavras de uso frequente e grafa palavras utilizando regras de correspondencia fonema-grafema regulares diretas e contextuais. ef04lp04 ef35lp13 ef04lp01"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#14",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "Ortografia: S ou SS, R ou RR",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "ortografia: s ou ss, r ou rr ortografia: s ou ss, r ou rr — grafar palavras com as regras contextuais de s/ss e r/rr entre vogais objetivo da aula ao final da aula, a crianca grafa palavras utilizando regras de correspondencia fonema-grafema regulares diretas e contextuais (s/ss e r/rr entre vogais), memoriza a grafia de palavras de uso frequente e recorre ao dicionario para esclarecer duvidas sobre a escrita de palavras. ef04lp01 ef35lp13 ef35lp12"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#15",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "Ditongo reduzido: quando a fala come uma letra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "ditongo reduzido: quando a fala come uma letra ditongo reduzido: quando a fala come uma letra — ler e escrever corretamente palavras com silabas vv e cvv em que o ditongo (ai, ei, ou) e reduzido na lingua oral objetivo da aula ao final da aula, a crianca le e escreve, corretamente, palavras com silabas vv e cvv em casos nos quais a combinacao vv (ditongo) e reduzida na lingua oral (ai, ei, ou), le e compreende textos curtos com autonomia e fluencia e ouve textos falados em diferentes variedades linguisticas, identificando caracteristicas regionais e respeitando as variedades. ef04lp02 ef35lp01 ef35lp11"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#16",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Palavras derivadas: -agem, -oso, -eza, -izar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "palavras derivadas: -agem, -oso, -eza, -izar palavras derivadas: -agem, -oso, -eza, -izar — reconhecer e grafar corretamente palavras derivadas com os sufixos -agem, -oso, -eza, -izar/-isar objetivo da aula ao final da aula, a crianca reconhece e grafa, corretamente, palavras derivadas com os sufixos -agem, -oso, -eza, -izar/-isar, infere o sentido de palavras desconhecidas com base no contexto e localiza palavras no dicionario para esclarecer significados. ef04lp08 ef35lp05 ef04lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#17",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Pronomes: quem é \"ele\" no texto?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "pronomes: quem e \"ele\" no texto? pronomes: quem e \"ele\" no texto? — recuperar as relacoes entre partes do texto, identificando os pronomes como recurso coesivo objetivo da aula ao final da aula, a crianca identifica em textos e usa na producao textual pronomes pessoais, possessivos e demonstrativos, como recurso coesivo anaforico, recupera relacoes entre partes de um texto, identificando substituicoes pronominais que contribuem para a continuidade do texto, e utiliza recursos de referenciacao ao produzir um texto. ef35lp14 ef35lp06 ef35lp08"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#18",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Texto de divulgação científica: ler para descobrir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "texto de divulgacao cientifica: ler para descobrir texto de divulgacao cientifica: ler para descobrir — ler e compreender textos expositivos de divulgacao cientifica para criancas e buscar informacoes em fontes impressas ou digitais objetivo da aula ao final da aula, a crianca le e compreende textos expositivos de divulgacao cientifica para criancas, considerando a situacao comunicativa e o tema do texto, busca e seleciona informacoes de interesse sobre fenomenos sociais e naturais em textos impressos ou digitais e identifica a ideia central do texto. ef04lp19 ef35lp17 ef35lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#19",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Gráficos, tabelas e diagramas: ler dados",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "graficos, tabelas e diagramas: ler dados graficos, tabelas e diagramas: ler dados — reconhecer a funcao de graficos, diagramas e tabelas como forma de apresentacao de dados e informacoes objetivo da aula ao final da aula, a crianca reconhece a funcao de graficos, diagramas e tabelas em textos, como forma de apresentacao de dados e informacoes, identifica e reproduz tabelas, diagramas e graficos em relatorios de observacao e pesquisa e identifica a ideia central do texto que acompanha os dados. ef04lp20 ef04lp24 ef35lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#20",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Boletos, faturas e carnês: ler textos do dia a dia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "boletos, faturas e carnes: ler textos do dia a dia boletos, faturas e carnes: ler textos do dia a dia — ler e compreender boletos, faturas e carnes, identificando a funcao social desses textos objetivo da aula ao final da aula, a crianca le e compreende, com autonomia, boletos, faturas e carnes, identificando os campos, os itens, as medidas de consumo e o codigo de barras, identifica a funcao social desses textos e localiza informacoes explicitas neles. ef04lp09 ef15lp01 ef15lp03"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#21",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "Instruções de jogo: ler, entender e seguir os passos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "instrucoes de jogo: ler, entender e seguir os passos instrucoes de jogo: ler, entender e seguir os passos — identificar e reproduzir, em textos injuntivos instrucionais, a formatacao propria desses textos objetivo da aula ao final da aula, a crianca identifica e reproduz, em textos injuntivos instrucionais (instrucoes de jogos digitais ou impressos), a formatacao propria desses textos (verbos imperativos, indicacao de passos) e o formato especifico dos textos orais ou escritos desses generos (lista de materiais e instrucoes), localiza informacoes explicitas nas instrucoes e le textos curtos com autonomia e fluencia. ef04lp13 ef15lp03 ef35lp01"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#22",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Jornal falado e entrevista: escutar com atenção",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "jornal falado e entrevista: escutar com atencao jornal falado e entrevista: escutar com atencao — analisar o padrao entonacional e a expressao de ancoras e entrevistados e identificar generos do discurso oral objetivo da aula ao final da aula, a crianca analisa o padrao entonacional e a expressao facial e corporal de ancoras de jornais radiofonicos ou televisivos e de entrevistadores/entrevistados, identifica generos do discurso oral e suas caracteristicas e ouve textos falados em diferentes variedades linguisticas, respeitando as variedades. ef04lp18 ef35lp10 ef35lp11"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#23",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "O conto popular: criar uma história com começo, meio e fim",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o conto popular: criar uma historia com comeco, meio e fim o conto popular: criar uma historia com comeco, meio e fim — inventar uma narrativa ficcional com cenario, personagem, conflito e resolucao objetivo da aula ao final da aula, a crianca cria uma narrativa ficcional curta, com certa autonomia, utilizando detalhes descritivos, sequencias de eventos e marcadores de tempo e espaco, e identifica, em narrativas, cenario, personagem central, conflito gerador, resolucao e ponto de vista, diferenciando narrativas em primeira e terceira pessoas. ef35lp25 ef35lp29 ef15lp05"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#24",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "Recontar um conto em voz alta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "recontar um conto em voz alta recontar um conto em voz alta — contar uma historia lida pelo professor com as proprias palavras, com e sem apoio de imagem, com voz audivel e ritmo adequado objetivo da aula ao final da aula, a crianca reconta oralmente, com e sem apoio de imagem, um texto literario lido pelo professor, expressa-se com clareza, com tom de voz audivel, boa articulacao e ritmo adequado, e le e compreende, com certa autonomia, narrativas ficcionais, observando cenario, personagens, enredo, tempo, espaco e narrador. ef15lp19 ef15lp09 ef35lp26"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#25",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "A tirinha: contar uma história em quadrinhos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "a tirinha: contar uma historia em quadrinhos a tirinha: contar uma historia em quadrinhos — produzir uma tirinha de 4 quadros, relacionando imagens e palavras e interpretando baloes, letras e onomatopeias objetivo da aula ao final da aula, a crianca constroi o sentido de historias em quadrinhos e tirinhas, relacionando imagens e palavras e interpretando recursos graficos (tipos de baloes, de letras, onomatopeias), relaciona texto com ilustracoes e outros recursos graficos e planeja o texto que sera produzido, considerando situacao comunicativa, interlocutores, finalidade e organizacao. ef15lp14 ef15lp18 ef15lp05"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#26",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "Instruções de jogo: escrever para ensinar a brincar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "instrucoes de jogo: escrever para ensinar a brincar instrucoes de jogo: escrever para ensinar a brincar — produzir instrucoes de um jogo ou brincadeira com verbos no imperativo, lista de materiais e passos numerados objetivo da aula ao final da aula, a crianca identifica e reproduz, em textos injuntivos instrucionais (instrucoes de jogos ou brincadeiras), a formatacao propria desses textos (verbos imperativos, indicacao de passos a serem seguidos), planeja o texto que sera produzido e organiza o texto em unidades de sentido, dividindo-o em paragrafos segundo as normas graficas e as caracteristicas do genero. ef04lp13 ef15lp05 ef35lp09"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#27",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "Tutorial em vídeo: ensinar a montar alguma coisa",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "tutorial em video: ensinar a montar alguma coisa tutorial em video: ensinar a montar alguma coisa — planejar e produzir um tutorial em audio ou video a partir de um programa infantil com instrucoes, usando software para editar e publicar objetivo da aula ao final da aula, a crianca assiste a um programa infantil com instrucoes de montagem, de jogos e brincadeiras e, a partir dele, planeja e produz um tutorial em audio ou video, expressa-se com clareza, com tom de voz audivel e ritmo adequado, e utiliza software, inclusive programas de edicao de texto, para editar e publicar os textos produzidos, explorando os recursos multissemioticos disponiveis. ef04lp12 ef15lp09 ef15lp08"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#28",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "O verbete: explicar uma palavra como uma enciclopédia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o verbete: explicar uma palavra como uma enciclopedia o verbete: explicar uma palavra como uma enciclopedia — planejar e produzir verbetes de enciclopedia infantil, com titulo, definicao, detalhamento e curiosidades objetivo da aula ao final da aula, a crianca planeja e produz, com certa autonomia, verbetes de enciclopedia infantil, digitais ou impressos, identifica e reproduz, em verbetes, a formatacao e diagramacao especifica desse genero (titulo do verbete, definicao, detalhamento, curiosidades) e busca e seleciona, com o apoio do professor, informacoes de interesse sobre fenomenos sociais e naturais, em textos que circulam em meios impressos ou digitais. ef04lp22 ef04lp23 ef35lp17"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#29",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "Relatório de observação: pesquisar e mostrar os dados",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "relatorio de observacao: pesquisar e mostrar os dados relatorio de observacao: pesquisar e mostrar os dados — planejar e produzir textos sobre temas de interesse com base em observacoes e pesquisas, apresentando os dados em tabelas e graficos simples objetivo da aula ao final da aula, a crianca planeja e produz textos sobre temas de interesse, com base em resultados de observacoes e pesquisas em fontes de informacoes impressas ou eletronicas, incluindo, quando pertinente, imagens e graficos ou tabelas simples, identifica e reproduz, em seu formato, tabelas, diagramas e graficos em relatorios de observacao e pesquisa, e reconhece a funcao de graficos, diagramas e tabelas em textos, como forma de apresentacao de dados e informacoes. ef04lp21 ef04lp24 ef04lp20"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#30",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "Divulgação científica: explicar um fenômeno para crianças",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "divulgacao cientifica: explicar um fenomeno para criancas divulgacao cientifica: explicar um fenomeno para criancas — ler e compreender textos expositivos de divulgacao cientifica e produzir um texto que explica um fenomeno da natureza com linguagem simples objetivo da aula ao final da aula, a crianca le e compreende textos expositivos de divulgacao cientifica para criancas, considerando a situacao comunicativa e o tema do texto, planeja o texto que sera produzido e utiliza, ao produzir um texto, recursos de referenciacao (por substituicao lexical ou por pronomes), vocabulario apropriado ao genero e articuladores de relacoes de sentido (tempo, causa, oposicao, conclusao, comparacao). ef04lp19 ef15lp05 ef35lp08"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#31",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "O poema: brincar com rimas e sons",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o poema: brincar com rimas e sons o poema: brincar com rimas e sons — ler e compreender textos em versos, explorando rimas, sons e jogos de palavras, e apreciar poemas observando rimas, aliteracoes e divisao em versos e estrofes objetivo da aula ao final da aula, a crianca le e compreende, com certa autonomia, textos em versos, explorando rimas, sons e jogos de palavras, imagens poeticas e recursos visuais e sonoros, aprecia poemas e outros textos versificados, observando rimas, aliteracoes e diferentes modos de divisao dos versos, estrofes e refroes e seu efeito de sentido, e planeja o texto que sera produzido. ef35lp27 ef35lp23 ef15lp05"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#32",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "Declamar poemas: a voz que interpreta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "declamar poemas: a voz que interpreta declamar poemas: a voz que interpreta — declamar poemas com entonacao, postura e interpretacao adequadas, observando o olhar, os gestos e o tom de voz objetivo da aula ao final da aula, a crianca declama poemas, com entonacao, postura e interpretacao adequadas, atribui significado a aspectos nao linguisticos observados na fala, como direcao do olhar, riso, gestos, movimentos da cabeca, expressao corporal e tom de voz, e expressa-se com clareza, com tom de voz audivel, boa articulacao e ritmo adequado. ef35lp28 ef15lp12 ef15lp09"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#33",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "Poema concreto: o poema que se vê",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "poema concreto: o poema que se ve poema concreto: o poema que se ve — observar, em poemas concretos, o formato, a distribuicao e a diagramacao das letras na pagina, e apreciar poemas visuais e concretos, observando os efeitos de sentido criados pelo formato objetivo da aula ao final da aula, a crianca observa, em poemas concretos, o formato, a distribuicao e a diagramacao das letras do texto na pagina, aprecia poemas visuais e concretos, observando efeitos de sentido criados pelo formato do texto na pagina, distribuicao e diagramacao das letras, pelas ilustracoes e por outros efeitos visuais, e relaciona texto com ilustracoes e outros recursos graficos. ef04lp26 ef15lp17 ef15lp18"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#34",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "Teatro na sala: escrever e encenar uma cena",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "teatro na sala: escrever e encenar uma cena teatro na sala: escrever e encenar uma cena — identificar, em textos dramaticos, marcadores das falas das personagens e de cena, e representar cenas reproduzindo as falas de acordo com as rubricas objetivo da aula ao final da aula, a crianca identifica, em textos dramaticos, marcadores das falas das personagens e de cena, representa cenas de textos dramaticos, reproduzindo as falas das personagens, de acordo com as rubricas de interpretacao e movimento indicadas pelo autor, e identifica funcoes do texto dramatico (escrito para ser encenado) e sua organizacao por meio de dialogos entre personagens e marcadores das falas das personagens e de cena. ef04lp27 ef04lp25 ef35lp24"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#35",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "A entrevista: perguntar para descobrir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "a entrevista: perguntar para descobrir a entrevista: perguntar para descobrir — identificar generos do discurso oral e suas caracteristicas, identificar finalidades da interacao oral e reconhecer as caracteristicas da conversacao espontanea, respeitando os turnos de fala objetivo da aula ao final da aula, a crianca identifica generos do discurso oral, utilizados em diferentes situacoes e contextos comunicativos, e suas caracteristicas linguistico-expressivas e composicionais, identifica finalidades da interacao oral em diferentes contextos comunicativos (solicitar informacoes, apresentar opinioes, informar, relatar experiencias) e reconhece caracteristicas da conversacao espontanea presencial, respeitando os turnos de fala e usando formas de tratamento adequadas. ef35lp10 ef15lp13 ef15lp11"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#36",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "O jornal falado da turma: ser âncora por um dia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o jornal falado da turma: ser ancora por um dia o jornal falado da turma: ser ancora por um dia — produzir jornais radiofonicos ou televisivos e entrevistas, analisando o padrao entonacional e a expressao de ancoras e entrevistadores objetivo da aula ao final da aula, a crianca produz jornais radiofonicos ou televisivos e entrevistas veiculadas em radio, tv e na internet, orientando-se por roteiro ou texto e demonstrando conhecimento dos generos jornal falado/televisivo e entrevista, analisa o padrao entonacional e a expressao facial e corporal de ancoras de jornais radiofonicos ou televisivos e de entrevistadores/entrevistados, e escuta, com atencao, falas de professores e colegas, formulando perguntas pertinentes ao tema e solicitando esclarecimentos sempre que necessario. ef04lp17 ef04lp18 ef15lp10"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#37",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "O debate: defender uma ideia com respeito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o debate: defender uma ideia com respeito o debate: defender uma ideia com respeito — opinar e defender ponto de vista sobre tema polemico relacionado a situacoes vivenciadas na escola e na comunidade, usando registro formal e estrutura adequada a argumentacao objetivo da aula ao final da aula, a crianca opina e defende ponto de vista sobre tema polemico relacionado a situacoes vivenciadas na escola e na comunidade, utilizando registro formal e estrutura adequada a argumentacao, expressa-se em situacoes de intercambio oral com clareza, com tom de voz audivel e ritmo adequado, e escuta, com atencao, falas de professores e colegas, formulando perguntas pertinentes e solicitando esclarecimentos. ef35lp15 ef15lp09 ef15lp10"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#38",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "Texto de opinião: fato ou opinião?",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "texto de opiniao: fato ou opiniao? texto de opiniao: fato ou opiniao? — distinguir fatos de opinioes em textos e escrever um texto de opiniao com argumento, usando recursos de referenciacao e coesao objetivo da aula ao final da aula, a crianca distingue fatos de opinioes/sugestoes em textos (informativos, jornalisticos, publicitarios etc.), opina e defende ponto de vista sobre tema polemico relacionado a situacoes vivenciadas na escola e na comunidade, utilizando registro formal e estrutura adequada a argumentacao, e utiliza, ao produzir um texto, recursos de referenciacao, vocabulario apropriado ao genero e articuladores de relacoes de sentido. ef04lp15 ef35lp15 ef35lp08"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#39",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "Diálogo na história: quem fala e como fala",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "dialogo na historia: quem fala e como fala dialogo na historia: quem fala e como fala — diferenciar discurso direto e indireto, perceber dialogos em textos narrativos e usar verbos de enunciacao na producao de uma narrativa com dialogo objetivo da aula ao final da aula, a crianca diferencia discurso indireto e discurso direto, determinando o efeito de sentido de verbos de enunciacao e explicando o uso de variedades linguisticas no discurso direto, percebe dialogos em textos narrativos, observando o efeito de sentido de verbos de enunciacao e o uso de variedades linguisticas no discurso direto, e cria narrativas ficcionais, com certa autonomia, utilizando detalhes descritivos, sequencias de eventos e marcadores de tempo, espaco e de fala de personagens. ef35lp30 ef35lp22 ef35lp25"
+  },
+  {
+    "id": "4o-ano-lingua-portuguesa#40",
+    "vol": "4o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "Exposição oral: apresentar a pesquisa da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "exposicao oral: apresentar a pesquisa da turma exposicao oral: apresentar a pesquisa da turma — expor trabalhos ou pesquisas escolares, em sala de aula, com apoio de recursos multissemioticos, orientando-se por roteiro escrito e planejando o tempo de fala objetivo da aula ao final da aula, a crianca expoe trabalhos ou pesquisas escolares, em sala de aula, com apoio de recursos multissemioticos (imagens, diagrama, tabelas etc.), orientando-se por roteiro escrito, planejando o tempo de fala e adequando a linguagem a situacao comunicativa, escuta, com atencao, apresentacoes de trabalhos realizadas por colegas, formulando perguntas pertinentes ao tema e solicitando esclarecimentos, e recupera as ideias principais em situacoes formais de escuta de exposicoes, apresentacoes e palestras. ef35lp20 ef35lp18 ef35lp19"
+  },
+  {
     "id": "4o-ano-matematica#1",
     "vol": "4o-ano-matematica",
     "n": 1,
@@ -6199,6 +10049,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "4º ano",
     "level": "fi",
     "text": "probabilidade: o que pode acontecer? probabilidade — eventos aleatorios do dia a dia: o que tem mais chance de acontecer? objetivo da aula ao final da aula, a crianca identifica, entre eventos aleatorios do dia a dia, aqueles que tem maior chance de acontecer, reconhece caracteristicas de resultados mais provaveis e registra os resultados de experimentos simples (dado, moeda, sorteio). ef04ma25"
+  },
+  {
+    "id": "4o-ano-matematica#6",
+    "vol": "4o-ano-matematica",
+    "n": 6,
+    "title": "Adição com reagrupamento até 10000",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "adicao com reagrupamento ate 10000 adicao com reagrupamento — somar numeros ate 10000 com o \"vai um\" objetivo da aula ao final da aula, a crianca resolve adicoes com numeros ate 10000 usando o reagrupamento (o \"vai um\"), explica por que o 10 de uma ordem vira 1 na ordem seguinte e confere o resultado estimando antes de calcular. ef04ma03"
+  },
+  {
+    "id": "4o-ano-matematica#7",
+    "vol": "4o-ano-matematica",
+    "n": 7,
+    "title": "Subtração com empréstimo até 10000",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "subtracao com emprestimo ate 10000 subtracao com emprestimo — tirar de numeros ate 10000, inclusive com zeros objetivo da aula ao final da aula, a crianca resolve subtracoes com numeros ate 10000 usando o emprestimo (inclusive emprestando atraves de zeros), explica o que muda na coluna vizinha quando se empresta e confere o resultado somando. ef04ma03"
+  },
+  {
+    "id": "4o-ano-matematica#8",
+    "vol": "4o-ano-matematica",
+    "n": 8,
+    "title": "Problemas de adição e subtração: juntar, tirar, comparar e completar",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "problemas de adicao e subtracao: juntar, tirar, comparar e completar problemas de adicao e subtracao — juntar, tirar, comparar e completar objetivo da aula ao final da aula, a crianca le um problema, decide se e de juntar, tirar, comparar ou completar, escolhe a operacao certa (adicao ou subtracao) e resolve com numeros ate 10000, explicando a sua escolha. ef04ma03"
+  },
+  {
+    "id": "4o-ano-matematica#9",
+    "vol": "4o-ano-matematica",
+    "n": 9,
+    "title": "Estimativa e arredondamento na adição e na subtração",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "estimativa e arredondamento na adicao e na subtracao estimativa e arredondamento — arredondar para a centena e para o milhar mais proximos antes de calcular objetivo da aula ao final da aula, a crianca arredonda numeros para a centena e para o milhar mais proximos, estima o resultado de adicoes e subtracoes antes de calcular e usa a estimativa para dizer se o resultado exato faz sentido. ef04ma03"
+  },
+  {
+    "id": "4o-ano-matematica#10",
+    "vol": "4o-ano-matematica",
+    "n": 10,
+    "title": "Propriedades da adição: a ordem não muda a soma",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "propriedades da adicao: a ordem nao muda a soma propriedades da adicao — comutativa e associativa: trocar a ordem e agrupar para calcular mais rapido objetivo da aula ao final da aula, a crianca usa as propriedades comutativa e associativa da adicao para calcular mais rapido, agrupa parcelas que formam dezenas e centenas exatas e explica por que a ordem das parcelas nao muda o resultado. ef04ma05"
+  },
+  {
+    "id": "4o-ano-matematica#11",
+    "vol": "4o-ano-matematica",
+    "n": 11,
+    "title": "Propriedade distributiva: multiplicar em dois pedaços",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "propriedade distributiva: multiplicar em dois pedacos propriedade distributiva da multiplicacao — decompor um fator para multiplicar em partes objetivo da aula ao final da aula, a crianca usa a propriedade distributiva para multiplicar decompondo um dos fatores (por exemplo, 7 × 24 = 7 × 20 + 7 × 4), representa a multiplicacao na malha retangular e explica por que somar as partes da o mesmo resultado. ef04ma05"
+  },
+  {
+    "id": "4o-ano-matematica#12",
+    "vol": "4o-ano-matematica",
+    "n": 12,
+    "title": "Multiplicação por 10, 100 e 1000",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "multiplicacao por 10, 100 e 1000 multiplicacao por 10, 100 e 1000 — o zero que entra e o valor que muda de casa objetivo da aula ao final da aula, a crianca multiplica numeros por 10, 100 e 1000, explica por que basta acrescentar zeros (cada algarismo muda uma casa para a esquerda) e usa essa ideia para calcular precos de pacotes e quantidades grandes. ef04ma06"
+  },
+  {
+    "id": "4o-ano-matematica#13",
+    "vol": "4o-ano-matematica",
+    "n": 13,
+    "title": "Divisão com resto: o que sobra e o que fazer com ele",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "divisao com resto: o que sobra e o que fazer com ele divisao com resto — repartir, ver o que sobra e interpretar o resto na situacao objetivo da aula ao final da aula, a crianca resolve divisoes com resto usando tampinhas e o algoritmo, sabe que o resto e sempre menor que o divisor e decide o que fazer com o resto na situacao (sobra, precisa de mais um grupo ou vira outra coisa). ef04ma07"
+  },
+  {
+    "id": "4o-ano-matematica#14",
+    "vol": "4o-ano-matematica",
+    "n": 14,
+    "title": "Estimar o quociente antes de dividir",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "estimar o quociente antes de dividir estimar o quociente — arredondar o dividendo para um multiplo do divisor antes de dividir objetivo da aula ao final da aula, a crianca estima o quociente de uma divisao arredondando o dividendo para um multiplo proximo do divisor, usa a estimativa para comecar o algoritmo e confere se o resultado exato ficou perto do estimado. ef04ma07"
+  },
+  {
+    "id": "4o-ano-matematica#15",
+    "vol": "4o-ano-matematica",
+    "n": 15,
+    "title": "Contagem e combinações: quantas possibilidades?",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "contagem e combinacoes: quantas possibilidades? problemas de contagem — combinar cada elemento de uma colecao com todos os da outra objetivo da aula ao final da aula, a crianca descobre quantas combinacoes sao possiveis ao juntar cada elemento de uma colecao com todos os elementos de outra, registra as possibilidades com desenho e diagrama de arvore e explica por que a contagem e uma multiplicacao. ef04ma08"
+  },
+  {
+    "id": "4o-ano-matematica#16",
+    "vol": "4o-ano-matematica",
+    "n": 16,
+    "title": "Múltiplos e sequências numéricas",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "multiplos e sequencias numericas multiplos e sequencias numericas — contar de tanto em tanto e achar o proximo termo objetivo da aula ao final da aula, a crianca identifica os multiplos de 2, 3, 5 e 10, reconhece a regularidade de uma sequencia formada por multiplos (de quanto em quanto ela anda) e completa a sequencia com os proximos termos. ef04ma11"
+  },
+  {
+    "id": "4o-ano-matematica#17",
+    "vol": "4o-ano-matematica",
+    "n": 17,
+    "title": "Padrões e sequências: descobrir a regra",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "padroes e sequencias: descobrir a regra padroes e sequencias — descobrir a regra de formacao e o termo que falta objetivo da aula ao final da aula, a crianca descobre a regra de formacao de uma sequencia (somar, subtrair, dobrar ou alternar), usa a regra para achar o termo que falta e cria a sua propria sequencia com uma regra clara. ef04ma11"
+  },
+  {
+    "id": "4o-ano-matematica#18",
+    "vol": "4o-ano-matematica",
+    "n": 18,
+    "title": "Números que deixam o mesmo resto",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "numeros que deixam o mesmo resto numeros que deixam o mesmo resto — investigar divisoes e agrupar pelos restos objetivo da aula ao final da aula, a crianca investiga divisoes por um mesmo numero, agrupa os numeros que deixam o mesmo resto e explica a regularidade que encontrou (por exemplo, os numeros que terminam no mesmo algarismo deixam o mesmo resto na divisao por 10). ef04ma12"
+  },
+  {
+    "id": "4o-ano-matematica#19",
+    "vol": "4o-ano-matematica",
+    "n": 19,
+    "title": "Operações inversas: conferir com a calculadora",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "operacoes inversas: conferir com a calculadora operacoes inversas — adicao e subtracao, multiplicacao e divisao como operacoes que se desfazem objetivo da aula ao final da aula, a crianca reconhece que adicao e subtracao sao operacoes inversas (assim como multiplicacao e divisao), usa a operacao inversa para conferir um calculo e para descobrir um numero desconhecido, com e sem a calculadora. ef04ma13"
+  },
+  {
+    "id": "4o-ano-matematica#20",
+    "vol": "4o-ano-matematica",
+    "n": 20,
+    "title": "A igualdade na balança: somar e subtrair dos dois lados",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "a igualdade na balanca: somar e subtrair dos dois lados relacao de igualdade — a igualdade se mantem quando se soma ou se subtrai o mesmo numero dos dois lados objetivo da aula ao final da aula, a crianca reconhece que uma igualdade continua verdadeira quando se adiciona ou se subtrai o mesmo numero dos dois lados, testa isso na balanca de pratos e completa igualdades mantendo o equilibrio. ef04ma14"
+  },
+  {
+    "id": "4o-ano-matematica#21",
+    "vol": "4o-ano-matematica",
+    "n": 21,
+    "title": "O número desconhecido na igualdade",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "o numero desconhecido na igualdade o numero desconhecido — determinar o valor que torna a igualdade verdadeira objetivo da aula ao final da aula, a crianca determina o numero desconhecido que torna verdadeira uma igualdade com as quatro operacoes, usa a operacao inversa para descobrir o valor e confere substituindo o numero encontrado na igualdade. ef04ma15"
+  },
+  {
+    "id": "4o-ano-matematica#22",
+    "vol": "4o-ano-matematica",
+    "n": 22,
+    "title": "Fração de uma quantidade: metade, terça parte e quarta parte",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "fracao de uma quantidade: metade, terca parte e quarta parte fracao de uma quantidade — quanto e 1/2, 1/3, 1/4, 1/5 e 1/10 de um numero objetivo da aula ao final da aula, a crianca calcula a fracao unitaria de uma quantidade dividindo o total pelo denominador (por exemplo, 1/4 de 36 e 36 ÷ 4 = 9), usa tampinhas e desenhos para repartir e resolve problemas de partilha com fracoes. ef04ma09"
+  },
+  {
+    "id": "4o-ano-matematica#23",
+    "vol": "4o-ano-matematica",
+    "n": 23,
+    "title": "Localização e deslocamento na malha quadriculada",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "localizacao e deslocamento na malha quadriculada localizacao e movimentacao — pontos de referencia, direcao e sentido na malha quadriculada e no mapa objetivo da aula ao final da aula, a crianca descreve deslocamentos e a localizacao de pessoas e de objetos no espaco, por meio de malhas quadriculadas e de mapas, empregando termos como direita e esquerda, frente e atras, mudancas de direcao e sentido, e usa pontos de referencia para explicar um caminho. ef04ma16"
+  },
+  {
+    "id": "4o-ano-matematica#24",
+    "vol": "4o-ano-matematica",
+    "n": 24,
+    "title": "Prismas e pirâmides: planificações e atributos",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "prismas e piramides: planificacoes e atributos figuras geometricas espaciais — prismas e piramides, suas planificacoes, faces, vertices e arestas objetivo da aula ao final da aula, a crianca associa prismas e piramides a suas planificacoes, analisa, nomeia e compara seus atributos (faces, vertices e arestas) e estabelece relacoes entre as representacoes planas e espaciais. ef04ma17"
+  },
+  {
+    "id": "4o-ano-matematica#25",
+    "vol": "4o-ano-matematica",
+    "n": 25,
+    "title": "Retas paralelas, perpendiculares e transversais",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "retas paralelas, perpendiculares e transversais retas paralelas, perpendiculares e transversais — as ruas do mapa e os cruzamentos objetivo da aula ao final da aula, a crianca descreve a localizacao de ruas e de objetos usando retas paralelas, perpendiculares e transversais, identifica interseccoes no mapa e explica a diferenca entre retas que nunca se encontram, retas que se cruzam em angulo reto e retas que cruzam outras retas. ef04ma16"
+  },
+  {
+    "id": "4o-ano-matematica#26",
+    "vol": "4o-ano-matematica",
+    "n": 26,
+    "title": "Ângulos retos e não retos",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "angulos retos e nao retos angulos retos e nao retos — reconhecer angulos em figuras poligonais com dobraduras e esquadro objetivo da aula ao final da aula, a crianca reconhece angulos retos e nao retos em figuras poligonais, usando dobraduras e o esquadro, e explica a diferenca entre um angulo reto (igual ao canto do quadrado) e um angulo nao reto (mais aberto ou mais fechado que o reto). ef04ma18"
+  },
+  {
+    "id": "4o-ano-matematica#27",
+    "vol": "4o-ano-matematica",
+    "n": 27,
+    "title": "Simetria de reflexão",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "simetria de reflexao simetria de reflexao — o espelho da figura e as figuras congruentes na malha quadriculada objetivo da aula ao final da aula, a crianca reconhece simetria de reflexao em figuras e em pares de figuras geometricas planas, identifica o eixo de simetria e utiliza a simetria para construir figuras congruentes, com o uso de malhas quadriculadas e de dobraduras. ef04ma19"
+  },
+  {
+    "id": "4o-ano-matematica#28",
+    "vol": "4o-ano-matematica",
+    "n": 28,
+    "title": "Medidas de comprimento: metro, centímetro e milímetro",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "medidas de comprimento: metro, centimetro e milimetro medidas de comprimento — metro, centimetro e milimetro, estimativa e instrumentos de medida objetivo da aula ao final da aula, a crianca mede e estima comprimentos com unidades padronizadas (metro, centimetro e milimetro), escolhe o instrumento adequado (regua, fita metrica, trena) e relaciona as unidades: 1 metro tem 100 centimetros e 1 centimetro tem 10 milimetros. ef04ma20"
+  },
+  {
+    "id": "4o-ano-matematica#29",
+    "vol": "4o-ano-matematica",
+    "n": 29,
+    "title": "Medidas de massa: quilograma e grama",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "medidas de massa: quilograma e grama medidas de massa — quilograma e grama, balanca, estimativa e comparacao de massas objetivo da aula ao final da aula, a crianca mede e estima massas com unidades padronizadas (quilograma e grama), usa a balanca para comparar e pesar objetos e relaciona as unidades: 1 quilograma tem 1000 gramas. ef04ma20"
+  },
+  {
+    "id": "4o-ano-matematica#30",
+    "vol": "4o-ano-matematica",
+    "n": 30,
+    "title": "Medidas de capacidade: litro e mililitro",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "medidas de capacidade: litro e mililitro medidas de capacidade — litro e mililitro, copos medidores e quantos copos cabem num litro objetivo da aula ao final da aula, a crianca mede e estima capacidades com unidades padronizadas (litro e mililitro), usa copos medidores e garrafas para comparar e relaciona as unidades: 1 litro tem 1000 mililitros. ef04ma20"
+  },
+  {
+    "id": "4o-ano-matematica#31",
+    "vol": "4o-ano-matematica",
+    "n": 31,
+    "title": "Medidas de tempo: horas, minutos e segundos",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "medidas de tempo: horas, minutos e segundos medidas de tempo — leitura de horas em relogios digitais e analogicos, duracao de eventos e relacoes entre horas, minutos e segundos objetivo da aula ao final da aula, a crianca le e registra medidas e intervalos de tempo em horas, minutos e segundos em situacoes do seu dia a dia, informa os horarios de inicio e termino de uma tarefa e calcula a sua duracao. ef04ma22"
+  },
+  {
+    "id": "4o-ano-matematica#32",
+    "vol": "4o-ano-matematica",
+    "n": 32,
+    "title": "Temperatura em graus Celsius",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "temperatura em graus celsius temperatura como grandeza — o grau celsius e a comparacao de temperaturas de diferentes regioes do brasil objetivo da aula ao final da aula, a crianca reconhece a temperatura como grandeza e o grau celsius como a unidade de medida a ela associada e utiliza o grau celsius para comparar temperaturas de diferentes regioes do brasil e discutir problemas relacionados ao aquecimento global. ef04ma23"
+  },
+  {
+    "id": "4o-ano-matematica#33",
+    "vol": "4o-ano-matematica",
+    "n": 33,
+    "title": "Temperaturas máxima e mínima: o gráfico do tempo",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "temperaturas maxima e minima: o grafico do tempo temperaturas maxima e minima diarias — registro e grafico de colunas com a variacao da temperatura objetivo da aula ao final da aula, a crianca registra as temperaturas maxima e minima diarias de uma semana, elabora um grafico de colunas com essas informacoes e le o grafico para dizer qual foi o dia mais quente, o mais frio e a variacao da temperatura. ef04ma24"
+  },
+  {
+    "id": "4o-ano-matematica#34",
+    "vol": "4o-ano-matematica",
+    "n": 34,
+    "title": "Dinheiro: compra, venda, troco e desconto",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "dinheiro: compra, venda, troco e desconto problemas com o sistema monetario — compra e venda, formas de pagamento, troco e desconto, consumo consciente objetivo da aula ao final da aula, a crianca resolve e elabora problemas que envolvem situacoes de compra e venda e formas de pagamento, utilizando termos como troco e desconto, e discute o consumo etico, consciente e responsavel. ef04ma25"
+  },
+  {
+    "id": "4o-ano-matematica#35",
+    "vol": "4o-ano-matematica",
+    "n": 35,
+    "title": "Probabilidade: a roleta das chances",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "probabilidade: a roleta das chances probabilidade — analise de chances na roleta: setores iguais e diferentes, previsao e registro de resultados objetivo da aula ao final da aula, a crianca identifica, entre eventos aleatorios do dia a dia, aqueles que tem maior chance de acontecer, reconhece caracteristicas de resultados mais provaveis (setores maiores, mais partes) e registra os resultados de experimentos com a roleta, sem utilizar fracoes. ef04ma26"
+  },
+  {
+    "id": "4o-ano-matematica#36",
+    "vol": "4o-ano-matematica",
+    "n": 36,
+    "title": "Tabelas simples e de dupla entrada: ler dados",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "tabelas simples e de dupla entrada: ler dados leitura e interpretacao de dados — tabelas simples e tabelas de dupla entrada objetivo da aula ao final da aula, a crianca analisa dados apresentados em tabelas simples ou de dupla entrada, com base em informacoes de diferentes areas do conhecimento, e produz um texto curto com a sintese da sua analise. ef04ma27"
+  },
+  {
+    "id": "4o-ano-matematica#37",
+    "vol": "4o-ano-matematica",
+    "n": 37,
+    "title": "Gráficos de colunas: ler e interpretar",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "graficos de colunas: ler e interpretar graficos de colunas — leitura, interpretacao e sintese de dados objetivo da aula ao final da aula, a crianca analisa dados apresentados em graficos de colunas, compara as alturas das colunas, identifica o maior e o menor valor e produz um texto curto com a sintese da sua analise. ef04ma27"
+  },
+  {
+    "id": "4o-ano-matematica#38",
+    "vol": "4o-ano-matematica",
+    "n": 38,
+    "title": "Gráficos pictóricos",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "graficos pictoricos graficos pictoricos — ler e interpretar dados representados por desenhos objetivo da aula ao final da aula, a crianca analisa dados apresentados em graficos pictoricos, usa a legenda para descobrir quanto vale cada desenho, compara as quantidades e produz um texto curto com a sintese da sua analise. ef04ma27"
+  },
+  {
+    "id": "4o-ano-matematica#39",
+    "vol": "4o-ano-matematica",
+    "n": 39,
+    "title": "Pesquisa na turma: coletar e organizar dados",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "pesquisa na turma: coletar e organizar dados pesquisa com a turma — coleta, classificacao e representacao de dados em tabelas e graficos de colunas objetivo da aula ao final da aula, a crianca realiza uma pesquisa com a turma envolvendo variaveis categoricas e numericas, organiza os dados coletados por meio de tabelas e graficos de colunas simples e apresenta os resultados para a turma. ef04ma28"
+  },
+  {
+    "id": "4o-ano-matematica#40",
+    "vol": "4o-ano-matematica",
+    "n": 40,
+    "title": "Variáveis categóricas e numéricas: o que os dados dizem",
+    "subject": "Matemática",
+    "yearLabel": "4º ano",
+    "level": "fi",
+    "text": "variaveis categoricas e numericas: o que os dados dizem variaveis categoricas e numericas — diferenciar os dois tipos de dados e organizar cada um no grafico certo objetivo da aula ao final da aula, a crianca diferencia variaveis categoricas (respostas em palavras, como cor preferida) de variaveis numericas (respostas em numeros, como numero de irmaos), organiza os dados coletados por meio de tabelas e graficos de colunas simples ou agrupadas e explica o que cada grafico mostra. ef04ma28"
   },
   {
     "id": "4o-ano-projeto-de-vida#1",
@@ -6299,6 +10499,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "5º ano",
     "level": "fi",
     "text": "a nossa exposicao: curadoria da turma curadoria e exposicao — escolher, organizar, etiquetar e apresentar os trabalhos do ano numa exposicao para outra turma, como curadores do proprio trabalho objetivo da aula ao final da aula, a crianca reconhece a exposicao como uma forma de mostrar arte — com escolha, ordem, etiqueta e visita guiada — participa da selecao e da montagem da exposicao da turma, escreve uma etiqueta curta para um trabalho explicando por que ele foi escolhido, e apresenta um trabalho para a turma visitante dizendo o que ele mostra e por que ele merece estar na exposicao. ef15ar05 ef15ar06 ef15ar07 ef15ar23 ef15ar25"
+  },
+  {
+    "id": "5o-ano-arte#6",
+    "vol": "5o-ano-arte",
+    "n": 6,
+    "title": "Xilogravura de cordel: o carimbo que conta uma história",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "xilogravura de cordel: o carimbo que conta uma historia xilogravura de cordel — criar um carimbo com matriz de isopor ou papelao, imprimir uma imagem e contar uma historia da cultura popular brasileira em uma folha so objetivo da aula ao final da aula, a crianca reconhece a xilogravura de cordel como uma forma de arte popular brasileira que conta historias com imagem e poucas palavras, cria uma matriz simples em isopor ou papelao com um desenho de traco forte, imprime a imagem com tinta e escreve uma frase curta que conta a historia da sua gravura. ef15ar01 ef15ar02 ef15ar03 ef15ar04"
+  },
+  {
+    "id": "5o-ano-arte#7",
+    "vol": "5o-ano-arte",
+    "n": 7,
+    "title": "Móbile: a escultura que dança com o vento",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "mobile: a escultura que danca com o vento mobile — construir uma escultura suspensa que se move com o vento, equilibrando formas coloridas num cabide ou numa vareta, e observar como o movimento muda a obra objetivo da aula ao final da aula, a crianca reconhece o mobile como uma escultura que se move com o vento, constroi em grupo um mobile equilibrado com formas coloridas suspensas, explica em uma frase por que o seu mobile fica equilibrado, e observa e descreve como o movimento muda a obra. ef15ar02 ef15ar04 ef15ar05 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#8",
+    "vol": "5o-ano-arte",
+    "n": 8,
+    "title": "Mosaico de papel: padrões que se repetem",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "mosaico de papel: padroes que se repetem mosaico — criar um painel com pedacinhos de papel colorido, repetindo um padrao geometrico, e comparar o seu mosaico com um mosaico da cultura popular brasileira objetivo da aula ao final da aula, a crianca reconhece o mosaico como uma forma de arte feita de pedacinhos repetidos, cria em grupo um painel de mosaico com um padrao geometrico escolhido, explica em uma frase qual e o padrao que se repete no seu mosaico, e compara o seu mosaico com um mosaico da cultura popular brasileira, dizendo uma semelhanca e uma diferenca. ef15ar02 ef15ar03 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "5o-ano-arte#9",
+    "vol": "5o-ano-arte",
+    "n": 9,
+    "title": "Pintura com pigmentos da terra: a cor que vem da natureza",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "pintura com pigmentos da terra: a cor que vem da natureza pintura com pigmentos naturais — pintar com terra, urucum, carvao e cafe, e comparar as cores da natureza com as cores da tinta comprada objetivo da aula ao final da aula, a crianca reconhece que as cores podem vir da natureza (terra, urucum, carvao, cafe) e nao so da tinta comprada, prepara pelo menos duas tintas naturais com agua e cola, pinta uma imagem com essas tintas, e compara as cores naturais com as cores da tinta comprada, dizendo uma semelhanca e uma diferenca. ef15ar02 ef15ar03 ef15ar04 ef15ar25"
+  },
+  {
+    "id": "5o-ano-arte#10",
+    "vol": "5o-ano-arte",
+    "n": 10,
+    "title": "Livro-objeto: o meu livro de artista",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "livro-objeto: o meu livro de artista livro-objeto — criar um livro de artista com dobras, janelas e abas, em que cada pagina e uma obra e o livro inteiro conta uma historia sem precisar de texto longo objetivo da aula ao final da aula, a crianca reconhece o livro de artista como uma forma de arte em que o formato faz parte da obra, cria um livro-objeto com pelo menos 4 paginas, usando dobra, janela ou aba, e apresenta o seu livro para um colega, explicando em uma frase o que cada pagina esconde ou revela. ef15ar01 ef15ar04 ef15ar05 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#11",
+    "vol": "5o-ano-arte",
+    "n": 11,
+    "title": "Desenho de observação: um objeto, bem de perto",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "desenho de observacao: um objeto, bem de perto desenho de observacao — desenhar um objeto do cotidiano bem de perto, olhando de verdade, e comparar o desenho com o objeto para ver o que o olhar encontrou objetivo da aula ao final da aula, a crianca reconhece o desenho de observacao como um jeito de olhar de verdade para um objeto, desenha um objeto do cotidiano bem de perto, com pelo menos tres detalhes observados (forma, sombra, textura ou marca), e compara o seu desenho com o objeto, dizendo um detalhe que so percebeu porque olhou demorado. ef15ar01 ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#12",
+    "vol": "5o-ano-arte",
+    "n": 12,
+    "title": "Mandala da natureza: arte efêmera com folhas e sementes",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "mandala da natureza: arte efemera com folhas e sementes arte efemera — montar uma mandala no chao do patio com folhas, sementes, flores, pedras e galhos, fotografar a obra com o celular do professor e ver a mandala se desfazer com o vento objetivo da aula ao final da aula, a crianca reconhece a arte efemera como uma arte que dura pouco e se desfaz, monta em grupo uma mandala no chao com materiais da natureza, seguindo um padrao circular, explica em uma frase qual e o padrao da sua mandala, e registra a obra com uma foto, dizendo o que vai ficar dela depois que o vento desfizer. ef15ar02 ef15ar04 ef15ar05 ef15ar26"
+  },
+  {
+    "id": "5o-ano-arte#13",
+    "vol": "5o-ano-arte",
+    "n": 13,
+    "title": "Escultura com material reciclado: o bicho que virou arte",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "escultura com material reciclado: o bicho que virou arte escultura com material reciclado — construir um bicho da cultura popular brasileira (onca, boto, tatu, arara) com garrafa pet, papelao, tampinha e jornal, e explicar por que escolheu cada material objetivo da aula ao final da aula, a crianca reconhece a escultura com material reciclado como uma forma de arte que transforma o descarte em obra, constroi em grupo um bicho da cultura popular brasileira com pelo menos tres materiais reciclados diferentes, e explica em uma frase por que escolheu cada material para cada parte do bicho. ef15ar04 ef15ar05 ef15ar06 ef15ar25"
+  },
+  {
+    "id": "5o-ano-arte#14",
+    "vol": "5o-ano-arte",
+    "n": 14,
+    "title": "Animação em stop motion: a massinha que se mexe",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "animacao em stop motion: a massinha que se mexe animacao em stop motion — criar um filme curtissimo com massinha de modelar, fotografando quadro por quadro com o celular do professor, e descobrir que o movimento nasce de muitas fotos paradas objetivo da aula ao final da aula, a crianca reconhece o stop motion como uma forma de animacao feita com muitas fotos paradas, cria em grupo uma animacao curtissima com massinha de modelar, movendo o personagem um pouco a cada foto, e explica em uma frase por que o personagem parece se mexer no filme, mesmo sendo feito de fotos paradas. ef15ar04 ef15ar05 ef15ar23 ef15ar26"
+  },
+  {
+    "id": "5o-ano-arte#15",
+    "vol": "5o-ano-arte",
+    "n": 15,
+    "title": "Vídeo curto de arte: o filme da turma",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "video curto de arte: o filme da turma video curto de arte — filmar com o celular do professor uma cena de 30 segundos em que a turma e a obra: o corpo, o movimento e o lugar viram filme, sem precisar de texto objetivo da aula ao final da aula, a crianca reconhece o video como uma forma de arte em que a camera escolhe o que mostrar, cria em grupo uma cena de 30 segundos filmada com o celular do professor, usando pelo menos dois enquadramentos diferentes (de perto e de longe), e explica em uma frase por que escolheu cada enquadramento para cada momento da cena. ef15ar04 ef15ar05 ef15ar23 ef15ar26"
+  },
+  {
+    "id": "5o-ano-arte#16",
+    "vol": "5o-ano-arte",
+    "n": 16,
+    "title": "Dança de roda: o coco e o samba de roda",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "danca de roda: o coco e o samba de roda danca de roda — conhecer o coco e o samba de roda, dancas de matrizes africanas do brasil, e dancar em roda, batendo palma e respondendo ao canto, com respeito e sem preconceito objetivo da aula ao final da aula, a crianca reconhece o coco e o samba de roda como dancas de matrizes africanas do brasil, danca em roda, batendo palma no ritmo e respondendo ao canto, e diz em uma frase de onde vem cada danca e por que a roda e importante para ela. ef15ar08 ef15ar11 ef15ar12 ef15ar24"
+  },
+  {
+    "id": "5o-ano-arte#17",
+    "vol": "5o-ano-arte",
+    "n": 17,
+    "title": "O corpo que dança: peso, leveza e pausa",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o corpo que danca: peso, leveza e pausa elementos do movimento dancado — experimentar peso, leveza e pausa no corpo, e criar uma sequencia curta de movimentos que conta uma historia sem palavras objetivo da aula ao final da aula, a crianca reconhece peso, leveza e pausa como elementos do movimento dancado, cria uma sequencia curta de movimentos com pelo menos um momento pesado, um momento leve e uma pausa, e apresenta a sequencia para a turma, explicando em uma frase por que escolheu cada qualidade de movimento. ef15ar09 ef15ar10 ef15ar11 ef15ar12"
+  },
+  {
+    "id": "5o-ano-arte#18",
+    "vol": "5o-ano-arte",
+    "n": 18,
+    "title": "Danças das regiões: carimbó e baião",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "dancas das regioes: carimbo e baiao dancas das regioes do brasil — conhecer o carimbo do para e o baiao do nordeste, dancar os dois ritmos e dizer o que muda no corpo quando o ritmo muda objetivo da aula ao final da aula, a crianca reconhece o carimbo e o baiao como dancas de regioes diferentes do brasil, danca os dois ritmos com os passos basicos, e diz em uma frase o que muda no corpo quando o ritmo muda — e de onde vem cada danca. ef15ar08 ef15ar10 ef15ar11 ef15ar24"
+  },
+  {
+    "id": "5o-ano-arte#19",
+    "vol": "5o-ano-arte",
+    "n": 19,
+    "title": "Criar uma coreografia em grupo: a dança com roteiro",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "criar uma coreografia em grupo: a danca com roteiro coreografia em grupo — criar uma danca com comeco, meio e fim, como um roteiro, usando os movimentos que a turma ja aprendeu, e apresentar para a turma objetivo da aula ao final da aula, a crianca reconhece a coreografia como uma danca com roteiro — comeco, meio e fim —, cria em grupo uma coreografia curta com pelo menos tres movimentos diferentes, usando o que aprendeu nas aulas de danca, e apresenta a coreografia para a turma, explicando em uma frase por que escolheu cada movimento para cada momento. ef15ar10 ef15ar11 ef15ar12 ef15ar23"
+  },
+  {
+    "id": "5o-ano-arte#20",
+    "vol": "5o-ano-arte",
+    "n": 20,
+    "title": "Dança de rua: o corpo que fala sem palavras",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "danca de rua: o corpo que fala sem palavras danca de rua — conhecer o hip-hop e o break como dancas da cidade, experimentar os movimentos basicos com respeito, e criar uma sequencia curta em grupo objetivo da aula ao final da aula, a crianca reconhece a danca de rua como uma danca da cidade, criada pelos jovens nas ruas, experimenta os movimentos basicos do hip-hop e do break com respeito, e cria em grupo uma sequencia curta, apresentando-a para a turma e dizendo em uma frase o que a danca de rua quer dizer. ef15ar08 ef15ar11 ef15ar12 ef15ar24"
+  },
+  {
+    "id": "5o-ano-arte#21",
+    "vol": "5o-ano-arte",
+    "n": 21,
+    "title": "A luz que pinta: vitral de papel celofane",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a luz que pinta: vitral de papel celofane vitral de papel celofane — criar um painel transparente com papel celofane colorido, pendurar na janela e observar como a luz do sol pinta o chao da sala com as cores do vitral objetivo da aula ao final da aula, a crianca reconhece o vitral como uma arte feita com luz e cor, cria em grupo um painel de vitral com papel celofane colorido, pendura o painel na janela e observa e descreve como a luz do sol muda as cores no chao da sala. ef15ar01 ef15ar02 ef15ar04 ef15ar05"
+  },
+  {
+    "id": "5o-ano-arte#22",
+    "vol": "5o-ano-arte",
+    "n": 22,
+    "title": "Desenho simétrico: o espelho da arte",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "desenho simetrico: o espelho da arte simetria no desenho — criar um desenho simetrico com dobra e tinta, como um espelho, e comparar o desenho simetrico com um desenho livre, dizendo o que a simetria muda na obra objetivo da aula ao final da aula, a crianca reconhece a simetria como um jeito de organizar o desenho — um lado e o espelho do outro —, cria um desenho simetrico com dobra e tinta, olha para o desenho e diz o que ele parece ser, e compara o desenho simetrico com um desenho livre, dizendo uma semelhanca e uma diferenca. ef15ar01 ef15ar02 ef15ar04 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#23",
+    "vol": "5o-ano-arte",
+    "n": 23,
+    "title": "O corpo é instrumento: percussão corporal",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o corpo e instrumento: percussao corporal percussao corporal — descobrir que o corpo faz som (palma, estalo, batida no peito, pe no chao, voz) e criar uma sequencia ritmica em grupo, sem nenhum instrumento objetivo da aula ao final da aula, a crianca reconhece o proprio corpo como fonte sonora, identifica pelo menos quatro sons corporais diferentes (palma, estalo, batida no peito, pe no chao, voz), cria em grupo uma sequencia ritmica curta usando so o corpo e apresenta a sequencia para a turma, mantendo o pulso junto com o grupo. ef15ar15 ef15ar14 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#24",
+    "vol": "5o-ano-arte",
+    "n": 24,
+    "title": "Alto, baixo, forte e fraco: altura e intensidade",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "alto, baixo, forte e fraco: altura e intensidade altura e intensidade — perceber a diferenca entre som agudo e som grave, som forte e som fraco, e usar essas diferencas para criar uma sequencia com contraste objetivo da aula ao final da aula, a crianca distingue som agudo de som grave e som forte de som fraco, identifica a altura e a intensidade de pelo menos quatro sons diferentes (do corpo, de objetos ou da voz) e cria em grupo uma sequencia curta com contraste — um trecho agudo e um trecho grave, um trecho forte e um trecho fraco — apresentando a sequencia e dizendo onde esta cada contraste. ef15ar14 ef15ar15 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#25",
+    "vol": "5o-ano-arte",
+    "n": 25,
+    "title": "Quem fez esse som? Timbre e fontes sonoras",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "quem fez esse som? timbre e fontes sonoras timbre e fontes sonoras — descobrir que cada som tem uma “cor” propria, adivinhar a fonte do som sem ver e classificar os sons em corpo, natureza e objetos objetivo da aula ao final da aula, a crianca reconhece que cada som tem um timbre — uma “cor” propria — adivinha a fonte de pelo menos quatro sons diferentes sem ver (de olhos fechados), classifica os sons em tres fontes (corpo, natureza e objetos) e cria em grupo um jogo de adivinhacao de sons para a turma jogar. ef15ar14 ef15ar15 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#26",
+    "vol": "5o-ano-arte",
+    "n": 26,
+    "title": "O pulso da música: ritmo e andamento",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o pulso da musica: ritmo e andamento ritmo e andamento — sentir o pulso da musica no corpo, andar no tempo, acelerar e desacelerar juntos, e criar uma sequencia ritmica que muda de andamento objetivo da aula ao final da aula, a crianca reconhece o pulso como o tempo que se repete por baixo da musica, anda e bate palma no pulso junto com o grupo, distingue andamento devagar de andamento rapido e cria em grupo uma sequencia ritmica curta que muda de andamento no meio, apresentando a sequencia e dizendo onde o andamento mudou. ef15ar14 ef15ar17 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#27",
+    "vol": "5o-ano-arte",
+    "n": 27,
+    "title": "Música das matrizes: sons indígenas e afro-brasileiros",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "musica das matrizes: sons indigenas e afro-brasileiros musica das matrizes indigenas e africanas — ouvir, reconhecer e recriar ritmos e sons de matriz indigena e afro-brasileira, com respeito e sem estereotipo objetivo da aula ao final da aula, a crianca reconhece que a musica brasileira nasce de matrizes indigenas, africanas e europeias, ouve e compara um canto de matriz indigena e um ritmo de matriz afro-brasileira dizendo uma semelhanca e uma diferenca, identifica pelo menos dois instrumentos de cada matriz e recria em grupo um ritmo afro-brasileiro com objetos da sala, apresentando o ritmo e dizendo de onde ele vem. ef15ar13 ef15ar25 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#28",
+    "vol": "5o-ano-arte",
+    "n": 28,
+    "title": "Gêneros da música brasileira: samba, forró e frevo",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "generos da musica brasileira: samba, forro e frevo generos da musica brasileira — ouvir samba, forro e frevo, comparar os tres generos e dizer onde cada um se ouve e para que serve objetivo da aula ao final da aula, a crianca reconhece samba, forro e frevo como tres generos da musica brasileira, ouve os tres e compara dizendo uma semelhanca e uma diferenca entre eles, identifica pelo menos um instrumento tipico de cada genero e monta em grupo o cartao de um genero, com o nome, os instrumentos e onde ele se ouve. ef15ar13 ef15ar25 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#29",
+    "vol": "5o-ano-arte",
+    "n": 29,
+    "title": "Desenhar o som: partitura criativa",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "desenhar o som: partitura criativa partitura criativa — registrar sons com desenhos (linha longa, bolinha, desenho alto e baixo) para que outro grupo consiga tocar o que foi desenhado objetivo da aula ao final da aula, a crianca reconhece que o som pode ser registrado com desenhos, cria uma partitura criativa de uma sequencia de 8 sons usando pelo menos tres simbolos diferentes (longo/curto, agudo/grave, forte/fraco) e troca a partitura com outro grupo, que toca a sequencia so olhando para o desenho. ef15ar16 ef15ar14 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#30",
+    "vol": "5o-ano-arte",
+    "n": 30,
+    "title": "Orquestra de objetos: construir instrumentos",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "orquestra de objetos: construir instrumentos construir instrumentos musicais com material reaproveitado — chocalho, tambor e reco-reco — e tocar em grupo uma sequencia ja criada pela turma objetivo da aula ao final da aula, a crianca reconhece que instrumentos musicais podem ser construidos com material reaproveitado, constroi em grupo pelo menos um instrumento (chocalho, tambor ou reco-reco) com som claro e distinto, toca em grupo uma sequencia ja criada pela turma usando os instrumentos construidos e diz, em uma frase, de que material o instrumento foi feito e que som ele faz. ef15ar15 ef15ar17 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#31",
+    "vol": "5o-ano-arte",
+    "n": 31,
+    "title": "A música fora do palco: jingle, desenho e cinema",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a musica fora do palco: jingle, desenho e cinema a funcao da musica na vida cotidiana — ouvir jingles, musicas de desenho animado e de cinema, perceber o que a musica faz com quem ouve e criar um jingle curto para um produto inventado da escola objetivo da aula ao final da aula, a crianca reconhece que a musica tem funcoes na vida cotidiana — vender, marcar, emocionar — ouve um jingle, uma musica de desenho animado e uma musica de cinema e diz o que cada uma faz com quem ouve, e cria em grupo um jingle curto de 2 versos para um produto inventado da escola, apresentando o jingle e dizendo por que escolheu aquele ritmo e aquelas palavras. ef15ar13 ef15ar23 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#32",
+    "vol": "5o-ano-arte",
+    "n": 32,
+    "title": "Teatro no dia a dia: teatralidades da vida cotidiana",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "teatro no dia a dia: teatralidades da vida cotidiana teatralidades da vida cotidiana — perceber que o teatro esta na feira, no ponto de onibus, na sala de aula, e encenar uma cena do dia a dia com exagero objetivo da aula ao final da aula, a crianca reconhece teatralidades na vida cotidiana — gestos, vozes e personagens do dia a dia — identifica pelo menos tres situacoes do cotidiano que tem elementos teatrais (uma voz diferente, um gesto exagerado, um personagem) e encena em grupo uma cena curta do dia a dia, com exagero, apresentando a cena e dizendo onde estava o teatro nela. ef15ar19 ef15ar18 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#33",
+    "vol": "5o-ano-arte",
+    "n": 33,
+    "title": "Faz de conta: imitar e trocar de lugar",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "faz de conta: imitar e trocar de lugar faz de conta — imitar, ressignificar objetos e experimentar-se no lugar do outro, compondo e encenando acontecimentos cenicos curtos objetivo da aula ao final da aula, a crianca experimenta a imitacao e o faz de conta com intencao, ressignifica pelo menos dois objetos do dia a dia (uma vassoura vira cavalo, uma caixa vira carro) explicando a transformacao, compoe em grupo uma cena curta em que cada um esta no lugar do outro e apresenta a cena dizendo o que mudou quando trocou de lugar. ef15ar21 ef15ar20 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#34",
+    "vol": "5o-ano-arte",
+    "n": 34,
+    "title": "A voz do personagem: entonação e ritmo da fala",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a voz do personagem: entonacao e ritmo da fala a voz do personagem — usar entonacao, volume e ritmo da fala para criar um personagem que se reconhece so pela voz, e apresentar uma fala curta com a voz do personagem objetivo da aula ao final da aula, a crianca reconhece que a voz cria personagem — com entonacao, volume e ritmo da fala — diz a mesma frase de pelo menos tres jeitos diferentes (alegre, bravo, com medo, devagar, rapido), cria em grupo a voz de um personagem e apresenta uma fala curta de 1 minuto com a voz do personagem, dizendo por que escolheu aquela voz para aquele personagem. ef15ar22 ef15ar19 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#35",
+    "vol": "5o-ano-arte",
+    "n": 35,
+    "title": "O corpo do personagem: gesto, andar e postura",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o corpo do personagem: gesto, andar e postura o corpo do personagem — criar um personagem com gesto, andar e postura, sem falar, e apresentar uma cena muda em que a plateia adivinha quem e o personagem so pelo corpo objetivo da aula ao final da aula, a crianca reconhece que o corpo cria personagem — com gesto, andar e postura — experimenta pelo menos tres andares diferentes (de velho, de crianca, de rei, de preguicoso) e cria em grupo um personagem com corpo proprio, apresentando uma cena muda de 1 minuto em que a plateia adivinha quem e o personagem so pelo corpo, dizendo por que escolheu aquele gesto e aquele andar. ef15ar22 ef15ar20 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#36",
+    "vol": "5o-ano-arte",
+    "n": 36,
+    "title": "Teatro de objetos: o objeto vira personagem",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "teatro de objetos: o objeto vira personagem teatro de objetos — transformar objetos do dia a dia em personagens, dar voz e gesto ao objeto e encenar um dialogo curto entre dois objetos-personagens objetivo da aula ao final da aula, a crianca reconhece o teatro de objetos como uma forma de teatro em que o objeto e o personagem, cria em grupo um objeto-personagem com nome, voz e um gesto proprio, e encena um dialogo curto de 2 minutos entre dois objetos-personagens, apresentando a cena e dizendo o que cada objeto quer. ef15ar20 ef15ar21 ef15ar23"
+  },
+  {
+    "id": "5o-ano-arte#37",
+    "vol": "5o-ano-arte",
+    "n": 37,
+    "title": "Improviso: cena sem roteiro",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "improviso: cena sem roteiro improviso teatral — criar uma cena na hora, sem roteiro, a partir de tres palavras da plateia, ouvindo o colega e aceitando a ideia do outro objetivo da aula ao final da aula, a crianca reconhece o improviso como uma forma de teatro sem roteiro, aceita a ideia do colega e continua a cena com “sim, e...” em vez de bloquear, e improvisa em grupo uma cena de 1 minuto a partir de tres palavras da plateia, com comeco, meio e fim, apresentando a cena e dizendo o que foi mais dificil: inventar na hora ou ouvir o colega. ef15ar20 ef15ar21 ef15ar06"
+  },
+  {
+    "id": "5o-ano-arte#38",
+    "vol": "5o-ano-arte",
+    "n": 38,
+    "title": "O figurino conta a história",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o figurino conta a historia figurino teatral — criar um figurino com material reciclado que diga quem e o personagem antes dele falar, e apresentar o personagem so pelo figurino objetivo da aula ao final da aula, a crianca reconhece o figurino como uma parte do teatro que conta quem e o personagem, cria em grupo um figurino simples com material reciclado para um personagem ja conhecido da turma, e apresenta o personagem vestindo o figurino, dizendo em uma frase o que cada peca do figurino conta sobre ele. ef15ar22 ef15ar20 ef15ar04"
+  },
+  {
+    "id": "5o-ano-arte#39",
+    "vol": "5o-ano-arte",
+    "n": 39,
+    "title": "Teatro lambe-lambe: uma peça numa caixa",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "teatro lambe-lambe: uma peca numa caixa teatro lambe-lambe — montar uma peca em miniatura dentro de uma caixa, com bonecos pequenos e luz, e apresentar para um espectador de cada vez objetivo da aula ao final da aula, a crianca reconhece o teatro lambe-lambe como uma forma de teatro em miniatura, dentro de uma caixa, monta em grupo uma caixinha de teatro com cenario, bonecos pequenos e luz, e apresenta uma cena de 1 minuto para um espectador de cada vez, dizendo por que escolheu aquele cenario e aqueles bonecos. ef15ar18 ef15ar20 ef15ar23"
+  },
+  {
+    "id": "5o-ano-arte#40",
+    "vol": "5o-ano-arte",
+    "n": 40,
+    "title": "A nossa peça: música e teatro juntos",
+    "subject": "Arte",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a nossa peca: musica e teatro juntos a nossa peca — montar uma cena completa de 3 minutos juntando musica e teatro: personagens com voz, corpo e figurino, sons com o corpo e com os instrumentos construidos, e apresentar para outra turma objetivo da aula ao final da aula, a crianca reconhece que musica e teatro contam uma historia juntos, participa da montagem de uma cena completa de 3 minutos juntando personagens (voz, corpo e figurino), sons (corpo e instrumentos construidos) e cenario, e apresenta a peca para outra turma ou para a propria turma, dizendo em uma frase o que a musica faz na cena e o que o teatro faz na cena. ef15ar23 ef15ar17 ef15ar20 ef15ar06"
   },
   {
     "id": "5o-ano-ciencias#1",
@@ -6701,6 +11251,356 @@ PACK_DATA.searchIndex = [
     "text": "interpretacao avancada: ler nas entrelinhas interpretacao avancada: ler nas entrelinhas — inferir informacoes implicitas, inferir o sentido de palavras desconhecidas e identificar a polissemia objetivo da aula ao final da aula, a crianca infere informacoes implicitas em um texto, infere o sentido de palavras desconhecidas pelo contexto, identifica a ideia central e reconhece a polissemia de palavras em contextos diferentes. ef35lp04 ef35lp05 ef35lp03 ef05lp02"
   },
   {
+    "id": "5o-ano-lingua-portuguesa#6",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 6,
+    "title": "O conto etiológico: a lenda do guaraná",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o conto etiologico: a lenda do guarana o conto etiologico — ler “a lenda do guarana” e descobrir como uma historia explica a origem de uma coisa da natureza objetivo da aula ao final da aula, a crianca le e compreende um conto etiologico, identifica cenario, personagem central, conflito gerador e resolucao, diferencia narrativas em primeira e terceira pessoa e conta a origem de uma coisa da natureza com as palavras dela. ef35lp21 ef35lp29 ef35lp03"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#7",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 7,
+    "title": "O poema: rima, verso e estrofe",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o poema: rima, verso e estrofe o poema: rima, verso e estrofe — ler poemas, reconhecer rimas, versos, estrofes e refrao e perceber o efeito de sentido do som objetivo da aula ao final da aula, a crianca le e compreende poemas, identifica versos, estrofes, rimas e refrao, aprecia poemas visuais e concretos observando o efeito do formato na pagina e explica o efeito de sentido de uma rima ou de um som repetido. ef35lp23 ef35lp27 ef15lp17"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#8",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 8,
+    "title": "Declamar poemas: a voz do poema",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "declamar poemas: a voz do poema declamar poemas: a voz do poema — declamar com entonacao, postura e interpretacao, percebendo metaforas e recursos sonoros objetivo da aula ao final da aula, a crianca declama um poema com entonacao, postura e interpretacao adequadas, identifica efeitos de sentido de recursos ritmicos e sonoros e de metaforas e escuta a declamacao dos colegas com atencao. ef35lp28 ef35lp31 ef35lp23"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#9",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 9,
+    "title": "A notícia: manchete, lide e corpo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a noticia: manchete, lide e corpo a noticia: manchete, lide e corpo — ler noticias, identificar a funcao social do jornal, localizar informacoes explicitas e separar fato de opiniao objetivo da aula ao final da aula, a crianca le e compreende noticias, identifica a funcao social de textos que circulam nas midias, localiza informacoes explicitas, identifica manchete, lide e corpo e separa fato de opiniao em uma noticia. ef35lp16 ef15lp01 ef15lp03"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#10",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 10,
+    "title": "O texto instrucional: regras de jogo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o texto instrucional: regras de jogo o texto instrucional: regras de jogo — ler e seguir instrucoes, identificar a finalidade do texto e escrever as regras de um jogo da turma objetivo da aula ao final da aula, a crianca le e compreende, com autonomia, textos instrucionais de regras de jogo, localiza informacoes explicitas, planeja o texto que vai produzir considerando a situacao comunicativa e escreve as regras de um jogo com passos claros e numerados. ef05lp09 ef15lp03 ef15lp05"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#11",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 11,
+    "title": "Cartum, piada e anedota: o humor que se lê",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "cartum, piada e anedota: o humor que se le cartum, piada e anedota: o humor que se le — ler textos de humor, perceber o efeito de sentido dos recursos grafico-visuais e entender por que a piada faz rir objetivo da aula ao final da aula, a crianca le e compreende, com autonomia, anedotas, piadas e cartuns, identifica o efeito de sentido dos recursos expressivos grafico-visuais em textos multissemioticos, identifica a ideia central do texto e registra uma piada ou anedota com as palavras dela. ef05lp10 ef15lp04 ef35lp03"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#12",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 12,
+    "title": "História em quadrinhos: ler com os olhos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "historia em quadrinhos: ler com os olhos historia em quadrinhos: ler com os olhos — ler hqs, relacionar texto verbal e ilustracoes, identificar baloes, onomatopeias e a ordem dos quadros objetivo da aula ao final da aula, a crianca le e compreende uma historia em quadrinhos, relaciona o texto verbal as ilustracoes e a outros recursos graficos, identifica o efeito de sentido dos recursos grafico-visuais e explica como os baloes, as onomatopeias e a ordem dos quadros contam a historia. ef15lp14 ef15lp18 ef15lp04"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#13",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 13,
+    "title": "Mitos gregos: heróis, deuses e origens",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "mitos gregos: herois, deuses e origens mitos gregos: herois, deuses e origens — ler um mito grego, estabelecer expectativas antes da leitura e identificar cenario, personagem central, conflito e resolucao objetivo da aula ao final da aula, a crianca estabelece expectativas em relacao ao texto que vai ler, le e compreende, de forma autonoma, um mito grego, identifica cenario, personagem central, conflito gerador e resolucao e conta o mito com as palavras dela. ef15lp02 ef35lp21 ef35lp29"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#14",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 14,
+    "title": "O conto de mistério: seguir as pistas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o conto de misterio: seguir as pistas o conto de misterio: seguir as pistas — ler um conto de misterio, inferir informacoes implicitas e identificar cenario, personagens, enredo e narrador objetivo da aula ao final da aula, a crianca le e compreende, de forma autonoma, um conto de misterio, infere informacoes implicitas com as pistas do texto, identifica os elementos da estrutura narrativa (enredo, tempo, espaco, personagens, narrador) e escreve o final de um misterio com as palavras dela. ef35lp21 ef35lp04 ef35lp26"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#15",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 15,
+    "title": "O texto dramático: ler para encenar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o texto dramatico: ler para encenar o texto dramatico: ler para encenar — ler uma peca curta, identificar dialogos, marcadores de fala e de cena e encenar com entonacao objetivo da aula ao final da aula, a crianca identifica as funcoes do texto dramatico e sua organizacao por meio de dialogos entre personagens e marcadores das falas e de cena, percebe dialogos em textos narrativos observando o efeito de sentido de verbos de enunciacao e encena uma peca curta com entonacao e postura. ef35lp24 ef35lp22 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#16",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 16,
+    "title": "Discurso direto e indireto: quem disse o quê",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "discurso direto e indireto: quem disse o que discurso direto e indireto: quem disse o que — diferenciar as duas formas, transformar falas e usar aspas, dois-pontos e travessao objetivo da aula ao final da aula, a crianca diferencia discurso direto e indireto, determina o efeito de sentido de verbos de enunciacao, transforma falas do discurso direto para o indireto (e o contrario) e usa aspas, dois-pontos e travessao na escrita das falas. ef35lp30 ef35lp22 ef05lp04"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#17",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 17,
+    "title": "Os verbos: presente, passado e futuro",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "os verbos: presente, passado e futuro os verbos: presente, passado e futuro — identificar a expressao de tempo nos verbos do indicativo, flexionar verbos em concordancia com o sujeito e usar marcadores de tempo na narrativa objetivo da aula ao final da aula, a crianca identifica a expressao de presente, passado e futuro em tempos verbais do modo indicativo, flexiona verbos em concordancia com pronomes pessoais e nomes sujeitos da oracao e cria uma narrativa curta usando marcadores de tempo, espaco e fala de personagens. ef05lp05 ef05lp06 ef35lp25"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#18",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 18,
+    "title": "Acentuação: oxítonas, paroxítonas e proparoxítonas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "acentuacao: oxitonas, paroxitonas e proparoxitonas acentuacao: oxitonas, paroxitonas e proparoxitonas — separar silabas, achar a silaba tonica e acentuar corretamente objetivo da aula ao final da aula, a crianca acentua corretamente palavras oxitonas, paroxitonas e proparoxitonas, grafa palavras utilizando regras de correspondencia fonema-grafema e explica por que uma palavra leva acento e outra nao. ef05lp03 ef05lp01"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#19",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 19,
+    "title": "Formação de palavras: primitivas, derivadas e compostas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "formacao de palavras: primitivas, derivadas e compostas formacao de palavras: primitivas, derivadas e compostas — diferenciar palavras primitivas, derivadas e compostas e derivadas por prefixo e sufixo objetivo da aula ao final da aula, a crianca diferencia palavras primitivas, derivadas e compostas, identifica derivadas por adicao de prefixo e de sufixo, recorre ao dicionario para esclarecer duvidas sobre a escrita de palavras e cria palavras novas com prefixos e sufixos. ef05lp08 ef05lp01 ef35lp12"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#20",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 20,
+    "title": "Ortografia: os porquês, -AM e -ÃO",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "ortografia: os porques, -am e -ao ortografia: os porques, -am e -ao — distinguir os 4 porques, diferenciar as terminacoes -am e -ao nos verbos e memorizar a grafia de palavras de uso frequente objetivo da aula ao final da aula, a crianca distingue os 4 porques (por que, por que, porque, porque), diferencia as terminacoes -am e -ao em verbos na 3a pessoa, memoriza a grafia de palavras de uso frequente com relacoes irregulares e revisa um texto corrigindo esses casos. ef05lp01 ef35lp13 ef35lp12"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#21",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 21,
+    "title": "O verbete de dicionário: consultar para escrever",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o verbete de dicionario: consultar para escrever o verbete de dicionario: consultar para escrever — ler verbetes, localizar informacoes explicitas e pesquisar palavras em meios impressos e digitais objetivo da aula ao final da aula, a crianca recorre ao dicionario para esclarecer duvidas sobre a escrita de palavras, le e compreende verbetes localizando informacoes explicitas e pesquisa e seleciona informacoes sobre palavras em meios impressos ou digitais. ef35lp12 ef15lp03 ef35lp17"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#22",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 22,
+    "title": "Escuta e exposição oral: o telejornal da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "escuta e exposicao oral: o telejornal da turma escuta e exposicao oral: o telejornal da turma — escutar apresentacoes com atencao, recuperar as ideias principais e expor uma pesquisa com roteiro e recursos multimodais objetivo da aula ao final da aula, a crianca escuta, com atencao, apresentacoes de trabalhos realizadas por colegas, formulando perguntas pertinentes ao tema, recupera as ideias principais em situacoes formais de escuta e expoe um trabalho ou pesquisa em sala de aula, com apoio em recursos multimodais, orientando-se por roteiro escrito e adequando a linguagem a situacao comunicativa. ef35lp18 ef35lp19 ef35lp20 ef15lp10"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#23",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 23,
+    "title": "O conto etiológico: por que as coisas são como são",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o conto etiologico: por que as coisas sao como sao o conto etiologico — ler um conto que explica a origem de algo da natureza e escrever um conto etiologico inventado pela turma objetivo da aula ao final da aula, a crianca le e compreende um conto etiologico, identifica a explicacao que ele da para um fato da natureza e produz um conto etiologico com personagens, enredo, tempo, espaco e um desfecho que explica a origem de algo. ef35lp25 ef35lp26 ef15lp05"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#24",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 24,
+    "title": "O poema visual: a palavra desenhada",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o poema visual: a palavra desenhada o poema visual — ler poemas visuais, perceber como a forma das palavras e das letras ajuda a dizer o sentido e criar um poema visual objetivo da aula ao final da aula, a crianca le e aprecia poemas visuais, observa como a forma, o tamanho e a posicao das palavras criam sentido e produz um poema visual em que a forma do texto dialoga com o tema. ef35lp23 ef05lp28 ef15lp15"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#25",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 25,
+    "title": "O poema com rima e ritmo: escrever e declamar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o poema com rima e ritmo: escrever e declamar o poema com rima e ritmo — ler poemas, perceber rimas e ritmo, escrever um poema com rimas e declama-lo em voz alta objetivo da aula ao final da aula, a crianca le poemas com fluencia, identifica rimas e ritmo, produz um poema curto com rimas e declama o poema em voz alta, com tom de voz audivel, boa articulacao e ritmo adequado. ef35lp23 ef35lp01 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#26",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 26,
+    "title": "O texto instrucional: as regras do nosso jogo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o texto instrucional: as regras do nosso jogo o texto instrucional — ler regras de jogo, perceber a estrutura do texto instrucional e escrever as regras de um jogo inventado pela turma objetivo da aula ao final da aula, a crianca le e compreende textos instrucionais de regras de jogo, identifica a estrutura do genero (material, objetivo, passos) e planeja e produz, com autonomia, as regras de um jogo inventado, com passos numerados e linguagem clara. ef05lp12 ef05lp09 ef15lp05"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#27",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 27,
+    "title": "O conto de mistério: pistas, suspense e desfecho",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o conto de misterio: pistas, suspense e desfecho o conto de misterio — ler um conto de misterio, perceber as pistas e o suspense e escrever um conto de misterio com desfecho surpreendente objetivo da aula ao final da aula, a crianca le e compreende um conto de misterio, identifica as pistas e o suspense, percebe os dialogos e os verbos de enunciacao e produz um conto de misterio com personagens, pistas, suspense e um desfecho surpreendente. ef35lp25 ef35lp22 ef35lp26"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#28",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 28,
+    "title": "O verbete de dicionário: o dicionário da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o verbete de dicionario: o dicionario da turma o verbete de dicionario — ler verbetes, perceber a estrutura (palavra, classe, significado, exemplo) e criar verbetes para o dicionario da turma objetivo da aula ao final da aula, a crianca le e compreende verbetes de dicionario, identifica a estrutura, as informacoes gramaticais e as informacoes semanticas e planeja e produz, com certa autonomia, verbetes de dicionario para o dicionario da turma. ef05lp25 ef05lp22 ef15lp05"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#29",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 29,
+    "title": "O texto dramático: escrever e encenar uma cena",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o texto dramatico: escrever e encenar uma cena o texto dramatico — ler uma cena de teatro, perceber dialogos e marcadores de fala e de cena e escrever e encenar uma cena curta objetivo da aula ao final da aula, a crianca le e compreende um texto dramatico, identifica as funcoes do texto dramatico e a sua organizacao por meio de dialogos e marcadores das falas e de cena e escreve e encena uma cena curta, com dialogos, marcadores de cena e verbos de enunciacao. ef35lp24 ef35lp22 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#30",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 30,
+    "title": "O mito grego recontado: contar o mito com as próprias palavras",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o mito grego recontado: contar o mito com as proprias palavras o mito grego recontado — ouvir um mito grego, perceber a sua estrutura e reconta-lo oralmente e por escrito com as proprias palavras objetivo da aula ao final da aula, a crianca ouve e compreende um mito grego, identifica cenario, personagens e enredo e reconta o mito oralmente e por escrito, com as proprias palavras, mantendo o comeco, o meio e o fim. ef15lp19 ef35lp26 ef15lp16"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#31",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 31,
+    "title": "A história em quadrinhos: balões, onomatopeias e quadros",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a historia em quadrinhos: baloes, onomatopeias e quadros a historia em quadrinhos — ler hqs, perceber baloes, onomatopeias e a relacao entre imagem e palavra e criar uma hq curta objetivo da aula ao final da aula, a crianca le e compreende historias em quadrinhos, relacionando imagens e palavras e interpretando baloes, letras e onomatopeias, e cria uma hq curta, com quadros, baloes de fala e onomatopeias, planejando a historia antes de desenhar. ef15lp14 ef35lp25 ef15lp05"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#32",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 32,
+    "title": "A carta pessoal: escrever para quem a gente gosta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a carta pessoal: escrever para quem a gente gosta a carta pessoal — ler uma carta, perceber a sua estrutura (data, saudacao, corpo, despedida, assinatura) e escrever uma carta para alguem da familia objetivo da aula ao final da aula, a crianca le e compreende uma carta pessoal, identifica a funcao social do texto e a sua estrutura (data, saudacao, corpo, despedida, assinatura) e produz uma carta pessoal, com destinatario, assunto e despedida adequados a situacao comunicativa. ef15lp01 ef15lp05 ef35lp07"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#33",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 33,
+    "title": "O cartaz da escola: poucas palavras, muita ideia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o cartaz da escola: poucas palavras, muita ideia o cartaz da escola — ler cartazes, perceber a funcao social e a linguagem curta e criar um cartaz para a escola objetivo da aula ao final da aula, a crianca le e compreende cartazes, identifica a funcao social do texto e as suas caracteristicas (titulo chamativo, texto curto, imagem) e produz um cartaz para a escola, organizando o texto em unidades de sentido e usando pontuacao e concordancia adequadas. ef15lp01 ef35lp09 ef05lp26"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#34",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 34,
+    "title": "A entrevista oral: perguntar, escutar, anotar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a entrevista oral: perguntar, escutar, anotar a entrevista oral — preparar perguntas, entrevistar um convidado da escola e anotar as respostas objetivo da aula ao final da aula, a crianca identifica as caracteristicas da entrevista como genero do discurso oral, prepara perguntas pertinentes, escuta com atencao as falas do entrevistado e formula perguntas de esclarecimento, expressando-se com clareza. ef35lp10 ef15lp10 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#35",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 35,
+    "title": "O seminário: apresentar um tema em grupo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o seminario: apresentar um tema em grupo o seminario — pesquisar um tema, organizar a apresentacao com roteiro e apoio visual e expor o trabalho para a turma objetivo da aula ao final da aula, a crianca pesquisa um tema em fontes impressas ou digitais, organiza a apresentacao com roteiro escrito e apoio visual, expoe o trabalho em sala de aula planejando o tempo de fala e escuta as apresentacoes dos colegas, formulando perguntas pertinentes. ef35lp20 ef35lp18 ef35lp19"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#36",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 36,
+    "title": "A resenha do livro: apresentar e avaliar o que li",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a resenha do livro: apresentar e avaliar o que li a resenha do livro — ler um livro, apresentar o que ele conta e avaliar o que achou, com a formatacao propria da resenha objetivo da aula ao final da aula, a crianca le um livro de literatura infantil, identifica e reproduz a formatacao propria da resenha (apresentacao e avaliacao do produto) e planeja e produz uma resenha em audio, apresentando o livro e avaliando o que achou, com motivos. ef05lp14 ef05lp13 ef35lp21"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#37",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 37,
+    "title": "O diário pessoal: escrever o dia, ler um trecho",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o diario pessoal: escrever o dia, ler um trecho o diario pessoal — ler trechos de diario, perceber a escrita intima e datada e escrever no diario, com data e assunto do dia objetivo da aula ao final da aula, a crianca le trechos de diario, identifica a funcao social do texto e a sua estrutura (data, relato do dia, sentimento) e produz um texto de diario pessoal, organizando o texto em unidades de sentido e usando pontuacao e concordancia adequadas. ef15lp01 ef35lp09 ef35lp07"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#38",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 38,
+    "title": "O relato de experiência: contar por escrito algo que eu vivi",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o relato de experiencia: contar por escrito algo que eu vivi o relato de experiencia — escolher uma experiencia vivida, conta-la por escrito com comeco, meio e fim e compartilha-la em voz alta objetivo da aula ao final da aula, a crianca escolhe uma experiencia vivida, produz um relato por escrito, organizando o texto em paragrafos e usando conhecimentos linguisticos e gramaticais, e compartilha o relato em voz alta, com clareza e ritmo adequado. ef35lp09 ef35lp07 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#39",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 39,
+    "title": "A contação de histórias: contar com voz, gesto e ritmo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a contacao de historias: contar com voz, gesto e ritmo a contacao de historias — escolher uma historia da turma, preparar a contacao com voz, gesto e ritmo e contar para a turma objetivo da aula ao final da aula, a crianca escolhe uma historia da turma (um conto, um mito ou um relato), prepara a contacao com voz, gesto e ritmo e reconta a historia oralmente, com fluencia, tom de voz audivel, boa articulacao e ritmo adequado. ef15lp19 ef35lp01 ef15lp09"
+  },
+  {
+    "id": "5o-ano-lingua-portuguesa#40",
+    "vol": "5o-ano-lingua-portuguesa",
+    "n": 40,
+    "title": "O texto de divulgação científica: explicar um fenômeno para a turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o texto de divulgacao cientifica: explicar um fenomeno para a turma o texto de divulgacao cientifica — pesquisar um fenomeno, organizar os resultados da pesquisa e escrever um texto que explica o fenomeno para a turma objetivo da aula ao final da aula, a crianca pesquisa um fenomeno em fontes impressas ou digitais, organiza os resultados da pesquisa e planeja e produz um texto de divulgacao cientifica sobre o tema, com linguagem clara e apoio de imagem, explicando o fenomeno para a turma. ef05lp24 ef35lp17 ef15lp05"
+  },
+  {
     "id": "5o-ano-matematica#1",
     "vol": "5o-ano-matematica",
     "n": 1,
@@ -6749,6 +11649,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "5º ano",
     "level": "fi",
     "text": "estatistica: pesquisa, graficos e conclusoes estatistica — pesquisa com variaveis categoricas e numericas, graficos de colunas, pictoricos e de linhas, e texto com conclusoes objetivo da aula ao final da aula, a crianca interpreta dados estatisticos em textos, tabelas e graficos (colunas ou linhas), realiza uma pesquisa com variaveis categoricas e numericas, organiza os dados em tabelas e graficos e escreve um texto curto com as conclusoes. ef05ma24 ef05ma25"
+  },
+  {
+    "id": "5o-ano-matematica#6",
+    "vol": "5o-ano-matematica",
+    "n": 6,
+    "title": "Números naturais até centenas de milhar: ler, escrever, ordenar e decompor",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "numeros naturais ate centenas de milhar: ler, escrever, ordenar e decompor numeros naturais ate a ordem das centenas de milhar — leitura, escrita, ordenacao, composicao e decomposicao objetivo da aula ao final da aula, a crianca le, escreve e ordena numeros naturais ate a ordem das centenas de milhar, compreende o valor posicional de cada algarismo e compoe e decompoe numeros em ordens e classes. ef05ma01"
+  },
+  {
+    "id": "5o-ano-matematica#7",
+    "vol": "5o-ano-matematica",
+    "n": 7,
+    "title": "Adição e subtração com números naturais: estimativa, cálculo mental e algoritmo",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "adicao e subtracao com numeros naturais: estimativa, calculo mental e algoritmo adicao e subtracao com numeros naturais — calculo por estimativa, calculo mental e algoritmos objetivo da aula ao final da aula, a crianca resolve e elabora problemas de adicao e subtracao com numeros naturais, usando estimativa, calculo mental e o algoritmo, e confere o resultado com a operacao inversa. ef05ma07"
+  },
+  {
+    "id": "5o-ano-matematica#8",
+    "vol": "5o-ano-matematica",
+    "n": 8,
+    "title": "Multiplicação com números naturais: a disposição retangular",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "multiplicacao com numeros naturais: a disposicao retangular multiplicacao com numeros naturais — disposicao retangular, calculo mental e algoritmo objetivo da aula ao final da aula, a crianca resolve e elabora problemas de multiplicacao com numeros naturais, usando a disposicao retangular, o calculo mental e o algoritmo, e explica o que cada parte da conta significa. ef05ma08"
+  },
+  {
+    "id": "5o-ano-matematica#9",
+    "vol": "5o-ano-matematica",
+    "n": 9,
+    "title": "Divisão com números naturais: partilha, medida e o resto",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "divisao com numeros naturais: partilha, medida e o resto divisao com numeros naturais — ideias de partilha e de medida, resto e algoritmo objetivo da aula ao final da aula, a crianca resolve e elabora problemas de divisao com numeros naturais, distingue a divisao como partilha e como medida, interpreta o resto e confere o resultado com a multiplicacao. ef05ma08"
+  },
+  {
+    "id": "5o-ano-matematica#10",
+    "vol": "5o-ano-matematica",
+    "n": 10,
+    "title": "Multiplicação e divisão por 10, 100 e 1000",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "multiplicacao e divisao por 10, 100 e 1000 multiplicacao e divisao por 10, 100 e 1000 — o zero que anda e a virgula que aparece objetivo da aula ao final da aula, a crianca multiplica e divide numeros naturais por 10, 100 e 1000 com calculo mental, explica o que acontece com os algarismos e resolve problemas com essas operacoes. ef05ma08"
+  },
+  {
+    "id": "5o-ano-matematica#11",
+    "vol": "5o-ano-matematica",
+    "n": 11,
+    "title": "Multiplicação e divisão de decimais por números naturais",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "multiplicacao e divisao de decimais por numeros naturais multiplicacao e divisao de decimais por numeros naturais — dinheiro, medidas e calculo mental objetivo da aula ao final da aula, a crianca resolve e elabora problemas de multiplicacao e divisao com numeros racionais de representacao decimal finita por numeros naturais, usando calculo mental, estimativa e o algoritmo, no contexto do dinheiro e das medidas. ef05ma08"
+  },
+  {
+    "id": "5o-ano-matematica#12",
+    "vol": "5o-ano-matematica",
+    "n": 12,
+    "title": "Fração de uma quantidade: metade, terça parte e décima parte",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "fracao de uma quantidade: metade, terca parte e decima parte fracao de uma quantidade — metade, terca parte, quarta parte e decima parte de um numero natural objetivo da aula ao final da aula, a crianca calcula a fracao de uma quantidade (metade, terca parte, quarta parte e decima parte), associa a fracao ao resultado de uma divisao e resolve problemas com fracoes de quantidades. ef05ma03"
+  },
+  {
+    "id": "5o-ano-matematica#13",
+    "vol": "5o-ano-matematica",
+    "n": 13,
+    "title": "Adição e subtração de frações com o mesmo denominador",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "adicao e subtracao de fracoes com o mesmo denominador adicao e subtracao de fracoes com o mesmo denominador — somar e tirar pedacos do mesmo inteiro objetivo da aula ao final da aula, a crianca soma e subtrai fracoes com o mesmo denominador, representa as operacoes com barras e desenhos e resolve problemas com fracoes de um mesmo inteiro."
+  },
+  {
+    "id": "5o-ano-matematica#14",
+    "vol": "5o-ano-matematica",
+    "n": 14,
+    "title": "Dobro, triplo e metade: múltiplos e divisores de um número",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "dobro, triplo e metade: multiplos e divisores de um numero dobro, triplo e metade — multiplos e divisores de um numero natural objetivo da aula ao final da aula, a crianca calcula o dobro, o triplo, a metade e a terca parte de um numero, lista os multiplos e os divisores de um numero natural e resolve problemas com essas ideias."
+  },
+  {
+    "id": "5o-ano-matematica#15",
+    "vol": "5o-ano-matematica",
+    "n": 15,
+    "title": "Princípio multiplicativo: quantas combinações?",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "principio multiplicativo: quantas combinacoes? principio multiplicativo — problemas simples de contagem com diagramas de arvore e tabelas objetivo da aula ao final da aula, a crianca resolve problemas simples de contagem envolvendo o principio multiplicativo, usa diagramas de arvore e tabelas para listar as combinacoes e explica por que o total e uma multiplicacao. ef05ma09"
+  },
+  {
+    "id": "5o-ano-matematica#16",
+    "vol": "5o-ano-matematica",
+    "n": 16,
+    "title": "A balança da igualdade: o que muda de um lado muda do outro",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a balanca da igualdade: o que muda de um lado muda do outro propriedades da igualdade — a relacao de igualdade permanece ao somar, subtrair, multiplicar ou dividir os dois membros pelo mesmo numero objetivo da aula ao final da aula, a crianca conclui, por meio de investigacoes com a balanca, que a igualdade entre dois membros permanece ao adicionar, subtrair, multiplicar ou dividir cada um deles por um mesmo numero, e usa essa ideia para construir a nocao de equivalencia. ef05ma10"
+  },
+  {
+    "id": "5o-ano-matematica#17",
+    "vol": "5o-ano-matematica",
+    "n": 17,
+    "title": "O termo desconhecido: sentenças com quadradinho",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "o termo desconhecido: sentencas com quadradinho o termo desconhecido — sentencas matematicas com uma igualdade e uma operacao em que um dos termos e desconhecido objetivo da aula ao final da aula, a crianca resolve e elabora problemas cuja conversao em sentenca matematica seja uma igualdade com uma operacao em que um dos termos e desconhecido, usando a operacao inversa para descobrir o valor. ef05ma11"
+  },
+  {
+    "id": "5o-ano-matematica#18",
+    "vol": "5o-ano-matematica",
+    "n": 18,
+    "title": "Partilha em partes desiguais: um fica com o dobro do outro",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "partilha em partes desiguais: um fica com o dobro do outro partilha de uma quantidade em duas partes desiguais — uma parte e o dobro da outra, com a ideia de razao entre as partes e delas com o todo objetivo da aula ao final da aula, a crianca resolve problemas de partilha de uma quantidade em duas partes desiguais (uma e o dobro ou o triplo da outra), compreende a ideia de razao entre as partes e delas com o todo e representa a partilha com desenhos e tabelas. ef05ma13"
+  },
+  {
+    "id": "5o-ano-matematica#19",
+    "vol": "5o-ano-matematica",
+    "n": 19,
+    "title": "Proporcionalidade direta: escala em mapas e ampliação",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "proporcionalidade direta: escala em mapas e ampliacao proporcionalidade direta — escala em mapas, ampliacao e reducao de figuras em malha quadriculada objetivo da aula ao final da aula, a crianca resolve problemas de proporcionalidade direta entre duas grandezas, le escalas em mapas, amplia e reduz figuras em malha quadriculada mantendo a proporcao e explica o que acontece quando uma grandeza dobra. ef05ma12"
+  },
+  {
+    "id": "5o-ano-matematica#20",
+    "vol": "5o-ano-matematica",
+    "n": 20,
+    "title": "Padrões e regularidades: sequências numéricas",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "padroes e regularidades: sequencias numericas padroes e regularidades — sequencias numericas, a regra de formacao e o termo seguinte objetivo da aula ao final da aula, a crianca identifica padroes e regularidades em sequencias numericas, descobre a regra de formacao, completa os termos seguintes e cria as suas proprias sequencias."
+  },
+  {
+    "id": "5o-ano-matematica#21",
+    "vol": "5o-ano-matematica",
+    "n": 21,
+    "title": "Arredondamento e estimativa: quanto dá, mais ou menos?",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "arredondamento e estimativa: quanto da, mais ou menos? arredondamento e estimativa — arredondar para a dezena, a centena e o milhar mais proximos e estimar resultados objetivo da aula ao final da aula, a crianca arredonda numeros naturais para a dezena, a centena e o milhar mais proximos, estima o resultado de adicoes, subtracoes e multiplicacoes antes de calcular e decide quando a estimativa basta e quando e preciso o valor exato. ef05ma07"
+  },
+  {
+    "id": "5o-ano-matematica#22",
+    "vol": "5o-ano-matematica",
+    "n": 22,
+    "title": "Expressões numéricas: qual conta fazer primeiro?",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "expressoes numericas: qual conta fazer primeiro? expressoes numericas — a ordem das operacoes (multiplicacao e divisao antes da adicao e da subtracao) e os parenteses objetivo da aula ao final da aula, a crianca resolve expressoes numericas simples com as quatro operacoes, respeitando a ordem das operacoes e os parenteses, e explica por que a ordem muda o resultado."
+  },
+  {
+    "id": "5o-ano-matematica#23",
+    "vol": "5o-ano-matematica",
+    "n": 23,
+    "title": "Localização no mapa: pontos de referência e trajetos",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "localizacao no mapa: pontos de referencia e trajetos localizacao no plano — mapas, croquis e plantas baixas, pontos de referencia e trajetos objetivo da aula ao final da aula, a crianca utiliza e compreende diferentes representacoes para a localizacao de objetos no plano, como mapas, croquis e plantas baixas, usando termos de localizacao e movimentacao (a direita, a esquerda, em frente, atras, entre, perto, longe) e descreve trajetos com pontos de referencia. ef05ma14"
+  },
+  {
+    "id": "5o-ano-matematica#24",
+    "vol": "5o-ano-matematica",
+    "n": 24,
+    "title": "Plano cartesiano: coordenadas no primeiro quadrante",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "plano cartesiano: coordenadas no primeiro quadrante plano cartesiano — coordenadas cartesianas no primeiro quadrante e localizacao de pontos objetivo da aula ao final da aula, a crianca interpreta, descreve e representa a localizacao de objetos no plano cartesiano (1o quadrante), utilizando coordenadas cartesianas, e localiza pontos a partir de pares ordenados. ef05ma15"
+  },
+  {
+    "id": "5o-ano-matematica#25",
+    "vol": "5o-ano-matematica",
+    "n": 25,
+    "title": "Deslocamentos no plano cartesiano: giros e mudanças de direção",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "deslocamentos no plano cartesiano: giros e mudancas de direcao deslocamentos no plano cartesiano — mudancas de direcao e de sentido e giros objetivo da aula ao final da aula, a crianca representa e descreve deslocamentos no plano cartesiano (1o quadrante), indicando mudancas de direcao e de sentido e giros, e escreve um roteiro de comandos que leva um objeto de um ponto a outro. ef05ma15"
+  },
+  {
+    "id": "5o-ano-matematica#26",
+    "vol": "5o-ano-matematica",
+    "n": 26,
+    "title": "Figuras espaciais: prismas, pirâmides, cilindros e cones",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "figuras espaciais: prismas, piramides, cilindros e cones figuras geometricas espaciais — prismas, piramides, cilindros e cones, faces, vertices e arestas objetivo da aula ao final da aula, a crianca associa figuras espaciais as suas caracteristicas, nomeia prismas, piramides, cilindros e cones, conta faces, vertices e arestas e compara os atributos de cada figura. ef05ma16"
+  },
+  {
+    "id": "5o-ano-matematica#27",
+    "vol": "5o-ano-matematica",
+    "n": 27,
+    "title": "Planificações: do desenho ao sólido",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "planificacoes: do desenho ao solido planificacoes de figuras espaciais — associar o solido ao seu desenho aberto e montar solidos objetivo da aula ao final da aula, a crianca associa figuras espaciais a suas planificacoes (prismas, piramides, cilindros e cones), preve qual solido uma planificacao forma e monta solidos a partir do desenho aberto. ef05ma16"
+  },
+  {
+    "id": "5o-ano-matematica#28",
+    "vol": "5o-ano-matematica",
+    "n": 28,
+    "title": "Polígonos: lados, vértices e ângulos",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "poligonos: lados, vertices e angulos figuras geometricas planas — poligonos, lados, vertices e angulos objetivo da aula ao final da aula, a crianca reconhece, nomeia e compara poligonos, considerando lados, vertices e angulos, e desenha poligonos usando regua e material de desenho. ef05ma17"
+  },
+  {
+    "id": "5o-ano-matematica#29",
+    "vol": "5o-ano-matematica",
+    "n": 29,
+    "title": "Quadriláteros: quadrado, retângulo, losango, trapézio e paralelogramo",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "quadrilateros: quadrado, retangulo, losango, trapezio e paralelogramo quadrilateros — quadrado, retangulo, losango, trapezio e paralelogramo, lados paralelos e angulos retos objetivo da aula ao final da aula, a crianca reconhece, nomeia e compara os quadrilateros (quadrado, retangulo, losango, trapezio e paralelogramo), considerando lados, vertices e angulos, e os desenha com regua e esquadro. ef05ma17"
+  },
+  {
+    "id": "5o-ano-matematica#30",
+    "vol": "5o-ano-matematica",
+    "n": 30,
+    "title": "Ampliação e redução de figuras na malha quadriculada",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "ampliacao e reducao de figuras na malha quadriculada ampliacao e reducao de figuras poligonais em malhas quadriculadas — congruencia dos angulos e proporcionalidade dos lados objetivo da aula ao final da aula, a crianca reconhece a congruencia dos angulos e a proporcionalidade entre os lados correspondentes de figuras poligonais em situacoes de ampliacao e de reducao em malhas quadriculadas. ef05ma18"
+  },
+  {
+    "id": "5o-ano-matematica#31",
+    "vol": "5o-ano-matematica",
+    "n": 31,
+    "title": "Medidas de comprimento: metro, centímetro e quilômetro",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "medidas de comprimento: metro, centimetro e quilometro medidas de comprimento — metro, centimetro, milimetro e quilometro, estimativa e transformacoes entre unidades objetivo da aula ao final da aula, a crianca resolve e elabora problemas envolvendo medidas de comprimento, estima e mede com regua, trena e fita metrica e transforma metros em centimetros e quilometros em metros. ef05ma19"
+  },
+  {
+    "id": "5o-ano-matematica#32",
+    "vol": "5o-ano-matematica",
+    "n": 32,
+    "title": "Medidas de massa: quilograma, grama e tonelada",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "medidas de massa: quilograma, grama e tonelada medidas de massa — quilograma, grama e tonelada, estimativa, pesagem e transformacoes entre unidades objetivo da aula ao final da aula, a crianca resolve e elabora problemas envolvendo medidas de massa, estima e pesa objetos com balanca e transforma quilogramas em gramas e toneladas em quilogramas. ef05ma19"
+  },
+  {
+    "id": "5o-ano-matematica#33",
+    "vol": "5o-ano-matematica",
+    "n": 33,
+    "title": "Medidas de tempo: horas, minutos e intervalos",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "medidas de tempo: horas, minutos e intervalos medidas de tempo — horas, minutos e segundos, relogio analogico e digital e intervalos de tempo objetivo da aula ao final da aula, a crianca resolve e elabora problemas envolvendo medidas de tempo, le horas em relogios analogicos e digitais e calcula intervalos de tempo em horas e minutos. ef05ma19"
+  },
+  {
+    "id": "5o-ano-matematica#34",
+    "vol": "5o-ano-matematica",
+    "n": 34,
+    "title": "Temperatura: o grau Celsius no dia a dia",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "temperatura: o grau celsius no dia a dia medidas de temperatura — grau celsius, leitura de termometros e comparacao de temperaturas objetivo da aula ao final da aula, a crianca resolve e elabora problemas envolvendo medidas de temperatura, le temperaturas em termometros em graus celsius, compara temperaturas e calcula diferencas entre elas. ef05ma19"
+  },
+  {
+    "id": "5o-ano-matematica#35",
+    "vol": "5o-ano-matematica",
+    "n": 35,
+    "title": "Perímetro e área na malha quadriculada",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "perimetro e area na malha quadriculada perimetro e area de figuras poligonais — contagem de quadradinhos e soma dos lados na malha quadriculada objetivo da aula ao final da aula, a crianca mede perimetro e area de figuras poligonais desenhadas na malha quadriculada, contando quadradinhos para a area e somando os lados para o perimetro, e diferencia as duas medidas. ef05ma20"
+  },
+  {
+    "id": "5o-ano-matematica#36",
+    "vol": "5o-ano-matematica",
+    "n": 36,
+    "title": "Mesmo perímetro, área diferente (e o contrário)",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "mesmo perimetro, area diferente (e o contrario) areas e perimetros de figuras poligonais — figuras de perimetros iguais com areas diferentes e figuras de mesma area com perimetros diferentes objetivo da aula ao final da aula, a crianca conclui, por meio de investigacoes na malha quadriculada, que figuras de perimetros iguais podem ter areas diferentes e que figuras que tem a mesma area podem ter perimetros diferentes. ef05ma20"
+  },
+  {
+    "id": "5o-ano-matematica#37",
+    "vol": "5o-ano-matematica",
+    "n": 37,
+    "title": "Espaço amostral: todos os resultados possíveis",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "espaco amostral: todos os resultados possiveis probabilidade — espaco amostral, analise de chances de eventos aleatorios e resultados igualmente provaveis ou nao objetivo da aula ao final da aula, a crianca apresenta todos os possiveis resultados de um experimento aleatorio e estima se esses resultados sao igualmente provaveis ou nao. ef05ma22"
+  },
+  {
+    "id": "5o-ano-matematica#38",
+    "vol": "5o-ano-matematica",
+    "n": 38,
+    "title": "Probabilidade: 1 em quantos?",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "probabilidade: 1 em quantos? calculo de probabilidade de eventos equiprovaveis — casos favoraveis e casos possiveis, registro fracionario objetivo da aula ao final da aula, a crianca determina a probabilidade de ocorrencia de um resultado em eventos aleatorios, quando todos os resultados possiveis tem a mesma chance de ocorrer (equiprovaveis), usando a fracao casos favoraveis sobre casos possiveis. ef05ma23"
+  },
+  {
+    "id": "5o-ano-matematica#39",
+    "vol": "5o-ano-matematica",
+    "n": 39,
+    "title": "Tabela de dupla entrada e gráfico de colunas agrupadas",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "tabela de dupla entrada e grafico de colunas agrupadas estatistica — leitura, coleta e representacao de dados em tabelas de dupla entrada e graficos de colunas agrupadas objetivo da aula ao final da aula, a crianca interpreta dados estatisticos em tabelas de dupla entrada e graficos de colunas agrupadas, organiza dados cruzando duas informacoes e escreve conclusoes comparando dois grupos. ef05ma24 ef05ma25"
+  },
+  {
+    "id": "5o-ano-matematica#40",
+    "vol": "5o-ano-matematica",
+    "n": 40,
+    "title": "A roleta da chance: eventos equiprováveis e não equiprováveis",
+    "subject": "Matemática",
+    "yearLabel": "5º ano",
+    "level": "fi",
+    "text": "a roleta da chance: eventos equiprovaveis e nao equiprovaveis probabilidade — eventos equiprovaveis e nao equiprovaveis, espaco amostral e calculo de probabilidade no jogo objetivo da aula ao final da aula, a crianca apresenta todos os possiveis resultados de um experimento aleatorio, estima se esses resultados sao igualmente provaveis ou nao e determina a probabilidade de ocorrencia de um resultado em eventos equiprovaveis. ef05ma22 ef05ma23"
   },
   {
     "id": "5o-ano-projeto-de-vida#1",
