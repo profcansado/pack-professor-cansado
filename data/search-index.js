@@ -4751,6 +4751,356 @@ PACK_DATA.searchIndex = [
     "text": "projeto integrado: a cena completa projeto integrado — criar e apresentar uma cena curta com texto, trilha sonora, figurino e cenario simples, juntando as quatro linguagens: uma historia contada com imagem, som e corpo objetivo da aula ao final da aula, a turma reconhece que uma cena de teatro junta varias linguagens — texto, musica, imagem, corpo e espaco — cria em grupo uma cena curta de 3 minutos com base num texto ou num tema, com trilha sonora, figurino e cenario simples, e apresenta a cena para a turma, dizendo em uma frase o que cada linguagem trouxe para a historia. ef69ar30 ef69ar29 ef69ar26 ef69ar23 ef69ar32 ef69ar24"
   },
   {
+    "id": "6o-ano-arte#6",
+    "vol": "6o-ano-arte",
+    "n": 6,
+    "title": "Arte fora do museu: paredes e muros como suporte",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "arte fora do museu: paredes e muros como suporte arte fora do museu — paredes e muros como suporte da pintura mural: a obra de ananda nahu, o que e suporte, o que e material e como a arte ocupa a cidade objetivo da aula ao final da aula, a turma reconhece a pintura mural como uma forma de arte feita em paredes, muros ou tetos, explica com as proprias palavras o que e suporte e o que e material, usando o mural de ananda nahu como exemplo, e identifica pelo menos um mural ou uma pintura de parede no seu bairro ou na sua cidade, dizendo onde ele esta e o que ele mostra. ef69ar01 ef69ar31 ef69ar33"
+  },
+  {
+    "id": "6o-ano-arte#7",
+    "vol": "6o-ano-arte",
+    "n": 7,
+    "title": "Muralismo mexicano e Portinari: o mural que conta a história do povo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "muralismo mexicano e portinari: o mural que conta a historia do povo muralismo mexicano — diego rivera, jose clemente orozco e david siqueiros — e o mural brasileiro de candido portinari: a arte como ferramenta de educacao popular e de representacao da historia e do trabalho objetivo da aula ao final da aula, a turma reconhece o muralismo mexicano como um movimento que pintou a historia e o trabalho do povo em muros de predios publicos, compara dois murais — um de diego rivera e um de jose clemente orozco — dizendo uma semelhanca e uma diferenca entre eles, e explica em uma frase por que portinari pintou os trabalhadores brasileiros nos seus murais. ef69ar02 ef69ar01 ef69ar33 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#8",
+    "vol": "6o-ano-arte",
+    "n": 8,
+    "title": "Do papel ao muro: projetar e ampliar uma imagem",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "do papel ao muro: projetar e ampliar uma imagem do papel ao muro — como ampliar um desenho pequeno para uma parede grande: a projecao, a grade e a escala, a partir do processo de ananda nahu objetivo da aula ao final da aula, a turma explica com as proprias palavras como um desenho pequeno pode ser ampliado para uma parede grande, usando a projecao ou a grade, amplia um desenho simples numa folha maior com a tecnica da grade, mantendo as proporcoes, e explica em uma frase por que o muralista precisa planejar antes de pintar o muro. ef69ar06 ef69ar07 ef69ar01"
+  },
+  {
+    "id": "6o-ano-arte#9",
+    "vol": "6o-ano-arte",
+    "n": 9,
+    "title": "Arte rupestre: as primeiras imagens do Brasil e do mundo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "arte rupestre: as primeiras imagens do brasil e do mundo arte rupestre — as primeiras imagens: o parque nacional serra da capivara (pi), a caverna de lascaux (franca) e a caverna das maos (argentina); o que os nossos antepassados desenhavam nas pedras e por que objetivo da aula ao final da aula, a turma reconhece a arte rupestre como as imagens feitas sobre as paredes das rochas pelos nossos antepassados, identifica tres lugares com arte rupestre — serra da capivara (brasil), lascaux (franca) e caverna das maos (argentina) — dizendo o que ha em cada um, e explica em uma frase para que serviam essas imagens: contar, lembrar, pedir ou celebrar. ef69ar01 ef69ar02 ef69ar33"
+  },
+  {
+    "id": "6o-ano-arte#10",
+    "vol": "6o-ano-arte",
+    "n": 10,
+    "title": "Técnicas rupestres: pintura, incisão e mãos em negativo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "tecnicas rupestres: pintura, incisao e maos em negativo as tecnicas da arte rupestre — pintura com os dedos e com pinceis de pelos e penas, incisao na rocha e maos em negativo: a pedra do inga (pb) e a caverna das maos objetivo da aula ao final da aula, a turma reconhece tres tecnicas da arte rupestre — pintura, incisao e maos em negativo — dizendo como cada uma e feita, diferencia pintura de incisao com um exemplo de cada uma, e experimenta a tecnica das maos em negativo, explicando em uma frase o que ela registra: a presenca de uma pessoa num lugar, ha milhares de anos. ef69ar01 ef69ar06 ef69ar02"
+  },
+  {
+    "id": "6o-ano-arte#11",
+    "vol": "6o-ano-arte",
+    "n": 11,
+    "title": "Tintas da natureza: pigmentos naturais e têmpera de ovo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "tintas da natureza: pigmentos naturais e tempera de ovo tintas da natureza — fazer tinta com pigmentos naturais (terra, carvao, urucum, acafrao) e com tempera de ovo, como os nossos antepassados e como os pintores antigos objetivo da aula ao final da aula, a turma reconhece pelo menos tres pigmentos naturais — terra, carvao e um pigmento de planta (urucum ou acafrao) — dizendo de onde cada um vem e que cor ele da, produz uma tinta com pigmento natural e a usa numa pintura, e explica em uma frase a diferenca entre comprar uma tinta pronta e fazer a propria tinta. ef69ar06 ef69ar07 ef69ar01"
+  },
+  {
+    "id": "6o-ano-arte#12",
+    "vol": "6o-ano-arte",
+    "n": 12,
+    "title": "Arte rupestre é arte? Arte, artefato e patrimônio cultural",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "arte rupestre e arte? arte, artefato e patrimonio cultural arte rupestre e arte? — arte e artefato: como os criterios do que e arte mudam com a epoca, o lugar e o uso; e o patrimonio cultural — por que preservar a serra da capivara objetivo da aula ao final da aula, a turma explica com as proprias palavras a diferenca entre arte e artefato — um objeto feito para um uso, como a caca ou o ritual, e uma obra reconhecida como arte —, argumenta em uma frase se as imagens rupestres sao arte ou nao, com um motivo, e explica por que o parque nacional serra da capivara precisa ser preservado. ef69ar33 ef69ar31 ef69ar01"
+  },
+  {
+    "id": "6o-ano-arte#13",
+    "vol": "6o-ano-arte",
+    "n": 13,
+    "title": "Grafite: origem, hip-hop e a rua como galeria",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "grafite: origem, hip-hop e a rua como galeria a arte do grafite — a origem nos protestos dos anos 1960, o hip-hop e os seus quatro elementos, o grafite no brasil e as mulheres na arte de rua objetivo da aula ao final da aula, a turma reconhece o grafite como uma manifestacao artistica contemporanea nascida dos protestos e das culturas juvenis, identifica os quatro elementos da cultura hip-hop — grafite, rap, dj e mc, break — dizendo o que cada um faz, e explica em uma frase a diferenca entre grafite e pichacao. ef69ar01 ef69ar31 ef69ar33 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#14",
+    "vol": "6o-ano-arte",
+    "n": 14,
+    "title": "Estêncil e lambe-lambe: a mensagem na parede da escola",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "estencil e lambe-lambe: a mensagem na parede da escola estencil e lambe-lambe — duas tecnicas da arte de rua para levar uma mensagem a escola e a cidade: criar um estencil e um cartaz lambe-lambe com uma mensagem da turma objetivo da aula ao final da aula, a turma explica com as proprias palavras como funcionam o estencil e o lambe-lambe, cria um estencil com uma imagem simples e o usa para pintar a mesma imagem mais de uma vez, e cria um cartaz lambe-lambe com uma mensagem da turma para a escola, dizendo em uma frase o que a mensagem quer dizer. ef69ar06 ef69ar07 ef69ar31 ef69ar01"
+  },
+  {
+    "id": "6o-ano-arte#15",
+    "vol": "6o-ano-arte",
+    "n": 15,
+    "title": "O teatro: os elementos da linguagem teatral",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "o teatro: os elementos da linguagem teatral o teatro — os elementos da linguagem teatral: o visual (figurino, mascara, cenario), o sonoro (voz, musica, ruido), o corpo e o espaco, a partir do grupo vilavox objetivo da aula ao final da aula, a turma reconhece os quatro elementos da linguagem teatral — visual, sonoro, corpo e espaco — dizendo um exemplo de cada um, identifica os elementos numa foto de uma cena do grupo vilavox, e explica em uma frase por que o teatro precisa de mais do que o texto para contar uma historia. ef69ar24 ef69ar26 ef69ar29 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#16",
+    "vol": "6o-ano-arte",
+    "n": 16,
+    "title": "Teatro de rua: a cidade como palco",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "teatro de rua: a cidade como palco teatro de rua — a cidade como palco: o grupo vilavox, o grupo ser tao teatro e o espetaculo flor de macambira; o que muda quando a peca sai do teatro e vai para a rua objetivo da aula ao final da aula, a turma reconhece o teatro de rua como uma encenacao que acontece em espacos abertos — ruas, pracas e mercados — fora de um teatro convencional, compara uma cena de teatro de rua com uma cena de teatro fechado, dizendo uma semelhanca e uma diferenca, e explica em uma frase por que os gestos do teatro de rua sao mais amplos. ef69ar24 ef69ar26 ef69ar31 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#17",
+    "vol": "6o-ano-arte",
+    "n": 17,
+    "title": "O jogo teatral: caminhar, observar e criar personagens",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "o jogo teatral: caminhar, observar e criar personagens o jogo teatral — caminhar de forma nao cotidiana, observar o colega em cena e criar uma personagem a partir do corpo: o espaco de cena e o espaco de observacao objetivo da aula ao final da aula, a turma experimenta caminhar de forma nao cotidiana, com a atencao numa parte do corpo, observa um colega em cena e imagina uma personagem para ele — quem ela e, onde esta e para onde vai — e explica em uma frase a diferenca entre estar em cena e estar observando. ef69ar29 ef69ar30 ef69ar26 ef69ar12"
+  },
+  {
+    "id": "6o-ano-arte#18",
+    "vol": "6o-ano-arte",
+    "n": 18,
+    "title": "As origens do teatro: rituais e o teatro primitivo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "as origens do teatro: rituais e o teatro primitivo as origens do teatro — o teatro primitivo: os rituais dos nossos antepassados, com mascaras, chocalhos e trajes de pele de animal, e a separacao entre atores e espectadores objetivo da aula ao final da aula, a turma reconhece o teatro primitivo como as encenacoes dos rituais dos nossos antepassados, com mascaras, chocalhos e trajes, identifica os tres elementos que ja existiam nesses rituais — atores, espectadores e um espaco escolhido para o ritual — e explica em uma frase por que o teatro nao nasceu na grecia, mas nos rituais de muitos povos. ef69ar24 ef69ar31 ef69ar33 ef69ar29"
+  },
+  {
+    "id": "6o-ano-arte#19",
+    "vol": "6o-ano-arte",
+    "n": 19,
+    "title": "Máscaras do mundo: nô, topeng, africanas e os mascarados",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "mascaras do mundo: no, topeng, africanas e os mascarados mascaras do mundo — o teatro no (japao) e o teatro topeng (indonesia), as mascaras africanas, os diablos danzantes (venezuela) e a danca dos mascarados de pocone (mt): a mascara como ponte entre os vivos, os deuses e os mortos objetivo da aula ao final da aula, a turma reconhece a mascara como um elemento teatral presente em muitas culturas — teatro no, topeng, mascaras africanas, diablos danzantes e danca dos mascarados — dizendo de onde vem cada uma e para que ela serve, compara duas mascaras de culturas diferentes, dizendo uma semelhanca e uma diferenca, e cria uma mascara com uma expressao clara, dizendo em uma frase o que ela expressa. ef69ar24 ef69ar26 ef69ar29 ef69ar33"
+  },
+  {
+    "id": "6o-ano-arte#20",
+    "vol": "6o-ano-arte",
+    "n": 20,
+    "title": "O traje cerimonial do futuro",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "o traje cerimonial do futuro o traje cerimonial do futuro — criar um traje cerimonial imaginando o futuro, com materiais escolhidos por um motivo: cor, textura, som e significado, como nas mascaras e nos trajes dos dogon objetivo da aula ao final da aula, a turma reconhece que, num traje cerimonial, cada material e escolhido por um motivo — cor, textura, som ou significado —, cria um traje cerimonial do futuro com materiais disponiveis, e apresenta o traje explicando em duas frases quais materiais usou, para que ocasiao ele seria usado e o que cada material significa. ef69ar06 ef69ar07 ef69ar26 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#21",
+    "vol": "6o-ano-arte",
+    "n": 21,
+    "title": "O teatro na Grécia antiga: Téspis, o coro e o berço do teatro",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "o teatro na grecia antiga: tespis, o coro e o berco do teatro o teatro na grecia antiga — o “berco” do teatro: as festas para o deus dionisio, o coro e o corifeu, tespis e o primeiro ator, e o jogo do coro objetivo da aula ao final da aula, a turma reconhece a grecia antiga como o “berco” do teatro ocidental, explicando o papel do coro e do corifeu nas festas para dionisio, conta com as proprias palavras a historia de tespis, o primeiro ator, e participa do jogo do coro, assumindo a funcao de corifeu e de coro. ef69ar24 ef69ar29 ef69ar30 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#22",
+    "vol": "6o-ano-arte",
+    "n": 22,
+    "title": "Tragédia e comédia: as máscaras gregas e Medeia",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "tragedia e comedia: as mascaras gregas e medeia tragedia e comedia — as duas mascaras do teatro grego: os generos teatrais, a funcao das mascaras gregas e a tragedia medeia, de euripides, com as suas versoes brasileiras objetivo da aula ao final da aula, a turma reconhece a tragedia e a comedia como os dois generos do teatro grego antigo, dizendo uma caracteristica de cada um, explica para que serviam as mascaras no teatro grego — identificar o genero e a personagem e ampliar a voz — e conta com as proprias palavras a historia de medeia, de euripides, dizendo por que ela ainda e encenada hoje. ef69ar24 ef69ar26 ef69ar29 ef69ar30 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#23",
+    "vol": "6o-ano-arte",
+    "n": 23,
+    "title": "Movimentos funcionais e expressivos: o corpo no dia a dia",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "movimentos funcionais e expressivos: o corpo no dia a dia danca — movimentos funcionais e movimentos expressivos: o que o corpo faz no dia a dia e como um movimento comum vira danca; rudolf laban e o estudo do movimento objetivo da aula ao final da aula, a turma diferencia movimento funcional de movimento expressivo dizendo um exemplo de cada um, reconhece rudolf laban como o pesquisador que classificou os movimentos e organizou o estudo da danca, e transforma pelo menos dois movimentos do cotidiano em movimentos dancados, apresentando-os com intencao para a turma. ef69ar10 ef69ar11 ef69ar12 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#24",
+    "vol": "6o-ano-arte",
+    "n": 24,
+    "title": "Mímica: contar histórias sem palavras",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "mimica: contar historias sem palavras danca e teatro — a mimica e a pantomima: contar uma historia so com gestos, movimentos e expressoes do rosto; charles chaplin e o filme tempos modernos (1936) objetivo da aula ao final da aula, a turma reconhece a mimica (ou pantomima) como uma forma de expressao que conta historias so com gestos, movimentos e expressoes do rosto, identifica no filme tempos modernos como um movimento do trabalho vira cena, e cria em grupo uma cena curta de mimica com comeco, meio e fim, apresentando-a para a turma adivinhar. ef69ar10 ef69ar29 ef69ar31 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#25",
+    "vol": "6o-ano-arte",
+    "n": 25,
+    "title": "A dança dos povos indígenas: Xondaro e Xapiri Xapiripê",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "a danca dos povos indigenas: xondaro e xapiri xapiripe danca — a danca dos povos indigenas do brasil: a danca do xondaro, do povo guarani, e o espetaculo xapiri xapiripe, la onde a gente dancava sobre espelhos, da cia. oito nova danca, inspirado nos yanomami objetivo da aula ao final da aula, a turma reconhece a danca do xondaro como uma luta-danca do povo guarani e o espetaculo xapiri xapiripe como uma criacao contemporanea inspirada na cultura yanomami, identifica em imagens como o corpo, o figurino e o cenario contam a relacao desses povos com a floresta, e cria em grupo uma sequencia curta de 3 movimentos inspirados na natureza — um animal, uma arvore, um rio — com niveis diferentes (perto e longe do chao). ef69ar09 ef69ar33 ef69ar34 ef69ar12"
+  },
+  {
+    "id": "6o-ano-arte#26",
+    "vol": "6o-ano-arte",
+    "n": 26,
+    "title": "Danças circulares: a roda mais antiga do mundo",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "dancas circulares: a roda mais antiga do mundo danca — as dancas circulares: a roda como forma de dancar desde os tempos mais antigos; as incisoes rupestres da caverna de addaura e o carater ritual da danca objetivo da aula ao final da aula, a turma reconhece a danca circular como uma forma de dancar presente em povos de diferentes culturas e epocas, identifica nas incisoes da caverna de addaura figuras humanas dancando em circulo, e cria em grupo uma danca circular curta, com passos, palmas e um sentido — celebrar, acolher ou agradecer — apresentando-a em roda para a turma. ef69ar09 ef69ar13 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "6o-ano-arte#27",
+    "vol": "6o-ano-arte",
+    "n": 27,
+    "title": "Odissi: a dança sagrada da Índia e os gestos que contam histórias",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "odissi: a danca sagrada da india e os gestos que contam historias danca — a odissi, danca classica da india: os gestos das maos que contam historias, a relacao da danca com o sagrado e a danca como linguagem do mundo objetivo da aula ao final da aula, a turma reconhece a odissi como uma danca classica da india, ligada ao sagrado e aos templos, identifica pelo menos tres gestos das maos e o que cada um representa, e cria em grupo uma historia curta contada so com gestos das maos e do rosto, apresentando-a para a turma adivinhar. ef69ar09 ef69ar13 ef69ar33 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#28",
+    "vol": "6o-ano-arte",
+    "n": 28,
+    "title": "Danças de roda da minha família: a pesquisa",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "dancas de roda da minha familia: a pesquisa danca — pesquisar as dancas de roda na vida da turma: entrevistar a familia e a comunidade sobre as dancas que conhecem, e montar o mapa das dancas da turma objetivo da aula ao final da aula, a turma reconhece a entrevista como uma forma de pesquisar danca, elabora em grupo um roteiro de 4 perguntas sobre as dancas de roda que as pessoas da familia e da comunidade conhecem, e apresenta os resultados da pesquisa da turma — feita na aula, com os colegas e com os adultos da escola — num mapa das dancas, dizendo uma semelhanca e uma diferenca entre duas dancas encontradas. ef69ar13 ef69ar15 ef69ar34 ef69ar09"
+  },
+  {
+    "id": "6o-ano-arte#29",
+    "vol": "6o-ano-arte",
+    "n": 29,
+    "title": "Ciranda: a roda de Lia de Itamaracá",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "ciranda: a roda de lia de itamaraca danca — a ciranda, danca de roda tradicional brasileira: lia de itamaraca, a cirandeira de pernambuco, e a cancao “quem me deu foi lia” objetivo da aula ao final da aula, a turma reconhece a ciranda como uma danca de roda tradicional brasileira, identifica lia de itamaraca como uma das maiores cirandeiras do brasil, danca a ciranda em roda — de maos dadas, com passos e palmas — e cria em grupo um verso de ciranda sobre o seu lugar, cantando-o na roda. ef69ar09 ef69ar13 ef69ar34 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#30",
+    "vol": "6o-ano-arte",
+    "n": 30,
+    "title": "Capoeira: a roda que é luta, dança e música",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "capoeira: a roda que e luta, danca e musica danca — a capoeira, manifestacao cultural afro-brasileira: a roda, a ginga, os estilos angola e regional, e os instrumentos que dao o ritmo — berimbau, atabaque e pandeiro objetivo da aula ao final da aula, a turma reconhece a capoeira como uma manifestacao cultural afro-brasileira que reune luta, danca e musica, identifica os estilos angola e regional e os instrumentos da roda — berimbau, atabaque e pandeiro —, e experimenta o movimento da ginga numa roda, sem contato, respeitando o espaco do colega. ef69ar13 ef69ar21 ef69ar34 ef69ar15"
+  },
+  {
+    "id": "6o-ano-arte#31",
+    "vol": "6o-ano-arte",
+    "n": 31,
+    "title": "Baião, xote, xaxado e forró: os ritmos que fazem o Brasil dançar",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "baiao, xote, xaxado e forro: os ritmos que fazem o brasil dancar danca e musica — os ritmos do nordeste: baiao, xote, xaxado e forro; luiz gonzaga e a cancao “baiao”; dancar ouvindo o ritmo objetivo da aula ao final da aula, a turma reconhece o baiao, o xote, o xaxado e o forro como ritmos do nordeste que fazem o brasil dancar, identifica luiz gonzaga como o rei do baiao e a cancao “baiao” como um exemplo desses ritmos, e danca em grupo um dos quatro ritmos, marcando o passo com palmas e com os pes, apresentando-o para a turma. ef69ar09 ef69ar21 ef69ar32 ef69ar34"
+  },
+  {
+    "id": "6o-ano-arte#32",
+    "vol": "6o-ano-arte",
+    "n": 32,
+    "title": "Os sons que nos rodeiam: o que é som e como a gente ouve",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "os sons que nos rodeiam: o que e som e como a gente ouve musica — o som: o que e o som, como o corpo humano percebe o som, os sons do cotidiano e o silencio; o mapa sonoro da escola objetivo da aula ao final da aula, a turma reconhece o som como uma vibracao que o corpo percebe pelo ouvido, identifica pelo menos cinco sons do cotidiano da escola e os classifica em sons da natureza, sons das pessoas e sons das maquinas, e cria em grupo um mapa sonoro da escola, com os sons ouvidos e o lugar onde cada um acontece. ef69ar20 ef69ar21 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#33",
+    "vol": "6o-ano-arte",
+    "n": 33,
+    "title": "As propriedades do som: altura, intensidade, duração e timbre",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "as propriedades do som: altura, intensidade, duracao e timbre musica — as quatro propriedades do som: altura (grave e agudo), intensidade (forte e fraco), duracao (curto e longo) e timbre (a identidade de cada som) objetivo da aula ao final da aula, a turma reconhece as quatro propriedades do som — altura, intensidade, duracao e timbre — dizendo o que cada uma muda no som, experimenta cada propriedade com a voz e com objetos, e cria em grupo uma sequencia de 4 sons — um para cada propriedade — apresentando-a para a turma adivinhar qual e a propriedade de cada som. ef69ar20 ef69ar21 ef69ar23"
+  },
+  {
+    "id": "6o-ano-arte#34",
+    "vol": "6o-ano-arte",
+    "n": 34,
+    "title": "Notas musicais e pauta: como se escreve a música",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "notas musicais e pauta: como se escreve a musica musica — as notas musicais e a pauta (pentagrama): como se registra a altura dos sons; a origem dos nomes das notas, vindos de um hino da idade media objetivo da aula ao final da aula, a turma reconhece as sete notas musicais — do, re, mi, fa, sol, la, si — dizendo a ordem delas, identifica a pauta musical (pentagrama) como o lugar onde se registram as notas, e escreve em grupo uma melodia curta de 4 notas na pauta, lendo-a depois para a turma. ef69ar20 ef69ar22 ef69ar33"
+  },
+  {
+    "id": "6o-ano-arte#35",
+    "vol": "6o-ano-arte",
+    "n": 35,
+    "title": "Ritmo, melodia e harmonia: os três elementos da música",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "ritmo, melodia e harmonia: os tres elementos da musica musica — ritmo, melodia e harmonia: os tres elementos que organizam os sons; a cancao “luar do sertao”, de catulo da paixao cearense e joao pernambuco objetivo da aula ao final da aula, a turma reconhece o ritmo, a melodia e a harmonia como os tres elementos que organizam os sons na musica, dizendo o que cada um faz, identifica os tres elementos na cancao “luar do sertao”, e cria em grupo uma apresentacao curta com ritmo (palmas e percussao corporal), melodia (voz) e harmonia (um som continuo de fundo), apresentando-a para a turma. ef69ar20 ef69ar23 ef69ar32"
+  },
+  {
+    "id": "6o-ano-arte#36",
+    "vol": "6o-ano-arte",
+    "n": 36,
+    "title": "Os instrumentos musicais: como nascem e de que são feitos",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "os instrumentos musicais: como nascem e de que sao feitos musica — os instrumentos musicais: como nascem os instrumentos, as familias (sopro, cordas e percussao), as flautas indigenas do povo kalapalo e o ritual do kuarup; o quinteto vento em madeira objetivo da aula ao final da aula, a turma reconhece as tres familias de instrumentos — sopro, cordas e percussao — dizendo um exemplo de cada uma, identifica as flautas indigenas do povo kalapalo e o seu uso no ritual do kuarup, e cria em grupo uma orquestra de objetos com as tres familias, apresentando um ritmo curto para a turma. ef69ar18 ef69ar19 ef69ar21 ef69ar33"
+  },
+  {
+    "id": "6o-ano-arte#37",
+    "vol": "6o-ano-arte",
+    "n": 37,
+    "title": "Música para todos: som, vibração e acessibilidade",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "musica para todos: som, vibracao e acessibilidade musica — musica e acessibilidade: como as pessoas surdas percebem a musica pela vibracao e pelo corpo; a orquestra para criancas surdas e a inclusao na escola objetivo da aula ao final da aula, a turma reconhece que as pessoas surdas percebem a musica pela vibracao, pelo ritmo no corpo e pela visao, identifica a orquestra para criancas surdas como um exemplo de musica acessivel, e cria em grupo uma apresentacao musical que pode ser percebida sem ouvir — com vibracao, com gestos e com imagens — apresentando-a para a turma. ef69ar16 ef69ar31 ef69ar20"
+  },
+  {
+    "id": "6o-ano-arte#38",
+    "vol": "6o-ano-arte",
+    "n": 38,
+    "title": "A voz é um instrumento: como a voz produz som e os tipos de voz",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "a voz e um instrumento: como a voz produz som e os tipos de voz musica — o instrumento vocal: como a voz produz som, a classificacao das vozes pela altura (soprano, meio-soprano, contralto, tenor, baritono e baixo) e os cuidados com a saude vocal objetivo da aula ao final da aula, a turma reconhece a voz como um instrumento musical que produz som com o corpo, identifica a classificacao das vozes pela altura — soprano, meio-soprano, contralto, tenor, baritono e baixo — dizendo se cada uma e mais aguda ou mais grave, e cria em grupo um cartaz com 3 cuidados com a saude vocal, apresentando-o para a turma. ef69ar18 ef69ar20 ef69ar31"
+  },
+  {
+    "id": "6o-ano-arte#39",
+    "vol": "6o-ano-arte",
+    "n": 39,
+    "title": "Ópera e teatro musical: a voz em cena",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "opera e teatro musical: a voz em cena musica e teatro — a opera e o teatro musical: a voz cantada contando uma historia; don giovanni, de mozart, e o musical gabriela, com daniela blois objetivo da aula ao final da aula, a turma reconhece a opera como uma obra musical dramatizada por cantores e o teatro musical como uma forma em que canto, danca e texto contam a historia juntos, identifica don giovanni, de mozart, e o musical gabriela como exemplos dos dois generos, e cria em grupo uma cena curta cantada de 1 minuto — com um personagem, um gesto e uma melodia — apresentando-a para a turma. ef69ar18 ef69ar19 ef69ar32 ef69ar30"
+  },
+  {
+    "id": "6o-ano-arte#40",
+    "vol": "6o-ano-arte",
+    "n": 40,
+    "title": "Como nascem as canções: compositor, letrista e intérprete",
+    "subject": "Arte",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "como nascem as cancoes: compositor, letrista e interprete musica — como nascem as cancoes: a diferenca entre musica instrumental, musica vocal e cancao; compositor, letrista e interprete; a estrutura da letra (estrofe e refrao); a parodia de “luar do sertao” e a cancao de djuena tikuna objetivo da aula ao final da aula, a turma diferencia musica instrumental, musica vocal e cancao, dizendo o que cada uma tem, identifica os papeis de compositor, letrista e interprete numa cancao, e cria em grupo uma parodia de “luar do sertao” — uma estrofe e um refrao — falando do seu lugar, apresentando-a cantando para a turma. ef69ar17 ef69ar23 ef69ar32 ef69ar33"
+  },
+  {
     "id": "6o-ano-ciencias#1",
     "vol": "6o-ano-ciencias",
     "n": 1,
@@ -5349,6 +5699,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "7º ano",
     "level": "fii",
     "text": "musica e identidade: estilos brasileiros, escuta critica e o nosso jingle musica e identidade — estilos musicais brasileiros (samba, rap, funk, mpb): escuta critica, funcao da musica e criacao de um jingle em grupo objetivo da aula ao final da aula, o aluno identifica pelo menos dois estilos musicais brasileiros e uma caracteristica de cada um, explica em uma frase qual e a funcao de uma musica (animar, vender, protestar, contar, marcar um lugar), e cria em grupo um jingle de 30 segundos com letra curta e ritmo, apresentando para a turma e dizendo por que escolheu aquele estilo para aquela funcao. ef69ar16 ef69ar19 ef69ar23"
+  },
+  {
+    "id": "7o-ano-arte#6",
+    "vol": "7o-ano-arte",
+    "n": 6,
+    "title": "Coreografia: quem cria a dança — e com que música (ou sem ela)",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "coreografia: quem cria a danca — e com que musica (ou sem ela) danca e composicao — o que e coreografia, quem e o coreografo, a relacao entre danca e musica e a danca sem musica objetivo da aula ao final da aula, o aluno explica em uma frase o que e uma coreografia e o que faz um coreografo, reconhece ivaldo bertazzo como um coreografo brasileiro que trabalha com quem nunca dancou profissionalmente, experimenta criar movimentos com os sons do proprio corpo, sem musica, e explica em uma frase como a musica e a danca podem ser criadas juntas, sem uma mandar na outra. ef69ar09 ef69ar12 ef69ar16"
+  },
+  {
+    "id": "7o-ano-arte#7",
+    "vol": "7o-ano-arte",
+    "n": 7,
+    "title": "O encontro de culturas: danças indianas e samba no Samwaad",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o encontro de culturas: dancas indianas e samba no samwaad danca e encontro de culturas — as dancas indianas bharatanatyam e kathak e o samba no espetaculo samwaad: rua do encontro, de ivaldo bertazzo objetivo da aula ao final da aula, o aluno identifica duas dancas indianas — bharatanatyam e kathak — dizendo uma caracteristica de cada uma, explica em uma frase o que significa samwaad e qual e a proposta do espetaculo de ivaldo bertazzo, e cria em grupo uma sequencia curta que mistura um movimento de uma danca indiana com um movimento do samba, apresentando-a e dizendo o que o encontro mudou na danca. ef69ar09 ef69ar13 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "7o-ano-arte#8",
+    "vol": "7o-ano-arte",
+    "n": 8,
+    "title": "Níveis espaciais: alto, médio e baixo — o corpo ocupa o espaço",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "niveis espaciais: alto, medio e baixo — o corpo ocupa o espaco danca e niveis espaciais — alto, medio e baixo: o corpo ocupa o espaco da sala, do chao ao alto, e a mudanca de nivel muda o sentido do movimento objetivo da aula ao final da aula, o aluno reconhece os tres niveis espaciais — baixo, medio e alto — dizendo o que o corpo faz em cada um, experimenta uma sequencia conhecida nos tres niveis e percebe como a mudanca de nivel muda o sentido do movimento, e cria em grupo uma sequencia curta que usa os tres niveis, apresentando-a e dizendo por que escolheu cada nivel. ef69ar11 ef69ar10 ef69ar12"
+  },
+  {
+    "id": "7o-ano-arte#9",
+    "vol": "7o-ano-arte",
+    "n": 9,
+    "title": "O balé nasceu na corte: Renascimento e balé cortesão",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o bale nasceu na corte: renascimento e bale cortesao historia da danca — o bale: origem no bale cortesao, no renascimento, e a passagem da corte para os palcos objetivo da aula ao final da aula, o aluno explica em duas frases como e onde nasceu o bale — no bale cortesao, nas festas das cortes da europa, no renascimento —, identifica pelo menos duas caracteristicas do bale classico (postura erguida, pes e bracos em posicoes marcadas, leveza), e explica em uma frase por que o bale mudou quando saiu da corte e foi para o palco do teatro. ef69ar09 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "7o-ano-arte#10",
+    "vol": "7o-ano-arte",
+    "n": 10,
+    "title": "O lago dos cisnes: uma história contada em dança",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o lago dos cisnes: uma historia contada em danca o bale — o lago dos cisnes: a historia, a musica de tchaikovsky, a coreografia de petipa e a leveza do bale romantico objetivo da aula ao final da aula, o aluno conta em tres frases a historia de o lago dos cisnes — odette, o feitico, o principe siegfried e o fim da magia —, identifica a musica de tchaikovsky e a coreografia de petipa como os criadores do espetaculo, e explica em uma frase como a musica e a danca contam a historia juntas, sem palavras. ef69ar09 ef69ar16 ef69ar14"
+  },
+  {
+    "id": "7o-ano-arte#11",
+    "vol": "7o-ano-arte",
+    "n": 11,
+    "title": "O tutu, o figurino e Degas: a dança desenhada",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o tutu, o figurino e degas: a danca desenhada danca e artes visuais — o figurino do bale (o tutu), o pintor edgar degas e o desenho da danca: esboco, observacao e movimento objetivo da aula ao final da aula, o aluno explica em duas frases para que serve o tutu e como ele mudou ao longo do tempo, identifica edgar degas como o pintor das bailarinas e diz uma caracteristica do trabalho dele, e cria em dupla um desenho rapido de um colega dancando, usando linhas e pontos para mostrar o movimento, nao o corpo parado. ef69ar01 ef69ar14 ef69ar09"
+  },
+  {
+    "id": "7o-ano-arte#12",
+    "vol": "7o-ano-arte",
+    "n": 12,
+    "title": "Uníssono, oposição e sucessão: o desenho da coreografia",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "unissono, oposicao e sucessao: o desenho da coreografia danca e composicao — os movimentos em unissono, em oposicao e em sucessao: como os corpos se organizam juntos no espaco e no tempo objetivo da aula ao final da aula, o aluno explica em uma frase o que e cada um dos tres modos — unissono, oposicao e sucessao —, experimenta a mesma sequencia coreografica nos tres modos e percebe como cada modo muda o que a plateia ve, e cria em grupo uma apresentacao curta que combina pelo menos dois dos tres modos, dizendo por que escolheu cada um. ef69ar12 ef69ar13 ef69ar11"
+  },
+  {
+    "id": "7o-ano-arte#13",
+    "vol": "7o-ano-arte",
+    "n": 13,
+    "title": "O intérprete-criador e a dança contemporânea",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o interprete-criador e a danca contemporanea danca contemporanea — o interprete-criador: quem danca tambem cria, sem passos prontos, com liberdade e autoria objetivo da aula ao final da aula, o aluno explica em duas frases o que e um interprete-criador e como ele e diferente do bailarino do bale classico, reconhece monica augusto e a companhia dual cena contemporanea como exemplo de danca contemporanea brasileira, e cria em grupo uma sequencia curta sem passo pronto, partindo de uma pergunta, apresentando-a e dizendo de onde veio cada movimento. ef69ar09 ef69ar10 ef69ar12 ef69ar15"
+  },
+  {
+    "id": "7o-ano-arte#14",
+    "vol": "7o-ano-arte",
+    "n": 14,
+    "title": "Dança e literatura: o Tríptico sertanejo conta o sertão — e a luz em cena",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "danca e literatura: o triptico sertanejo conta o sertao — e a luz em cena danca e literatura — o espetaculo triptico sertanejo, da companhia dual cena contemporanea, a partir de guimaraes rosa, e a luz como elemento cenico objetivo da aula ao final da aula, o aluno explica em duas frases como o espetaculo triptico sertanejo conta historias do sertao a partir do livro grande sertao: veredas, de guimaraes rosa, identifica pelo menos um dos tres temas do espetaculo (a guerra de canudos, as cangaceiras, os tropeiros), e experimenta usar a luz — com uma lanterna ou com a luz da sala — para mudar o sentido de uma cena curta, dizendo o que a luz fez com a cena. ef69ar12 ef69ar14 ef69ar32 ef69ar33"
+  },
+  {
+    "id": "7o-ano-arte#15",
+    "vol": "7o-ano-arte",
+    "n": 15,
+    "title": "O corpo é um instrumento: Barbatuques e a percussão corporal",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o corpo e um instrumento: barbatuques e a percussao corporal musica — percussao corporal: o grupo barbatuques, os sons do corpo e a criacao de uma sequencia ritmica sem instrumento nenhum objetivo da aula ao final da aula, o aluno identifica o grupo barbatuques e explica em duas frases o que e percussao corporal, reconhece pelo menos quatro sons diferentes que o corpo produz (palma, estalo de dedos, batida no peito, batida no chao, sopro, assovio) e cria em grupo uma sequencia ritmica curta so com sons do corpo, apresentando-a com um ritmo mantido do comeco ao fim. ef69ar18 ef69ar20 ef69ar21 ef69ar23"
+  },
+  {
+    "id": "7o-ano-arte#16",
+    "vol": "7o-ano-arte",
+    "n": 16,
+    "title": "Instrumentos de percussão: membranofones, idiofones e os instrumentos indígenas",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "instrumentos de percussao: membranofones, idiofones e os instrumentos indigenas musica — instrumentos de percussao: como o som e produzido (membranofones e idiofones), alturas definidas e indefinidas, e os instrumentos de percussao das culturas indigenas brasileiras objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre membranofone e idiofone, dando um exemplo de cada um, identifica pelo menos dois instrumentos de percussao das culturas indigenas brasileiras e como sao feitos, e constroi um maraca com material reciclavel, classificando-o e experimentando o seu timbre. ef69ar20 ef69ar21 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "7o-ano-arte#17",
+    "vol": "7o-ano-arte",
+    "n": 17,
+    "title": "Stomp e o sapateado: música com objetos e com os pés",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "stomp e o sapateado: musica com objetos e com os pes musica e danca — o grupo stomp e o sapateado: a musica feita com objetos do cotidiano e com os pes, e a interface entre musica, danca e teatro objetivo da aula ao final da aula, o aluno explica em duas frases como o grupo stomp faz musica com objetos do cotidiano, explica em duas frases o que e o sapateado e como o sapato vira instrumento, e cria em grupo uma sequencia ritmica curta que mistura percussao corporal e objetos do cotidiano, apresentando-a com um ritmo mantido. ef69ar09 ef69ar13 ef69ar23 ef69ar25"
+  },
+  {
+    "id": "7o-ano-arte#18",
+    "vol": "7o-ano-arte",
+    "n": 18,
+    "title": "A voz: como ela é produzida, a muda vocal e a saúde vocal",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a voz: como ela e produzida, a muda vocal e a saude vocal musica — a voz: como o corpo produz a voz, a muda vocal na adolescencia, a saude vocal e o respeito as mudancas do corpo e da voz objetivo da aula ao final da aula, o aluno explica em duas frases como a voz e produzida — o ar, a laringe e as pregas vocais —, explica em uma frase o que e a muda vocal e por que ela acontece na adolescencia, e participa de uma roda de conversa sobre respeito as mudancas do corpo e da voz, dizendo uma atitude concreta de cuidado com a propria voz e com a voz do colega. ef69ar20 ef69ar21 ef69ar31"
+  },
+  {
+    "id": "7o-ano-arte#19",
+    "vol": "7o-ano-arte",
+    "n": 19,
+    "title": "Dublagem e efeitos sonoros: a voz e o som no cinema",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "dublagem e efeitos sonoros: a voz e o som no cinema musica e audiovisual — a dublagem, os efeitos sonoros e a paisagem sonora do cinema, e a obra sonic pavilion, de doug aitken: a voz da terra objetivo da aula ao final da aula, o aluno explica em duas frases o que e dublagem e por que ela precisa de sincronia labial, reconhece os efeitos sonoros como parte da paisagem sonora de um filme, e cria em grupo uma trilha de efeitos sonoros para uma cena curta, usando so objetos da sala e a voz, apresentando-a junto com a cena. ef69ar23 ef69ar32 ef69ar35"
+  },
+  {
+    "id": "7o-ano-arte#20",
+    "vol": "7o-ano-arte",
+    "n": 20,
+    "title": "Moda de viola e música sertaneja: do sertanejo raiz ao universitário",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "moda de viola e musica sertaneja: do sertanejo raiz ao universitario musica — a moda de viola e a musica sertaneja: tonico & tinoco, as galvao, pena branca & xavantinho e a transformacao do sertanejo raiz ao sertanejo universitario objetivo da aula ao final da aula, o aluno identifica a moda de viola como a origem da musica sertaneja e diz uma caracteristica dela, reconhece pelo menos duas duplas — tonico & tinoco e as galvao — e uma caracteristica de cada uma, e explica em uma frase como a musica sertaneja mudou do sertanejo raiz ao sertanejo universitario, cantando em grupo um trecho em duas vozes. ef69ar19 ef69ar16 ef69ar18 ef69ar33"
+  },
+  {
+    "id": "7o-ano-arte#21",
+    "vol": "7o-ano-arte",
+    "n": 21,
+    "title": "O canto coletivo: canto gregoriano, monofonia, polifonia e os naipes do coral",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o canto coletivo: canto gregoriano, monofonia, polifonia e os naipes do coral musica — o canto coletivo: o canto gregoriano, a monofonia e a polifonia, o canone e os naipes do coral (sopranos, contraltos, tenores e baixos) com a regencia objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre monofonia e polifonia, dando um exemplo de cada uma, reconhece o canto gregoriano como uma forma antiga de canto coral, e participa de um canto em canone e de um coral dividido em naipes, mantendo a sua parte sem se perder na parte do outro. ef69ar16 ef69ar19 ef69ar18 ef69ar20"
+  },
+  {
+    "id": "7o-ano-arte#22",
+    "vol": "7o-ano-arte",
+    "n": 22,
+    "title": "A escrita da música: partitura, audiopartitura e o show de talentos",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a escrita da musica: partitura, audiopartitura e o show de talentos musica — a escrita musical: da transmissao oral a partitura, a audiopartitura como registro livre e a obra birds on the wires, de jarbas agnelli, com o show de talentos da escola como fechamento da unidade objetivo da aula ao final da aula, o aluno explica em duas frases como a musica passou da transmissao oral para a partitura, identifica os elementos basicos de uma partitura (pentagrama, clave de sol e as notas), e cria uma audiopartitura — um registro livre, com desenhos e sinais inventados — de uma musica ouvida em aula, apresentando-a e explicando como o seu registro ajuda a lembrar da musica. ef69ar22 ef69ar23 ef69ar01 ef69ar35"
+  },
+  {
+    "id": "7o-ano-arte#23",
+    "vol": "7o-ano-arte",
+    "n": 23,
+    "title": "Teatro sem palavras: o corpo conta a história",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "teatro sem palavras: o corpo conta a historia teatro sem palavras — gestualidade e linguagem corporal: os espetaculos zigg & zogg (cia. 2 de teatro) e espelunca (cia. teatral milongas), em que os atores contam a historia so com o corpo, sem dizer uma palavra objetivo da aula ao final da aula, o aluno reconhece o teatro sem palavras como uma forma teatral em que a expressao corporal e o principal meio de comunicacao com o publico, identifica em uma foto de espetaculo pelo menos dois gestos ou expressoes e o que cada um quer dizer, e cria em dupla uma cena muda de 1 minuto, com uma situacao clara e pelo menos tres gestos marcados, apresentando-a para a turma. ef69ar24 ef69ar25 ef69ar29 ef69ar31"
+  },
+  {
+    "id": "7o-ano-arte#24",
+    "vol": "7o-ano-arte",
+    "n": 24,
+    "title": "Quem, onde, o quê: o jogo da cena muda",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "quem, onde, o que: o jogo da cena muda o jogo teatral da cena muda em tres rodadas — quem (a personagem), onde (o lugar) e o que (a acao): organizar a acao no teatro so com gestos e expressoes objetivo da aula ao final da aula, o aluno identifica os tres elementos que organizam uma acao no teatro — quem (a personagem), onde (o lugar) e o que (a acao) — experimenta representar cada um deles so com gestos e expressoes faciais em tres rodadas de improviso, e explica em uma frase qual rodada achou mais facil e qual achou mais dificil, e por que. ef69ar29 ef69ar30 ef69ar28"
+  },
+  {
+    "id": "7o-ano-arte#25",
+    "vol": "7o-ano-arte",
+    "n": 25,
+    "title": "A visualidade da cena: cenário, figurino e adereço",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a visualidade da cena: cenario, figurino e adereco a construcao da visualidade — cenario, figurino e adereco: como os elementos visuais contam onde a cena acontece, quando ela acontece e quem sao as personagens, com as cenas de espelunca e de zigg & zogg objetivo da aula ao final da aula, o aluno identifica em uma foto de espetaculo pelo menos um elemento de cenario, um de figurino e um adereco, explicando em uma frase o que cada um conta sobre a cena, e monta em grupo a visualidade de uma cena muda com objetos simples da sala, dizendo em uma frase o que cada objeto escolhido conta para quem assiste. ef69ar26 ef69ar03 ef69ar32"
+  },
+  {
+    "id": "7o-ano-arte#26",
+    "vol": "7o-ano-arte",
+    "n": 26,
+    "title": "Profissões do teatro: cenógrafo, figurinista e aderecista",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "profissoes do teatro: cenografo, figurinista e aderecista as profissoes do teatro — cenografo, figurinista e aderecista: quem desenha o cenario, quem pensa a roupa e quem cuida dos objetos, com o exemplo de espelunca (cenografia e figurino de arlete rua e thais boulanger) e o desenho de cenario de gianni ratto para o mambembe objetivo da aula ao final da aula, o aluno identifica as funcoes do cenografo, do figurinista e do aderecista, dizendo em uma frase o que cada um faz, explica em uma frase para que serve o desenho do cenario (croqui) antes da montagem, e trabalha em grupo como uma equipe de producao, entregando um projeto visual — croqui do cenario, desenho do figurino e lista de aderecos — para uma cena sorteada. ef69ar26 ef69ar24 ef69ar28"
+  },
+  {
+    "id": "7o-ano-arte#27",
+    "vol": "7o-ano-arte",
+    "n": 27,
+    "title": "Cinema mudo: o corpo fala na tela",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "cinema mudo: o corpo fala na tela cinema mudo — a arte de representar so com gestos corporais no cinema: todos os filmes eram mudos ate 1927, com charles chaplin, buster keaton, harold lloyd e a dupla gordo e magro; o humor fisico e a trilha ao vivo objetivo da aula ao final da aula, o aluno explica em uma frase por que os primeiros filmes eram mudos e como os atores contavam a historia sem falar, identifica em uma imagem de filme mudo pelo menos dois recursos da atuacao fisica (gesto exagerado, expressao marcada, humor fisico), e cria em grupo uma cena de cinema mudo de 1 minuto, com trilha sonora feita ao vivo com sons do corpo e de objetos. ef69ar03 ef69ar25 ef69ar29 ef69ar23"
+  },
+  {
+    "id": "7o-ano-arte#28",
+    "vol": "7o-ano-arte",
+    "n": 28,
+    "title": "Chorinho: a trilha que conta a história",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "chorinho: a trilha que conta a historia chorinho — o choro como trilha sonora do teatro sem palavras: genero instrumental brasileiro, seus instrumentos (flauta, cavaquinho, violao e pandeiro) e seus mestres (chiquinha gonzaga, ernesto nazareth, pixinguinha e paulinho da viola); a dramaturgia sonora e a entrevista com os mais velhos sobre os ritmos da familia objetivo da aula ao final da aula, o aluno identifica o chorinho como um genero instrumental brasileiro, dizendo pelo menos dois instrumentos do trio de choro e um compositor, explica em uma frase o que a trilha sonora faz numa cena sem palavras (a dramaturgia sonora), e cria em grupo uma trilha com sons do corpo e de objetos para uma cena muda, com tres momentos diferentes, apresentando-a junto com a cena. ef69ar19 ef69ar23 ef69ar31 ef69ar03"
+  },
+  {
+    "id": "7o-ano-arte#29",
+    "vol": "7o-ano-arte",
+    "n": 29,
+    "title": "Mímica: o corpo que imita e inventa",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "mimica: o corpo que imita e inventa mimica — a comunicacao corporal por atitudes, expressoes faciais, gestos, risos, choro e gritos: dos mimos da grecia antiga a pantomima de marcel marceau e a mimica corporal dramatica de etienne decroux, com a mimus companhia de teatro objetivo da aula ao final da aula, o aluno explica em uma frase o que e mimica e de onde vem a palavra (do grego mimos, “imitar”), identifica pelo menos dois estilos ou mestres da mimica (pantomima de marcel marceau, mimica corporal de etienne decroux), e apresenta uma mimica curta de uma acao cotidiana e de uma emocao, com gestos precisos e poucos, que a plateia consegue reconhecer. ef69ar29 ef69ar24 ef69ar25 ef69ar31"
+  },
+  {
+    "id": "7o-ano-arte#30",
+    "vol": "7o-ano-arte",
+    "n": 30,
+    "title": "Commedia dell'arte: máscaras, tipos e improviso",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "commedia dell'arte: mascaras, tipos e improviso commedia dell'arte — o teatro de mascaras da italia: improvisacao a partir do canovaccio (roteiro de acoes), os tipos fixos (arlecchino, colombina, pantalone, dottore, capitano, brighella, pierro e os innamorati) e os lazzi, jogos comicos que satirizam os vicios humanos objetivo da aula ao final da aula, o aluno identifica a commedia dell'arte como um teatro de improviso com mascaras e tipos fixos, dizendo em uma frase o que e o canovaccio e o que sao os lazzi, reconhece pelo menos tres tipos (arlecchino, colombina, pantalone, entre outros) e uma caracteristica de cada um, e improvisa em grupo uma cena curta a partir de um canovaccio, com mascara de papel e um lazzo repetido. ef69ar25 ef69ar27 ef69ar29 ef69ar30"
+  },
+  {
+    "id": "7o-ano-arte#31",
+    "vol": "7o-ano-arte",
+    "n": 31,
+    "title": "A arte de fazer rir: comédia, sátira e o texto teatral",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a arte de fazer rir: comedia, satira e o texto teatral a arte de fazer rir — a comedia grega de aristofanes, a satira de moliere, a comedia de costumes de martins pena e a comedia musicada de artur azevedo: rir para criticar, e o texto teatral com as suas rubricas objetivo da aula ao final da aula, o aluno identifica a comedia como um genero teatral criado pelos gregos antigos e a satira como uma critica bem-humorada, reconhecendo aristofanes, moliere e martins pena e uma caracteristica da obra de cada um, explica em uma frase o que sao as rubricas num texto teatral, e escreve e encena em grupo uma cena comica curta, com dialogos e rubricas, sobre um costume da escola. ef69ar24 ef69ar25 ef69ar30 ef69ar31"
+  },
+  {
+    "id": "7o-ano-arte#32",
+    "vol": "7o-ano-arte",
+    "n": 32,
+    "title": "Obras que parecem ganhar vida: o hiper-realismo",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "obras que parecem ganhar vida: o hiper-realismo hiper-realismo — esculturas que parecem gente de verdade: giovani caramello e as obras samsara, sozinho e rei do ego; o ciclo da vida como tema; a referencia a gustav klimt e as tres idades da mulher objetivo da aula ao final da aula, o aluno identifica o hiper-realismo como uma corrente das artes visuais que busca reproduzir com perfeicao os detalhes e as proporcoes do que e representado, reconhece em uma escultura de giovani caramello pelo menos dois detalhes que criam a impressao de vida (pele, cabelo, roupa, expressao), e desenha em dupla um detalhe do corpo humano em tamanho grande, com observacao da propria mao, explicando em uma frase o que observou. ef69ar01 ef69ar02 ef69ar04"
+  },
+  {
+    "id": "7o-ano-arte#33",
+    "vol": "7o-ano-arte",
+    "n": 33,
+    "title": "A linguagem tridimensional: modelar e moldar",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a linguagem tridimensional: modelar e moldar a linguagem tridimensional — altura, largura e profundidade: a diferenca entre bidimensional e tridimensional, e os tres processos da escultura — esculpir (tirar materia), modelar (por materia) e moldar (fazer o molde e a copia), com o processo de criacao de giovani caramello objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre bidimensional e tridimensional, identifica os tres processos da escultura — esculpir, modelar e moldar — dizendo em uma frase o que cada um faz, e modela com argila ou massinha uma parte do corpo humano em tamanho pequeno, com volume nas tres dimensoes, apresentando-a para a turma. ef69ar05 ef69ar06 ef69ar04"
+  },
+  {
+    "id": "7o-ano-arte#34",
+    "vol": "7o-ano-arte",
+    "n": 34,
+    "title": "Escala e realismo: Ron Mueck e a modelagem 3D",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "escala e realismo: ron mueck e a modelagem 3d escala e realismo — ron mueck e as esculturas gigantes e minusculas: mascara ii (um autorretrato enorme) e casal sob guarda-sol (3 metros de altura); a modelagem 3d no cinema, nos games e na vida (arquitetura, saude, industria) objetivo da aula ao final da aula, o aluno explica em uma frase como a escala muda o sentido de uma escultura (gigante, natural ou minuscula), identifica em uma obra de ron mueck pelo menos dois elementos que criam o realismo (detalhe, proporcao, tamanho, cena cotidiana), e pesquisa em grupo um uso da modelagem 3d fora da arte, apresentando-o em 2 minutos para a turma. ef69ar01 ef69ar02 ef69ar35 ef69ar03"
+  },
+  {
+    "id": "7o-ano-arte#35",
+    "vol": "7o-ano-arte",
+    "n": 35,
+    "title": "O corpo na história da arte: da Vênus de Willendorf ao Renascimento",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o corpo na historia da arte: da venus de willendorf ao renascimento o corpo na historia da arte — como cada epoca representou o corpo humano: a venus de willendorf (pre-historia), o canone grego (apoxiomeno), a idade media (cimabue) e o renascimento (o davi de michelangelo) objetivo da aula ao final da aula, o aluno reconhece pelo menos tres representacoes do corpo humano em epocas diferentes (venus de willendorf, escultura grega, pintura medieval e davi renascentista), dizendo uma caracteristica de cada uma, explica em uma frase por que o corpo muda de uma epoca para outra, e desenha de observacao o retrato de um colega, com sombra e proporcao proximas do real, apresentando-o para a turma. ef69ar01 ef69ar02 ef69ar33 ef69ar05"
+  },
+  {
+    "id": "7o-ano-arte#36",
+    "vol": "7o-ano-arte",
+    "n": 36,
+    "title": "Padrões de beleza: quem decide o que é belo?",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "padroes de beleza: quem decide o que e belo? padroes de beleza — como as representacoes do corpo revelam o ideal de beleza de cada epoca e de cada sociedade: o corpo atletico grego, o nascimento de venus de botticelli, a magreza da moda de hoje e o uso do corpo ideal na propaganda objetivo da aula ao final da aula, o aluno explica em uma frase o que e um padrao de beleza e como ele muda com o tempo, compara duas representacoes do corpo feminino em epocas diferentes (botticelli e a moda de hoje) dizendo uma semelhanca e uma diferenca, e cria em grupo um cartaz-contrapropaganda com um corpo real desenhado e uma frase sobre beleza, apresentando-o para a turma. ef69ar01 ef69ar31 ef69ar33 ef69ar06"
+  },
+  {
+    "id": "7o-ano-arte#37",
+    "vol": "7o-ano-arte",
+    "n": 37,
+    "title": "Representatividade: o renascimento do Harlem e Histórias afro-atlânticas",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "representatividade: o renascimento do harlem e historias afro-atlanticas representatividade negra na arte — o renascimento do harlem (nova york, 1918–1930) e a exposicao historias afro-atlanticas (sao paulo, 2018): quem se representa, quem e representado, e o trabalho do curador objetivo da aula ao final da aula, o aluno explica em uma frase o que e representatividade na arte, identifica o renascimento do harlem e a exposicao historias afro-atlanticas como dois momentos em que artistas negros conquistaram espaco, reconhecendo um artista de cada um (laura wheeler waring; abdias do nascimento ou rosana paulino), e trabalha em grupo como curadoria, montando uma mini-exposicao com titulo, ordem e etiqueta para tres trabalhos da turma. ef69ar01 ef69ar33 ef69ar08 ef69ar31"
+  },
+  {
+    "id": "7o-ano-arte#38",
+    "vol": "7o-ano-arte",
+    "n": 38,
+    "title": "Surrealismo: imagens além do real",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "surrealismo: imagens alem do real surrealismo — imagens alem do real: rene magritte e o mago (autorretrato com quatro bracos), o manifesto surrealista de andre breton (1924), os sonhos e o inconsciente na psicanalise de freud objetivo da aula ao final da aula, o aluno explica em uma frase o que e o surrealismo (uma arte alem da realidade, que representa sonhos, emocoes e o inconsciente), identifica em uma obra de rene magritte pelo menos dois elementos impossiveis na realidade, e desenha uma imagem impossivel a partir de um sonho — real ou inventado — com um titulo, apresentando-a para a turma. ef69ar01 ef69ar02 ef69ar31 ef69ar07"
+  },
+  {
+    "id": "7o-ano-arte#39",
+    "vol": "7o-ano-arte",
+    "n": 39,
+    "title": "Técnicas surrealistas: colagem, cubomania e caligrama",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "tecnicas surrealistas: colagem, cubomania e caligrama tecnicas surrealistas — colagem (max ernst), cubomania (gherasim luca) e caligrama (guillaume apollinaire e augusto de campos): tres jeitos de transformar o real em outra realidade, com recorte, embaralhamento e palavra-imagem objetivo da aula ao final da aula, o aluno identifica as tres tecnicas surrealistas — colagem, cubomania e caligrama — dizendo em uma frase como cada uma e feita, reconhece uma obra de cada tecnica (max ernst, gherasim luca, apollinaire), e produz uma cubomania ou um caligrama a partir de uma imagem de figura humana, apresentando-o para a turma. ef69ar05 ef69ar06 ef69ar04 ef69ar07"
+  },
+  {
+    "id": "7o-ano-arte#40",
+    "vol": "7o-ano-arte",
+    "n": 40,
+    "title": "Retrato e autorretrato: quem sou eu na imagem?",
+    "subject": "Arte",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "retrato e autorretrato: quem sou eu na imagem? retrato e autorretrato — quem sou eu na imagem: alexandre sequeira e os retratos impressos em tecidos em nazare do mocajuba; lenora de barros e procuro-me; vivian maier e o autorretrato no espelho; a selfie, as redes sociais e a autoexposicao; o autorretrato com colagem objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre retrato e autorretrato, identifica em uma obra de alexandre sequeira, de lenora de barros e de vivian maier uma ideia sobre como nos mostramos, e cria um autorretrato com colagem — rosto ou corpo montado com partes de revistas, fundo e objetos que simbolizam a personalidade — apresentando-o para a turma. ef69ar01 ef69ar03 ef69ar06 ef69ar31 ef69ar35"
   },
   {
     "id": "7o-ano-ciencias#1",
@@ -5951,6 +6651,356 @@ PACK_DATA.searchIndex = [
     "text": "arte digital: criar com o celular, com etica e autoria arte digital — colagem digital, gif e remix com o celular: criar com tecnologia, com autoria e com etica objetivo da aula ao final da aula, o aluno reconhece a arte digital como uma forma de arte feita com tecnologia, cria em grupo uma colagem digital ou um gif de 3 quadros com imagens do celular ou da internet, e explica em uma frase de onde veio cada imagem que usou e por que pode usar ela — autoria, credito e etica. ef69ar35 ef69ar05 ef69ar06"
   },
   {
+    "id": "8o-ano-arte#6",
+    "vol": "8o-ano-arte",
+    "n": 6,
+    "title": "Intervenção artística: JR e Mulheres são heroínas — a arte que ocupa a rua",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "intervencao artistica: jr e mulheres sao heroinas — a arte que ocupa a rua intervencao artistica — o projeto mulheres sao heroinas, do artista jr, no morro da providencia (rj): a arte que sai do museu, ocupa a rua e da voz a quem mora no lugar objetivo da aula ao final da aula, o aluno reconhece a intervencao artistica como uma obra feita para um lugar e para as pessoas dele — e nao para o museu —, analisa o projeto mulheres sao heroinas, do artista jr, dizendo o que a obra mostra e para quem ela foi feita, e cria em grupo uma proposta de intervencao para um espaco da escola, com imagem, lugar e justificativa, explicando em uma frase por que aquele lugar e aquelas pessoas. ef69ar01 ef69ar05 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#7",
+    "vol": "8o-ano-arte",
+    "n": 7,
+    "title": "Lambe-lambe: a palavra colada na parede",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "lambe-lambe: a palavra colada na parede lambe-lambe — a tecnica do cartaz colado na rua: a diferenca entre cartaz e lambe-lambe, e a criacao de um lambe-lambe com frase e imagem sobre o bairro e a escola objetivo da aula ao final da aula, o aluno reconhece o lambe-lambe como uma forma de intervencao urbana feita de papel, frase e imagem, explica em uma frase a diferenca entre cartaz e lambe-lambe, e cria em grupo um lambe-lambe com uma frase e uma imagem sobre o bairro ou a escola, colando-o num lugar autorizado, com uma justificativa escrita. ef69ar05 ef69ar06 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#8",
+    "vol": "8o-ano-arte",
+    "n": 8,
+    "title": "Documentário: a câmera que escuta o bairro",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "documentario: a camera que escuta o bairro documentario — a camera que escuta: o genero documentario, o projeto video nas aldeias e a pesquisa sobre as origens do bairro; criar o roteiro de um mini-documentario com entrevista objetivo da aula ao final da aula, o aluno reconhece o documentario como um genero que registra pessoas e lugares reais, com entrevista e escuta, compara o documentario com a ficcao dizendo uma semelhanca e uma diferenca, e cria em grupo o roteiro de um mini-documentario sobre o bairro — com tema, 3 perguntas de entrevista e o lugar de gravacao —, explicando em uma frase por que escolheu aquela pessoa para entrevistar. ef69ar03 ef69ar31 ef69ar35"
+  },
+  {
+    "id": "8o-ano-arte#9",
+    "vol": "8o-ano-arte",
+    "n": 9,
+    "title": "Frans Post e o olhar estrangeiro: quem pinta o Brasil?",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "frans post e o olhar estrangeiro: quem pinta o brasil? artistas viajantes e a pintura de paisagem — frans post (1612–1680), o holandes que pintou o brasil no seculo xvii: o olhar estrangeiro, a paisagem como genero e o que o viajante ve — e o que ele nao ve objetivo da aula ao final da aula, o aluno reconhece a paisagem como um genero da pintura, analisa uma obra de frans post dizendo o que o pintor mostra e o que ele deixa de fora, e cria um desenho de paisagem do bairro a partir da observacao, com uma frase sobre o que o desenho mostra que um visitante nao perceberia. ef69ar01 ef69ar02 ef69ar04 ef69ar33"
+  },
+  {
+    "id": "8o-ano-arte#10",
+    "vol": "8o-ano-arte",
+    "n": 10,
+    "title": "Arte indígena contemporânea: Denilson Baniwa — quem conta a história",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "arte indigena contemporanea: denilson baniwa — quem conta a historia arte indigena contemporanea — denilson baniwa e a pluralidade da arte indigena no brasil: os povos indigenas como autores da propria historia, e nao como tema da arte dos outros objetivo da aula ao final da aula, o aluno reconhece a arte indigena contemporanea como uma arte feita por artistas indigenas, com repertorios proprios, analisa uma intervencao de denilson baniwa dizendo o que a obra questiona, e cria em grupo uma “palavra projetada” — uma frase curta com imagem, para um lugar da escola — que conta a historia do lugar do ponto de vista de quem vive nele. ef69ar01 ef69ar31 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "8o-ano-arte#11",
+    "vol": "8o-ano-arte",
+    "n": 11,
+    "title": "Arte popular: Maria Auxiliadora — artista, artesão, artista popular",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "arte popular: maria auxiliadora — artista, artesao, artista popular arte popular e trabalho — maria auxiliadora (1935–1974): as cenas do cotidiano e do trabalho no brasil; as categorias artista, artesao e artista popular — e quem decide o que e arte objetivo da aula ao final da aula, o aluno reconhece a obra de maria auxiliadora como uma arte que mostra o trabalho e a vida cotidiana no brasil, diferencia as categorias artista, artesao e artista popular dizendo o que cada uma faz, e cria uma pintura de uma cena de trabalho do bairro, com cores fortes, explicando em uma frase por que escolheu aquela cena. ef69ar08 ef69ar31 ef69ar33 ef69ar06"
+  },
+  {
+    "id": "8o-ano-arte#12",
+    "vol": "8o-ano-arte",
+    "n": 12,
+    "title": "Museus: o audioguia da nossa exposição",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "museus: o audioguia da nossa exposicao museus — o que um museu escolhe mostrar: o audioguia do masp, os museus criados por artistas e grupos sociais e a curadoria da exposicao da turma objetivo da aula ao final da aula, o aluno reconhece o museu como um lugar que escolhe o que mostrar — e que essa escolha e uma decisao —, analisa um audioguia dizendo o que ele conta alem da obra, e cria em grupo o roteiro de um audioguia de 1 minuto para uma obra da turma, gravando-o ou apresentando-o ao vivo, explicando em uma frase por que escolheu aquela obra. ef69ar08 ef69ar34 ef69ar35 ef69ar01"
+  },
+  {
+    "id": "8o-ano-arte#13",
+    "vol": "8o-ano-arte",
+    "n": 13,
+    "title": "Semana de Arte Moderna de 1922: Anita Malfatti e a ruptura",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "semana de arte moderna de 1922: anita malfatti e a ruptura semana de arte moderna de 1922 — anita malfatti e a ruptura com a arte academica: cores vibrantes, pinceladas marcadas e a pergunta “o que e arte moderna no brasil?” objetivo da aula ao final da aula, o aluno reconhece a semana de arte moderna de 1922 como um marco de ruptura com a arte academica, analisa uma obra de anita malfatti dizendo o que ela rompe — cor, pincelada, tema —, e cria uma pintura com cores vibrantes e pinceladas marcadas, quebrando uma “regra” da arte academica e explicando em uma frase por que quebrou aquela regra. ef69ar01 ef69ar02 ef69ar31 ef69ar05"
+  },
+  {
+    "id": "8o-ano-arte#14",
+    "vol": "8o-ano-arte",
+    "n": 14,
+    "title": "Modernismo em revisão: Abdias do Nascimento e a colagem da identidade brasileira",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "modernismo em revisao: abdias do nascimento e a colagem da identidade brasileira modernismo em revisao — abdias do nascimento, o teatro experimental do negro e as mulheres modernistas: quem ficou de fora da historia do modernismo, e a colagem cubista da identidade brasileira objetivo da aula ao final da aula, o aluno reconhece que a historia do modernismo brasileiro esta em revisao, com novos nomes ganhando relevancia — como abdias do nascimento e as mulheres modernistas —, analisa a pintura oke oxossi, de abdias do nascimento, dizendo o que ela mistura e o que ela pergunta, e cria uma colagem com estetica cubista — fragmentos geometrizados — que representa a identidade brasileira para ele, com uma frase de justificativa. ef69ar01 ef69ar06 ef69ar07 ef69ar33"
+  },
+  {
+    "id": "8o-ano-arte#15",
+    "vol": "8o-ano-arte",
+    "n": 15,
+    "title": "O auto: Auto da Compadecida — leitura dramática",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "o auto: auto da compadecida — leitura dramatica teatro — o genero auto: auto da compadecida, de ariano suassuna, e a leitura dramatica — joao grilo e chico, o julgamento e o perdao objetivo da aula ao final da aula, o aluno reconhece o auto como um genero teatral de origem medieval, com personagens-tipo e licao moral, analisa a peca auto da compadecida dizendo quem sao os personagens e qual e o conflito, e participa de uma leitura dramatica de um trecho da peca, com voz, ritmo e pausa, explicando em uma frase por que escolheu aquela voz para aquele personagem. ef69ar24 ef69ar25 ef69ar29 ef69ar30"
+  },
+  {
+    "id": "8o-ano-arte#16",
+    "vol": "8o-ano-arte",
+    "n": 16,
+    "title": "Gil Vicente e Bosch: o julgamento em cena",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "gil vicente e bosch: o julgamento em cena teatro e artes visuais — gil vicente, o auto da barca do inferno, e hieronymus bosch, a mesa dos pecados capitais: o julgamento final como cena e como pintura objetivo da aula ao final da aula, o aluno reconhece o auto da barca do inferno, de gil vicente, como um auto do seculo xvi, analisa a pintura mesa dos pecados capitais, de hieronymus bosch, dizendo o que ela mostra sobre o julgamento, e cria em grupo um “quadro vivo” — uma cena parada com 3 falas — de um julgamento, com um simbolo visual, explicando em uma frase qual e o criterio do julgamento. ef69ar03 ef69ar25 ef69ar33 ef69ar30"
+  },
+  {
+    "id": "8o-ano-arte#17",
+    "vol": "8o-ano-arte",
+    "n": 17,
+    "title": "O auto como catequização: teatro e poder",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "o auto como catequizacao: teatro e poder teatro e poder — o auto como instrumento de catequizacao: o padre jose de anchieta, o teatro jesuitico e a arte missioneira; a arte que convence — e quem ela convence objetivo da aula ao final da aula, o aluno reconhece o auto como um instrumento de catequizacao durante a colonizacao do brasil, analisa o papel do teatro jesuitico dizendo o que ele ensinava e para quem, e cria em grupo uma cena curta em duas versoes — uma para convencer e uma para questionar —, explicando em uma frase a diferenca entre as duas. ef69ar31 ef69ar33 ef69ar34 ef69ar28"
+  },
+  {
+    "id": "8o-ano-arte#18",
+    "vol": "8o-ano-arte",
+    "n": 18,
+    "title": "O rei da vela: Oswald de Andrade e a sátira dos costumes",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "o rei da vela: oswald de andrade e a satira dos costumes teatro como critica de costumes — o rei da vela, de oswald de andrade: a satira da burguesia, o texto escrito em 1933 e encenado em 1967 pelo teatro oficina, e a criacao de uma cena de satira sobre um costume de hoje objetivo da aula ao final da aula, o aluno reconhece o rei da vela como uma peca de critica de costumes, analisa a satira dizendo do que ela ri e o que ela critica, e cria em grupo uma cena de satira de 2 minutos sobre um costume de hoje, com um personagem exagerado, explicando em uma frase o que a cena critica. ef69ar24 ef69ar25 ef69ar27 ef69ar30"
+  },
+  {
+    "id": "8o-ano-arte#19",
+    "vol": "8o-ano-arte",
+    "n": 19,
+    "title": "Sonoplastia e direção musical: o som que conta a história",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "sonoplastia e direcao musical: o som que conta a historia sonoplastia e direcao musical — o som que conta a historia: a montagem de o rei da vela pelos parlapatoes, o trabalho da diretora musical fernanda maia e a criacao de uma trilha com voz, corpo e objetos objetivo da aula ao final da aula, o aluno reconhece a sonoplastia e a direcao musical como elementos da cena teatral, analisa uma cena dizendo o que a trilha faz com ela, e cria em grupo uma trilha sonora de 3 sons — com voz, corpo e objetos — para uma cena de 1 minuto, apresentando-a ao vivo, explicando em uma frase por que escolheu cada som. ef69ar26 ef69ar23 ef69ar29"
+  },
+  {
+    "id": "8o-ano-arte#20",
+    "vol": "8o-ano-arte",
+    "n": 20,
+    "title": "Cenografia e figurino: o desenho como projeto",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "cenografia e figurino: o desenho como projeto cenografia e figurino — o desenho como projeto: a concepcao visual do teatro oficina em o rei da vela, o trabalho do diretor e do encenador, e a criacao do croqui de cenario e figurino para uma cena objetivo da aula ao final da aula, o aluno reconhece o cenario e o figurino como elementos da cena que contam a historia sem palavra, analisa uma montagem dizendo o que a concepcao visual mostra sobre os personagens e o lugar, e cria em grupo o croqui — o desenho de projeto — de um cenario e de um figurino para uma cena, com lista de materiais, explicando em uma frase por que escolheu cada cor e cada objeto. ef69ar26 ef69ar27 ef69ar03 ef69ar06"
+  },
+  {
+    "id": "8o-ano-arte#21",
+    "vol": "8o-ano-arte",
+    "n": 21,
+    "title": "Teatro e resistência: censura, Arena e Roda viva",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "teatro e resistencia: censura, arena e roda viva teatro e resistencia — a censura durante a ditadura civil-militar (1964–1985), o teatro de arena, roda viva, de chico buarque, e a fotografia como documento historico objetivo da aula ao final da aula, o aluno reconhece a censura como uma proibicao da liberdade de expressao durante a ditadura civil-militar, analisa o teatro como um polo de resistencia dizendo o que os artistas fizeram para continuar criando, e cria em grupo uma “cena proibida” — uma cena de 1 minuto sobre algo que nao podia ser dito —, com um censor que interrompe, explicando em uma frase por que aquela cena seria proibida. ef69ar24 ef69ar31 ef69ar05 ef69ar33"
+  },
+  {
+    "id": "8o-ano-arte#22",
+    "vol": "8o-ano-arte",
+    "n": 22,
+    "title": "Teatro do Oprimido: Augusto Boal — o teatro que muda a cena",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "teatro do oprimido: augusto boal — o teatro que muda a cena teatro do oprimido — augusto boal, o sistema coringa e o teatro-forum: a plateia que entra na cena e muda o final; bertolt brecht e o teatro que faz pensar objetivo da aula ao final da aula, o aluno reconhece o teatro do oprimido como uma ferramenta para pensar e mudar situacoes reais, analisa o teatro-forum dizendo como a plateia pode intervir na cena, e participa de um teatro-forum sobre um conflito real da escola — entrando na cena no lugar de um personagem e tentando outra solucao —, explicando em uma frase o que mudou quando a plateia entrou. ef69ar28 ef69ar29 ef69ar30 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#23",
+    "vol": "8o-ano-arte",
+    "n": 23,
+    "title": "Música e sociedade: a ópera — quando a música conta uma história no palco",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "musica e sociedade: a opera — quando a musica conta uma historia no palco musica e sociedade — a opera como encontro de musica e teatro: carlos gomes, o escravo e o guarani objetivo da aula ao final da aula, o aluno reconhece a opera como uma arte que junta musica, teatro, figurino e cenario, identifica na obra de carlos gomes um tema nacional (a historia do brasil e os povos indigenas), e cria em grupo o cartaz de estreia de uma opera inventada, com tema, nome e uma frase sobre o que a musica daquela opera quer contar. ef69ar24 ef69ar25 ef69ar18 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#24",
+    "vol": "8o-ano-arte",
+    "n": 24,
+    "title": "Romantismo e identidade nacional: o indígena idealizado — quem conta a história do Brasil?",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "romantismo e identidade nacional: o indigena idealizado — quem conta a historia do brasil? musica e sociedade — romantismo e identidade nacional: a representacao idealizada dos indigenas em o guarani e a critica de hoje objetivo da aula ao final da aula, o aluno reconhece que o romantismo do seculo xix retratou os indigenas de modo idealizado — bravos, honrados e sem conflito —, compara essa imagem com o que os povos indigenas dizem de si mesmos hoje, e escreve em grupo um texto curto dizendo o que mudaria na historia de o guarani se ela fosse contada por um indigena guarani de hoje. ef69ar33 ef69ar31 ef69ar16 ef69ar03"
+  },
+  {
+    "id": "8o-ano-arte#25",
+    "vol": "8o-ano-arte",
+    "n": 25,
+    "title": "A orquestra: famílias de instrumentos, timbres e o Theatro Municipal",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "a orquestra: familias de instrumentos, timbres e o theatro municipal musica e sociedade — a orquestra sinfonica: familias de instrumentos (cordas, sopros, percussao), timbre e o theatro municipal do rio de janeiro objetivo da aula ao final da aula, o aluno identifica pelo menos tres familias de instrumentos da orquestra (cordas, sopros e percussao) pelo timbre, dizendo um instrumento de cada uma, reconhece o theatro municipal do rio de janeiro como patrimonio cultural onde a opera brasileira foi encenada, e desenha em grupo o mapa da orquestra — onde cada familia se senta no palco. ef69ar20 ef69ar21 ef69ar18 ef69ar34"
+  },
+  {
+    "id": "8o-ano-arte#26",
+    "vol": "8o-ano-arte",
+    "n": 26,
+    "title": "Música barroca: Bach, o cravo e o piano — ouvir 300 anos de música",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "musica barroca: bach, o cravo e o piano — ouvir 300 anos de musica musica e sociedade — musica barroca: johann sebastian bach, o cravo, o piano e a escuta de estilos de outra epoca objetivo da aula ao final da aula, o aluno reconhece a musica barroca como um estilo de outra epoca (seculo xviii), compara o som do cravo com o som do piano dizendo uma semelhanca e uma diferenca, e identifica num trecho de bach pelo menos dois elementos da musica (ritmo, melodia, andamento) com as proprias palavras. ef69ar19 ef69ar20 ef69ar18"
+  },
+  {
+    "id": "8o-ano-arte#27",
+    "vol": "8o-ano-arte",
+    "n": 27,
+    "title": "Villa-Lobos e as lendas amazônicas: o Uirapuru — quando a floresta vira música",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "villa-lobos e as lendas amazonicas: o uirapuru — quando a floresta vira musica musica e sociedade — heitor villa-lobos e a brasilidade: a lenda do uirapuru e a musica que imita os sons da floresta objetivo da aula ao final da aula, o aluno reconhece heitor villa-lobos como o compositor que misturou musica erudita europeia com sons e historias do brasil, identifica na lenda do uirapuru pelo menos dois sons da floresta que a musica imita, e cria em grupo uma paisagem sonora de 30 segundos para uma lenda brasileira, com sons do corpo, da voz e de objetos da sala. ef69ar18 ef69ar19 ef69ar23 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#28",
+    "vol": "8o-ano-arte",
+    "n": 28,
+    "title": "Choros e Bachianas Brasileiras: erudito com sotaque brasileiro",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "choros e bachianas brasileiras: erudito com sotaque brasileiro musica e sociedade — a brasilidade de villa-lobos: os choros e as bachianas brasileiras — a fusao da musica erudita europeia com o choro, a seresta e a musica popular urbana objetivo da aula ao final da aula, o aluno reconhece os choros e as bachianas brasileiras como a fusao da musica erudita europeia com a musica popular brasileira, compara dois trechos — um de bach e um de villa-lobos — dizendo uma semelhanca e uma diferenca, e identifica num trecho de villa-lobos pelo menos um elemento popular (choro, seresta, ritmo de rua) e um elemento erudito (orquestra, violoncelo, forma de concerto). ef69ar19 ef69ar20 ef69ar23 ef69ar33"
+  },
+  {
+    "id": "8o-ano-arte#29",
+    "vol": "8o-ano-arte",
+    "n": 29,
+    "title": "Criar uma letra sobre uma música de Bach: a canção que nasce de outra música",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "criar uma letra sobre uma musica de bach: a cancao que nasce de outra musica musica e sociedade — criacao musical: escrever uma letra nova sobre uma melodia de bach, como fez flavio venturini com a cantata bwv 156 objetivo da aula ao final da aula, o aluno reconhece que uma melodia pode ganhar uma letra nova sem perder a sua identidade, cria em grupo uma letra curta (4 versos) sobre uma melodia de bach, com tema da vida da turma, e apresenta a letra cantada ou falada sobre a melodia, explicando em uma frase por que aquela letra combina com aquela musica. ef69ar22 ef69ar23 ef69ar20"
+  },
+  {
+    "id": "8o-ano-arte#30",
+    "vol": "8o-ano-arte",
+    "n": 30,
+    "title": "Samba-exaltação, rádio e censura: quando a música vira propaganda do Brasil",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "samba-exaltacao, radio e censura: quando a musica vira propaganda do brasil musica e sociedade — samba-exaltacao, radio e censura no estado novo: \"aquarela do brasil\" e a musica que exalta (e a que foi calada) objetivo da aula ao final da aula, o aluno reconhece o samba-exaltacao como um estilo que exalta o brasil (a natureza, o povo, a terra) e entende o seu contexto — o radio como meio de massa e a censura do estado novo —, compara um samba-exaltacao com uma cancao de critica social dizendo uma semelhanca e uma diferenca, e escreve em grupo uma frase dizendo o que a musica exalta e o que ela esconde. ef69ar16 ef69ar17 ef69ar19 ef69ar31"
+  },
+  {
+    "id": "8o-ano-arte#31",
+    "vol": "8o-ano-arte",
+    "n": 31,
+    "title": "Samba-enredo e escolas de samba: a \"ópera popular\" — o nosso desfile",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "samba-enredo e escolas de samba: a \"opera popular\" — o nosso desfile musica e sociedade — samba-enredo e escolas de samba: o carnaval como \"opera popular\", com enredo, bateria, fantasias e carros alegoricos objetivo da aula ao final da aula, o aluno reconhece o desfile de escola de samba como um espetaculo que junta muitas linguagens (musica, danca, teatro, artes visuais), identifica os elementos do desfile (enredo, samba-enredo, bateria, fantasia, carro alegorico, comissao de frente, mestre-sala e porta-bandeira), e cria em grupo o enredo e um trecho de samba-enredo para um desfile da turma, com tema da vida da escola ou do bairro. ef69ar23 ef69ar22 ef69ar32 ef69ar34"
+  },
+  {
+    "id": "8o-ano-arte#32",
+    "vol": "8o-ano-arte",
+    "n": 32,
+    "title": "Dança e literatura: Pai contra mãe — a dança urbana conta uma história",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "danca e literatura: pai contra mae — a danca urbana conta uma historia danca — mudancas e rupturas: o espetaculo pai contra mae, da cia. fusion de dancas urbanas — danca urbana, literatura e racismo objetivo da aula ao final da aula, o aluno reconhece a danca urbana como uma linguagem que pode contar uma historia literaria e discutir um tema social, identifica no espetaculo pai contra mae pelo menos dois elementos (figurino, movimento, musica, cenario) que contam a historia, e cria em grupo uma sequencia curta de 30 segundos inspirada num trecho de um texto, com comeco, meio e fim. ef69ar09 ef69ar10 ef69ar31 ef69ar12"
+  },
+  {
+    "id": "8o-ano-arte#33",
+    "vol": "8o-ano-arte",
+    "n": 33,
+    "title": "Dança e palavra: Rainha — a mulher negra dança e declama",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "danca e palavra: rainha — a mulher negra danca e declama danca — mudancas e rupturas: o espetaculo rainha, do grupo margaridas danca — danca, literatura e a condicao da mulher negra objetivo da aula ao final da aula, o aluno reconhece o espetaculo rainha como um encontro de danca e literatura que fala da condicao da mulher negra no brasil, identifica no espetaculo pelo menos dois elementos (texto declamado, figurino, cenario, movimento) que constroem o sentido, e cria em grupo uma cena curta de danca e palavra — 2 versos declamados e 2 movimentos — sobre um tema da vida da turma. ef69ar09 ef69ar15 ef69ar31 ef69ar33"
+  },
+  {
+    "id": "8o-ano-arte#34",
+    "vol": "8o-ano-arte",
+    "n": 34,
+    "title": "Balé romântico e dança moderna: a ruptura — quando a dança quebra as regras",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "bale romantico e danca moderna: a ruptura — quando a danca quebra as regras danca — mudancas e rupturas: o bale romantico e o nascimento da danca moderna — o que muda quando a danca quebra as regras do bale objetivo da aula ao final da aula, o aluno reconhece o bale romantico como um estilo com regras rigidas (sapatilha de ponta, figurino apertado, movimentos simetricos, historias de fadas) e a danca moderna como a ruptura com essas regras, compara duas imagens — uma de bale e uma de danca moderna — dizendo uma semelhanca e uma diferenca, e cria em grupo uma sequencia curta que quebra uma regra do bale, explicando qual regra quebrou e por que. ef69ar09 ef69ar10 ef69ar31 ef69ar11"
+  },
+  {
+    "id": "8o-ano-arte#35",
+    "vol": "8o-ano-arte",
+    "n": 35,
+    "title": "Isadora Duncan: o corpo livre — dançar descalça, com o vento e com a natureza",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "isadora duncan: o corpo livre — dancar descalca, com o vento e com a natureza danca — mudancas e rupturas: isadora duncan, pioneira da danca moderna — corpo livre, figurino solto e a natureza como inspiracao objetivo da aula ao final da aula, o aluno reconhece isadora duncan como uma das pioneiras da danca moderna, identifica na obra dela pelo menos tres rupturas com o bale (pes descalcos, figurino solto, movimentos livres inspirados na natureza), e cria em grupo uma sequencia curta inspirada num elemento da natureza (vento, onda, arvore, chuva), com comeco, meio e fim. ef69ar09 ef69ar10 ef69ar11 ef69ar12"
+  },
+  {
+    "id": "8o-ano-arte#36",
+    "vol": "8o-ano-arte",
+    "n": 36,
+    "title": "Loie Fuller: luz, figurino e tecnologia — quando a roupa vira tela",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "loie fuller: luz, figurino e tecnologia — quando a roupa vira tela danca — mudancas e rupturas: loie fuller, a \"fada da luz\" — figurino, iluminacao e tecnologia na danca moderna objetivo da aula ao final da aula, o aluno reconhece loie fuller como uma dancarina que transformou figurino e iluminacao em linguagem de danca, identifica numa imagem ou num video dela pelo menos dois elementos (o vestido com hastes, a luz colorida, o espelho, o movimento circular) que criam o efeito, e cria em grupo uma cena curta de danca com luz e tecido, em que o figurino e a luz sao parte do movimento. ef69ar09 ef69ar14 ef69ar01 ef69ar35"
+  },
+  {
+    "id": "8o-ano-arte#37",
+    "vol": "8o-ano-arte",
+    "n": 37,
+    "title": "Dança coral: dançar juntos, sem solista — o coro de Laban e Maria Duschenes",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "danca coral: dancar juntos, sem solista — o coro de laban e maria duschenes danca — mudancas e rupturas: a danca coral, de rudolf laban e maria duschenes — o grupo inteiro como um so corpo, sem solista objetivo da aula ao final da aula, o aluno reconhece a danca coral como uma forma de dancar em grupo, sem solista, criada por rudolf laban e desenvolvida no brasil por maria duschenes, experimenta em grupo uma danca coral de 1 minuto, com movimentos em unissono e em canone, e explica em uma frase o que muda quando ninguem e o centro da danca. ef69ar11 ef69ar12 ef69ar13 ef69ar10"
+  },
+  {
+    "id": "8o-ano-arte#38",
+    "vol": "8o-ano-arte",
+    "n": 38,
+    "title": "Ballet Stagium e Kuarup: a dança que denuncia — o corpo contra a violência",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "ballet stagium e kuarup: a danca que denuncia — o corpo contra a violencia danca — mudancas e rupturas: o ballet stagium e o espetaculo kuarup ou a questao do indio (1977) — danca brasileira que denuncia a violencia contra os povos indigenas objetivo da aula ao final da aula, o aluno reconhece o ballet stagium como uma das primeiras companhias brasileiras a romper com os estilos tradicionais e a usar a danca para denunciar questoes sociais, identifica no espetaculo kuarup ou a questao do indio pelo menos dois elementos (a referencia ao ritual kuarup do alto xingu, a trilha, o figurino, o movimento) que constroem a denuncia, e cria em grupo uma cena curta de danca-denuncia sobre um tema da vida da turma, com comeco, meio e fim. ef69ar09 ef69ar31 ef69ar33 ef69ar34"
+  },
+  {
+    "id": "8o-ano-arte#39",
+    "vol": "8o-ano-arte",
+    "n": 39,
+    "title": "Dança-teatro de Pina Bausch: perguntas, cotidiano e emoção",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "danca-teatro de pina bausch: perguntas, cotidiano e emocao danca — mudancas e rupturas: a danca-teatro de pina bausch — perguntas, gestos do cotidiano e emocoes no palco objetivo da aula ao final da aula, o aluno reconhece a danca-teatro de pina bausch como uma forma que junta danca e teatro, com gestos do cotidiano, perguntas e emocoes, identifica num espetaculo dela pelo menos dois elementos (a pergunta, o gesto repetido, o elemento da natureza no palco, a palavra falada) que constroem o sentido, e cria em grupo uma cena curta de danca-teatro a partir de uma pergunta, com gesto do cotidiano e emocao. ef69ar12 ef69ar14 ef69ar09 ef69ar10"
+  },
+  {
+    "id": "8o-ano-arte#40",
+    "vol": "8o-ano-arte",
+    "n": 40,
+    "title": "Dança-manifesto: o Grupo Grial, a terra e Ailton Krenak — dançar o que a gente defende",
+    "subject": "Arte",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "danca-manifesto: o grupo grial, a terra e ailton krenak — dancar o que a gente defende danca — mudancas e rupturas: a danca-manifesto — o grupo grial de danca, o espetaculo terra e o discurso de ailton krenak na constituinte objetivo da aula ao final da aula, o aluno reconhece a danca-manifesto como uma danca que defende uma causa — no caso do grupo grial, a terra e os povos indigenas —, identifica no espetaculo terra pelo menos dois elementos (a areia no palco, o figurino, o movimento, a musica) que comunicam o tema, e cria em grupo uma danca-manifesto de 1 minuto, com uma frase-manifesto, 3 movimentos e um elemento de cena, sobre um tema que a turma quer defender. ef69ar09 ef69ar15 ef69ar31 ef69ar34"
+  },
+  {
     "id": "8o-ano-ciencias#1",
     "vol": "8o-ano-ciencias",
     "n": 1,
@@ -6549,6 +7599,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "9º ano",
     "level": "fii",
     "text": "curadoria e exposicao: a mostra de despedida do 9o ano curadoria e exposicao — selecionar as obras da turma, escrever o texto curatorial e as legendas, montar a mostra e mediar a visita de outra turma: o fechamento do ensino fundamental objetivo da aula ao final da aula, o aluno reconhece o curador como quem escolhe, ordena e apresenta obras para um publico, participa da selecao das obras da mostra com um criterio declarado (“entra porque...” / “fica de fora porque...”), escreve o texto curatorial da mostra em 3 frases e uma legenda por obra (titulo, autor, tecnica, ano), e media a visita de outra turma apresentando a mostra em 2 minutos. ef69ar08 ef69ar32 ef69ar01"
+  },
+  {
+    "id": "9o-ano-arte#6",
+    "vol": "9o-ano-arte",
+    "n": 6,
+    "title": "O surgimento do rock: do blues e do country à guitarra elétrica",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o surgimento do rock: do blues e do country a guitarra eletrica o surgimento do rock — o rock and roll nasce nos estados unidos, na decada de 1950, da mistura do blues com o country; os instrumentos do rock e a diferenca entre instrumento acustico e eletrico, do alaude a guitarra eletrica objetivo da aula ao final da aula, o aluno explica, em duas frases, como o rock nasceu nos estados unidos na decada de 1950, da mistura do blues com o country, reconhece os instrumentos caracteristicos do rock — guitarra eletrica, contrabaixo eletrico e bateria — identificando cada um pelo timbre ao ouvir um trecho, e diferencia instrumento acustico de instrumento eletrico, explicando como a guitarra eletrica funciona. ef69ar19 ef69ar18 ef69ar21 ef69ar20"
+  },
+  {
+    "id": "9o-ano-arte#7",
+    "vol": "9o-ano-arte",
+    "n": 7,
+    "title": "Os Beatles: a canção pop e a escuta com partitura",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "os beatles: a cancao pop e a escuta com partitura os beatles — a cancao pop dos anos 1960: verso, refrao e melodia; ouvir uma cancao acompanhando a partitura e ler os elementos da musica (altura, intensidade, timbre, ritmo) objetivo da aula ao final da aula, o aluno reconhece os beatles como uma banda inglesa dos anos 1960 que levou o rock para o mundo e transformou o rock em cancao pop, acompanha uma cancao ouvindo e seguindo a partitura (letra com marcacao de verso e refrao), e identifica na cancao pelo menos dois elementos da musica — altura, intensidade, timbre ou ritmo — dizendo onde cada um aparece. ef69ar22 ef69ar18 ef69ar20 ef69ar16"
+  },
+  {
+    "id": "9o-ano-arte#8",
+    "vol": "9o-ano-arte",
+    "n": 8,
+    "title": "Pitty e “Admirável chip novo”: videoclipe, letra e juventude na era digital",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "pitty e “admiravel chip novo”: videoclipe, letra e juventude na era digital pitty e “admiravel chip novo” — a analise discursiva de um videoclipe de rock brasileiro: o que a letra diz sobre tecnologia e juventude, como a imagem do clipe muda o sentido da cancao, e como a musica circula (do disco ao videoclipe ao streaming) objetivo da aula ao final da aula, o aluno reconhece pitty como uma das vozes mais expressivas do rock nacional, analisa o videoclipe e a letra de “admiravel chip novo” dizendo, em duas frases, o que a cancao diz sobre tecnologia e sobre a juventude, identifica pelo menos um recurso do videoclipe (imagem, montagem, cenario, figurino) que muda o sentido da letra, e explica como a musica circula hoje — do disco de vinil ao videoclipe e ao streaming. ef69ar03 ef69ar17 ef69ar31 ef69ar32"
+  },
+  {
+    "id": "9o-ano-arte#9",
+    "vol": "9o-ano-arte",
+    "n": 9,
+    "title": "Jovem Guarda: a juventude brasileira nos anos 1960",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "jovem guarda: a juventude brasileira nos anos 1960 jovem guarda — o movimento da musica brasileira dos anos 1960 que colocou a juventude na televisao: roberto carlos, erasmo carlos e wanderlea, o ie-ie-ie e a musica como moda, comportamento e identidade jovem objetivo da aula ao final da aula, o aluno reconhece a jovem guarda como um movimento da musica brasileira dos anos 1960, ligado a juventude, a televisao e ao comportamento, identifica em uma cancao da epoca o tema da letra e o que ela diz sobre ser jovem nos anos 1960, e explica, em duas frases, por que a jovem guarda foi importante para a musica brasileira — e o que ela tem a ver com a juventude de hoje. ef69ar19 ef69ar18 ef69ar16 ef69ar31"
+  },
+  {
+    "id": "9o-ano-arte#10",
+    "vol": "9o-ano-arte",
+    "n": 10,
+    "title": "Tropicalismo: a renovação da MPB",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "tropicalismo: a renovacao da mpb tropicalismo — o movimento cultural do final dos anos 1960 que renovou a musica popular brasileira misturando bossa nova, rock, samba e cultura pop, no contexto da ditadura civil-militar objetivo da aula ao final da aula, o aluno reconhece o tropicalismo como um movimento cultural do final dos anos 1960 que renovou a musica popular brasileira, compara uma cancao de bossa nova com uma cancao tropicalista dizendo uma semelhanca e uma diferenca, e explica, em duas frases, por que o tropicalismo foi uma ruptura estetica — e por que ele incomodou no contexto da ditadura civil-militar. ef69ar19 ef69ar33 ef69ar31 ef69ar16"
+  },
+  {
+    "id": "9o-ano-arte#11",
+    "vol": "9o-ano-arte",
+    "n": 11,
+    "title": "Rita Lee e os Mutantes: os pioneiros do rock brasileiro",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "rita lee e os mutantes: os pioneiros do rock brasileiro rita lee e os mutantes — os pioneiros do rock brasileiro: rock psicodelico, experimentacao com som e a presenca das mulheres no rock objetivo da aula ao final da aula, o aluno reconhece rita lee e os mutantes como pioneiros do rock brasileiro, identifica na escuta de um trecho pelo menos dois recursos de experimentacao sonora (efeito, timbre estranho, instrumento incomum, voz distorcida), e cria, em grupo, uma “banda experimental” com sons do corpo e objetos da sala, apresentando-a com nome, som e referencia declarados. ef69ar18 ef69ar19 ef69ar21 ef69ar23"
+  },
+  {
+    "id": "9o-ano-arte#12",
+    "vol": "9o-ano-arte",
+    "n": 12,
+    "title": "Música e censura: Chico Buarque, os festivais e a ditadura",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "musica e censura: chico buarque, os festivais e a ditadura musica e censura — a musica brasileira sob a ditadura civil-militar: os festivais da cancao, a censura as letras e o duplo sentido em chico buarque (“apesar de voce”, “pra nao dizer que nao falei das flores”) objetivo da aula ao final da aula, o aluno reconhece que, durante a ditadura civil-militar, as cancoes brasileiras eram censuradas e os festivais da cancao viraram palco de protesto, identifica o duplo sentido na letra de “apesar de voce”, de chico buarque, dizendo o que a letra diz na superficie e o que ela diz nas entrelinhas, e cria, em dupla, uma letra de protesto com duplo sentido sobre um problema da escola ou da cidade, apresentando-a com a explicacao do sentido escondido. ef69ar16 ef69ar31 ef69ar33 ef69ar19"
+  },
+  {
+    "id": "9o-ano-arte#13",
+    "vol": "9o-ano-arte",
+    "n": 13,
+    "title": "O rock brasileiro dos anos 1980: Legião, Titãs, Paralamas, Barão e Cazuza",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o rock brasileiro dos anos 1980: legiao, titas, paralamas, barao e cazuza o rock brasileiro dos anos 1980 — a explosao do rock nacional na redemocratizacao: barao vermelho, titas, os paralamas do sucesso, legiao urbana e a obra de cazuza objetivo da aula ao final da aula, o aluno reconhece pelo menos tres bandas do rock brasileiro dos anos 1980 — barao vermelho, titas, os paralamas do sucesso, legiao urbana — e o que cada uma trouxe de proprio, compara duas cancoes da decada dizendo uma semelhanca e uma diferenca, e explica, em duas frases, por que os anos 1980 foram a decada do rock brasileiro. ef69ar19 ef69ar18 ef69ar16 ef69ar31"
+  },
+  {
+    "id": "9o-ano-arte#14",
+    "vol": "9o-ano-arte",
+    "n": 14,
+    "title": "Novas experiências: sons do cotidiano, música concreta e trilha sonora",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "novas experiencias: sons do cotidiano, musica concreta e trilha sonora novas experiencias — quando o som do cotidiano vira musica: musica concreta, musica eletroacustica e musica eletronica, hermeto pascoal, o dj, e a trilha sonora no cinema objetivo da aula ao final da aula, o aluno explica, em duas frases, o que e musica concreta — sons do cotidiano gravados e organizados como musica —, reconhece hermeto pascoal como um musico brasileiro influenciado por ela, e cria, em grupo, uma trilha sonora de 30 segundos para uma cena, usando so vozes, sons do corpo e objetos da sala, apresentando-a com a explicacao de cada som escolhido. ef69ar21 ef69ar23 ef69ar17 ef69ar22"
+  },
+  {
+    "id": "9o-ano-arte#15",
+    "vol": "9o-ano-arte",
+    "n": 15,
+    "title": "Cildo Meireles e a instalação: entrar na obra",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "cildo meireles e a instalacao: entrar na obra cildo meireles e a instalacao — a obra como espaco: “desvio para o vermelho i: impregnacao” (1967-1984), os tres ambientes, a cor vermelha e a experiencia sensorial de quem entra na obra objetivo da aula ao final da aula, o aluno reconhece a instalacao como uma obra de arte que ocupa um espaco e que o publico atravessa — diferente do quadro na parede —, descreve os tres ambientes de “desvio para o vermelho i: impregnacao”, de cildo meireles, dizendo o que acontece em cada um, e cria, em grupo, uma mini-instalacao monocromatica num canto da sala, com entrada e saida, explicando em duas frases o que o visitante deve sentir ao atravessa-la. ef69ar01 ef69ar04 ef69ar05 ef69ar06"
+  },
+  {
+    "id": "9o-ano-arte#16",
+    "vol": "9o-ano-arte",
+    "n": 16,
+    "title": "Arte e meio ambiente: Frans Krajcberg e a arte com a natureza",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "arte e meio ambiente: frans krajcberg e a arte com a natureza arte e meio ambiente — frans krajcberg e a arte feita com a natureza ferida: troncos e gravetos de arvores queimadas, a denuncia das queimadas e o lixo eletronico objetivo da aula ao final da aula, o aluno reconhece frans krajcberg como um artista que usa troncos e gravetos de arvores queimadas para denunciar as queimadas na amazonia, explica, em duas frases, por que o material da obra e tambem o tema da obra, e cria, em grupo, uma escultura com material descartado limpo que fale do meio ambiente, apresentando-a com um dado sobre o lixo e a reciclagem. ef69ar05 ef69ar06 ef69ar31 ef69ar07"
+  },
+  {
+    "id": "9o-ano-arte#17",
+    "vol": "9o-ano-arte",
+    "n": 17,
+    "title": "Videoarte: Nam June Paik e a televisão como material",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "videoarte: nam june paik e a televisao como material videoarte — nam june paik e a televisao como material de arte: a tela que deixa de mostrar o mundo e passa a ser a obra objetivo da aula ao final da aula, o aluno reconhece nam june paik como um dos pioneiros da videoarte, explica, em duas frases, a diferenca entre video e videoarte — o video conta uma historia, a videoarte usa a imagem em movimento como material —, e cria, em dupla, um roteiro de videoarte de 30 segundos (storyboard em 4 quadros) com o tema “a tela na minha vida”, apresentando-o com a explicacao de cada quadro. ef69ar03 ef69ar05 ef69ar35 ef69ar01"
+  },
+  {
+    "id": "9o-ano-arte#18",
+    "vol": "9o-ano-arte",
+    "n": 18,
+    "title": "Arte pública e monumentos: quem a cidade homenageia?",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "arte publica e monumentos: quem a cidade homenageia? arte publica e monumentos — a arte no espaco publico, sem ingresso: o que e um monumento, quem e homenageado e quem falta ser homenageado na cidade objetivo da aula ao final da aula, o aluno reconhece a arte publica como a arte que esta no espaco publico, para todo mundo, sem ingresso, explica, em duas frases, o que e um monumento e para que ele serve, e levanta, em grupo, os homenageados de tres ruas, pracas ou monumentos do seu territorio, dizendo quem sao — e quem falta ser homenageado. ef69ar01 ef69ar34 ef69ar31 ef69ar08"
+  },
+  {
+    "id": "9o-ano-arte#19",
+    "vol": "9o-ano-arte",
+    "n": 19,
+    "title": "Intervenção urbana e cartografia afetiva: o mapa da minha cidade",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "intervencao urbana e cartografia afetiva: o mapa da minha cidade intervencao urbana e cartografia afetiva — a arte que interfere no espaco da cidade: o projeto rios e ruas, os rios encobertos, e o mapa afetivo do territorio objetivo da aula ao final da aula, o aluno reconhece a intervencao urbana como uma arte que interfere no espaco da cidade, explica, em duas frases, o que o projeto rios e ruas faz — recuperar a memoria dos rios encobertos das cidades —, e cria, em grupo, uma cartografia afetiva do territorio: um mapa desenhado com os lugares importantes para o grupo, com legendas afetivas. ef69ar06 ef69ar07 ef69ar31 ef69ar32"
+  },
+  {
+    "id": "9o-ano-arte#20",
+    "vol": "9o-ano-arte",
+    "n": 20,
+    "title": "Projeções na cidade e na floresta: Roberta Carvalho e Regina Silveira",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "projecoes na cidade e na floresta: roberta carvalho e regina silveira projecoes — a luz como material de arte: roberta carvalho e as projecoes na floresta amazonica, regina silveira e as projecoes na cidade objetivo da aula ao final da aula, o aluno reconhece a projecao como uma forma de arte que usa a luz e a imagem projetada num predio, numa arvore ou na floresta, compara o trabalho de roberta carvalho com o de regina silveira dizendo uma semelhanca e uma diferenca, e cria, em grupo, um projeto de projecao — um desenho do que projetaria num lugar da cidade e por que —, apresentando-o com a explicacao da imagem e do lugar escolhidos. ef69ar03 ef69ar35 ef69ar05 ef69ar01"
+  },
+  {
+    "id": "9o-ano-arte#21",
+    "vol": "9o-ano-arte",
+    "n": 21,
+    "title": "Performance e happening: o corpo como obra",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "performance e happening: o corpo como obra performance e happening — o corpo do artista como obra: marina abramovic (“a artista esta presente”), berna reale e flavio de carvalho; a acao que acontece uma vez, no tempo real, com o publico presente objetivo da aula ao final da aula, o aluno reconhece a performance como uma forma de arte em que o corpo do artista e a obra, explica, em duas frases, a diferenca entre performance e happening — a performance e uma acao do artista diante do publico, o happening e um acontecimento com a participacao do publico —, e cria, em grupo, uma performance curta de 1 minuto, com uma acao simples e repetida e um objeto, apresentando-a com titulo e intencao declarados. ef69ar05 ef69ar06 ef69ar32 ef69ar01"
+  },
+  {
+    "id": "9o-ano-arte#22",
+    "vol": "9o-ano-arte",
+    "n": 22,
+    "title": "Citação e ready-made: a Mona Lisa revisitada",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "citacao e ready-made: a mona lisa revisitada citacao e ready-made — a arte contemporanea retoma a historia da arte: a mona lisa citada, o objeto comum de duchamp e a intervencao sobre uma imagem conhecida objetivo da aula ao final da aula, o aluno reconhece a citacao como uma caracteristica da arte contemporanea — retomar uma obra do passado e reelabora-la —, explica, em duas frases, o que e um ready-made — um objeto comum que vira arte quando o artista o escolhe e o coloca num museu —, e cria uma intervencao sobre uma imagem da historia da arte (desenho, colagem ou palavra), apresentando-a com titulo e frase explicando o que mudou e por que. ef69ar01 ef69ar02 ef69ar06 ef69ar07"
+  },
+  {
+    "id": "9o-ano-arte#23",
+    "vol": "9o-ano-arte",
+    "n": 23,
+    "title": "O palco italiano e os outros palcos: onde acontece o teatro?",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o palco italiano e os outros palcos: onde acontece o teatro? espacos teatrais ao longo da historia — o teatro de epidauro, a praca como palco, o palco italiano e os espacos nao convencionais: comparar como o lugar muda a relacao entre atores e publico objetivo da aula ao final da aula, o aluno reconhece quatro espacos teatrais — o teatro de epidauro, a praca, o palco italiano e os espacos nao convencionais — dizendo uma caracteristica de cada um, explica em uma frase como o espaco muda a relacao entre quem atua e quem assiste, e compara dois espacos dizendo o que cada um permite e o que cada um impede. ef69ar25 ef69ar24"
+  },
+  {
+    "id": "9o-ano-arte#24",
+    "vol": "9o-ano-arte",
+    "n": 24,
+    "title": "O rio vira palco: o Teatro da Vertigem e os espaços não convencionais",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o rio vira palco: o teatro da vertigem e os espacos nao convencionais teatro em espacos nao convencionais — o teatro da vertigem: o espetaculo br-3 no rio tiete, o paraiso perdido numa igreja, kastelo na fachada de um predio; como o lugar vira cenario, luz e som objetivo da aula ao final da aula, o aluno reconhece o teatro da vertigem como um grupo brasileiro que encena em espacos nao convencionais, descreve pelo menos dois espetaculos do grupo dizendo onde aconteceram e por que aquele lugar foi escolhido, e identifica como o espaco vira elemento cenico — cenario, iluminacao e sonoplastia — em um exemplo concreto. ef69ar24 ef69ar25 ef69ar26"
+  },
+  {
+    "id": "9o-ano-arte#25",
+    "vol": "9o-ano-arte",
+    "n": 25,
+    "title": "O lugar conta a história: teatro num cemitério e num ônibus",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o lugar conta a historia: teatro num cemiterio e num onibus o significado do espaco na criacao teatral — o emfoco grupo de teatro: alem dos cravos num cemiterio e price world ou sociedade a preco de banana num onibus; o lugar como tema da peca objetivo da aula ao final da aula, o aluno reconhece o emfoco grupo de teatro e dois espetaculos do grupo, explica em uma frase por que cada espetaculo so poderia acontecer naquele lugar — o cemiterio e o onibus —, e cria, em grupo, o esboco de uma cena em que o lugar escolhido e o tema da peca, nao so o fundo. ef69ar25 ef69ar27 ef69ar31"
+  },
+  {
+    "id": "9o-ano-arte#26",
+    "vol": "9o-ano-arte",
+    "n": 26,
+    "title": "O público entra na cena: o teatro convivial",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o publico entra na cena: o teatro convivial teatro convivial e participacao do espectador — o espetaculo fauna, da companhia quatroloscinco – teatro do comum, e o espetaculo interativo de danca coreologicas ludus, da caleidos cia. de danca: quando o publico deixa de assistir e passa a participar objetivo da aula ao final da aula, o aluno reconhece o teatro convivial — o espetaculo em que o publico e convidado a participar e a interagir —, descreve como a participacao acontece em fauna, do quatroloscinco, e em coreologicas ludus, da caleidos cia. de danca, e experimenta, em grupo, uma cena curta em que um espectador e convidado a entrar, dizendo em uma frase o que muda na cena quando o publico participa. ef69ar28 ef69ar30 ef69ar09"
+  },
+  {
+    "id": "9o-ano-arte#27",
+    "vol": "9o-ano-arte",
+    "n": 27,
+    "title": "Teatro-esporte: o improviso vira jogo",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "teatro-esporte: o improviso vira jogo teatro-esporte — a improvisacao como jogo com regras: dois times, temas da plateia, tempo marcado e juiz; improvisar e tecnica, nao e “falar qualquer coisa” objetivo da aula ao final da aula, o aluno define teatro-esporte com as suas palavras — um jogo de improvisacao com times, tema da plateia e tempo marcado —, participa de pelo menos uma rodada improvisando uma cena a partir de um tema dado pela plateia, e explica em uma frase por que improvisar e tecnica: escuta, aceite e construcao em conjunto. ef69ar29 ef69ar28 ef69ar30"
+  },
+  {
+    "id": "9o-ano-arte#28",
+    "vol": "9o-ano-arte",
+    "n": 28,
+    "title": "A cena com sons da plateia: improvisar com o público",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "a cena com sons da plateia: improvisar com o publico improvisacao com estimulo da plateia — o jogo de improvisacao do livro em que um voluntario da plateia faz os sons da cena: a sonoridade como motor da criacao cenica objetivo da aula ao final da aula, o aluno participa do jogo de improvisacao com sons da plateia — como jogador ou como sonoplasta voluntario —, explica em uma frase como o som mudou a cena que estava sendo improvisada, e reconhece que o corpo e a voz do ator respondem a estimulos externos: o som e um parceiro da cena, nao um fundo. ef69ar29 ef69ar30 ef69ar27"
+  },
+  {
+    "id": "9o-ano-arte#29",
+    "vol": "9o-ano-arte",
+    "n": 29,
+    "title": "Processo colaborativo: criar junto, do ensaio à estreia",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "processo colaborativo: criar junto, do ensaio a estreia processos de criacao compartilhada em teatro — o processo colaborativo: pesquisa, treinamento, debate e improvisacao como o cerne da criacao; o texto que nasce durante os ensaios, e nao antes deles objetivo da aula ao final da aula, o aluno reconhece as etapas de um processo colaborativo — pesquisa, treinamento, debate sobre o tema, improvisacao e montagem —, explica em uma frase a diferenca entre o processo tradicional (texto pronto antes do ensaio) e o processo colaborativo (texto criado durante os ensaios), e participa, em grupo, de uma etapa de criacao compartilhada: improvisar cenas a partir de um tema e escolher juntos qual cena continua. ef69ar28 ef69ar27 ef69ar32"
+  },
+  {
+    "id": "9o-ano-arte#30",
+    "vol": "9o-ano-arte",
+    "n": 30,
+    "title": "Teatro de grupo e a cidade como palco: a Cia. São Jorge de Variedades",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "teatro de grupo e a cidade como palco: a cia. sao jorge de variedades teatro de grupo e processo colaborativo na pratica — a cia. sao jorge de variedades: o espetaculo barafonda nas ruas do bairro barra funda, em sao paulo; o teatro como pesquisa, pouco hierarquizado, em dialogo com a cidade objetivo da aula ao final da aula, o aluno reconhece a cia. sao jorge de variedades como um grupo de teatro de pesquisa que trabalha com processo colaborativo, descreve o espetaculo barafonda dizendo onde acontece e o que ele conta — a historia do bairro barra funda misturada com tragedias gregas —, e explica em uma frase por que o teatro de grupo, pouco hierarquizado, muda a relacao entre quem cria e quem assiste. ef69ar24 ef69ar28 ef69ar31"
+  },
+  {
+    "id": "9o-ano-arte#31",
+    "vol": "9o-ano-arte",
+    "n": 31,
+    "title": "Do poema à cena: Patativa do Assaré e a Cia. do Tijolo",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "do poema a cena: patativa do assare e a cia. do tijolo poesia nordestina como dramaturgia — patativa do assare e o concerto de ispinho e fulo, da cia. do tijolo: o repente, o cordel e a historia do caldeirao virando teatro; o encontro das linguagens na instalacao mother gaia tree, de ernesto neto objetivo da aula ao final da aula, o aluno reconhece patativa do assare como poeta nordestino e referencia para a criacao teatral, descreve o concerto de ispinho e fulo, da cia. do tijolo, dizendo o que ele conta — a vida e a obra do poeta, e a historia do caldeirao —, e explica em uma frase como a poesia de matriz nordestina vira dramaturgia: o verso vira fala, o repente vira improviso e a historia vira cena. ef69ar34 ef69ar27 ef69ar33"
+  },
+  {
+    "id": "9o-ano-arte#32",
+    "vol": "9o-ano-arte",
+    "n": 32,
+    "title": "Do palco italiano à rua: a dança sai do teatro",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "do palco italiano a rua: a danca sai do teatro a danca contemporanea e os novos espacos — do bale classico no palco italiano a danca na rua: o grupo contemporaneo de danca livre e o espetaculo na reta de 4 corpos, em que a rua e o palco objetivo da aula ao final da aula, o aluno reconhece a diferenca entre a danca no palco italiano (bale classico) e a danca contemporanea na rua, descreve o espetaculo na reta de 4 corpos, do grupo contemporaneo de danca livre, dizendo onde acontece e como o publico participa, e explica em uma frase como o espaco muda a danca: o que o corpo pode fazer na rua que nao pode fazer no palco — e o contrario. ef69ar09 ef69ar10 ef69ar14"
+  },
+  {
+    "id": "9o-ano-arte#33",
+    "vol": "9o-ano-arte",
+    "n": 33,
+    "title": "O cortejo na cidade: dançar andando",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o cortejo na cidade: dancar andando o cortejo como forma de danca — a caminhada ritual e festiva que vira coreografia: blocos de carnaval, procissoes, cortejos populares e a intervencao na reta de 4 corpos; dancar andando, numa so direcao, transformando o cotidiano da cidade objetivo da aula ao final da aula, o aluno reconhece o cortejo como uma manifestacao da cultura popular brasileira — uma caminhada em trajetoria unica, festiva ou ritual —, explica em uma frase como o na reta de 4 corpos usa o cortejo para transformar o cotidiano da cidade, e participa, em grupo, de um cortejo curto pela escola, com comeco, trajeto e fim, dizendo o que o cortejo mudou no lugar por onde passou. ef69ar12 ef69ar14 ef69ar15"
+  },
+  {
+    "id": "9o-ano-arte#34",
+    "vol": "9o-ano-arte",
+    "n": 34,
+    "title": "Trajeto sensível-poético: a cartografia da escola",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "trajeto sensivel-poetico: a cartografia da escola cartografia e danca — criar um trajeto sensivel-poetico pelo espaco da escola: mapear o lugar com o corpo, os sentidos e a memoria, e dancar o mapa objetivo da aula ao final da aula, o aluno cria, em grupo, um trajeto sensivel-poetico pela escola — um mapa com pelo menos tres paradas, cada uma com uma sensacao e um movimento —, apresenta o trajeto dancando as paradas, e explica em uma frase como o corpo percebe o espaco de um jeito que o mapa comum nao mostra. ef69ar12 ef69ar10 ef69ar15"
+  },
+  {
+    "id": "9o-ano-arte#35",
+    "vol": "9o-ano-arte",
+    "n": 35,
+    "title": "Danças urbanas: o break e os passos que têm nome",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "dancas urbanas: o break e os passos que tem nome o break como danca urbana — os movimentos com nome (toprock, footwork, freeze e powermove) e a diferenca entre dancas codificadas e dancas livres: experimentar os passos do break sem precisar acertar tudo objetivo da aula ao final da aula, o aluno reconhece o break como uma danca urbana nascida na cultura hip-hop, identifica pelo menos tres movimentos do break — toprock, footwork, freeze e powermove — dizendo o que cada um faz no corpo, e experimenta os passos do break em grupo, explicando em uma frase a diferenca entre uma danca codificada (passos com codigo) e uma danca livre (movimentos inventados). ef69ar09 ef69ar11 ef69ar13"
+  },
+  {
+    "id": "9o-ano-arte#36",
+    "vol": "9o-ano-arte",
+    "n": 36,
+    "title": "Hip-hop: quatro linguagens, uma cultura",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "hip-hop: quatro linguagens, uma cultura a cultura hip-hop — break (danca), grafite (artes visuais), rap (musica) e dj: as quatro linguagens de um movimento que nasceu nos estados unidos na decada de 1970 e virou voz das periferias no brasil, com a cancao “lado bom”, de ferrez objetivo da aula ao final da aula, o aluno reconhece as quatro expressoes do hip-hop — break, grafite, rap e dj — dizendo o que cada uma faz, explica em uma frase o papel do dj e o que e o scratch, e analisa a letra de “lado bom”, de ferrez, dizendo em duas frases o que a cancao conta sobre a periferia e por que ela e um exemplo de rap como voz social. ef69ar16 ef69ar31 ef69ar33"
+  },
+  {
+    "id": "9o-ano-arte#37",
+    "vol": "9o-ano-arte",
+    "n": 37,
+    "title": "Batalha de passos: dançar em roda",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "batalha de passos: dancar em roda a batalha de passos — o duelo de danca em roda, presente no cotidiano das juventudes urbanas: improvisar, responder ao adversario e criar vocabulario proprio, com respeito e sem humilhacao objetivo da aula ao final da aula, o aluno reconhece a batalha de passos como uma pratica cultural das juventudes urbanas, participa de pelo menos uma rodada improvisando movimentos em resposta ao adversario, e explica em uma frase o que e criar vocabulario proprio na danca: inventar um movimento que e seu, a partir dos passos que aprendeu. ef69ar12 ef69ar13 ef69ar15"
+  },
+  {
+    "id": "9o-ano-arte#38",
+    "vol": "9o-ano-arte",
+    "n": 38,
+    "title": "Frevo: patrimônio que ferve",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "frevo: patrimonio que ferve o frevo como patrimonio cultural brasileiro — a danca que nasceu no carnaval pernambucano no fim do seculo xix: passistas, sombrinha multicolorida e movimentos freneticos; a rua como espaco de celebracao objetivo da aula ao final da aula, o aluno reconhece o frevo como uma expressao musical, coreografica e poetica do carnaval pernambucano, reconhecida como patrimonio cultural brasileiro, descreve os seus elementos — os passistas, os movimentos freneticos e a sombrinha multicolorida —, e experimenta passos de frevo em grupo, explicando em uma frase por que o frevo e patrimonio: o que ele guarda da historia e da cultura de um povo. ef69ar34 ef69ar13 ef69ar33"
+  },
+  {
+    "id": "9o-ano-arte#39",
+    "vol": "9o-ano-arte",
+    "n": 39,
+    "title": "Dança e tecnologia: o vídeo entra em cena",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "danca e tecnologia: o video entra em cena danca e tecnologia — as projecoes de video nos espetaculos de danca e o conceito de videodanca: quando a camera deixa de registrar a danca e passa a dancar junto objetivo da aula ao final da aula, o aluno reconhece a influencia da tecnologia na danca — as projecoes de video nos espetaculos e a videodanca —, explica em uma frase a diferenca entre gravar uma danca e fazer uma videodanca, e analisa um exemplo de espetaculo com projecao dizendo o que a imagem projetada faz com o corpo que danca. ef69ar35 ef69ar32 ef69ar14"
+  },
+  {
+    "id": "9o-ano-arte#40",
+    "vol": "9o-ano-arte",
+    "n": 40,
+    "title": "Videodança: dançar para a câmera",
+    "subject": "Arte",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "videodanca: dancar para a camera criacao de uma videodanca em grupo — uma danca curta feita para a camera, num lugar da escola, com roteiro de planos, gravacao no celular e apresentacao para a turma: o fechamento da unidade 4 objetivo da aula ao final da aula, o aluno cria, em grupo, uma videodanca curta — uma danca de 30 segundos a 1 minuto, feita para a camera, num lugar da escola —, com roteiro de 3 planos e gravacao no celular, e apresenta o video para a turma explicando em duas frases uma decisao de camera: por que a camera girou, cortou ou chegou perto naquele momento. ef69ar35 ef69ar12 ef69ar32"
   },
   {
     "id": "9o-ano-ciencias#1",

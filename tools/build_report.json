@@ -1,7 +1,24 @@
 {
   "volumes": 142,
-  "lessons": 710,
-  "files_without_5_lessons": [],
+  "lessons": 850,
+  "files_without_5_lessons": [
+    [
+      "6o-ano-arte",
+      40
+    ],
+    [
+      "7o-ano-arte",
+      40
+    ],
+    [
+      "8o-ano-arte",
+      40
+    ],
+    [
+      "9o-ano-arte",
+      40
+    ]
+  ],
   "anomalies_missing_sections": [
     {
       "vol": "2o-ano-arte",
