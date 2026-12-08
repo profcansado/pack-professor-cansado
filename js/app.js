@@ -255,7 +255,7 @@
         <div class="lesson-head">
           <span class="tag" style="display:inline-block;background:var(--indigo-soft);color:var(--indigo);font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.3px">${esc(v.yearLabel)} · ${esc(v.subject)} · Aula ${lesson.n} de 5</span>
           <h1>${esc(lesson.title)}</h1>
-          ${lesson.objective ? `<p class="obj"><strong>Objetivo:</strong> ${esc(lesson.objective)}</p>` : ""}
+          ${lesson.objective ? `<p class="obj"><strong>Objetivo:</strong> ${esc(lesson.objective.replace(/^Objetivo da aula\s*/i, ""))}</p>` : ""}
           ${(lesson.bncc && lesson.bncc.length) ? `<span class="bncc">${lesson.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
         </div>
         <div class="copybar">
