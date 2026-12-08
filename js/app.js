@@ -64,6 +64,62 @@
   function volById(id) {
     return (D.manifest && D.manifest.volumes || []).find(v => v.id === id);
   }
+  function slugify(s) {
+    return norm(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+  // Matérias do Pack, com contagens (17 no manifesto: Ciências e Biologia são matérias distintas).
+  function subjects() {
+    const map = {};
+    (D.manifest.volumes || []).forEach(v => {
+      const s = v.subject;
+      map[s] = map[s] || { name: s, slug: slugify(s), vols: 0, lessons: 0, levels: [] };
+      map[s].vols++; map[s].lessons += (v.lessons ? v.lessons.length : 5);
+      if (map[s].levels.indexOf(v.level) < 0) map[s].levels.push(v.level);
+    });
+    return Object.values(map).sort((a, b) => a.name.localeCompare(b.name, "pt-BR"));
+  }
+  function subjectBySlug(slug) { return subjects().find(s => s.slug === slug); }
+  function subjectImg(slug) { return "assets/img/materias/" + slug + ".webp"; }
+
+  // ---------- favoritos / já apliquei (localStorage) ----------
+  const LS_FAV = "pack_favoritos", LS_APL = "pack_aplicadas", LS_FONT = "pack_fonte";
+  function loadList(key) { try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; } }
+  function saveList(key, list) { try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) {} }
+  function isFav(vol, n) { return loadList(LS_FAV).some(x => x.vol === vol && x.n === n); }
+  function isAplicada(vol, n) { return loadList(LS_APL).some(x => x.vol === vol && x.n === n); }
+  function toggleInList(key, vol, n, title) {
+    const list = loadList(key);
+    const i = list.findIndex(x => x.vol === vol && x.n === n);
+    if (i >= 0) list.splice(i, 1); else list.unshift({ vol, n, title, at: Date.now() });
+    saveList(key, list);
+    return i < 0;
+  }
+  // ---------- tamanho da fonte da aula ----------
+  function getFontStep() {
+    const s = parseInt(localStorage.getItem(LS_FONT) || "0", 10);
+    return isNaN(s) ? 0 : Math.max(-1, Math.min(2, s));
+  }
+  function applyFontStep(step) {
+    try { localStorage.setItem(LS_FONT, String(step)); } catch (e) {}
+    const px = [15, 16.5, 18.5, 20.5][step + 1];
+    document.querySelectorAll(".lesson-body").forEach(el => { el.style.fontSize = px + "px"; });
+    const r = document.getElementById("font-reset");
+    if (r) r.classList.toggle("active", step === 0);
+  }
+
+  // ---------- prompts (carregamento preguiçoso) ----------
+  function loadPrompts() {
+    if (D.prompts) return Promise.resolve(D.prompts);
+    if (D._promptsLoading) return D._promptsLoading;
+    D._promptsLoading = new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = "data/prompts.js";
+      s.onload = () => (D.prompts ? resolve(D.prompts) : reject(new Error("prompts vazios")));
+      s.onerror = () => reject(new Error("não carregou prompts.js"));
+      document.head.appendChild(s);
+    });
+    return D._promptsLoading;
+  }
 
   // ---------- layout ----------
   function topbar(active) {
@@ -73,6 +129,8 @@
       <form class="topbar-search" id="top-search"><input type="search" name="q" placeholder="Buscar planejamento, tema, matéria…" aria-label="Buscar"><button type="submit">Buscar</button></form>
       <nav>
         <a href="#/" class="${active === "home" ? "active" : ""}">Início</a>
+        <a href="#/materias" class="${active === "materias" ? "active" : ""}">Matérias</a>
+        <a href="#/prompts" class="${active === "prompts" ? "active" : ""}">Prompts</a>
         <a href="#/extras" class="${active === "extras" ? "active" : ""}">Extras</a>
       </nav>
       <button class="btn-logout" id="btn-logout">Sair</button>
@@ -126,18 +184,31 @@
     const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     const extras = (D.extras || []).length;
     const recentes = getRecentes();
+    const favoritos = loadList(LS_FAV);
+    const aplicadas = loadList(LS_APL);
+    const subs = subjects();
     const levels = (D.manifest && D.manifest.levels) || [];
     return `${topbar("home")}<main class="wrap">
       <section class="hero">
+        <div class="hero-text">
         <h1>O planejamento certo, <em>em segundos</em> — não em horas.</h1>
         <p>Busque por tema, matéria ou ano. Abra a aula, copie o texto e registre no diário sem retrabalho.</p>
         <form class="search-big" id="hero-search"><input type="search" name="q" placeholder="Ex.: frações, cordel, fotossíntese, ditado…" aria-label="Buscar planejamento"><button type="submit">Buscar</button></form>
-        <div class="quick-chips">
-          <a class="chip" href="#/busca?q=avalia%C3%A7%C3%A3o">Avaliação</a>
-          <a class="chip" href="#/busca?q=leitura">Leitura</a>
-          <a class="chip" href="#/busca?q=arte%20popular">Arte popular</a>
-          <a class="chip" href="#/busca?q=experimento">Experimentos</a>
-          <a class="chip" href="#/extras">Materiais extras</a>
+        <div class="chip-groups">
+          <div class="chip-group"><span class="chip-group-label">Língua Portuguesa</span>
+            <a class="chip" href="#/busca?q=leitura">Leitura</a>
+            <a class="chip" href="#/busca?q=ditado">Ditado</a></div>
+          <div class="chip-group"><span class="chip-group-label">Matemática</span>
+            <a class="chip" href="#/busca?q=fra%C3%A7%C3%B5es">Frações</a></div>
+          <div class="chip-group"><span class="chip-group-label">Ciências</span>
+            <a class="chip" href="#/busca?q=experimento">Experimentos</a>
+            <a class="chip" href="#/busca?q=fotoss%C3%ADntese">Fotossíntese</a></div>
+          <div class="chip-group"><span class="chip-group-label">Arte</span>
+            <a class="chip" href="#/busca?q=arte%20popular">Arte popular</a></div>
+          <div class="chip-group"><span class="chip-group-label">Para todas as matérias</span>
+            <a class="chip" href="#/busca?q=avalia%C3%A7%C3%A3o">Avaliação</a>
+            <a class="chip" href="#/extras">Materiais extras</a>
+            <a class="chip" href="#/prompts">Prompts com IA</a></div>
         </div>
         <div class="hero-stats">
           <div><b>${vols.length || 142}</b>volumes</div>
@@ -145,6 +216,8 @@
           <div><b>${extras || 16}</b>materiais extras</div>
           <div><b>50 min</b>por aula</div>
         </div>
+        </div>
+        <img class="hero-img" src="assets/img/hero.webp" alt="Mesa de professora com planejamentos, livros e notebook" loading="lazy">
       </section>
 
       ${recentes.length ? `<h2 class="section-title">Continue de onde parou</h2>
@@ -156,6 +229,35 @@
           <span><h3>${esc(r.title)}</h3>
           <p>${v ? esc(v.yearLabel + " · " + v.subject) : ""}</p></span></a>`;
       }).join("")}</div>` : ""}
+
+      ${(favoritos.length || aplicadas.length) ? `<h2 class="section-title">Minhas aulas</h2>
+      <p class="section-sub">Suas aulas favoritas e as que você já aplicou — salvas neste aparelho.</p>
+      ${favoritos.length ? `<h3 class="mini-title">♥ Favoritas</h3>
+      <div class="lesson-list">${favoritos.map(r => {
+        const v = volById(r.vol);
+        return `<div class="lesson-item"><a class="lesson-link" href="#/aula/${r.vol}/${r.n}">
+          <span class="lesson-num">${r.n}</span>
+          <span><h3>${esc(r.title)}</h3>
+          <p>${v ? esc(v.yearLabel + " · " + v.subject) : ""}</p></span></a>
+          <button class="btn-remove" data-unfav="${esc(r.vol)}:${r.n}" title="Remover dos favoritos" aria-label="Remover dos favoritos">✕</button></div>`;
+      }).join("")}</div>` : ""}
+      ${aplicadas.length ? `<h3 class="mini-title">✓ Já apliquei</h3>
+      <div class="lesson-list">${aplicadas.map(r => {
+        const v = volById(r.vol);
+        return `<div class="lesson-item"><a class="lesson-link" href="#/aula/${r.vol}/${r.n}">
+          <span class="lesson-num">${r.n}</span>
+          <span><h3>${esc(r.title)}</h3>
+          <p>${v ? esc(v.yearLabel + " · " + v.subject) : ""}</p></span></a>
+          <button class="btn-remove" data-unapl="${esc(r.vol)}:${r.n}" title="Desmarcar como aplicada" aria-label="Desmarcar como aplicada">✕</button></div>`;
+      }).join("")}</div>` : ""}` : ""}
+
+      <h2 class="section-title">Navegue por matéria</h2>
+      <p class="section-sub">Entre direto na matéria — todos os anos e níveis num só lugar.</p>
+      <div class="grid">${subs.map(s => `<a class="card subject-card" href="#/materia/${s.slug}">
+        <img class="subject-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}" loading="lazy">
+        <h3>${esc(s.name)}</h3>
+        <p>${s.levels.map(l => LEVEL_LABEL[l] || l).join(" · ")}</p>
+        <div class="meta"><span><b>${s.vols}</b> volumes</span><span><b>${s.lessons}</b> planejamentos</span></div></a>`).join("")}</div>
 
       <h2 class="section-title">Navegue por nível</h2>
       <p class="section-sub">Escolha o nível, depois o ano e a matéria.</p>
@@ -184,6 +286,54 @@
       const q = f.q.value.trim();
       if (q) location.hash = "#/busca?q=" + encodeURIComponent(q);
     });
+    document.querySelectorAll("[data-unfav]").forEach(b => b.addEventListener("click", () => {
+      const [vol, n] = b.dataset.unfav.split(":");
+      saveList(LS_FAV, loadList(LS_FAV).filter(x => !(x.vol === vol && x.n === Number(n))));
+      toast("Removida dos favoritos.");
+      render();
+    }));
+    document.querySelectorAll("[data-unapl]").forEach(b => b.addEventListener("click", () => {
+      const [vol, n] = b.dataset.unapl.split(":");
+      saveList(LS_APL, loadList(LS_APL).filter(x => !(x.vol === vol && x.n === Number(n))));
+      toast("Desmarcada como aplicada.");
+      render();
+    }));
+  }
+
+  function viewMaterias() {
+    const subs = subjects();
+    return `${topbar("materias")}<main class="wrap">
+      <div class="crumbs"><a href="#/">Início</a> › Matérias</div>
+      <div class="page-head"><h1>Navegue por matéria</h1>
+      <p>${subs.length} matérias · 142 volumes · 710 planejamentos — escolha a matéria e veja todos os anos.</p></div>
+      <div class="grid">${subs.map(s => `<a class="card subject-card" href="#/materia/${s.slug}">
+        <img class="subject-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}" loading="lazy">
+        <h3>${esc(s.name)}</h3>
+        <p>${s.levels.map(l => LEVEL_LABEL[l] || l).join(" · ")}</p>
+        <div class="meta"><span><b>${s.vols}</b> volumes</span><span><b>${s.lessons}</b> planejamentos</span></div></a>`).join("")}</div>
+    </main>${footer()}`;
+  }
+
+  function viewMateria(slug) {
+    const s = subjectBySlug(slug);
+    if (!s) return viewNotFound();
+    const vols = (D.manifest.volumes || []).filter(v => v.subject === s.name);
+    const byLevel = {};
+    vols.forEach(v => { (byLevel[v.level] = byLevel[v.level] || []).push(v); });
+    return `${topbar("materias")}<main class="wrap">
+      <div class="crumbs"><a href="#/">Início</a> › <a href="#/materias">Matérias</a> › ${esc(s.name)}</div>
+      <div class="page-head subject-head">
+        <img class="subject-head-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}">
+        <div><h1>${esc(s.name)}</h1>
+        <p>${s.vols} volumes · ${s.lessons} planejamentos de 50 minutos · ${s.levels.map(l => LEVEL_LABEL[l] || l).join(" · ")}</p></div>
+      </div>
+      ${["fi", "fii", "em"].filter(l => byLevel[l]).map(l => `
+        <h2 class="section-title">${esc(LEVEL_LABEL[l] || l)}</h2>
+        <div class="grid">${byLevel[l].map(v => `<a class="card level-${l}" href="#/volume/${v.id}">
+          <span class="tag">${esc(v.yearLabel)}</span>
+          <h3>${esc(v.yearLabel)} · ${esc(v.subject)}</h3><p>5 planejamentos prontos para aplicar</p>
+          <div class="meta"><span><b>5</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>`).join("")}
+    </main>${footer()}`;
   }
 
   function viewNivel(levelId) {
@@ -263,6 +413,16 @@
           ${lesson.diary ? `<button class="btn btn-yellow" id="copy-diary">✎ Copiar texto do diário</button>` : ""}
           <a class="btn btn-outline" href="#/volume/${v.id}">← Voltar às 5 aulas</a>
         </div>
+        <div class="lesson-tools">
+          <button class="btn btn-outline btn-sm" id="btn-fav">${isFav(v.id, lesson.n) ? "♥ Favoritada" : "♡ Favoritar"}</button>
+          <button class="btn btn-outline btn-sm" id="btn-aplicada">${isAplicada(v.id, lesson.n) ? "✓ Aplicada" : "✓ Já apliquei"}</button>
+          <span class="font-tools" role="group" aria-label="Tamanho da letra">
+            <button class="btn btn-outline btn-sm" id="font-dec" title="Diminuir a letra">A-</button>
+            <button class="btn btn-outline btn-sm" id="font-reset" title="Tamanho normal da letra">A</button>
+            <button class="btn btn-outline btn-sm" id="font-inc" title="Aumentar a letra">A+</button>
+          </span>
+          <button class="btn btn-outline btn-sm" id="btn-print">🖨 Imprimir aula</button>
+        </div>
         <article class="lesson-body">${PackMD.render(lesson.md)}</article>
         ${lesson.diary ? `<div class="diary-box"><h3>✎ Como registrar no diário</h3>
           <p>Texto pronto para copiar e colar no diário da turma.</p>
@@ -288,6 +448,30 @@
         if (b2) b2.addEventListener("click", doDiary);
         const b3 = document.getElementById("copy-diary-2");
         if (b3) b3.addEventListener("click", doDiary);
+        // favoritos / já apliquei
+        const bf = document.getElementById("btn-fav");
+        if (bf) bf.addEventListener("click", () => {
+          const on = toggleInList(LS_FAV, v.id, lesson.n, lesson.title);
+          bf.textContent = on ? "♥ Favoritada" : "♡ Favoritar";
+          toast(on ? "Aula salva nos favoritos. ♥" : "Aula removida dos favoritos.");
+        });
+        const ba = document.getElementById("btn-aplicada");
+        if (ba) ba.addEventListener("click", () => {
+          const on = toggleInList(LS_APL, v.id, lesson.n, lesson.title);
+          ba.textContent = on ? "✓ Aplicada" : "✓ Já apliquei";
+          toast(on ? "Marcada como aplicada. ✓" : "Desmarcada como aplicada.");
+        });
+        // tamanho da letra
+        applyFontStep(getFontStep());
+        const fd = document.getElementById("font-dec");
+        if (fd) fd.addEventListener("click", () => applyFontStep(getFontStep() - 1));
+        const fr = document.getElementById("font-reset");
+        if (fr) fr.addEventListener("click", () => applyFontStep(0));
+        const fi = document.getElementById("font-inc");
+        if (fi) fi.addEventListener("click", () => applyFontStep(getFontStep() + 1));
+        // imprimir
+        const bp = document.getElementById("btn-print");
+        if (bp) bp.addEventListener("click", () => window.print());
       }, 0);
       return html;
     }).catch(() => viewError("Não consegui carregar esta aula. Verifique sua conexão e tente de novo."));
@@ -373,6 +557,151 @@
     });
   }
 
+  // ---------- prompts (#/prompts) ----------
+  const GEN_TYPES = {
+    planejamento: "Planejamento de aula",
+    atividade: "Atividade pronta",
+    avaliacao: "Avaliação",
+    adaptacao: "Adaptação",
+  };
+  function buildGeneratedPrompt(type, ano, materia, tema) {
+    const t = (tema || "").trim() || "[TEMA]";
+    const m = materia || "Todas as disciplinas";
+    const a = ano || "série não especificada";
+    if (type === "atividade") return "Você é um professor de " + m + " do " + a + " no Brasil. Crie uma atividade pronta para aplicar sobre o tema " + t + ", para alunos do " + a + ". A atividade deve ter: título, objetivo em uma frase, materiais simples, passo a passo numerado para ler em voz alta para a turma, e como verificar se os alunos aprenderam. Se for atividade para imprimir, formate como folha A4 em preto e branco, com cabeçalho Nome, Data e Turma. Linguagem simples e direta, de professor para professor.";
+    if (type === "avaliacao") return "Você é um professor de " + m + " do " + a + " no Brasil. Crie uma avaliação curta sobre o tema " + t + ", para alunos do " + a + ": 5 questões variadas (múltipla escolha, resposta curta e uma aberta), com gabarito e o que observar em cada resposta. A avaliação deve verificar se o aluno entendeu o conteúdo, sem prova longa. Linguagem simples e direta.";
+    if (type === "adaptacao") return "Você é um professor de " + m + " do " + a + " no Brasil. Adapte uma aula sobre o tema " + t + " para uma turma com alunos em ritmos diferentes, incluindo alunos com dificuldade de leitura e com TDAH. Dê 3 adaptações práticas: uma para quem tem mais dificuldade, uma para quem termina rápido e uma para a avaliação. Use linguagem simples, sem termos técnicos, e só materiais simples. Não invente códigos da BNCC.";
+    return "Você é um professor experiente de " + m + " do " + a + " no Brasil. Monte um plano de aula completo de 50 minutos sobre o tema " + t + ". O plano deve ter: 1) objetivo da aula em uma frase; 2) a habilidade BNCC trabalhada, descrita sem inventar código — se souber o código exato, cite; se não souber, descreva só a habilidade; 3) metodologia passo a passo com o tempo de cada momento (acolhimento, apresentação do conteúdo, prática, fechamento); 4) lista de materiais simples; 5) uma atividade pronta para aplicar; 6) como verificar se os alunos aprenderam. Linguagem simples, direta, de professor para professor.";
+  }
+  let promptState = { cat: "", q: "", subject: "", shown: 30 };
+  let promptFiltered = [];
+  function promptCard(p, i) {
+    const cats = D.promptCats || {};
+    const meta = [cats[p.cat] || p.cat, p.subject, p.yearLabel].filter(Boolean).join(" · ");
+    const src = p.source === "aula"
+      ? `<a href="#/aula/${p.vol}/${p.n}">Ver a aula →</a>`
+      : `<a href="#/extra/${p.extraId || ""}">Ver no extra →</a>`;
+    return `<article class="prompt-card">
+      <div class="prompt-seal-row"><span class="prompt-seal">✦ PROMPT</span><span class="prompt-free">Gemini gratuito + Flow gratuito</span></div>
+      <h3>${esc(p.title)}</h3>
+      <p class="prompt-meta">${esc(meta)}${p.purpose ? " — " + esc(p.purpose) : ""}</p>
+      <p class="prompt-text">${esc(p.prompt)}</p>
+      ${p.flow ? `<p class="prompt-flow">🎬 <b>Vídeo no Flow gratuito:</b> ${esc(p.flow)}</p>` : ""}
+      <div class="prompt-actions">
+        <button class="btn btn-yellow btn-sm" data-copy-prompt="${i}">⧉ Copiar prompt</button>
+        ${src}
+      </div>
+    </article>`;
+  }
+  function renderPromptList() {
+    const list = document.getElementById("prompt-list");
+    const count = document.getElementById("prompt-count");
+    const more = document.getElementById("prompt-more");
+    if (!list) return;
+    const q = norm(promptState.q);
+    promptFiltered = (D.prompts || []).filter(p => {
+      if (promptState.cat && p.cat !== promptState.cat) return false;
+      if (promptState.subject && p.subject !== promptState.subject) return false;
+      if (q && (norm(p.title) + " " + norm(p.prompt) + " " + norm(p.subject)).indexOf(q) === -1) return false;
+      return true;
+    });
+    const shown = promptFiltered.slice(0, promptState.shown);
+    list.innerHTML = shown.map((p, i) => promptCard(p, i)).join("") ||
+      `<div class="empty">Nenhum prompt com esses filtros. Tente outra palavra ou limpe os filtros.</div>`;
+    if (count) count.textContent = shown.length + " de " + promptFiltered.length + " prompts · " + (D.prompts || []).length + " no total";
+    if (more) more.style.display = promptFiltered.length > promptState.shown ? "" : "none";
+    list.querySelectorAll("[data-copy-prompt]").forEach(b => b.addEventListener("click", () => {
+      const p = promptFiltered[Number(b.dataset.copyPrompt)];
+      if (p) copyText(p.prompt, "Prompt copiado! Cole no Gemini gratuito. ✓");
+    }));
+  }
+  function viewPrompts() {
+    return loadPrompts().then(() => {
+      const cats = D.promptCats || {};
+      const subs = subjects();
+      const levels = (D.manifest && D.manifest.levels) || [];
+      const anoOpts = levels.map(l => l.years.map(y => `<option value="${esc(y.label + " do " + l.label)}">${esc(y.label)} — ${esc(l.label)}</option>`).join("")).join("");
+      return `${topbar("prompts")}<main class="wrap">
+      <div class="crumbs"><a href="#/">Início</a> › Prompts com IA</div>
+      <div class="page-head"><h1>Prompts prontos com IA gratuita</h1>
+      <p>${(D.prompts || []).length} prompts do Pack reunidos: os da seção 9 de cada planejamento e os 2 cadernos de prompts. Copie, cole no Gemini gratuito e receba o material pronto — sem pagar nada.</p></div>
+
+      <section class="gen-box">
+        <h2>Gerador de prompt</h2>
+        <p>Escolha ano, matéria, tema e tipo de conteúdo. O site monta o prompt completo — <b>copie e cole no Gemini gratuito</b>, que devolve o material pronto.</p>
+        <form id="gen-form" class="gen-form">
+          <label>Ano / série
+            <select id="gen-ano"><option value="">Não especificar</option>${anoOpts}</select></label>
+          <label>Matéria
+            <select id="gen-materia"><option value="">Todas as disciplinas</option>${subs.map(s => `<option value="${esc(s.name)}">${esc(s.name)}</option>`).join("")}</select></label>
+          <label>Tema da aula
+            <input id="gen-tema" type="text" placeholder="Ex.: fotossíntese, frações, cordel" autocomplete="off"></label>
+          <label>Tipo de conteúdo
+            <select id="gen-tipo">${Object.keys(GEN_TYPES).map(k => `<option value="${k}">${GEN_TYPES[k]}</option>`).join("")}</select></label>
+          <button class="btn btn-green" type="submit">Gerar prompt</button>
+        </form>
+        <div id="gen-result" hidden>
+          <div class="prompt-card">
+            <div class="prompt-seal-row"><span class="prompt-seal">✦ PROMPT</span><span class="prompt-free">Gemini gratuito + Flow gratuito</span></div>
+            <p class="prompt-text" id="gen-text"></p>
+            <div class="prompt-actions">
+              <button class="btn btn-yellow btn-sm" id="gen-copy">⧉ Copiar prompt</button>
+              <a class="btn btn-green btn-sm" href="https://gemini.google.com" target="_blank" rel="noopener">Abrir Gemini gratuito ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="section-title">Todos os prompts</h2>
+      <p class="section-sub">Filtre por finalidade, matéria ou palavra — cada prompt tem botão de copiar.</p>
+      <div class="filters" id="prompt-cat-filters">
+        <button class="filter-btn ${!promptState.cat ? "active" : ""}" data-cat="">Todas</button>
+        ${Object.keys(cats).map(k => `<button class="filter-btn ${promptState.cat === k ? "active" : ""}" data-cat="${k}">${esc(cats[k])}</button>`).join("")}
+      </div>
+      <div class="prompt-search">
+        <input type="search" id="prompt-q" placeholder="Buscar no prompt… ex.: ditado, frações, inclusão" aria-label="Buscar prompt" value="${esc(promptState.q)}">
+        <select id="prompt-subject" aria-label="Filtrar por matéria">
+          <option value="">Todas as matérias</option>
+          ${subs.map(s => `<option value="${esc(s.name)}" ${promptState.subject === s.name ? "selected" : ""}>${esc(s.name)}</option>`).join("")}
+        </select>
+      </div>
+      <p class="search-meta" id="prompt-count"></p>
+      <div id="prompt-list"></div>
+      <p style="text-align:center"><button class="btn btn-outline" id="prompt-more">Ver mais prompts</button></p>
+    </main>${footer()}`;
+    }).catch(() => viewError("Não consegui carregar os prompts. Verifique sua conexão e tente de novo."));
+  }
+  function bindPrompts() {
+    const gf = document.getElementById("gen-form");
+    if (gf) gf.addEventListener("submit", e => {
+      e.preventDefault();
+      const text = buildGeneratedPrompt(
+        document.getElementById("gen-tipo").value,
+        document.getElementById("gen-ano").value,
+        document.getElementById("gen-materia").value,
+        document.getElementById("gen-tema").value
+      );
+      const res = document.getElementById("gen-result");
+      document.getElementById("gen-text").textContent = text;
+      if (res) res.hidden = false;
+      const gc = document.getElementById("gen-copy");
+      if (gc) gc.onclick = () => copyText(text, "Prompt copiado! Cole no Gemini gratuito. ✓");
+      if (res) res.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    document.querySelectorAll("#prompt-cat-filters .filter-btn").forEach(b => b.addEventListener("click", () => {
+      promptState.cat = b.dataset.cat; promptState.shown = 30;
+      document.querySelectorAll("#prompt-cat-filters .filter-btn").forEach(x => x.classList.toggle("active", x === b));
+      renderPromptList();
+    }));
+    const q = document.getElementById("prompt-q");
+    if (q) q.addEventListener("input", () => { promptState.q = q.value.trim(); promptState.shown = 30; renderPromptList(); });
+    const s = document.getElementById("prompt-subject");
+    if (s) s.addEventListener("change", () => { promptState.subject = s.value; promptState.shown = 30; renderPromptList(); });
+    const more = document.getElementById("prompt-more");
+    if (more) more.addEventListener("click", () => { promptState.shown += 60; renderPromptList(); });
+    renderPromptList();
+  }
+
   function viewNotFound() {
     return `${topbar()}<main class="wrap"><div class="empty"><h2 style="margin-top:0">Página não encontrada</h2>
       <p>O link pode ter mudado. Volte ao início e busque de novo.</p>
@@ -403,6 +732,13 @@
     const [r, a, b] = parts;
     if (r === "login") { location.hash = "#/"; return; }
     if (r === "nivel") { app.innerHTML = viewNivel(a); bindChrome(); window.scrollTo(0, 0); return; }
+    if (r === "materias") { app.innerHTML = viewMaterias(); bindChrome(); window.scrollTo(0, 0); return; }
+    if (r === "materia") { app.innerHTML = viewMateria(a); bindChrome(); window.scrollTo(0, 0); return; }
+    if (r === "prompts") {
+      app.innerHTML = viewLoading(); bindChrome();
+      viewPrompts().then(h => { app.innerHTML = h; bindPrompts(); bindChrome(); window.scrollTo(0, 0); });
+      return;
+    }
     if (r === "ano") { app.innerHTML = viewAno(a, b); bindChrome(); window.scrollTo(0, 0); return; }
     if (r === "volume") {
       app.innerHTML = viewLoading(); bindChrome();

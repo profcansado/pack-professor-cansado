@@ -19,7 +19,7 @@ python3 -m http.server 8123
 ## Login (barreira simples)
 
 - Arquivo: `js/auth.js` — usuário e senha estão como constantes bem visíveis no topo.
-- Provisório: usuário `professor` / senha `professor2027`.
+- Acesso dos compradores: usuário `professor` / senha `profcansado` (atemporal, sem ano).
 - **TROCAR ANTES DE PUBLICAR.** É uma barreira fraca (GitHub Pages é estático e não
   tem login de verdade): qualquer pessoa com o link e a senha entra. Não há
   controle por comprador nem expiração.
@@ -34,13 +34,31 @@ js/md.js              — mini renderizador de Markdown (sem dependências)
 js/app.js             — roteador, busca, telas, botões de copiar
 data/manifest.js      — níveis, anos, volumes, nº de páginas
 data/search-index.js  — índice de busca (710 itens, sem acentos)
+data/prompts.js       — 750 prompts prontos (gerado por tools/build_prompts.js)
 data/volumes/*.js     — 142 arquivos, 1 por volume, com os 5 planejamentos
 data/extras.js        — 16 extras, 259 itens navegáveis
 assets/pdfs/          — 13 PDFs dos extras (download)
 assets/docs/          — 3 DOCX das avaliações (download, editáveis)
+assets/img/           — ilustrações flat: hero.webp + materias/<matéria>.webp (17)
 tools/build_data.py   — conversor .md -> dados (reexecutável)
+tools/build_prompts.js — extrator dos 750 prompts -> data/prompts.js (reexecutável)
 tools/build_report.json — relatório da conversão dos planejamentos
 ```
+
+## Recursos da plataforma
+
+- Busca por título, tema, objetivo e código BNCC (insensível a acentos)
+- Navegação por nível, por ano e por matéria (`#/materia/<slug>`, 17 matérias)
+- Seção de prompts (`#/prompts`): 750 prompts com filtro por finalidade/matéria/busca,
+  botão de copiar em cada um, no padrão visual do Pack (caixa índigo, borda amarela,
+  selo PROMPT) + gerador guiado de prompt (ano, matéria, tema, tipo) com botão para
+  abrir o Gemini gratuito — sem backend, sem chave de API
+- Favoritos (♥) e "Já apliquei" (✓) por aula, salvos em localStorage; seção
+  "Minhas aulas" na home
+- Tamanho da letra da aula (A- / A / A+) persistido em localStorage e botão
+  "Imprimir aula" (CSS @media print só com o conteúdo da aula)
+- Cada aula: texto completo copiável + botão "Copiar aula completa" +
+  caixa "Como registrar no diário" com botão próprio de copiar
 
 ## Conteúdo (verificado)
 

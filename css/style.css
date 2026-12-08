@@ -184,13 +184,83 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 16px 40px}
 .footer b{color:var(--indigo)}
 
+/* ---------- hero com imagem ---------- */
+.hero{display:flex;gap:26px;align-items:center}
+.hero-text{flex:1;min-width:0}
+.hero-img{width:300px;flex:0 0 auto;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.3);background:#fff}
+.chip-groups{display:flex;flex-direction:column;gap:10px;margin-top:18px}
+.chip-group{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip-group-label{font-size:12.5px;font-weight:700;color:var(--yellow);text-transform:uppercase;letter-spacing:.5px;min-width:150px}
+
+/* ---------- cartões de matéria ---------- */
+.subject-card{overflow:hidden;padding:0}
+.subject-card h3,.subject-card p,.subject-card .meta{padding-left:18px;padding-right:18px}
+.subject-card .meta{padding-bottom:18px}
+.subject-img{width:100%;height:150px;object-fit:cover;display:block;background:var(--indigo-soft)}
+.subject-head{display:flex;gap:18px;align-items:center}
+.subject-head-img{width:150px;flex:0 0 auto;border-radius:14px;box-shadow:var(--shadow)}
+
+/* ---------- minhas aulas ---------- */
+.mini-title{font-size:16px;margin:20px 0 10px;color:var(--indigo)}
+.lesson-item .lesson-link{flex:1;display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:var(--ink);min-width:0}
+.btn-remove{flex:0 0 auto;border:0;background:transparent;color:var(--muted);font-size:16px;padding:6px 8px;border-radius:8px}
+.btn-remove:hover{background:#FDECEA;color:var(--danger)}
+
+/* ---------- ferramentas da aula ---------- */
+.lesson-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.lesson-tools .btn.active{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.font-tools{display:inline-flex;gap:6px}
+.font-tools .btn{padding:8px 11px}
+
+/* ---------- prompts ---------- */
+.gen-box{background:#fff;border:1.5px solid var(--line);border-radius:var(--radius);padding:20px 22px;margin:18px 0 8px;box-shadow:var(--shadow)}
+.gen-box h2{margin:0 0 6px;font-size:19px;color:var(--indigo)}
+.gen-box p{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+.gen-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end}
+.gen-form label{display:block;font-size:13px;font-weight:700;color:var(--ink)}
+.gen-form select,.gen-form input{width:100%;margin-top:5px;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;outline:none;background:#fff;color:var(--ink)}
+.gen-form select:focus,.gen-form input:focus{border-color:var(--indigo)}
+.gen-form .btn{justify-content:center}
+#gen-result{margin-top:16px}
+.prompt-card{background:var(--indigo);border:3px solid var(--yellow);border-radius:14px;padding:18px 20px;margin-bottom:14px;color:#fff;box-shadow:var(--shadow)}
+.prompt-card h3{margin:0 0 4px;font-size:17px;color:#fff}
+.prompt-seal-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.prompt-seal{background:var(--yellow);color:var(--indigo);font-weight:900;font-size:12px;letter-spacing:1px;border-radius:6px;padding:4px 9px}
+.prompt-free{font-size:12.5px;font-weight:700;color:#FFE27A}
+.prompt-meta{font-size:13px;color:#C7CEE9;margin:0 0 10px}
+.prompt-text{white-space:pre-wrap;font-size:15px;line-height:1.7;margin:0 0 10px;color:#fff}
+.prompt-flow{font-size:13.5px;color:#D5DBF3;margin:0 0 10px}
+.prompt-flow b{color:#fff}
+.prompt-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.prompt-actions a{color:#FFE27A;font-weight:700;font-size:14px;text-decoration:none}
+.prompt-actions a:hover{text-decoration:underline}
+.prompt-search{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.prompt-search input{flex:1;min-width:220px;border:1.5px solid var(--line);border-radius:999px;padding:11px 16px;font-size:15px;outline:none}
+.prompt-search input:focus{border-color:var(--indigo)}
+.prompt-search select{border:1.5px solid var(--line);border-radius:999px;padding:11px 14px;font-size:15px;outline:none;background:#fff}
+
+/* ---------- impressão da aula ---------- */
+@media print{
+  .topbar,.copybar,.lesson-tools,.lesson-nav,.footer,.crumbs,.toast,.diary-box .btn,#copy-diary-2{display:none!important}
+  body{background:#fff}
+  .wrap{max-width:100%;padding:0}
+  .lesson-head,.lesson-body{border:0;box-shadow:none;padding:0;margin:0 0 16px;max-width:100%}
+  .lesson-body{font-size:12pt!important;line-height:1.6}
+  .diary-box{border:1.5px solid #999;background:#fff;break-inside:avoid}
+  a{color:#000;text-decoration:none}
+}
+
 /* ---------- responsivo ---------- */
 @media (max-width:760px){
   .topbar-inner{flex-wrap:wrap}
   .topbar-search{order:3;flex-basis:100%}
   .topbar nav{margin-left:auto}
   .topbar nav a{padding:8px 7px;font-size:13px}
-  .hero{padding:26px 20px 24px}
+  .hero{padding:26px 20px 24px;flex-direction:column;align-items:stretch}
+  .hero-img{width:100%;max-height:190px;object-fit:cover}
+  .chip-group-label{min-width:0;flex-basis:100%}
+  .subject-head{flex-direction:column;align-items:flex-start}
+  .subject-head-img{width:100%;max-height:170px;object-fit:cover}
   .hero h1{font-size:24px}
   .wrap{padding:14px 12px 70px}
   .lesson-body{padding:20px 18px;font-size:16px}

@@ -3,13 +3,13 @@
 // ------------------------------------------------------------
 // ATENÇÃO: isto é uma barreira fraca, não um login de verdade.
 // O site é estático (GitHub Pages não tem login). A senha abaixo
-// é PROVISÓRIA e deve ser trocada antes de divulgar o acesso.
-// TROCAR ANTES DE PUBLICAR:
+// é o acesso único dos compradores, escolhido pelo dono (atemporal, sem ano).
+// Para trocar o acesso:
 //   1. Altere PACK_LOGIN_USER e PACK_LOGIN_PASSWORD abaixo.
 //   2. Avise os compradores da nova senha pelo canal de venda.
 // ============================================================
 const PACK_LOGIN_USER = "professor";
-const PACK_LOGIN_PASSWORD = "professor2027";
+const PACK_LOGIN_PASSWORD = "profcansado";
 
 const PackAuth = {
   KEY: "pack-professor-cansado-auth",
