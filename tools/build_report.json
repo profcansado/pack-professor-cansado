@@ -1,0 +1,92 @@
+{
+  "volumes": 142,
+  "lessons": 710,
+  "files_without_5_lessons": [],
+  "anomalies_missing_sections": [
+    {
+      "vol": "2o-ano-arte",
+      "n": 1,
+      "title": "Retalhos, rendas e bordados: a arte do tecido",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "2o-ano-arte",
+      "n": 2,
+      "title": "Máscaras das festas populares: Bumba Meu Boi, Carnaval e Congada",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "2o-ano-arte",
+      "n": 3,
+      "title": "Cantigas, parlendas e trava-línguas: a voz da cultura popular",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "2o-ano-arte",
+      "n": 4,
+      "title": "Teatro de mamulengo e fantoches: a história contada com bonecos",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "2o-ano-arte",
+      "n": 5,
+      "title": "Grafismo indígena e arte afro-brasileira: padrões, cores da terra e matrizes do Brasil",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "3o-ano-arte",
+      "n": 1,
+      "title": "A paisagem brasileira: olhar, desenhar e pintar o lugar onde a gente vive",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "3o-ano-arte",
+      "n": 2,
+      "title": "Escultura com material reutilizado: o bicho que virou arte",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "3o-ano-arte",
+      "n": 3,
+      "title": "Quadrinhos e cordel ilustrado: contar uma história em 4 quadros",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "3o-ano-arte",
+      "n": 4,
+      "title": "Dança em grupo: frevo, maracatu e congada — o corpo que conta a festa",
+      "missing_sections": [
+        10
+      ]
+    },
+    {
+      "vol": "3o-ano-arte",
+      "n": 5,
+      "title": "Arte e meio ambiente: a instalação coletiva da turma",
+      "missing_sections": [
+        10
+      ]
+    }
+  ],
+  "empty_md": 0,
+  "empty_diary": 10,
+  "volumes_without_pages": 0,
+  "lessons_without_bncc": 99,
+  "lessons_without_objective": 0
+}

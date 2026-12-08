@@ -1,0 +1,2349 @@
+window.PACK_DATA = window.PACK_DATA || {};
+PACK_DATA.addVolume = PACK_DATA.addVolume || function (v) {
+  PACK_DATA.volumesData = PACK_DATA.volumesData || {};
+  PACK_DATA.volumesData[v.id] = v;
+};
+PACK_DATA.manifest = {
+  "levels": [
+    {
+      "id": "fi",
+      "label": "Ensino Fundamental I",
+      "years": [
+        {
+          "id": "1o",
+          "label": "1º ano"
+        },
+        {
+          "id": "2o",
+          "label": "2º ano"
+        },
+        {
+          "id": "3o",
+          "label": "3º ano"
+        },
+        {
+          "id": "4o",
+          "label": "4º ano"
+        },
+        {
+          "id": "5o",
+          "label": "5º ano"
+        }
+      ]
+    },
+    {
+      "id": "fii",
+      "label": "Ensino Fundamental II",
+      "years": [
+        {
+          "id": "6o",
+          "label": "6º ano"
+        },
+        {
+          "id": "7o",
+          "label": "7º ano"
+        },
+        {
+          "id": "8o",
+          "label": "8º ano"
+        },
+        {
+          "id": "9o",
+          "label": "9º ano"
+        }
+      ]
+    },
+    {
+      "id": "em",
+      "label": "Ensino Médio",
+      "years": [
+        {
+          "id": "1a",
+          "label": "1ª série"
+        },
+        {
+          "id": "2a",
+          "label": "2ª série"
+        },
+        {
+          "id": "3a",
+          "label": "3ª série"
+        }
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "id": "1a-serie-biologia",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Biologia",
+      "subjectSlug": "biologia",
+      "pages": 49,
+      "lessons": [
+        "A célula: a menor unidade da vida",
+        "A química da vida: água, carboidratos, proteínas e lipídios",
+        "Fotossíntese e respiração celular: a troca que mantém a vida",
+        "Ecologia: teia alimentar e o equilíbrio do ecossistema",
+        "Evolução: seleção natural em ação"
+      ]
+    },
+    {
+      "id": "1a-serie-cultura-popular",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 60,
+      "lessons": [
+        "Cultura popular e identidade: o que é “popular” — e de quem é essa cultura?",
+        "Folclore e literatura de cordel: a palavra do povo vira livro — e vira arte",
+        "Música brasileira: samba, forró e MPB — a história do Brasil cantada",
+        "Festas populares: junho, carnaval e as festas que param a cidade",
+        "Patrimônio imaterial: o que não cabe num museu e precisa de gente viva"
+      ]
+    },
+    {
+      "id": "1a-serie-filosofia",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Filosofia",
+      "subjectSlug": "filosofia",
+      "pages": 48,
+      "lessons": [
+        "O que é filosofia? O espanto e a pergunta",
+        "Do mito ao logos: o nascimento da filosofia",
+        "Sócrates: a pergunta que desmonta a certeza",
+        "Ética: o que é o bem e como viver bem",
+        "Lógica: argumentar sem cair em falácia"
+      ]
+    },
+    {
+      "id": "1a-serie-fisica",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Física",
+      "subjectSlug": "fisica",
+      "pages": 46,
+      "lessons": [
+        "Movimento: velocidade no trânsito e no esporte",
+        "Leis de Newton: força, inércia e ação e reação",
+        "Energia: trabalho, cinética e potencial",
+        "Gravitação: por que a Lua não cai?",
+        "Hidrostática: pressão e empuxo"
+      ]
+    },
+    {
+      "id": "1a-serie-geografia",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 57,
+      "lessons": [
+        "Cartografia e espaço geográfico: o mapa como linguagem",
+        "Relevo e clima: por que faz frio em Erechim e calor em Manaus",
+        "População: quantos somos, quem somos e para onde vamos",
+        "Urbanização: a cidade que cresce — e quem paga o preço",
+        "Meio ambiente: o Brasil que a gente herda — e o que a gente faz com ele"
+      ]
+    },
+    {
+      "id": "1a-serie-historia",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 60,
+      "lessons": [
+        "Grécia e Roma: quem inventou a democracia — e para quem?",
+        "Idade Média: o feudo, a Igreja e as cidades que voltaram",
+        "Renascimento: o homem no centro — e a autoridade em xeque",
+        "Expansão marítima: quem descobriu o quê — e a que preço?",
+        "Brasil colonial: o engenho, a escravidão e a sociedade que herdamos"
+      ]
+    },
+    {
+      "id": "1a-serie-historia-da-arte",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 61,
+      "lessons": [
+        "Arte antiga: por que os povos pintavam na pedra?",
+        "Arte medieval: a fé mandava — e a arte obedecia?",
+        "Renascimento: o homem no centro — e o artista assina a obra",
+        "Barroco: luz, drama e movimento",
+        "Neoclassicismo e romantismo: razão contra emoção — e o barroco mineiro"
+      ]
+    },
+    {
+      "id": "1a-serie-lingua-inglesa",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 53,
+      "lessons": [
+        "Skimming & scanning — ler rápido, achar o essencial",
+        "Fake news? Check it! — checagem de fontes",
+        "My English, my voice — apresentar-se em inglês",
+        "Songs that say something — música como discurso",
+        "English at work — inglês no trabalho e no currículo"
+      ]
+    },
+    {
+      "id": "1a-serie-lingua-portuguesa",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 52,
+      "lessons": [
+        "Crônica: o cotidiano vira texto",
+        "Conto: uma história inteira em poucas páginas",
+        "Leitura e interpretação: ler nas entrelinhas",
+        "Gramática aplicada: a sintaxe muda o sentido",
+        "Literatura: Romantismo — o Brasil que se inventou"
+      ]
+    },
+    {
+      "id": "1a-serie-matematica",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 56,
+      "lessons": [
+        "Funções: a reta e a curva que explicam o mundo",
+        "Progressões: o que cresce devagar e o que explode",
+        "Geometria plana: área, perímetro e o chão da escola",
+        "Trigonometria no triângulo retângulo: medir sem subir",
+        "Estatística: a pesquisa é da turma, a conclusão também"
+      ]
+    },
+    {
+      "id": "1a-serie-projeto-de-vida",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 63,
+      "lessons": [
+        "Quem sou eu? O mapa de mim",
+        "Meus valores: o que eu não negocio",
+        "Meus sonhos: sonho grande, sonho possível",
+        "Profissões que existem: o mapa do mundo do trabalho",
+        "Meu primeiro plano: do sonho ao passo"
+      ]
+    },
+    {
+      "id": "1a-serie-quimica",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Química",
+      "subjectSlug": "quimica",
+      "pages": 52,
+      "lessons": [
+        "Matéria ao nosso redor: misturas e separação",
+        "O átomo ao longo da história: modelos atômicos",
+        "A tabela periódica é um mapa: ler a tabela",
+        "Por que os átomos se juntam? Ligações químicas",
+        "A reação aconteceu: evidências e conservação da massa"
+      ]
+    },
+    {
+      "id": "1a-serie-sociologia",
+      "level": "em",
+      "year": "1a",
+      "yearLabel": "1ª série",
+      "subject": "Sociologia",
+      "subjectSlug": "sociologia",
+      "pages": 50,
+      "lessons": [
+        "O que é sociologia? O olhar que estranha o óbvio",
+        "Cultura: diversidade sem hierarquia",
+        "Socialização: família, escola e mídia nos formam",
+        "Desigualdade social: medir para entender",
+        "Trabalho: o que o trabalho faz com a gente"
+      ]
+    },
+    {
+      "id": "1o-ano-arte",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 57,
+      "lessons": [
+        "Eu, minha turma e minha escola: meu retrato",
+        "As cores",
+        "Brinquedos e brincadeiras populares",
+        "Música e dança popular: ciranda, samba de roda e frevo",
+        "Arte popular brasileira: barro, cordel e xilogravura"
+      ]
+    },
+    {
+      "id": "1o-ano-ciencias",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 55,
+      "lessons": [
+        "Meu corpo e meus sentidos",
+        "Seres vivos ao nosso redor",
+        "A água que a gente usa",
+        "Dia e noite",
+        "Cuidados com o corpo"
+      ]
+    },
+    {
+      "id": "1o-ano-cultura-popular",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 57,
+      "lessons": [
+        "Brincadeiras populares",
+        "Cantigas de roda",
+        "Festa junina",
+        "Brinquedos de antigamente",
+        "Histórias da vovó"
+      ]
+    },
+    {
+      "id": "1o-ano-educacao-fisica",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 46,
+      "lessons": [
+        "Pega-pega e esconde-esconde: brincar com regra",
+        "Amarelinha: pular, contar e equilibrar",
+        "Ginástica: equilibrar, saltar e girar",
+        "Dança de roda: ciranda e roda cantada",
+        "Corrida de saco e boliche de garrafa: mirar e lançar"
+      ]
+    },
+    {
+      "id": "1o-ano-ensino-religioso",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 50,
+      "lessons": [
+        "Eu, você e nós: somos iguais e somos diferentes",
+        "Meu nome, minha história",
+        "Cada um do seu jeito: corpo, jeito e gostos",
+        "Todas as formas de vida importam",
+        "Sentimentos, lembranças e a minha família"
+      ]
+    },
+    {
+      "id": "1o-ano-geografia",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 50,
+      "lessons": [
+        "Minha casa e minha escola",
+        "As ruas do meu bairro",
+        "A paisagem",
+        "Dia e noite",
+        "Meios de transporte"
+      ]
+    },
+    {
+      "id": "1o-ano-historia",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 55,
+      "lessons": [
+        "Eu e minha família",
+        "Eu cresci! Minha história em fotos",
+        "Linha do tempo da minha vida",
+        "Objetos e memórias da família",
+        "A escola ontem e hoje"
+      ]
+    },
+    {
+      "id": "1o-ano-historia-da-arte",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 60,
+      "lessons": [
+        "O que é arte?",
+        "Arte rupestre: as primeiras artes do mundo",
+        "Arte indígena: grafismo e cores da terra",
+        "As cores dos artistas",
+        "O museu: a casa da arte"
+      ]
+    },
+    {
+      "id": "1o-ano-lingua-portuguesa",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 53,
+      "lessons": [
+        "O alfabeto e o som das letras",
+        "Rimas e parlendas",
+        "Leitura compartilhada: cantigas e quadrinhas",
+        "Escrever o próprio nome",
+        "Leitura compartilhada de uma história e reconto"
+      ]
+    },
+    {
+      "id": "1o-ano-matematica",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 48,
+      "lessons": [
+        "Contando até 20: os números da nossa turma",
+        "As formas ao nosso redor: círculo, quadrado, triângulo e retângulo",
+        "Juntar e tirar: adição e subtração com material concreto",
+        "Mais, menos ou igual: comparar quantidades e números",
+        "Medindo com o corpo: comprimentos, alturas e comparações"
+      ]
+    },
+    {
+      "id": "1o-ano-projeto-de-vida",
+      "level": "fi",
+      "year": "1o",
+      "yearLabel": "1º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 49,
+      "lessons": [
+        "Quem sou eu? O meu nome e o meu retrato",
+        "Minhas emoções têm nome",
+        "Minha família: quem cuida de mim",
+        "Meus amigos: brincar junto é melhor",
+        "Meus sonhos: o que eu quero viver"
+      ]
+    },
+    {
+      "id": "2a-serie-biologia",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Biologia",
+      "subjectSlug": "biologia",
+      "pages": 51,
+      "lessons": [
+        "Genética: hereditariedade e o quadro de Punnett",
+        "Biotecnologia: DNA, transgênicos e o que a ciência pode fazer",
+        "Corpo humano: sistemas que conversam",
+        "Saúde e doenças: sistema imune, vacinas e desinformação",
+        "Microbiologia: o mundo invisível"
+      ]
+    },
+    {
+      "id": "2a-serie-cultura-popular",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 60,
+      "lessons": [
+        "Cultura afro-brasileira e indígena contemporânea: as matrizes são presente",
+        "Capoeira e resistência: o corpo que lutou e continua lutando",
+        "Cultura popular e mídia: do rádio ao celular — quem escolhe o sucesso?",
+        "Funk, rap e hip-hop: a rua falando — e o preconceito ouvindo",
+        "Projeto: mapeamento cultural da cidade — a turma sai da sala e registra o que vive"
+      ]
+    },
+    {
+      "id": "2a-serie-filosofia",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Filosofia",
+      "subjectSlug": "filosofia",
+      "pages": 47,
+      "lessons": [
+        "Platão: o mundo das ideias e a caverna",
+        "Aristóteles: lógica, virtude e felicidade",
+        "Fé e razão: a filosofia medieval",
+        "Descartes: duvidar de tudo para achar certeza",
+        "Empirismo: Locke, Hume e a experiência"
+      ]
+    },
+    {
+      "id": "2a-serie-fisica",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Física",
+      "subjectSlug": "fisica",
+      "pages": 49,
+      "lessons": [
+        "Calor: temperatura, dilatação e trocas de calor",
+        "Máquinas térmicas: termodinâmica no motor",
+        "Ondas: som, luz e o que vibra",
+        "Óptica: espelhos, lentes e a visão",
+        "Eletricidade: corrente, tensão e resistência"
+      ]
+    },
+    {
+      "id": "2a-serie-geografia",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 57,
+      "lessons": [
+        "Geopolítica: território, fronteira e poder — quem manda no mapa?",
+        "Blocos econômicos: quem negocia junto, negocia mais forte",
+        "Globalização: o mundo cabe no seu bolso — e o bolso de quem?",
+        "Energia e recursos: quem tem energia, tem poder",
+        "Migrações: ninguém deixa a casa onde nasceu à toa"
+      ]
+    },
+    {
+      "id": "2a-serie-historia",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 60,
+      "lessons": [
+        "Revolução Industrial: a máquina mudou o trabalho — e a vida de quem trabalha",
+        "Independência do Brasil: o grito foi de quem — e quem pagou a conta?",
+        "Segundo Reinado: o café pagava a monarquia — e a escravidão sustentava o café",
+        "Abolição e Primeira República: a liberdade veio — e a conta ficou com quem?",
+        "Primeira Guerra Mundial: a guerra que ninguém queria — e que todo mundo fez"
+      ]
+    },
+    {
+      "id": "2a-serie-historia-da-arte",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 61,
+      "lessons": [
+        "Vanguardas: por que um quadro todo preto pode ser arte?",
+        "Semana de Arte Moderna de 1922: o Brasil vaiou — e depois aplaudiu",
+        "Arte e indústria: quando a arte virou produto",
+        "Fotografia e cinema: a máquina que mudou a arte",
+        "Arte latino-americana: o mural, a cor e a identidade"
+      ]
+    },
+    {
+      "id": "2a-serie-lingua-inglesa",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 53,
+      "lessons": [
+        "Debate: agree or disagree? — o debate em inglês",
+        "Opinion article — o artigo de opinião em inglês",
+        "Media and power — quem ganha com a notícia?",
+        "The world speaks English — variedades e preconceito linguístico",
+        "Our campaign — uma campanha em inglês"
+      ]
+    },
+    {
+      "id": "2a-serie-lingua-portuguesa",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 55,
+      "lessons": [
+        "Dissertação argumentativa: tese, argumento, conclusão",
+        "Mídia e fake news: cheque antes de compartilhar",
+        "Coesão e coerência: o texto que não tropeça",
+        "Literatura: Realismo e Naturalismo — Machado e Aluísio",
+        "Debate: defender uma ideia em público"
+      ]
+    },
+    {
+      "id": "2a-serie-matematica",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 55,
+      "lessons": [
+        "Matrizes e sistemas: a tabela que resolve",
+        "Geometria espacial: quanto cabe, quanto gasta",
+        "Trigonometria: o ciclo, a onda e o som",
+        "Probabilidade: o que é sorte e o que é conta",
+        "Análise combinatória: quantas senhas cabem no mundo?"
+      ]
+    },
+    {
+      "id": "2a-serie-projeto-de-vida",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 61,
+      "lessons": [
+        "Escolhas e consequências: a matriz da decisão",
+        "O mercado de trabalho: como ele funciona de verdade",
+        "Faculdade, técnico ou emprego? Três caminhos",
+        "Dinheiro e futuro: o primeiro salário não some sozinho",
+        "Redes e reputação: o currículo invisível"
+      ]
+    },
+    {
+      "id": "2a-serie-quimica",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Química",
+      "subjectSlug": "quimica",
+      "pages": 49,
+      "lessons": [
+        "Ácido ou base? O pH do nosso dia a dia",
+        "A conta da reação: estequiometria na prática",
+        "Soluções: concentração que dá para medir",
+        "Energia nas reações: termoquímica",
+        "O que acelera uma reação? Cinética química"
+      ]
+    },
+    {
+      "id": "2a-serie-sociologia",
+      "level": "em",
+      "year": "2a",
+      "yearLabel": "2ª série",
+      "subject": "Sociologia",
+      "subjectSlug": "sociologia",
+      "pages": 47,
+      "lessons": [
+        "Estratificação e mobilidade: subir, descer, ficar",
+        "Instituições sociais: Estado, escola e família",
+        "Poder e democracia: quem decide o quê",
+        "Movimentos sociais: quando a rua fala",
+        "Mídia e indústria cultural: quem forma a opinião"
+      ]
+    },
+    {
+      "id": "2o-ano-arte",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 56,
+      "lessons": [
+        "Retalhos, rendas e bordados: a arte do tecido",
+        "Máscaras das festas populares: Bumba Meu Boi, Carnaval e Congada",
+        "Cantigas, parlendas e trava-línguas: a voz da cultura popular",
+        "Teatro de mamulengo e fantoches: a história contada com bonecos",
+        "Grafismo indígena e arte afro-brasileira: padrões, cores da terra e matrizes do Brasil"
+      ]
+    },
+    {
+      "id": "2o-ano-ciencias",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 57,
+      "lessons": [
+        "As partes da planta",
+        "Animais do nosso entorno",
+        "O solo embaixo dos nossos pés",
+        "Água e ar",
+        "Saúde e higiene"
+      ]
+    },
+    {
+      "id": "2o-ano-cultura-popular",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 59,
+      "lessons": [
+        "Bumba Meu Boi",
+        "Carnaval: a festa da rua",
+        "Folclore: Saci, Cuca e Curupira",
+        "Culinária brasileira",
+        "Artesanato: barro, cesta e renda"
+      ]
+    },
+    {
+      "id": "2o-ano-educacao-fisica",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 47,
+      "lessons": [
+        "Queimada: jogar em equipe com regra e respeito",
+        "Peteca e bola ao alvo: mirar com precisão",
+        "Ginástica geral: nossa primeira coreografia",
+        "Lutas de brincadeira: cabo de guerra e empurra-empurra",
+        "Danças do nosso lugar: vanerão e dança gaúcha adaptada"
+      ]
+    },
+    {
+      "id": "2o-ano-ensino-religioso",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 50,
+      "lessons": [
+        "Os lugares onde a gente convive",
+        "Cada família tem seu jeito",
+        "Guardar memórias: fotos, músicas e álbuns",
+        "Símbolos ao nosso redor",
+        "Comidas que contam histórias"
+      ]
+    },
+    {
+      "id": "2o-ano-geografia",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 50,
+      "lessons": [
+        "Meu bairro, minha cidade",
+        "Campo e cidade",
+        "Mapas simples",
+        "Pontos de referência",
+        "Trabalho e profissões"
+      ]
+    },
+    {
+      "id": "2o-ano-historia",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 55,
+      "lessons": [
+        "Nossa comunidade",
+        "Quem trabalha na comunidade",
+        "Profissões de antigamente",
+        "Brincadeiras de antigamente",
+        "Fontes históricas: o baú das memórias"
+      ]
+    },
+    {
+      "id": "2o-ano-historia-da-arte",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 59,
+      "lessons": [
+        "Arte popular brasileira",
+        "Mestre Vitalino e seus bonecos de barro",
+        "Xilogravura e cordel",
+        "Arte africana: máscaras, cores e ritmos",
+        "Candido Portinari e o povo brasileiro"
+      ]
+    },
+    {
+      "id": "2o-ano-lingua-portuguesa",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 53,
+      "lessons": [
+        "Ler e entender um texto curto",
+        "Ortografia: sons e letras",
+        "O bilhete",
+        "A lista e o convite",
+        "Pontuação: ponto, interrogação e exclamação"
+      ]
+    },
+    {
+      "id": "2o-ano-matematica",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 47,
+      "lessons": [
+        "Números até 100: contar, comparar e ordenar",
+        "Adição e subtração com reagrupamento: a dezena que vira unidade",
+        "Multiplicação como soma de parcelas iguais: quantas vezes?",
+        "Geometria: sólidos que rolam, sólidos que não rolam",
+        "Dinheiro: moedas, cédulas e troco"
+      ]
+    },
+    {
+      "id": "2o-ano-projeto-de-vida",
+      "level": "fi",
+      "year": "2o",
+      "yearLabel": "2º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 50,
+      "lessons": [
+        "Quando o sentimento aperta: o que eu faço?",
+        "Somos diferentes — e isso é bom",
+        "Cuidar de mim: corpo, descanso e segurança",
+        "Ajudar o outro: a mão que alcança",
+        "O que eu quero ser quando crescer"
+      ]
+    },
+    {
+      "id": "3a-serie-biologia",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Biologia",
+      "subjectSlug": "biologia",
+      "pages": 50,
+      "lessons": [
+        "Ecologia e sustentabilidade: a nossa pegada no planeta",
+        "Evolução humana: de onde viemos",
+        "Biotecnologia e ética: células-tronco, edição genética e o limite",
+        "Fisiologia: o corpo em movimento",
+        "Revisão e ENEM: maratona de questões"
+      ]
+    },
+    {
+      "id": "3a-serie-cultura-popular",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 61,
+      "lessons": [
+        "Indústria cultural e cultura de massa: quem fabrica o que a gente consome?",
+        "Cultura popular e política: quando a festa vira palanque — e o palanque vira festa",
+        "Patrimônio e turismo: a cultura vira destino — e o destino vira renda",
+        "Projeto autoral: festival de cultura da escola — do roteiro ao palco",
+        "ENEM e repertório cultural: a cultura popular como argumento — e como nota"
+      ]
+    },
+    {
+      "id": "3a-serie-filosofia",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Filosofia",
+      "subjectSlug": "filosofia",
+      "pages": 49,
+      "lessons": [
+        "Kant: o dever, a razão e a autonomia",
+        "Nietzsche: a crítica da moral e a vontade de potência",
+        "Existencialismo: Sartre, a liberdade e a escolha",
+        "Filosofia política: contrato social e democracia",
+        "Ética e tecnologia: IA, redes e o que decidimos"
+      ]
+    },
+    {
+      "id": "3a-serie-fisica",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Física",
+      "subjectSlug": "fisica",
+      "pages": 49,
+      "lessons": [
+        "Eletromagnetismo: motores, geradores e o ímã",
+        "Ondas eletromagnéticas: rádio, luz e radiação",
+        "Física moderna: relatividade e quântica, sem medo",
+        "Energia elétrica: gerar, transmitir e consumir",
+        "Física no ENEM: revisão e simulado cronometrado"
+      ]
+    },
+    {
+      "id": "3a-serie-geografia",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 58,
+      "lessons": [
+        "Brasil contemporâneo: um país, muitos Brasis",
+        "Geopolítica mundial: o mundo depois da Guerra Fria — e o lugar do Brasil",
+        "Desenvolvimento sustentável: o futuro não é um lugar — é uma decisão",
+        "Questões ambientais globais: o planeta não espera a formatura",
+        "Revisão e ENEM: os três anos numa aula — e a prova na mão"
+      ]
+    },
+    {
+      "id": "3a-serie-historia",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 61,
+      "lessons": [
+        "Era Vargas: o Estado que deu direitos — e calou quem discordava",
+        "Segunda Guerra e Guerra Fria: o mundo se dividiu — e o Brasil ficou no meio",
+        "Ditadura militar: 21 anos de censura e repressão — e 21 anos de resistência",
+        "Redemocratização: o povo foi para a rua — e escreveu a Constituição",
+        "História contemporânea e cidadania: a história chegou na sua mão"
+      ]
+    },
+    {
+      "id": "3a-serie-historia-da-arte",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 61,
+      "lessons": [
+        "Arte contemporânea: a obra sai do quadro — e vai para a rua",
+        "Arte conceitual e performance: a ideia vale mais que o objeto",
+        "Arte digital e IA: quando a máquina cria, quem é o autor?",
+        "Crítica de arte: como ler uma obra e defender uma opinião",
+        "ENEM e repertório: a arte na prova — e na redação"
+      ]
+    },
+    {
+      "id": "3a-serie-lingua-inglesa",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 54,
+      "lessons": [
+        "ENEM reading — ler com estratégia, não com medo",
+        "False friends — os falsos cognatos",
+        "Argument in English — tese, prova e conclusão",
+        "Science in English — a ciência em inglês",
+        "Simulado: reading race — simulado cronometrado"
+      ]
+    },
+    {
+      "id": "3a-serie-lingua-portuguesa",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 60,
+      "lessons": [
+        "Redação ENEM: a estrutura que vale 200 pontos por competência",
+        "Repertório e proposta de intervenção: sair do senso comum",
+        "Literatura brasileira moderna: 1922 e o Brasil que se olhou no espelho",
+        "Interpretação avançada e revisão: ler o texto como corretor",
+        "Simulado de redação ENEM: 1 hora, 1 tema, 1 texto"
+      ]
+    },
+    {
+      "id": "3a-serie-matematica",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 57,
+      "lessons": [
+        "Geometria analítica: o plano vira mapa",
+        "Números complexos: o número que não cabia na reta",
+        "Polinômios: fatorar é desmontar para entender",
+        "Matemática financeira: o juro mora no tempo",
+        "Revisão e ENEM: ler a questão antes de calcular"
+      ]
+    },
+    {
+      "id": "3a-serie-projeto-de-vida",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 65,
+      "lessons": [
+        "Meu projeto de vida: o documento final",
+        "ENEM e vestibular: um plano de estudo que cabe na sua vida",
+        "Vida adulta: contas, documentos, direitos e deveres",
+        "Cidadania e impacto: o que eu devolvo para o mundo",
+        "Despedida e próximos passos: a carta para o eu do futuro"
+      ]
+    },
+    {
+      "id": "3a-serie-quimica",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Química",
+      "subjectSlug": "quimica",
+      "pages": 49,
+      "lessons": [
+        "Pilhas e baterias: eletroquímica que funciona",
+        "Equilíbrio químico: a reação que vai e volta",
+        "Química orgânica: o carbono e suas funções",
+        "Polímeros e plásticos: usar, reciclar, repensar",
+        "Radioatividade: energia, medicina e risco"
+      ]
+    },
+    {
+      "id": "3a-serie-sociologia",
+      "level": "em",
+      "year": "3a",
+      "yearLabel": "3ª série",
+      "subject": "Sociologia",
+      "subjectSlug": "sociologia",
+      "pages": 48,
+      "lessons": [
+        "Globalização: o mundo cabe no bolso",
+        "Meio ambiente e sociedade: quem paga a conta",
+        "Violência: números, causas e prevenção",
+        "Gênero e raça: desigualdade que tem nome",
+        "Cidadania e direitos humanos: o que é meu por direito"
+      ]
+    },
+    {
+      "id": "3o-ano-arte",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 59,
+      "lessons": [
+        "A paisagem brasileira: olhar, desenhar e pintar o lugar onde a gente vive",
+        "Escultura com material reutilizado: o bicho que virou arte",
+        "Quadrinhos e cordel ilustrado: contar uma história em 4 quadros",
+        "Dança em grupo: frevo, maracatu e congada — o corpo que conta a festa",
+        "Arte e meio ambiente: a instalação coletiva da turma"
+      ]
+    },
+    {
+      "id": "3o-ano-ciencias",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 55,
+      "lessons": [
+        "Animais e suas adaptações",
+        "Solo e plantas",
+        "Luz e sombra",
+        "O som ao nosso redor",
+        "Seres vivos e ambiente"
+      ]
+    },
+    {
+      "id": "3o-ano-cultura-popular",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 58,
+      "lessons": [
+        "Cordel e xilogravura",
+        "Mamulengo: o teatro de bonecos",
+        "Ciranda e frevo",
+        "Festas do Brasil",
+        "Lendas brasileiras"
+      ]
+    },
+    {
+      "id": "3o-ano-educacao-fisica",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 48,
+      "lessons": [
+        "Jogos do Brasil: peteca, queimada e barra-manteiga",
+        "Jogos de matriz africana: terra-mar e pegue a calda",
+        "Mini-futsal: o primeiro esporte de invasão",
+        "Ginástica geral em grupo: coreografia com fitas e arcos",
+        "Danças do Brasil: ciranda e carimbó adaptado"
+      ]
+    },
+    {
+      "id": "3o-ano-ensino-religioso",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 51,
+      "lessons": [
+        "Lugares sagrados do bairro e do Brasil",
+        "O que acontece nos lugares sagrados",
+        "Festas e celebrações de diferentes tradições",
+        "Roupas e adereços que contam quem somos",
+        "Símbolos e histórias: o que os símbolos contam"
+      ]
+    },
+    {
+      "id": "3o-ano-geografia",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 51,
+      "lessons": [
+        "O município onde eu moro",
+        "Paisagens naturais e culturais",
+        "Rios e relevo",
+        "Mapas e legendas",
+        "População"
+      ]
+    },
+    {
+      "id": "3o-ano-historia",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 57,
+      "lessons": [
+        "Povos indígenas: os primeiros desta terra",
+        "Povos africanos e sua cultura",
+        "Povos europeus e a chegada",
+        "A história de Erechim",
+        "Patrimônio, festas e tradições"
+      ]
+    },
+    {
+      "id": "3o-ano-historia-da-arte",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 60,
+      "lessons": [
+        "Tarsila do Amaral e o Abaporu",
+        "Arte moderna brasileira: a Semana de 1922",
+        "A paisagem na pintura",
+        "Escultura: a arte que a gente pode rodear",
+        "Arte e natureza: a terra também é tela"
+      ]
+    },
+    {
+      "id": "3o-ano-lingua-portuguesa",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 55,
+      "lessons": [
+        "A fábula e sua moral",
+        "O conto: personagens, enredo e desfecho",
+        "Produção de texto narrativo",
+        "Ortografia: dígrafos e acentos",
+        "Sinônimos e antônimos"
+      ]
+    },
+    {
+      "id": "3o-ano-matematica",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 50,
+      "lessons": [
+        "Números até 1000: milhar, centena, dezena e unidade",
+        "Multiplicação e divisão: repartir e agrupar",
+        "Frações simples: metade, terça parte e quarta parte",
+        "Medidas de tempo: o relógio e o calendário",
+        "Gráficos e tabelas: o que os dados contam"
+      ]
+    },
+    {
+      "id": "3o-ano-projeto-de-vida",
+      "level": "fi",
+      "year": "3o",
+      "yearLabel": "3º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 51,
+      "lessons": [
+        "O que eu já sei sobre mim",
+        "No lugar do outro: o que ele está sentindo?",
+        "Juntos a gente vai mais longe",
+        "Metas pequenas, passos de formiga",
+        "Não deu certo — e agora?"
+      ]
+    },
+    {
+      "id": "4o-ano-arte",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 66,
+      "lessons": [
+        "Arte e patrimônio: o lugar onde a gente vive tem história",
+        "Fotografia e olhar: fotografar com intenção",
+        "Teatro e expressão: improvisar uma cena com corpo e voz",
+        "Música e ritmo com criação: a nossa cantiga, o nosso ritmo",
+        "Arte urbana e grafite: a cidade é a nossa tela"
+      ]
+    },
+    {
+      "id": "4o-ano-ciencias",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 57,
+      "lessons": [
+        "Cadeias alimentares",
+        "Fotossíntese",
+        "Rochas e solo",
+        "A água e seu ciclo",
+        "Energia"
+      ]
+    },
+    {
+      "id": "4o-ano-cultura-popular",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 61,
+      "lessons": [
+        "Cultura gaúcha",
+        "Chimarrão e tradição",
+        "Festas regionais do Brasil",
+        "Música popular brasileira",
+        "Patrimônio imaterial"
+      ]
+    },
+    {
+      "id": "4o-ano-educacao-fisica",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 48,
+      "lessons": [
+        "Jogos de matriz indígena: peteca, jogo do gavião e corrida de tora",
+        "Vôlei adaptado: o esporte de rede e parede",
+        "Taco e bets: o esporte de campo e taco",
+        "Danças de matriz africana: maculelê e jongo adaptados",
+        "Capoeira: luta, dança e cultura — sem contato"
+      ]
+    },
+    {
+      "id": "4o-ano-ensino-religioso",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 51,
+      "lessons": [
+        "Ritos do nosso dia a dia",
+        "Ritos de passagem: nascer, crescer e despedir-se",
+        "Como as pessoas expressam o que sentem e acreditam",
+        "Solidariedade e cuidado: o que as tradições ensinam",
+        "Honestidade e respeito: o que a arte conta sobre o sagrado"
+      ]
+    },
+    {
+      "id": "4o-ano-geografia",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 49,
+      "lessons": [
+        "Estados e regiões do Brasil",
+        "O clima do Brasil",
+        "Hidrografia",
+        "Agricultura e indústria",
+        "Urbanização"
+      ]
+    },
+    {
+      "id": "4o-ano-historia",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 60,
+      "lessons": [
+        "Brasil colonial: engenho e cana",
+        "Escravidão e resistência: os quilombos",
+        "A Independência do Brasil",
+        "Imigração: quem veio morar no Brasil",
+        "História do Rio Grande do Sul"
+      ]
+    },
+    {
+      "id": "4o-ano-historia-da-arte",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 60,
+      "lessons": [
+        "Arte colonial brasileira",
+        "O barroco: ouro, curvas e emoção",
+        "Fotografia e arte",
+        "Grafite e arte urbana",
+        "Patrimônio artístico"
+      ]
+    },
+    {
+      "id": "4o-ano-lingua-portuguesa",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 54,
+      "lessons": [
+        "A carta pessoal e a carta de reclamação",
+        "A notícia: fato, local, data e participantes",
+        "Produção e revisão de texto",
+        "Gramática aplicada: concordância e pontuação",
+        "Leitura crítica: o que o texto quer me convencer?"
+      ]
+    },
+    {
+      "id": "4o-ano-matematica",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 49,
+      "lessons": [
+        "Números até 10000: ler, escrever e decompor",
+        "Operações: multiplicação e divisão com números maiores",
+        "Frações e decimais: partes de um inteiro e décimos",
+        "Perímetro e área na malha quadriculada",
+        "Probabilidade: o que pode acontecer?"
+      ]
+    },
+    {
+      "id": "4o-ano-projeto-de-vida",
+      "level": "fi",
+      "year": "4o",
+      "yearLabel": "4º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 51,
+      "lessons": [
+        "Eu pertenço: a minha turma, a minha escola, o meu lugar",
+        "Toda escolha tem uma consequência",
+        "Profissões: quem faz o quê na minha cidade",
+        "Do sonho ao plano: a escada dos meus sonhos",
+        "Palavras que ferem: o que é bullying e o que eu faço"
+      ]
+    },
+    {
+      "id": "5o-ano-arte",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 69,
+      "lessons": [
+        "Ler uma obra de arte: o que a imagem diz sem palavras",
+        "Cartaz com opinião: a arte que diz alguma coisa",
+        "Teatro de sombras: contar uma história com luz e silhueta",
+        "Trilha sonora: a música que conta a história",
+        "A nossa exposição: curadoria da turma"
+      ]
+    },
+    {
+      "id": "5o-ano-ciencias",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 58,
+      "lessons": [
+        "Corpo humano: os sistemas",
+        "Reprodução das plantas",
+        "Misturas",
+        "Eletricidade e magnetismo",
+        "Meio ambiente e sustentabilidade"
+      ]
+    },
+    {
+      "id": "5o-ano-cultura-popular",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 59,
+      "lessons": [
+        "Samba e capoeira",
+        "Literatura de cordel",
+        "Festas populares e religiosidade",
+        "Cultura afro-brasileira",
+        "Projeto: festa da cultura da turma"
+      ]
+    },
+    {
+      "id": "5o-ano-educacao-fisica",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 48,
+      "lessons": [
+        "Jogo e esporte: qual é a diferença? Nosso torneio",
+        "Handebol adaptado: invasão com as mãos",
+        "Ginástica geral: nossa apresentação coletiva",
+        "Danças do mundo: um giro pelo planeta",
+        "Circuito de aventura: superar desafios com segurança"
+      ]
+    },
+    {
+      "id": "5o-ano-ensino-religioso",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 50,
+      "lessons": [
+        "Histórias que explicam o mundo: mitos de criação",
+        "A memória da nossa gente",
+        "Quem conta, guarda: sábios e anciãos",
+        "O que as histórias ensinam: modos de ser e de viver",
+        "Convivência no bairro e na escola: diálogo e respeito"
+      ]
+    },
+    {
+      "id": "5o-ano-geografia",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 52,
+      "lessons": [
+        "O Brasil e suas regiões",
+        "Relevo e clima",
+        "População e cultura",
+        "Meio ambiente",
+        "Mapas do Brasil"
+      ]
+    },
+    {
+      "id": "5o-ano-historia",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 57,
+      "lessons": [
+        "Primeira República: o voto",
+        "Era Vargas: o rádio, a fábrica",
+        "Ditadura militar e redemocratização",
+        "A Constituição de 1988",
+        "Cidadania e direitos: eu sou cidadão"
+      ]
+    },
+    {
+      "id": "5o-ano-historia-da-arte",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 60,
+      "lessons": [
+        "Impressionismo: a luz vira pintura",
+        "Arte contemporânea: tudo pode ser arte?",
+        "Arte e tecnologia",
+        "Curadoria e exposição",
+        "Os grandes museus do mundo"
+      ]
+    },
+    {
+      "id": "5o-ano-lingua-portuguesa",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 54,
+      "lessons": [
+        "A crônica do cotidiano",
+        "A reportagem: apurar, perguntar, escrever",
+        "Argumentação: opinar e defender",
+        "Produção de texto com coesão",
+        "Interpretação avançada: ler nas entrelinhas"
+      ]
+    },
+    {
+      "id": "5o-ano-matematica",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 51,
+      "lessons": [
+        "Números decimais: décimos, centésimos e o dinheiro",
+        "Porcentagem: 10%, 25%, 50%, 75% e 100%",
+        "Frações equivalentes e comparação na reta numérica",
+        "Volume e capacidade: quanto cabe?",
+        "Estatística: pesquisa, gráficos e conclusões"
+      ]
+    },
+    {
+      "id": "5o-ano-projeto-de-vida",
+      "level": "fi",
+      "year": "5o",
+      "yearLabel": "5º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 51,
+      "lessons": [
+        "Meu projeto de vida: o que importa para mim",
+        "Metas para o próximo ano: o meu mapa",
+        "Profissões e futuro: o mundo do trabalho",
+        "Cidadania: eu faço parte — direitos, deveres e cuidado",
+        "Despedida e novos começos: a carta para o meu eu do futuro"
+      ]
+    },
+    {
+      "id": "6o-ano-arte",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 69,
+      "lessons": [
+        "As quatro linguagens da Arte: o que é Arte?",
+        "História da arte: uma viagem no tempo",
+        "Arte e identidade: a colagem de quem eu sou",
+        "Dança: o corpo fala — tempo, peso, fluência e espaço",
+        "Projeto integrado: a cena completa"
+      ]
+    },
+    {
+      "id": "6o-ano-ciencias",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 55,
+      "lessons": [
+        "A célula: a menor parte da vida",
+        "Seres vivos e classificação: os grupos da vida",
+        "Ecossistemas: quem come quem",
+        "Água e solo: o chão que a gente pisa",
+        "O corpo humano: visão e sentidos"
+      ]
+    },
+    {
+      "id": "6o-ano-cultura-popular",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 61,
+      "lessons": [
+        "Cultura popular: o que é folclore e de onde ele vem",
+        "Lendas e mitos: Curupira, Saci, Iara e Boitatá",
+        "Música popular: samba e forró, escuta e ritmo",
+        "Festas juninas: São João, quadrilha e comidas de milho",
+        "Artesanato brasileiro: barro, renda e o trabalho do artesão"
+      ]
+    },
+    {
+      "id": "6o-ano-educacao-fisica",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 47,
+      "lessons": [
+        "Atletismo: correr, saltar e lançar",
+        "Futsal com papéis: goleiro, defesa e ataque",
+        "Capacidades físicas: força, velocidade, resistência e flexibilidade",
+        "Jogos eletrônicos e o corpo: o que muda quando a gente joga?",
+        "Aventura urbana: parkour adaptado com segurança"
+      ]
+    },
+    {
+      "id": "6o-ano-ensino-religioso",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 57,
+      "lessons": [
+        "Quantas crenças cabem no Brasil?",
+        "O que os livros guardam?",
+        "Ensinamentos para viver",
+        "Mito, rito e símbolo",
+        "O mesmo texto, jeitos diferentes de usar"
+      ]
+    },
+    {
+      "id": "6o-ano-geografia",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 51,
+      "lessons": [
+        "A paisagem e o lugar onde eu vivo",
+        "Cartografia: do desenho ao mapa — escalas",
+        "Relevo e hidrografia: a terra e a água",
+        "Clima: tempo, clima e os climas do Brasil",
+        "População e urbanização: a cidade que cresce"
+      ]
+    },
+    {
+      "id": "6o-ano-historia",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 58,
+      "lessons": [
+        "Pré-história: como viviam os primeiros humanos",
+        "Egito e Mesopotâmia: os rios que fizeram civilizações",
+        "Grécia antiga: a pólis, a democracia e a cidadania",
+        "Roma antiga: do reino ao império",
+        "Idade Média inicial: castelos, feudos e a vida no campo"
+      ]
+    },
+    {
+      "id": "6o-ano-historia-da-arte",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 66,
+      "lessons": [
+        "A arte nasceu na caverna",
+        "Egito e Grécia: duas maneiras de ver o mundo",
+        "Roma: o arco, a cidade e o império",
+        "Idade Média: a catedral e a luz colorida",
+        "Renascimento: olhar a natureza de novo"
+      ]
+    },
+    {
+      "id": "6o-ano-lingua-inglesa",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 52,
+      "lessons": [
+        "Hello! My name is… — saudações e apresentação",
+        "Cognatos: o inglês que você já sabe",
+        "My daily routine — a rotina em inglês",
+        "Classroom English — comandos de sala em inglês",
+        "English around me — o inglês no Brasil"
+      ]
+    },
+    {
+      "id": "6o-ano-lingua-portuguesa",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 50,
+      "lessons": [
+        "O conto: uma história com começo, meio e fim",
+        "A fábula: a moral da história",
+        "Ortografia e acentuação: escrever certo",
+        "Produção de texto narrativo: meu conto",
+        "Ler, interpretar e revisar: gramática aplicada ao texto"
+      ]
+    },
+    {
+      "id": "6o-ano-matematica",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 51,
+      "lessons": [
+        "Números naturais: ler, escrever e operar sem medo",
+        "Frações: parte do todo e fração de uma quantidade",
+        "Números decimais: décimos, centésimos e as quatro operações",
+        "Geometria: ângulos e polígonos — medir, classificar e desenhar",
+        "Medidas: comprimento, massa, capacidade, tempo e área sem fórmulas"
+      ]
+    },
+    {
+      "id": "6o-ano-projeto-de-vida",
+      "level": "fii",
+      "year": "6o",
+      "yearLabel": "6º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 49,
+      "lessons": [
+        "Quem sou eu agora: mudar é normal",
+        "Emoções na adolescência: dar nome ao que eu sinto",
+        "Amizades: quem me faz bem",
+        "Sonhos: o que eu quero para mim",
+        "Metas: de sonho a meta"
+      ]
+    },
+    {
+      "id": "7o-ano-arte",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 68,
+      "lessons": [
+        "História da arte brasileira: do barroco ao modernismo",
+        "Arte afro-brasileira: símbolos, estampa e resistência",
+        "Arte indígena contemporânea: autoria, território e o fim do estereótipo",
+        "Arte contemporânea: instalação e performance — quando a obra é uma ideia",
+        "Música e identidade: estilos brasileiros, escuta crítica e o nosso jingle"
+      ]
+    },
+    {
+      "id": "7o-ano-ciencias",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 56,
+      "lessons": [
+        "Biodiversidade: a vida em todo lugar",
+        "Evolução: como a vida muda com o tempo",
+        "Ecossistemas brasileiros: Mata Atlântica, Cerrado e Amazônia",
+        "Fotossíntese e respiração: a troca que mantém a vida",
+        "Saúde e doenças: vacina, prevenção e cuidado"
+      ]
+    },
+    {
+      "id": "7o-ano-cultura-popular",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 58,
+      "lessons": [
+        "Cordel e literatura popular: verso, rima e xilogravura",
+        "Capoeira: história, roda, ginga e berimbau",
+        "Bumba Meu Boi e as festas do Norte e do Nordeste",
+        "Cultura gaúcha: chimarrão, pilcha, música e tradição",
+        "Culinária regional: o mapa de sabores do Brasil"
+      ]
+    },
+    {
+      "id": "7o-ano-educacao-fisica",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 47,
+      "lessons": [
+        "Vôlei com rede: sacar, passar e atacar",
+        "Lutas do Brasil: capoeira e jiu-jítsu brasileiro",
+        "Danças urbanas: hip hop e passinho",
+        "Meu treino, minha saúde: ginástica de condicionamento",
+        "Ginástica rítmica adaptada: fita, arco e bola"
+      ]
+    },
+    {
+      "id": "7o-ano-ensino-religioso",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 62,
+      "lessons": [
+        "Como as pessoas falam com o sagrado?",
+        "Festas de matriz indígena",
+        "Festas de matriz africana",
+        "Festas europeias e orientais",
+        "Quem lidera, quem cuida?"
+      ]
+    },
+    {
+      "id": "7o-ano-geografia",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 53,
+      "lessons": [
+        "Brasil: território, regiões e fronteiras",
+        "Agricultura e indústria: do campo à fábrica",
+        "Urbanização: a cidade brasileira",
+        "Meio ambiente: os biomas e as unidades de conservação",
+        "Globalização: o Brasil no mundo"
+      ]
+    },
+    {
+      "id": "7o-ano-historia",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 57,
+      "lessons": [
+        "Feudalismo: senhor, servo e terra",
+        "Expansão marítima: navios, mapas e o “Novo Mundo”",
+        "Brasil colonial: engenho, açúcar e sociedade",
+        "Escravidão e resistência: o tráfico e o quilombo",
+        "Independência das Américas: novos países nascem"
+      ]
+    },
+    {
+      "id": "7o-ano-historia-da-arte",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 66,
+      "lessons": [
+        "Barroco brasileiro: ouro, curva e emoção",
+        "Arte colonial: a imagem que ensinava",
+        "Modernismo brasileiro: a Semana de 1922",
+        "Tarsila e Portinari: o Brasil na tela",
+        "Arte afro-brasileira: som, cor e fé"
+      ]
+    },
+    {
+      "id": "7o-ano-lingua-inglesa",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 50,
+      "lessons": [
+        "Interview time — entrevistar colegas, conhecer histórias",
+        "Yesterday — o passado em inglês",
+        "Reading detectives — inferência e ideia principal",
+        "I can, you can — habilidades e o modal can",
+        "English around the world — variação linguística"
+      ]
+    },
+    {
+      "id": "7o-ano-lingua-portuguesa",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 53,
+      "lessons": [
+        "Crônica: o dia a dia vira texto",
+        "Notícia: o fato em primeiro lugar",
+        "Coesão e coerência: a cola do texto",
+        "Poesia: som, imagem e sentido",
+        "Argumentação inicial: meu primeiro texto dissertativo"
+      ]
+    },
+    {
+      "id": "7o-ano-matematica",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 47,
+      "lessons": [
+        "Números inteiros: do termômetro à reta numérica",
+        "Porcentagem: desconto, acréscimo e o preço final",
+        "Equações do 1º grau: a balança que equilibra",
+        "Proporcionalidade: direta, inversa e a regra de três que não é regra",
+        "Estatística: média, amplitude e a pesquisa da turma"
+      ]
+    },
+    {
+      "id": "7o-ano-projeto-de-vida",
+      "level": "fii",
+      "year": "7o",
+      "yearLabel": "7º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 50,
+      "lessons": [
+        "Autoconhecimento: o que mudou em mim",
+        "Lidar com pressão: quando tudo pesa",
+        "Respeito e diversidade: cada um de um jeito",
+        "Profissões: o que cada trabalho faz no dia a dia",
+        "Planejamento: meu plano de uma semana"
+      ]
+    },
+    {
+      "id": "8o-ano-arte",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 67,
+      "lessons": [
+        "Arte e mídias: o curta de 1 minuto",
+        "Teatro: dramaturgia a partir de uma notícia",
+        "Dança: fatores do movimento e danças urbanas — o corpo que analisa",
+        "Arte, design e propaganda: ler a imagem que quer vender — e criar um cartaz de campanha",
+        "Arte digital: criar com o celular, com ética e autoria"
+      ]
+    },
+    {
+      "id": "8o-ano-ciencias",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 58,
+      "lessons": [
+        "Corpo humano: os sistemas trabalham juntos",
+        "Reprodução: como a vida continua",
+        "Genética básica: por que somos parecidos",
+        "Energia e matéria: de onde vem a energia",
+        "Meio ambiente: o equilíbrio que a gente quebra"
+      ]
+    },
+    {
+      "id": "8o-ano-cultura-popular",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 59,
+      "lessons": [
+        "Samba e carnaval: escolas, enredo e bateria",
+        "Cultura afro-brasileira: jongo, maracatu, congada e afoxé",
+        "Arte indígena contemporânea: grafismo, cerâmica e artistas vivos",
+        "Festas religiosas populares: fé que vira festa",
+        "Patrimônio imaterial: o que o Brasil protege e por quê"
+      ]
+    },
+    {
+      "id": "8o-ano-educacao-fisica",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 50,
+      "lessons": [
+        "Torneio com papéis: jogador, árbitro e técnico",
+        "Montar o meu treino: programas de exercícios físicos",
+        "Alongamento e respiração: ginástica de conscientização corporal",
+        "Danças de salão: forró e valsa adaptados",
+        "Lutas do mundo: judô e boxe — história e respeito"
+      ]
+    },
+    {
+      "id": "8o-ano-ensino-religioso",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 61,
+      "lessons": [
+        "Crenças que movem escolhas",
+        "Princípios éticos em tradições diferentes",
+        "Religião e esfera pública",
+        "Liberdade de pensamento, crença e convicção",
+        "Religião nas mídias e nas tecnologias"
+      ]
+    },
+    {
+      "id": "8o-ano-geografia",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 55,
+      "lessons": [
+        "América Latina: paisagens, povos e recursos",
+        "Estados Unidos: potência e liderança mundial",
+        "Europa: território, cultura e integração",
+        "África e Ásia: dois continentes, muitos mundos",
+        "Blocos econômicos: Mercosul, União Europeia e os BRICS"
+      ]
+    },
+    {
+      "id": "8o-ano-historia",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 59,
+      "lessons": [
+        "Revolução Industrial: máquina, fábrica e cidade",
+        "Independência do Brasil: o Grito e quem lutou",
+        "Segundo Reinado: café, imigração e conflitos",
+        "Abolição: a luta, a lei e o depois",
+        "Primeira República: voto, coronelismo e revoltas"
+      ]
+    },
+    {
+      "id": "8o-ano-historia-da-arte",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 66,
+      "lessons": [
+        "Impressionismo: a luz que muda tudo",
+        "Vanguardas europeias: quebrar a forma",
+        "Surrealismo: o sonho dentro da tela",
+        "Arte e fotografia: parar o tempo",
+        "Design e propaganda: a arte que convence"
+      ]
+    },
+    {
+      "id": "8o-ano-lingua-inglesa",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 51,
+      "lessons": [
+        "My future plans — planos, previsões e sonhos",
+        "What do you think? — opinião, paráfrase e respeito",
+        "Reading between the lines — inferência e perspectivas",
+        "Better, bigger, best — comparativos e superlativos",
+        "Music in English — música, cultura e gestos"
+      ]
+    },
+    {
+      "id": "8o-ano-lingua-portuguesa",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 53,
+      "lessons": [
+        "Artigo de opinião: defender uma ideia em público",
+        "Debate e argumentação: defender falando",
+        "Intertextualidade: um texto dentro do outro",
+        "Gramática: concordância e regência — o texto no trilho",
+        "Leitura crítica de mídia: desconfie antes de compartilhar"
+      ]
+    },
+    {
+      "id": "8o-ano-matematica",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 49,
+      "lessons": [
+        "Números racionais: dízimas periódicas, fração geratriz e notação científica",
+        "Equações e sistemas: duas incógnitas, uma reta e o ponto onde se encontram",
+        "Geometria: o teorema de Pitágoras — medir sem régua",
+        "Funções: quando uma grandeza depende da outra",
+        "Probabilidade: espaço amostral, princípio multiplicativo e a chance de acontecer"
+      ]
+    },
+    {
+      "id": "8o-ano-projeto-de-vida",
+      "level": "fii",
+      "year": "8o",
+      "yearLabel": "8º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 50,
+      "lessons": [
+        "Identidade: quem eu sou e quem eu quero ser",
+        "Escolhas e consequências: cada escolha tem um preço",
+        "Futuro e profissões: o que o mundo do trabalho pede",
+        "Saúde mental: cuidar da cabeça",
+        "Cidadania digital: na internet, eu sou eu"
+      ]
+    },
+    {
+      "id": "9o-ano-arte",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Arte",
+      "subjectSlug": "arte",
+      "pages": 66,
+      "lessons": [
+        "Arte contemporânea: \"isso é arte?\"",
+        "Arte e sociedade: a arte que fala do mundo",
+        "Projeto autoral: a minha poética",
+        "Arte e tecnologia: a imagem na era do celular",
+        "Curadoria e exposição: a mostra de despedida do 9º ano"
+      ]
+    },
+    {
+      "id": "9o-ano-ciencias",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Ciências",
+      "subjectSlug": "ciencias",
+      "pages": 56,
+      "lessons": [
+        "Química básica: átomos e tabela periódica",
+        "Física: força e movimento",
+        "Genética e hereditariedade: o que passa de pai para filho",
+        "Evolução: Lamarck, Darwin e a seleção natural",
+        "Sustentabilidade e mudanças climáticas"
+      ]
+    },
+    {
+      "id": "9o-ano-cultura-popular",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Cultura Popular Brasileira",
+      "subjectSlug": "cultura-popular",
+      "pages": 58,
+      "lessons": [
+        "Cultura popular e indústria cultural: quando a festa vira produto",
+        "Funk e rap como expressão: a voz da quebrada",
+        "Festas populares e turismo: quem ganha, quem perde?",
+        "Projeto: documentário da cultura local — a turma vira cineasta",
+        "Cultura popular e identidade: o que é ser brasileiro?"
+      ]
+    },
+    {
+      "id": "9o-ano-educacao-fisica",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Educação Física",
+      "subjectSlug": "educacao-fisica",
+      "pages": 46,
+      "lessons": [
+        "Esporte e mídia: doping, violência e fair play",
+        "Esporte na comunidade: mapear e ocupar os espaços",
+        "Corpo, beleza e saúde: o que a mídia vende e o que o corpo precisa",
+        "Danças de salão: análise e criação",
+        "Aventura na natureza: trilha, orientação e cuidado"
+      ]
+    },
+    {
+      "id": "9o-ano-ensino-religioso",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Ensino Religioso",
+      "subjectSlug": "ensino-religioso",
+      "pages": 63,
+      "lessons": [
+        "Cuidar da vida",
+        "Viver e morrer: sentidos em diferentes tradições",
+        "Coexistir é uma atitude ética",
+        "Diálogo inter-religioso na prática",
+        "Meu projeto de vida com valores"
+      ]
+    },
+    {
+      "id": "9o-ano-geografia",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Geografia",
+      "subjectSlug": "geografia",
+      "pages": 51,
+      "lessons": [
+        "Globalização: um mundo conectado",
+        "Geopolítica: fronteiras, conflitos e poder",
+        "Meio ambiente global: clima, energia e recursos",
+        "Migrações: gente em movimento",
+        "Desenvolvimento sustentável: o futuro é agora"
+      ]
+    },
+    {
+      "id": "9o-ano-historia",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "História",
+      "subjectSlug": "historia",
+      "pages": 58,
+      "lessons": [
+        "Primeira e Segunda Guerra Mundial: o mundo em guerra",
+        "Era Vargas: trabalho, rádio e Estado Novo",
+        "Ditadura civil-militar: o golpe e a resistência",
+        "Redemocratização: Diretas Já e a Constituição de 1988",
+        "História contemporânea e cidadania: o mundo de hoje"
+      ]
+    },
+    {
+      "id": "9o-ano-historia-da-arte",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "História da Arte",
+      "subjectSlug": "historia-da-arte",
+      "pages": 66,
+      "lessons": [
+        "Arte contemporânea: a galeria virou obra",
+        "Arte conceitual: quando a ideia vale mais",
+        "Arte digital: pixel, tela e código",
+        "Arte e política: quando a obra toma partido",
+        "Curadoria e mercado de arte: quem escolhe, quem compra"
+      ]
+    },
+    {
+      "id": "9o-ano-lingua-inglesa",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Língua Inglesa",
+      "subjectSlug": "lingua-inglesa",
+      "pages": 49,
+      "lessons": [
+        "Fact or opinion? — fato e opinião no jornal",
+        "Advertising tricks — como a propaganda convence",
+        "If I could… — condicionais 1 e 2",
+        "Should, must, might — conselho, obrigação e possibilidade",
+        "English and the world — o inglês global"
+      ]
+    },
+    {
+      "id": "9o-ano-lingua-portuguesa",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Língua Portuguesa",
+      "subjectSlug": "lingua-portuguesa",
+      "pages": 56,
+      "lessons": [
+        "Redação: a dissertação argumentativa",
+        "Análise de textos jornalísticos: fake news e checagem",
+        "Literatura brasileira: ler Machado, ler o Brasil",
+        "Revisão e reescrita: o texto melhora na segunda vez",
+        "Interpretação avançada: ler nas entrelinhas"
+      ]
+    },
+    {
+      "id": "9o-ano-matematica",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Matemática",
+      "subjectSlug": "matematica",
+      "pages": 51,
+      "lessons": [
+        "Números reais: os irracionais e a reta que não cabe nos racionais",
+        "Funções quadráticas: a parábola — quando o gráfico faz uma curva",
+        "Geometria analítica básica: ponto médio e distância no plano cartesiano",
+        "Estatística e probabilidade: eventos dependentes e independentes, e o gráfico que engana",
+        "Matemática financeira: percentuais sucessivos, juros e o preço do parcelamento"
+      ]
+    },
+    {
+      "id": "9o-ano-projeto-de-vida",
+      "level": "fii",
+      "year": "9o",
+      "yearLabel": "9º ano",
+      "subject": "Projeto de Vida",
+      "subjectSlug": "projeto-de-vida",
+      "pages": 50,
+      "lessons": [
+        "Meu projeto de vida: o que eu quero, em uma página",
+        "Ensino Médio e futuro: o que muda no Ensino Médio",
+        "Profissões e mercado: o mercado de trabalho de verdade",
+        "Sonhos e planos de ação: do sonho ao plano",
+        "Despedida do Fundamental: o que eu levo daqui"
+      ]
+    }
+  ]
+};
