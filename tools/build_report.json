@@ -1,9 +1,13 @@
 {
   "volumes": 142,
-  "lessons": 850,
+  "lessons": 990,
   "files_without_5_lessons": [
     [
       "6o-ano-arte",
+      40
+    ],
+    [
+      "6o-ano-matematica",
       40
     ],
     [
@@ -11,11 +15,23 @@
       40
     ],
     [
+      "7o-ano-matematica",
+      40
+    ],
+    [
       "8o-ano-arte",
       40
     ],
     [
+      "8o-ano-matematica",
+      40
+    ],
+    [
       "9o-ano-arte",
+      40
+    ],
+    [
+      "9o-ano-matematica",
       40
     ]
   ],
@@ -104,6 +120,6 @@
   "empty_md": 0,
   "empty_diary": 10,
   "volumes_without_pages": 0,
-  "lessons_without_bncc": 99,
+  "lessons_without_bncc": 106,
   "lessons_without_objective": 0
 }

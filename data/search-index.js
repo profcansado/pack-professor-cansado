@@ -5601,6 +5601,356 @@ PACK_DATA.searchIndex = [
     "text": "medidas: comprimento, massa, capacidade, tempo e area sem formulas medidas — grandezas comprimento, massa, tempo, temperatura, area e capacidade, perimetro e area de quadrado e retangulo sem uso de formulas objetivo da aula ao final da aula, o aluno resolve problemas envolvendo as grandezas comprimento, massa, tempo, temperatura, area e capacidade, mede perimetro e area de quadrados e retangulos na malha quadriculada sem usar formulas e descreve o que acontece com o perimetro e a area quando os lados do quadrado dobram. ef06ma24 ef06ma29"
   },
   {
+    "id": "6o-ano-matematica#6",
+    "vol": "6o-ano-matematica",
+    "n": 6,
+    "title": "Potenciação com números naturais: multiplicar o número por ele mesmo",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "potenciacao com numeros naturais: multiplicar o numero por ele mesmo potenciacao com numeros naturais — base, expoente, quadrados, cubos e potencias de 10 objetivo da aula ao final da aula, o aluno escreve uma multiplicacao de fatores iguais como potencia, identifica base e expoente, calcula potencias com numeros naturais (quadrados, cubos e potencias de 10) e resolve problemas que usam a potenciacao, como a area de um quadrado. ef06ma03"
+  },
+  {
+    "id": "6o-ano-matematica#7",
+    "vol": "6o-ano-matematica",
+    "n": 7,
+    "title": "Raiz quadrada exata e quadrados perfeitos",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "raiz quadrada exata e quadrados perfeitos raiz quadrada exata — a operacao inversa da potenciacao ao quadrado e os quadrados perfeitos ate 144 objetivo da aula ao final da aula, o aluno reconhece a raiz quadrada como a operacao inversa de elevar ao quadrado, calcula raizes quadradas exatas ate 144 usando os quadrados perfeitos e resolve problemas que pedem o lado de um quadrado a partir da sua area. ef06ma03"
+  },
+  {
+    "id": "6o-ano-matematica#8",
+    "vol": "6o-ano-matematica",
+    "n": 8,
+    "title": "Múltiplos e divisores: quem divide quem",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "multiplos e divisores: quem divide quem multiplos e divisores de um numero natural e criterios de divisibilidade por 2, 3, 4, 5, 6, 8, 9, 10, 100 e 1000 objetivo da aula ao final da aula, o aluno lista os multiplos e os divisores de um numero natural, usa os termos “e multiplo de”, “e divisor de” e “e fator de” corretamente e aplica os criterios de divisibilidade para decidir, sem fazer a conta, se um numero e divisivel por 2, 3, 4, 5, 6, 8, 9, 10, 100 e 1000. ef06ma05 ef06ma06"
+  },
+  {
+    "id": "6o-ano-matematica#9",
+    "vol": "6o-ano-matematica",
+    "n": 9,
+    "title": "Números primos e compostos: o crivo de Eratóstenes",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "numeros primos e compostos: o crivo de eratostenes numeros primos e compostos — classificacao pela quantidade de divisores e o crivo de eratostenes ate 100 objetivo da aula ao final da aula, o aluno classifica um numero natural em primo ou composto contando os seus divisores, explica por que o 1 nao e primo nem composto e usa o crivo de eratostenes para encontrar todos os primos ate 100. ef06ma05"
+  },
+  {
+    "id": "6o-ano-matematica#10",
+    "vol": "6o-ano-matematica",
+    "n": 10,
+    "title": "Decomposição em fatores primos",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "decomposicao em fatores primos decomposicao de um numero natural em fatores primos — a arvore de fatores e as divisoes sucessivas objetivo da aula ao final da aula, o aluno decompoe um numero natural em fatores primos usando divisoes sucessivas ou a arvore de fatores, escreve a decomposicao com potencias (ex.: 60 = 22 × 3 × 5) e verifica o resultado multiplicando os fatores. ef06ma05"
+  },
+  {
+    "id": "6o-ano-matematica#11",
+    "vol": "6o-ano-matematica",
+    "n": 11,
+    "title": "MMC: o menor múltiplo comum em problemas",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "mmc: o menor multiplo comum em problemas minimo multiplo comum (mmc) — calculo por listagem e por decomposicao em fatores primos, aplicado a problemas de encontro e repeticao objetivo da aula ao final da aula, o aluno calcula o mmc de dois ou mais numeros naturais listando os multiplos ou decompondo em fatores primos, explica por que o mmc e o menor multiplo comum e resolve problemas de encontro — quando dois eventos voltam a acontecer juntos. ef06ma06"
+  },
+  {
+    "id": "6o-ano-matematica#12",
+    "vol": "6o-ano-matematica",
+    "n": 12,
+    "title": "MDC: o maior divisor comum em problemas",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "mdc: o maior divisor comum em problemas maximo divisor comum (mdc) — calculo por listagem de divisores e por decomposicao em fatores primos, aplicado a problemas de divisao em grupos iguais objetivo da aula ao final da aula, o aluno calcula o mdc de dois ou mais numeros naturais listando os divisores ou decompondo em fatores primos, explica a diferenca entre mmc e mdc e resolve problemas de divisao em grupos iguais — o maior grupo possivel sem sobrar nada. ef06ma06"
+  },
+  {
+    "id": "6o-ano-matematica#13",
+    "vol": "6o-ano-matematica",
+    "n": 13,
+    "title": "Adição e subtração de frações com denominadores diferentes",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "adicao e subtracao de fracoes com denominadores diferentes adicao e subtracao de fracoes com denominadores iguais e diferentes, usando fracoes equivalentes e o mmc objetivo da aula ao final da aula, o aluno soma e subtrai fracoes com denominadores iguais e diferentes, encontra o denominador comum usando o mmc ou fracoes equivalentes e resolve problemas que pedem a soma ou a diferenca de partes de um inteiro. ef06ma10 ef06ma07"
+  },
+  {
+    "id": "6o-ano-matematica#14",
+    "vol": "6o-ano-matematica",
+    "n": 14,
+    "title": "Frações, decimais e porcentagem na reta numérica: comparar e ordenar racionais",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "fracoes, decimais e porcentagem na reta numerica: comparar e ordenar racionais numeros racionais na reta numerica — fracoes, decimais e porcentagens misturados, comparacao e ordenacao objetivo da aula ao final da aula, o aluno localiza fracoes, decimais e porcentagens na mesma reta numerica, converte entre as tres representacoes (fracao, decimal e porcentagem) e compara e ordena numeros racionais escritos de jeitos diferentes. ef06ma01 ef06ma08"
+  },
+  {
+    "id": "6o-ano-matematica#15",
+    "vol": "6o-ano-matematica",
+    "n": 15,
+    "title": "Porcentagem: de 100 em 100 — fração, decimal e %",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "porcentagem: de 100 em 100 — fracao, decimal e % porcentagem — o significado de “por cento”, a relacao com fracoes de denominador 100 e o calculo de porcentagens de uma quantidade por estrategias pessoais objetivo da aula ao final da aula, o aluno explica o que significa “por cento”, escreve uma porcentagem como fracao de denominador 100 e como decimal, calcula porcentagens de uma quantidade (10%, 25%, 50%, 75%) usando fracoes e calculo mental e resolve problemas simples de porcentagem sem usar regra de tres. ef06ma13"
+  },
+  {
+    "id": "6o-ano-matematica#16",
+    "vol": "6o-ano-matematica",
+    "n": 16,
+    "title": "Porcentagem em problemas: desconto, acréscimo e educação financeira",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "porcentagem em problemas: desconto, acrescimo e educacao financeira porcentagem em problemas — desconto, acrescimo, preco final e nocoes de educacao financeira (planejar um gasto, comparar ofertas) objetivo da aula ao final da aula, o aluno calcula o valor de um desconto e de um acrescimo em reais, encontra o preco final de um produto, compara duas ofertas usando a porcentagem e explica uma decisao de gasto com os numeros na mao. ef06ma13"
+  },
+  {
+    "id": "6o-ano-matematica#17",
+    "vol": "6o-ano-matematica",
+    "n": 17,
+    "title": "Estimar e arredondar: a potência de 10 mais próxima",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "estimar e arredondar: a potencia de 10 mais proxima estimativas de quantidades e arredondamento de numeros para o multiplo da potencia de 10 mais proxima (dezena, centena, milhar) objetivo da aula ao final da aula, o aluno faz estimativas de quantidades em situacoes reais, arredonda um numero natural para a dezena, a centena e o milhar mais proximos usando a regra do 5 e usa a estimativa para verificar se o resultado de uma conta esta no tamanho certo. ef06ma12 ef06ma03"
+  },
+  {
+    "id": "6o-ano-matematica#18",
+    "vol": "6o-ano-matematica",
+    "n": 18,
+    "title": "Expressões numéricas: a ordem das operações",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "expressoes numericas: a ordem das operacoes expressoes numericas com numeros naturais — a ordem das operacoes: parenteses, potencias, multiplicacao e divisao, adicao e subtracao objetivo da aula ao final da aula, o aluno resolve expressoes numericas com numeros naturais respeitando a ordem das operacoes, explica por que os parenteses mudam o resultado e verifica o resultado com estimativa. ef06ma03"
+  },
+  {
+    "id": "6o-ano-matematica#19",
+    "vol": "6o-ano-matematica",
+    "n": 19,
+    "title": "Algoritmo e fluxograma: escrever o passo a passo",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "algoritmo e fluxograma: escrever o passo a passo algoritmo em linguagem natural e fluxograma — escrever o passo a passo da resolucao de um problema simples (par ou impar, multiplicacao) objetivo da aula ao final da aula, o aluno escreve em linguagem natural o algoritmo que resolve um problema simples, representa esse algoritmo por um fluxograma com inicio, decisao e fim e segue um fluxograma pronto para resolver um problema. ef06ma04"
+  },
+  {
+    "id": "6o-ano-matematica#20",
+    "vol": "6o-ano-matematica",
+    "n": 20,
+    "title": "Igualdade: a balança não pode desequilibrar",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "igualdade: a balanca nao pode desequilibrar propriedades da igualdade — a igualdade nao se altera ao adicionar, subtrair, multiplicar ou dividir os dois membros por um mesmo numero objetivo da aula ao final da aula, o aluno reconhece que uma igualdade se mantem quando se soma, subtrai, multiplica ou divide os dois lados pelo mesmo numero, usa essa propriedade para verificar igualdades e a aplica para descobrir um valor desconhecido simples. ef06ma14"
+  },
+  {
+    "id": "6o-ano-matematica#21",
+    "vol": "6o-ano-matematica",
+    "n": 21,
+    "title": "O valor desconhecido: descobrir o número que falta",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "o valor desconhecido: descobrir o numero que falta valor desconhecido — descobrir o numero que falta numa igualdade usando a operacao inversa e as propriedades da igualdade objetivo da aula ao final da aula, o aluno descobre o valor desconhecido numa igualdade com uma ou duas operacoes, desfazendo as operacoes na ordem inversa com a propriedade da igualdade, e verifica o resultado substituindo o valor encontrado. ef06ma14"
+  },
+  {
+    "id": "6o-ano-matematica#22",
+    "vol": "6o-ano-matematica",
+    "n": 22,
+    "title": "Partilha em partes desiguais e razão",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "partilha em partes desiguais e razao partilha de uma quantidade em duas partes desiguais — relacoes aditivas e multiplicativas e a razao entre as partes e entre uma das partes e o todo objetivo da aula ao final da aula, o aluno resolve problemas de partilha de uma quantidade em duas partes desiguais, encontra as duas partes usando a relacao entre elas (o dobro, o triplo, uma diferenca fixa) e expressa a razao entre as partes e entre uma das partes e o todo. ef06ma15"
+  },
+  {
+    "id": "6o-ano-matematica#23",
+    "vol": "6o-ano-matematica",
+    "n": 23,
+    "title": "Retas paralelas e perpendiculares: construir com régua e esquadro",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "retas paralelas e perpendiculares: construir com regua e esquadro geometria — retas paralelas e perpendiculares: reconhecer, representar e construir com regua e esquadro objetivo da aula ao final da aula, o aluno reconhece retas paralelas (que nunca se encontram) e retas perpendiculares (que se cruzam formando angulo reto), identifica as duas situacoes em objetos e desenhos do dia a dia e constroi retas paralelas e perpendiculares usando regua e esquadro. ef06ma22"
+  },
+  {
+    "id": "6o-ano-matematica#24",
+    "vol": "6o-ano-matematica",
+    "n": 24,
+    "title": "Triângulos: classificar por lados e por ângulos",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "triangulos: classificar por lados e por angulos geometria — triangulos: caracteristicas e classificacao quanto as medidas dos lados e dos angulos objetivo da aula ao final da aula, o aluno identifica as caracteristicas de um triangulo (3 lados, 3 vertices, 3 angulos), classifica triangulos quanto aos lados (equilatero, isosceles, escaleno) e quanto aos angulos (acutangulo, retangulo, obtusangulo) e mede os lados com a regua e os angulos com o transferidor para justificar a classificacao. ef06ma19"
+  },
+  {
+    "id": "6o-ano-matematica#25",
+    "vol": "6o-ano-matematica",
+    "n": 25,
+    "title": "Quadriláteros: quem está dentro de quem",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "quadrilateros: quem esta dentro de quem geometria — quadrilateros: caracteristicas, classificacao quanto a lados e angulos, inclusao e interseccao de classes objetivo da aula ao final da aula, o aluno identifica as caracteristicas dos quadrilateros (4 lados, 4 vertices, 4 angulos), classifica paralelogramos, retangulos, quadrados, losangos e trapezios quanto a lados e angulos e explica as inclusoes entre as classes (todo quadrado e retangulo e losango; todo retangulo e paralelogramo). ef06ma20"
+  },
+  {
+    "id": "6o-ano-matematica#26",
+    "vol": "6o-ano-matematica",
+    "n": 26,
+    "title": "Prismas e pirâmides: contar faces, vértices e arestas",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "prismas e piramides: contar faces, vertices e arestas geometria — prismas e piramides: planificacoes e relacoes entre vertices, faces e arestas em funcao do poligono da base objetivo da aula ao final da aula, o aluno reconhece prismas e piramides, identifica faces, vertices e arestas em solidos e em planificacoes, quantifica esses elementos em funcao do poligono da base e resolve problemas usando essas relacoes. ef06ma17"
+  },
+  {
+    "id": "6o-ano-matematica#27",
+    "vol": "6o-ano-matematica",
+    "n": 27,
+    "title": "Plano cartesiano: o mapa dos pares ordenados",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "plano cartesiano: o mapa dos pares ordenados geometria — plano cartesiano no 1o quadrante: pares ordenados, localizacao dos vertices de um poligono e algoritmo de deslocamento passo a passo objetivo da aula ao final da aula, o aluno associa pares ordenados de numeros a pontos do plano cartesiano do 1o quadrante, localiza os vertices de um poligono pelos pares ordenados, desenha poligonos a partir de pares dados e escreve um algoritmo passo a passo para deslocar um objeto no plano. ef06ma16 ef06ma23"
+  },
+  {
+    "id": "6o-ano-matematica#28",
+    "vol": "6o-ano-matematica",
+    "n": 28,
+    "title": "Ampliação e redução: figuras semelhantes na malha",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "ampliacao e reducao: figuras semelhantes na malha geometria — construcao de figuras planas semelhantes em situacoes de ampliacao e de reducao, com o uso de malhas quadriculadas objetivo da aula ao final da aula, o aluno constroi figuras planas semelhantes ampliando e reduzindo figuras na malha quadriculada, reconhece que na ampliacao e na reducao os angulos se mantem e os lados mudam na mesma proporcao e verifica a semelhanca medindo lados e angulos. ef06ma21"
+  },
+  {
+    "id": "6o-ano-matematica#29",
+    "vol": "6o-ano-matematica",
+    "n": 29,
+    "title": "Simetria: espelho, giro e deslizamento",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "simetria: espelho, giro e deslizamento geometria — simetria de reflexao, rotacao e translacao: reconhecer e construir figuras simetricas na malha quadriculada objetivo da aula ao final da aula, o aluno reconhece eixos de simetria em figuras planas, constroi a figura simetrica por reflexao (espelho), rotacao (giro) e translacao (deslizamento) na malha quadriculada e explica o que muda e o que nao muda em cada movimento."
+  },
+  {
+    "id": "6o-ano-matematica#30",
+    "vol": "6o-ano-matematica",
+    "n": 30,
+    "title": "Meia-volta e volta completa: somar e subtrair ângulos",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "meia-volta e volta completa: somar e subtrair angulos geometria — angulos: meia-volta (180°), volta completa (360°), angulo raso e soma e subtracao de medidas de angulos objetivo da aula ao final da aula, o aluno reconhece o angulo raso (180°) e a volta completa (360°), soma e subtrai medidas de angulos, encontra o angulo que falta para completar 90°, 180° ou 360° e resolve problemas com angulos no relogio e em giros. ef06ma26 ef06ma27"
+  },
+  {
+    "id": "6o-ano-matematica#31",
+    "vol": "6o-ano-matematica",
+    "n": 31,
+    "title": "Plantas baixas e vistas aéreas: desenhar a casa",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "plantas baixas e vistas aereas: desenhar a casa grandezas e medidas — plantas baixas simples de residencias e vistas aereas: interpretar, descrever e desenhar objetivo da aula ao final da aula, o aluno interpreta plantas baixas simples de residencias, identifica comodos, portas e janelas e suas medidas, descreve a planta em palavras e desenha uma planta baixa simples e uma vista aerea do seu quarto ou da sala de aula. ef06ma28"
+  },
+  {
+    "id": "6o-ano-matematica#32",
+    "vol": "6o-ano-matematica",
+    "n": 32,
+    "title": "Volume com blocos: quantos cubinhos cabem",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "volume com blocos: quantos cubinhos cabem grandezas e medidas — volume de solidos formados por blocos retangulares, sem uso de formulas, contando cubos unitarios objetivo da aula ao final da aula, o aluno calcula o volume de solidos formados por blocos retangulares contando quantos cubos unitarios cabem dentro, organiza a contagem por camadas e resolve problemas de volume em contextos reais (caixas, empilhamento, aquario) sem usar formulas. ef06ma24"
+  },
+  {
+    "id": "6o-ano-matematica#33",
+    "vol": "6o-ano-matematica",
+    "n": 33,
+    "title": "Área do triângulo na malha quadriculada",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "area do triangulo na malha quadriculada grandezas e medidas — area de triangulos na malha quadriculada, sem uso de formulas, pela metade do retangulo objetivo da aula ao final da aula, o aluno calcula a area de triangulos na malha quadriculada contando quadradinhos e usando a relacao com o retangulo (o triangulo e a metade do retangulo), compara areas de triangulos com a mesma base e alturas diferentes e resolve problemas de area em contextos reais. ef06ma24"
+  },
+  {
+    "id": "6o-ano-matematica#34",
+    "vol": "6o-ano-matematica",
+    "n": 34,
+    "title": "Tempo decorrido e temperatura: problemas do dia a dia",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "tempo decorrido e temperatura: problemas do dia a dia grandezas e medidas — tempo decorrido (horas e minutos) e temperatura (variacao em graus celsius) em problemas do dia a dia objetivo da aula ao final da aula, o aluno calcula intervalos de tempo em horas e minutos (com e sem passar do meio-dia), converte horas em minutos e minutos em horas, calcula variacoes de temperatura em graus celsius (inclusive com temperaturas negativas) e resolve problemas do dia a dia com as duas grandezas. ef06ma24"
+  },
+  {
+    "id": "6o-ano-matematica#35",
+    "vol": "6o-ano-matematica",
+    "n": 35,
+    "title": "Converter unidades: do milímetro ao quilômetro",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "converter unidades: do milimetro ao quilometro grandezas e medidas — conversao de unidades de comprimento, massa e capacidade: multiplos e submultiplos do metro, do grama e do litro objetivo da aula ao final da aula, o aluno converte medidas de comprimento (km, m, cm, mm), massa (kg, g, mg, t) e capacidade (l, ml) usando a tabela de multiplos e submultiplos, escolhe a unidade adequada para cada situacao e resolve problemas que exigem conversao antes do calculo. ef06ma24"
+  },
+  {
+    "id": "6o-ano-matematica#36",
+    "vol": "6o-ano-matematica",
+    "n": 36,
+    "title": "Ler tabelas e gráficos: o que o gráfico esconde e o que ele mostra",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "ler tabelas e graficos: o que o grafico esconde e o que ele mostra probabilidade e estatistica — leitura e interpretacao de tabelas e graficos: variaveis, frequencias e elementos constitutivos (titulo, eixos, legendas, fontes e datas) objetivo da aula ao final da aula, o aluno identifica as variaveis e suas frequencias em tabelas e graficos, reconhece os elementos constitutivos de um grafico (titulo, eixos, legendas, fontes e datas), le valores exatos em graficos de colunas e barras e aponta o que um grafico mostra e o que ele esconde. ef06ma31"
+  },
+  {
+    "id": "6o-ano-matematica#37",
+    "vol": "6o-ano-matematica",
+    "n": 37,
+    "title": "Gráficos de colunas e barras: comparar e concluir",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "graficos de colunas e barras: comparar e concluir probabilidade e estatistica — graficos de colunas e barras simples e multiplas: interpretar, comparar e tirar conclusoes objetivo da aula ao final da aula, o aluno interpreta graficos de colunas e barras simples e multiplas, compara categorias e grupos, calcula diferencas e totais a partir do grafico, constroi um grafico de colunas com dados da turma e escreve uma conclusao em uma frase. ef06ma31 ef06ma32"
+  },
+  {
+    "id": "6o-ano-matematica#38",
+    "vol": "6o-ano-matematica",
+    "n": 38,
+    "title": "Dados da mídia: ler a pesquisa e escrever o que ela mostra",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "dados da midia: ler a pesquisa e escrever o que ela mostra probabilidade e estatistica — interpretacao de dados de pesquisas da midia (meio ambiente, transito, consumo) em tabelas e graficos e redacao de texto sintetizando conclusoes objetivo da aula ao final da aula, o aluno interpreta dados de pesquisas divulgadas pela midia sobre temas como meio ambiente, transito e consumo responsavel, resolve situacoes com esses dados (diferencas, totais, proporcoes simples), avalia a confiabilidade da fonte e redige um texto curto sintetizando as conclusoes. ef06ma32"
+  },
+  {
+    "id": "6o-ano-matematica#39",
+    "vol": "6o-ano-matematica",
+    "n": 39,
+    "title": "Probabilidade: chances com dados, moedas e sorteios",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "probabilidade: chances com dados, moedas e sorteios probabilidade e estatistica — calculo de probabilidade como razao entre resultados favoraveis e total de resultados possiveis, em fracao, decimal e porcentagem, e comparacao com a frequencia de experimentos objetivo da aula ao final da aula, o aluno calcula a probabilidade de um evento aleatorio como a razao entre o numero de resultados favoraveis e o total de resultados possiveis, expressa a probabilidade em fracao, decimal e porcentagem, realiza experimentos sucessivos (dado, moeda, sorteio) e compara a probabilidade calculada com a frequencia observada. ef06ma30"
+  },
+  {
+    "id": "6o-ano-matematica#40",
+    "vol": "6o-ano-matematica",
+    "n": 40,
+    "title": "Pesquisa da turma: planejar, coletar e mostrar os dados",
+    "subject": "Matemática",
+    "yearLabel": "6º ano",
+    "level": "fii",
+    "text": "pesquisa da turma: planejar, coletar e mostrar os dados probabilidade e estatistica — planejamento e coleta de dados de pesquisa sobre praticas sociais, registro em planilha, representacao em tabelas e graficos e interpretacao dos resultados objetivo da aula ao final da aula, o aluno planeja uma pesquisa com tema, pergunta e publico definidos, coleta os dados da turma, organiza os dados em tabela com frequencias, representa os dados num grafico de colunas ou barras com titulo, eixos, legenda e fonte e interpreta os resultados escrevendo uma conclusao. ef06ma33"
+  },
+  {
     "id": "6o-ano-projeto-de-vida#1",
     "vol": "6o-ano-projeto-de-vida",
     "n": 1,
@@ -6549,6 +6899,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "7º ano",
     "level": "fii",
     "text": "estatistica: media, amplitude e a pesquisa da turma estatistica — media e amplitude de um conjunto de dados, planejamento de pesquisa e leitura de graficos de setores objetivo da aula ao final da aula, o aluno compreende a media estatistica como indicador da tendencia de uma pesquisa, calcula seu valor e relaciona-o com a amplitude do conjunto de dados, planeja uma pesquisa com tema da realidade social e le dados apresentados em grafico de setores. ef07ma35"
+  },
+  {
+    "id": "7o-ano-matematica#6",
+    "vol": "7o-ano-matematica",
+    "n": 6,
+    "title": "Múltiplos e divisores: quem divide quem",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "multiplos e divisores: quem divide quem multiplos e divisores de um numero natural — reconhecer, listar e usar em problemas objetivo da aula ao final da aula, o aluno lista os multiplos de um numero natural, identifica os divisores de outro e resolve problemas que envolvem as nocoes de multiplo e divisor, sem decorar algoritmo. ef07ma01"
+  },
+  {
+    "id": "7o-ano-matematica#7",
+    "vol": "7o-ano-matematica",
+    "n": 7,
+    "title": "Números primos e compostos: o crivo de Eratóstenes",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "numeros primos e compostos: o crivo de eratostenes numeros primos e compostos — o crivo de eratostenes e a decomposicao em fatores primos objetivo da aula ao final da aula, o aluno distingue numeros primos de compostos, aplica o crivo de eratostenes ate 50 e decompoe um numero natural em fatores primos. ef07ma01"
+  },
+  {
+    "id": "7o-ano-matematica#8",
+    "vol": "7o-ano-matematica",
+    "n": 8,
+    "title": "MMC e MDC: o menor múltiplo e o maior divisor",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "mmc e mdc: o menor multiplo e o maior divisor minimo multiplo comum (mmc) e maximo divisor comum (mdc) — problemas de encontro e de divisao igual objetivo da aula ao final da aula, o aluno calcula o mmc e o mdc de dois numeros naturais e resolve problemas de encontro (mmc) e de divisao em partes iguais (mdc). ef07ma01"
+  },
+  {
+    "id": "7o-ano-matematica#9",
+    "vol": "7o-ano-matematica",
+    "n": 9,
+    "title": "Potências e raízes: multiplicar e desfazer",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "potencias e raizes: multiplicar e desfazer potenciacao e raiz quadrada — potencias de numeros naturais e inteiros, expoente zero e raizes exatas e nao exatas objetivo da aula ao final da aula, o aluno calcula potencias de numeros naturais e inteiros (incluindo expoente zero e base negativa), reconhece a raiz quadrada como operacao inversa da potenciacao e estima raizes nao exatas entre dois inteiros."
+  },
+  {
+    "id": "7o-ano-matematica#10",
+    "vol": "7o-ano-matematica",
+    "n": 10,
+    "title": "Frações equivalentes e comparação: a mesma parte, outro nome",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "fracoes equivalentes e comparacao: a mesma parte, outro nome fracoes equivalentes — simplificacao e comparacao de fracoes com denominadores diferentes objetivo da aula ao final da aula, o aluno reconhece fracoes equivalentes, simplifica uma fracao ate a forma irredutivel e compara e ordena fracoes com denominadores diferentes. ef07ma08"
+  },
+  {
+    "id": "7o-ano-matematica#11",
+    "vol": "7o-ano-matematica",
+    "n": 11,
+    "title": "Fração como operador: a fração de uma quantidade",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "fracao como operador: a fracao de uma quantidade fracao como operador e como razao — calcular a fracao de uma quantidade e usar a associacao entre razao e fracao objetivo da aula ao final da aula, o aluno calcula a fracao de uma quantidade, resolve problemas em que a fracao opera sobre um total e usa a associacao entre razao e fracao para resolver problemas de partes de um todo. ef07ma08 ef07ma09"
+  },
+  {
+    "id": "7o-ano-matematica#12",
+    "vol": "7o-ano-matematica",
+    "n": 12,
+    "title": "Racionais na reta numérica: frações e decimais no mesmo lugar",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "racionais na reta numerica: fracoes e decimais no mesmo lugar numeros racionais na reta numerica — fracoes, decimais e negativos no mesmo lugar, comparacao e ordenacao objetivo da aula ao final da aula, o aluno compara e ordena numeros racionais em diferentes contextos, associa-os a pontos da reta numerica e reconhece que fracoes e decimais podem representar o mesmo numero. ef07ma10"
+  },
+  {
+    "id": "7o-ano-matematica#13",
+    "vol": "7o-ano-matematica",
+    "n": 13,
+    "title": "Adição e subtração de racionais: frações e decimais",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "adicao e subtracao de racionais: fracoes e decimais adicao e subtracao de numeros racionais — fracoes com denominadores diferentes, decimais e sinais objetivo da aula ao final da aula, o aluno resolve problemas que envolvem adicao e subtracao de numeros racionais, na forma de fracao e na forma decimal, incluindo numeros negativos. ef07ma12"
+  },
+  {
+    "id": "7o-ano-matematica#14",
+    "vol": "7o-ano-matematica",
+    "n": 14,
+    "title": "Multiplicação e divisão de frações: inverter e multiplicar",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "multiplicacao e divisao de fracoes: inverter e multiplicar multiplicacao e divisao de numeros racionais na forma de fracao — o inverso e as propriedades operatorias objetivo da aula ao final da aula, o aluno compreende e utiliza a multiplicacao e a divisao de numeros racionais, reconhece a relacao entre elas (dividir e multiplicar pelo inverso) e resolve problemas com as duas operacoes. ef07ma11 ef07ma12"
+  },
+  {
+    "id": "7o-ano-matematica#15",
+    "vol": "7o-ano-matematica",
+    "n": 15,
+    "title": "Decimais: multiplicar e dividir com vírgula",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "decimais: multiplicar e dividir com virgula multiplicacao e divisao de numeros decimais — a virgula no lugar certo, o dinheiro e a medida objetivo da aula ao final da aula, o aluno resolve problemas que envolvem a multiplicacao e a divisao de numeros decimais, posicionando a virgula corretamente e conferindo o resultado com a estimativa. ef07ma12"
+  },
+  {
+    "id": "7o-ano-matematica#16",
+    "vol": "7o-ano-matematica",
+    "n": 16,
+    "title": "Dízimas periódicas: o decimal que não termina",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "dizimas periodicas: o decimal que nao termina dizimas periodicas — a divisao que nao termina, o periodo e a comparacao de decimais infinitos objetivo da aula ao final da aula, o aluno reconhece que alguns racionais geram decimais infinitos (dizimas periodicas), identifica o periodo, compara dizimas com decimais exatos e associa as dizimas a pontos da reta numerica. ef07ma10"
+  },
+  {
+    "id": "7o-ano-matematica#17",
+    "vol": "7o-ano-matematica",
+    "n": 17,
+    "title": "Um problema, vários caminhos: resolver do mesmo jeito ou de jeitos diferentes",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "um problema, varios caminhos: resolver do mesmo jeito ou de jeitos diferentes estrategias de resolucao — resolver um mesmo problema por diferentes algoritmos e reconhecer problemas com a mesma estrutura objetivo da aula ao final da aula, o aluno resolve um mesmo problema utilizando diferentes algoritmos, reconhece que problemas com a mesma estrutura se resolvem com os mesmos procedimentos e explica por que dois caminhos diferentes chegam ao mesmo resultado. ef07ma05 ef07ma06"
+  },
+  {
+    "id": "7o-ano-matematica#18",
+    "vol": "7o-ano-matematica",
+    "n": 18,
+    "title": "Fluxograma: o passo a passo desenhado",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "fluxograma: o passo a passo desenhado fluxograma — representar os passos da resolucao de um grupo de problemas com simbolos e decisoes objetivo da aula ao final da aula, o aluno representa por meio de um fluxograma os passos utilizados para resolver um grupo de problemas, incluindo uma decisao (sim/nao), e segue um fluxograma dado para resolver um problema novo. ef07ma07"
+  },
+  {
+    "id": "7o-ano-matematica#19",
+    "vol": "7o-ano-matematica",
+    "n": 19,
+    "title": "Expressões algébricas: a letra que vale um número",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "expressoes algebricas: a letra que vale um numero expressoes algebricas — escrever com letras, calcular o valor numerico e simplificar objetivo da aula ao final da aula, o aluno compreende a ideia de variavel, escreve expressoes algebricas a partir de situacoes do cotidiano, calcula o valor numerico de uma expressao e simplifica expressoes com termos semelhantes. ef07ma13"
+  },
+  {
+    "id": "7o-ano-matematica#20",
+    "vol": "7o-ano-matematica",
+    "n": 20,
+    "title": "Sequências: o padrão que se repete e o que não se repete",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "sequencias: o padrao que se repete e o que nao se repete sequencias recursivas e nao recursivas — regularidades, termo geral e equivalencia de expressoes algebricas objetivo da aula ao final da aula, o aluno classifica sequencias em recursivas e nao recursivas, utiliza a simbologia algebrica para expressar a regularidade de uma sequencia numerica e reconhece se duas expressoes algebricas que descrevem a mesma sequencia sao equivalentes. ef07ma14 ef07ma15 ef07ma16"
+  },
+  {
+    "id": "7o-ano-matematica#21",
+    "vol": "7o-ano-matematica",
+    "n": 21,
+    "title": "Equações com frações e parênteses: a balança fica mais pesada",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "equacoes com fracoes e parenteses: a balanca fica mais pesada equacoes polinomiais do 1o grau com coeficientes racionais e parenteses — a continuacao da balanca objetivo da aula ao final da aula, o aluno resolve problemas que podem ser representados por equacoes polinomiais de 1o grau com coeficientes fracionarios e com parenteses, usando as propriedades da igualdade e conferindo a resposta. ef07ma18"
+  },
+  {
+    "id": "7o-ano-matematica#22",
+    "vol": "7o-ano-matematica",
+    "n": 22,
+    "title": "Razão e proporção: quando duas razões são iguais",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "razao e proporcao: quando duas razoes sao iguais razao e proporcao — a igualdade entre duas razoes, a propriedade fundamental e a escala objetivo da aula ao final da aula, o aluno utiliza a associacao entre razao e fracao, reconhece uma proporcao (a igualdade entre duas razoes), aplica a propriedade fundamental (o produto dos meios e igual ao produto dos extremos) e resolve problemas de escala e de divisao proporcional. ef07ma09"
+  },
+  {
+    "id": "7o-ano-matematica#23",
+    "vol": "7o-ano-matematica",
+    "n": 23,
+    "title": "Ângulos que se completam: complementares, suplementares e opostos pelo vértice",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "angulos que se completam: complementares, suplementares e opostos pelo vertice angulos — complementares (90°), suplementares (180°) e opostos pelo vertice objetivo da aula ao final da aula, o aluno identifica pares de angulos complementares e suplementares, calcula o complemento e o suplemento de um angulo e usa a igualdade dos angulos opostos pelo vertice para encontrar medidas desconhecidas. ef07ma23"
+  },
+  {
+    "id": "7o-ano-matematica#24",
+    "vol": "7o-ano-matematica",
+    "n": 24,
+    "title": "Retas paralelas cortadas por uma transversal: correspondentes, alternos e colaterais",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "retas paralelas cortadas por uma transversal: correspondentes, alternos e colaterais geometria — relacoes entre os angulos formados por retas paralelas cortadas por uma transversal objetivo da aula ao final da aula, o aluno identifica angulos correspondentes, alternos internos, alternos externos e colaterais em duas retas paralelas cortadas por uma transversal, verifica que correspondentes e alternos sao iguais e que colaterais sao suplementares, e usa essas relacoes para calcular angulos desconhecidos. ef07ma23"
+  },
+  {
+    "id": "7o-ano-matematica#25",
+    "vol": "7o-ano-matematica",
+    "n": 25,
+    "title": "Triângulos: construir, testar a existência e somar 180°",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "triangulos: construir, testar a existencia e somar 180° geometria — construcao de triangulos com regua e compasso, condicao de existencia e soma dos angulos internos objetivo da aula ao final da aula, o aluno constroi triangulos com regua e compasso, verifica a condicao de existencia (a soma dos dois menores lados e maior que o maior lado) e usa a soma de 180° dos angulos internos para encontrar o angulo desconhecido. ef07ma24"
+  },
+  {
+    "id": "7o-ano-matematica#26",
+    "vol": "7o-ano-matematica",
+    "n": 26,
+    "title": "A rigidez do triângulo: por que o telhado não balança",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "a rigidez do triangulo: por que o telhado nao balanca geometria — rigidez geometrica dos triangulos e suas aplicacoes em estruturas e nas artes objetivo da aula ao final da aula, o aluno reconhece a rigidez geometrica do triangulo (ele nao se deforma quando os lados sao fixos), compara com a deformacao dos quadrilateros e identifica o uso de triangulos em telhados, pontes, torres e obras de arte. ef07ma25"
+  },
+  {
+    "id": "7o-ano-matematica#27",
+    "vol": "7o-ano-matematica",
+    "n": 27,
+    "title": "O algoritmo do triângulo: o passo a passo em fluxograma",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o algoritmo do triangulo: o passo a passo em fluxograma geometria — algoritmo para a construcao de um triangulo qualquer, conhecidas as medidas dos tres lados, por escrito e em fluxograma objetivo da aula ao final da aula, o aluno descreve por escrito e em fluxograma o algoritmo para construir um triangulo qualquer com regua e compasso, conhecidas as medidas dos tres lados, incluindo o teste da condicao de existencia como decisao do fluxograma. ef07ma26"
+  },
+  {
+    "id": "7o-ano-matematica#28",
+    "vol": "7o-ano-matematica",
+    "n": 28,
+    "title": "Polígonos regulares: ângulos internos e externos sem fórmula",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "poligonos regulares: angulos internos e externos sem formula geometria — angulos internos e externos de poligonos regulares, sem o uso de formulas, com mosaicos e ladrilhamentos objetivo da aula ao final da aula, o aluno calcula a medida dos angulos internos de poligonos regulares dividindo o poligono em triangulos, relaciona angulo interno e externo (somam 180°) e decide quais poligonos regulares formam mosaicos (ladrilham o plano sem deixar buraco). ef07ma27"
+  },
+  {
+    "id": "7o-ano-matematica#29",
+    "vol": "7o-ano-matematica",
+    "n": 29,
+    "title": "O algoritmo do polígono regular: quadrado e triângulo equilátero em fluxograma",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o algoritmo do poligono regular: quadrado e triangulo equilatero em fluxograma geometria — algoritmo para a construcao de um poligono regular (quadrado e triangulo equilatero), por escrito e em fluxograma objetivo da aula ao final da aula, o aluno descreve por escrito e em fluxograma o algoritmo para construir um quadrado e um triangulo equilatero com regua e compasso, conhecidas a medida do lado, e executa a construcao seguindo o algoritmo de um colega. ef07ma28"
+  },
+  {
+    "id": "7o-ano-matematica#30",
+    "vol": "7o-ano-matematica",
+    "n": 30,
+    "title": "Circunferência: o lugar geométrico e o compasso",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "circunferencia: o lugar geometrico e o compasso geometria — a circunferencia como lugar geometrico, construida com compasso, e suas composicoes objetivo da aula ao final da aula, o aluno constroi circunferencias com compasso, reconhece a circunferencia como o conjunto dos pontos equidistantes do centro, distingue circunferencia de circulo e usa circunferencias para resolver problemas de pontos equidistantes e fazer composicoes artisticas. ef07ma22"
+  },
+  {
+    "id": "7o-ano-matematica#31",
+    "vol": "7o-ano-matematica",
+    "n": 31,
+    "title": "Simetria: translação, rotação e reflexão no papel e na arte",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "simetria: translacao, rotacao e reflexao no papel e na arte geometria — simetrias de translacao, rotacao e reflexao, com instrumentos de desenho, e sua relacao com obras de arte e elementos arquitetonicos objetivo da aula ao final da aula, o aluno reconhece e constroi figuras obtidas por translacao, rotacao e reflexao, distingue os tres tipos de simetria e identifica simetrias em obras de arte, azulejos e elementos arquitetonicos. ef07ma21"
+  },
+  {
+    "id": "7o-ano-matematica#32",
+    "vol": "7o-ano-matematica",
+    "n": 32,
+    "title": "Transformações no plano cartesiano: ampliar, reduzir e espelhar",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "transformacoes no plano cartesiano: ampliar, reduzir e espelhar geometria — transformacoes de poligonos no plano cartesiano: multiplicacao das coordenadas por um numero inteiro e obtencao de simetricos em relacao aos eixos e a origem objetivo da aula ao final da aula, o aluno multiplica as coordenadas dos vertices de um poligono por um numero inteiro para amplia-lo ou reduzi-lo no plano cartesiano e representa o simetrico de figuras em relacao aos eixos x e y e a origem. ef07ma19 ef07ma20"
+  },
+  {
+    "id": "7o-ano-matematica#33",
+    "vol": "7o-ano-matematica",
+    "n": 33,
+    "title": "Medir de verdade: toda medida é aproximada",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "medir de verdade: toda medida e aproximada grandezas e medidas — problemas envolvendo medicoes, reconhecendo que toda medida empirica e aproximada objetivo da aula ao final da aula, o aluno resolve problemas envolvendo medidas de grandezas em situacoes cotidianas, reconhece que toda medida empirica e aproximada, identifica a incerteza do instrumento e escolhe a unidade adequada para cada medida. ef07ma29"
+  },
+  {
+    "id": "7o-ano-matematica#34",
+    "vol": "7o-ano-matematica",
+    "n": 34,
+    "title": "Área de triângulos e quadriláteros: as fórmulas que nascem do retângulo",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "area de triangulos e quadrilateros: as formulas que nascem do retangulo grandezas e medidas — expressoes de calculo de area de triangulos e de quadrilateros objetivo da aula ao final da aula, o aluno estabelece as expressoes de calculo de area do retangulo, do quadrado, do paralelogramo, do triangulo e do losango a partir do retangulo, e calcula areas com numeros em problemas do cotidiano. ef07ma31"
+  },
+  {
+    "id": "7o-ano-matematica#35",
+    "vol": "7o-ano-matematica",
+    "n": 35,
+    "title": "Área por decomposição: desmontar a figura para calcular",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "area por decomposicao: desmontar a figura para calcular grandezas e medidas — calculo de area de figuras planas decompostas em quadrados, retangulos e triangulos, pela equivalencia entre areas objetivo da aula ao final da aula, o aluno resolve problemas de area decompondo figuras planas em quadrados, retangulos e triangulos, calcula a area de cada parte e soma (ou subtrai) os resultados usando a equivalencia entre areas. ef07ma32"
+  },
+  {
+    "id": "7o-ano-matematica#36",
+    "vol": "7o-ano-matematica",
+    "n": 36,
+    "title": "Volume do bloco retangular: m³, dm³ e cm³ na caixa",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "volume do bloco retangular: m3, dm3 e cm3 na caixa grandezas e medidas — calculo do volume de blocos retangulares, com as unidades usuais (metro cubico, decimetro cubico e centimetro cubico) objetivo da aula ao final da aula, o aluno resolve problemas de calculo do volume de blocos retangulares, usa a expressao comprimento × largura × altura, converte entre m3, dm3 e cm3 e relaciona o dm3 com o litro. ef07ma30"
+  },
+  {
+    "id": "7o-ano-matematica#37",
+    "vol": "7o-ano-matematica",
+    "n": 37,
+    "title": "O número π: a volta da circunferência",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "o numero π: a volta da circunferencia grandezas e medidas — o numero π como a razao entre a medida do comprimento de uma circunferencia e seu diametro objetivo da aula ao final da aula, o aluno estabelece o numero π como a razao entre o comprimento da circunferencia e seu diametro, mede circunferencias e diametros para encontrar o valor aproximado de π e calcula o comprimento de circunferencias em problemas do cotidiano. ef07ma33"
+  },
+  {
+    "id": "7o-ano-matematica#38",
+    "vol": "7o-ano-matematica",
+    "n": 38,
+    "title": "Probabilidade: o experimento aleatório e o espaço amostral",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "probabilidade: o experimento aleatorio e o espaco amostral probabilidade e estatistica — experimentos aleatorios, espaco amostral e eventos objetivo da aula ao final da aula, o aluno planeja experimentos aleatorios, identifica o espaco amostral e os eventos, calcula a probabilidade como a razao entre os resultados favoraveis e o total de resultados possiveis e expressa o resultado em fracao, decimal e porcentagem. ef07ma34"
+  },
+  {
+    "id": "7o-ano-matematica#39",
+    "vol": "7o-ano-matematica",
+    "n": 39,
+    "title": "Probabilidade na prática: lançar, anotar e estimar pela frequência",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "probabilidade na pratica: lancar, anotar e estimar pela frequencia probabilidade e estatistica — estimativa de probabilidade por meio da frequencia de ocorrencias em experimentos e simulacoes objetivo da aula ao final da aula, o aluno realiza experimentos aleatorios com muitas repeticoes, registra as frequencias, estima a probabilidade pela frequencia relativa e compara a estimativa com a probabilidade teorica, explicando por que elas se aproximam quando o numero de repeticoes cresce. ef07ma34"
+  },
+  {
+    "id": "7o-ano-matematica#40",
+    "vol": "7o-ano-matematica",
+    "n": 40,
+    "title": "Censo ou amostra: quando não dá para perguntar a todo mundo",
+    "subject": "Matemática",
+    "yearLabel": "7º ano",
+    "level": "fii",
+    "text": "censo ou amostra: quando nao da para perguntar a todo mundo probabilidade e estatistica — pesquisa censitaria e pesquisa amostral: quando usar cada uma e como escolher uma amostra sem vies objetivo da aula ao final da aula, o aluno planeja uma pesquisa com tema da realidade social, decide se ela precisa ser censitaria ou se basta uma amostra, escolhe uma amostra variada (sem vies) e interpreta os dados para comunica-los em tabela e grafico. ef07ma36"
   },
   {
     "id": "7o-ano-projeto-de-vida#1",
@@ -7501,6 +8201,356 @@ PACK_DATA.searchIndex = [
     "text": "probabilidade: espaco amostral, principio multiplicativo e a chance de acontecer probabilidade — principio multiplicativo da contagem, espaco amostral e calculo da probabilidade de eventos objetivo da aula ao final da aula, o aluno resolve problemas de contagem com o principio multiplicativo, calcula a probabilidade de eventos com base na construcao do espaco amostral e reconhece que a soma das probabilidades de todos os elementos do espaco amostral e igual a 1. ef08ma03 ef08ma22"
   },
   {
+    "id": "8o-ano-matematica#6",
+    "vol": "8o-ano-matematica",
+    "n": 6,
+    "title": "Potenciação: as propriedades que encurtam a conta",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "potenciacao: as propriedades que encurtam a conta numeros — propriedades da potenciacao: produto e quociente de potencias de mesma base, potencia de potencia e potencia de um produto objetivo da aula ao final da aula, o aluno aplica as propriedades da potenciacao para simplificar e calcular potencias de expoentes inteiros, explicando cada passo, e reconhece quando a propriedade nao pode ser usada. ef08ma01"
+  },
+  {
+    "id": "8o-ano-matematica#7",
+    "vol": "8o-ano-matematica",
+    "n": 7,
+    "title": "Radiciação: a raiz é uma potência disfarçada",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "radiciacao: a raiz e uma potencia disfarcada numeros — potenciacao e radiciacao: a raiz como potencia de expoente fracionario, raiz quadrada e raiz cubica objetivo da aula ao final da aula, o aluno resolve problemas usando a relacao entre potenciacao e radiciacao, representa uma raiz como potencia de expoente fracionario e calcula raizes quadradas e cubicas exatas. ef08ma02"
+  },
+  {
+    "id": "8o-ano-matematica#8",
+    "vol": "8o-ano-matematica",
+    "n": 8,
+    "title": "Raízes aproximadas: onde mora o √2 na reta numérica",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "raizes aproximadas: onde mora o √2 na reta numerica numeros — estimativa de raizes quadradas nao exatas e localizacao de numeros irracionais na reta numerica objetivo da aula ao final da aula, o aluno estima o valor de raizes quadradas nao exatas entre dois inteiros, aproxima o valor com uma casa decimal e localiza o numero na reta numerica, explicando por que ele nao e racional. ef08ma02 ef09ma01 ef09ma02"
+  },
+  {
+    "id": "8o-ano-matematica#9",
+    "vol": "8o-ano-matematica",
+    "n": 9,
+    "title": "Porcentagem: aumentos e descontos sucessivos",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "porcentagem: aumentos e descontos sucessivos numeros — porcentagem: aumentos e descontos sucessivos, fator de aumento e de desconto objetivo da aula ao final da aula, o aluno resolve problemas de porcentagem com aumentos e descontos sucessivos, usando o fator de aumento e de desconto, e explica por que dois descontos de 10% nao sao um desconto de 20%. ef08ma04"
+  },
+  {
+    "id": "8o-ano-matematica#10",
+    "vol": "8o-ano-matematica",
+    "n": 10,
+    "title": "Juro simples: o dinheiro que cresce com o tempo",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "juro simples: o dinheiro que cresce com o tempo numeros — porcentagem aplicada: juro simples, montante, capital, taxa e tempo objetivo da aula ao final da aula, o aluno calcula o juro simples e o montante de uma aplicacao ou de uma divida, identifica capital, taxa e tempo em um problema e compara duas ofertas usando o juro. ef08ma04"
+  },
+  {
+    "id": "8o-ano-matematica#11",
+    "vol": "8o-ano-matematica",
+    "n": 11,
+    "title": "Números racionais na reta numérica: comparar, ordenar e localizar",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "numeros racionais na reta numerica: comparar, ordenar e localizar numeros — comparacao e ordenacao de numeros racionais (fracoes, decimais e dizimas) e localizacao na reta numerica objetivo da aula ao final da aula, o aluno compara e ordena numeros racionais escritos como fracao, decimal ou dizima periodica, localiza-os na reta numerica e justifica a ordem com a escrita decimal ou com fracoes de mesmo denominador."
+  },
+  {
+    "id": "8o-ano-matematica#12",
+    "vol": "8o-ano-matematica",
+    "n": 12,
+    "title": "Expressões algébricas: o valor numérico",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "expressoes algebricas: o valor numerico algebra — valor numerico de expressoes algebricas: substituir, respeitar a ordem das operacoes e interpretar o resultado objetivo da aula ao final da aula, o aluno calcula o valor numerico de expressoes algebricas substituindo as letras pelos valores dados, usando as propriedades das operacoes, e interpreta o resultado em um problema do cotidiano. ef08ma06"
+  },
+  {
+    "id": "8o-ano-matematica#13",
+    "vol": "8o-ano-matematica",
+    "n": 13,
+    "title": "Monômios: somar, multiplicar e dividir letras com números",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "monomios: somar, multiplicar e dividir letras com numeros algebra — monomios: identificacao, termos semelhantes, adicao, subtracao, multiplicacao, divisao e potenciacao objetivo da aula ao final da aula, o aluno identifica monomios e termos semelhantes, soma e subtrai monomios semelhantes, multiplica e divide monomios e eleva um monomio a uma potencia, explicando cada passo. ef08ma06"
+  },
+  {
+    "id": "8o-ano-matematica#14",
+    "vol": "8o-ano-matematica",
+    "n": 14,
+    "title": "Polinômios: somar, subtrair e multiplicar",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "polinomios: somar, subtrair e multiplicar algebra — polinomios: adicao, subtracao e multiplicacao de polinomios, grau de um polinomio objetivo da aula ao final da aula, o aluno soma, subtrai e multiplica polinomios agrupando termos semelhantes, identifica o grau de um polinomio e usa polinomios para escrever perimetros e areas de figuras. ef08ma06"
+  },
+  {
+    "id": "8o-ano-matematica#15",
+    "vol": "8o-ano-matematica",
+    "n": 15,
+    "title": "Produtos notáveis: o quadrado da soma e o produto da soma pela diferença",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "produtos notaveis: o quadrado da soma e o produto da soma pela diferenca algebra — produtos notaveis: quadrado da soma, quadrado da diferenca e produto da soma pela diferenca, com interpretacao geometrica objetivo da aula ao final da aula, o aluno desenvolve os produtos notaveis (quadrado da soma, quadrado da diferenca e produto da soma pela diferenca), explica cada termo do resultado com a multiplicacao ou com a figura e usa os produtos notaveis para calcular mentalmente."
+  },
+  {
+    "id": "8o-ano-matematica#16",
+    "vol": "8o-ano-matematica",
+    "n": 16,
+    "title": "Fatoração: o fator comum em evidência",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "fatoracao: o fator comum em evidencia algebra — fatoracao: fator comum em evidencia e fatoracao por agrupamento, como operacao inversa da distributiva objetivo da aula ao final da aula, o aluno fatora expressoes colocando o fator comum em evidencia, fatora por agrupamento e confere a fatoracao multiplicando de volta (distributiva)."
+  },
+  {
+    "id": "8o-ano-matematica#17",
+    "vol": "8o-ano-matematica",
+    "n": 17,
+    "title": "Equação do 2º grau do tipo ax² = b",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "equacao do 2o grau do tipo ax2 = b algebra — equacao polinomial de 2o grau do tipo ax2 = b: resolucao por isolamento e raiz quadrada, com e sem tecnologia objetivo da aula ao final da aula, o aluno resolve problemas representados por equacoes polinomiais de 2o grau do tipo ax2 = b, isolando o x2 e tirando a raiz quadrada, e interpreta as duas solucoes (positiva e negativa) no contexto do problema. ef08ma09"
+  },
+  {
+    "id": "8o-ano-matematica#18",
+    "vol": "8o-ano-matematica",
+    "n": 18,
+    "title": "Inequação do 1º grau: resolver e representar na reta",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "inequacao do 1o grau: resolver e representar na reta algebra — inequacao do 1o grau: resolucao, representacao na reta numerica e problemas com “pelo menos” e “no maximo” objetivo da aula ao final da aula, o aluno resolve inequacoes do 1o grau com uma incognita, representa a solucao na reta numerica e usa a inequacao para decidir quantidades minimas e maximas em problemas do cotidiano."
+  },
+  {
+    "id": "8o-ano-matematica#19",
+    "vol": "8o-ano-matematica",
+    "n": 19,
+    "title": "Sequências não recursivas: a regra que gera o próximo termo",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "sequencias nao recursivas: a regra que gera o proximo termo algebra — sequencias numericas nao recursivas: regularidade, termo geral e fluxograma objetivo da aula ao final da aula, o aluno identifica a regularidade de uma sequencia numerica nao recursiva, escreve a regra que gera cada termo a partir da sua posicao e constroi um fluxograma que permite indicar os termos seguintes. ef08ma10"
+  },
+  {
+    "id": "8o-ano-matematica#20",
+    "vol": "8o-ano-matematica",
+    "n": 20,
+    "title": "Sequências recursivas: cada termo depende do anterior",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "sequencias recursivas: cada termo depende do anterior algebra — sequencias numericas recursivas: regularidade, relacao de recorrencia e fluxograma objetivo da aula ao final da aula, o aluno identifica a regularidade de uma sequencia numerica recursiva, escreve a relacao de recorrencia (como cada termo se obtem do anterior) e constroi um fluxograma que permite indicar os termos seguintes. ef08ma11"
+  },
+  {
+    "id": "8o-ano-matematica#21",
+    "vol": "8o-ano-matematica",
+    "n": 21,
+    "title": "Grandezas proporcionais: a regra de três resolve",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "grandezas proporcionais: a regra de tres resolve algebra — grandezas diretamente e inversamente proporcionais: regra de tres simples e composta objetivo da aula ao final da aula, o aluno resolve problemas com grandezas diretamente e inversamente proporcionais usando a regra de tres simples e composta, decide antes de calcular se a relacao e direta ou inversa e verifica o resultado com a proporcionalidade. ef08ma13"
+  },
+  {
+    "id": "8o-ano-matematica#22",
+    "vol": "8o-ano-matematica",
+    "n": 22,
+    "title": "Revisão: o torneio de Números e Álgebra",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "revisao: o torneio de numeros e algebra numeros e algebra — revisao integrada: potencias, raizes, porcentagem, expressoes algebricas, equacoes do 2o grau, sequencias e proporcoes objetivo da aula ao final da aula, o aluno revisa os conteudos de numeros e algebra do 8o ano resolvendo desafios variados em equipes, identifica em qual conteudo ainda tem dificuldade e explica a resolucao de pelo menos um desafio para a turma. ef08ma01 ef08ma02 ef08ma04 ef08ma06 ef08ma09 ef08ma10 ef08ma11 ef08ma13"
+  },
+  {
+    "id": "8o-ano-matematica#23",
+    "vol": "8o-ano-matematica",
+    "n": 23,
+    "title": "Ângulos: a soma dos ângulos do triângulo e dos polígonos",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "angulos: a soma dos angulos do triangulo e dos poligonos geometria — soma das medidas dos angulos internos do triangulo e de poligonos objetivo da aula ao final da aula, o aluno verifica que a soma das medidas dos angulos internos de qualquer triangulo e 180°, usa essa soma para calcular o angulo que falta num triangulo e aplica a formula (n − 2) × 180° para calcular a soma dos angulos internos de um poligono e a medida de cada angulo interno de um poligono regular."
+  },
+  {
+    "id": "8o-ano-matematica#24",
+    "vol": "8o-ano-matematica",
+    "n": 24,
+    "title": "Triângulos congruentes: LLL, LAL e ALA — iguais ou só parecidos?",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "triangulos congruentes: lll, lal e ala — iguais ou so parecidos? geometria — congruencia de triangulos: casos lll, lal e ala objetivo da aula ao final da aula, o aluno reconhece dois triangulos congruentes, identifica qual caso de congruencia (lll, lal ou ala) prova a congruencia e explica por que tres medidas certas bastam — e por que o caso aaa nao basta. ef08ma14"
+  },
+  {
+    "id": "8o-ano-matematica#25",
+    "vol": "8o-ano-matematica",
+    "n": 25,
+    "title": "Quadriláteros: as propriedades provadas pela congruência",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "quadrilateros: as propriedades provadas pela congruencia geometria — propriedades dos quadrilateros demonstradas pela congruencia de triangulos (paralelogramo, retangulo, losango e trapezio isosceles) objetivo da aula ao final da aula, o aluno demonstra que os lados opostos e os angulos opostos do paralelogramo sao iguais, que as diagonais do retangulo sao iguais, que as diagonais do losango sao perpendiculares e bissetrizes dos angulos e que os angulos da base do trapezio isosceles sao iguais — sempre dividindo o quadrilatero em dois triangulos congruentes. ef08ma14"
+  },
+  {
+    "id": "8o-ano-matematica#26",
+    "vol": "8o-ano-matematica",
+    "n": 26,
+    "title": "Transformações geométricas: translação, reflexão e rotação — o triângulo viajante",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "transformacoes geometricas: translacao, reflexao e rotacao — o triangulo viajante geometria — transformacoes geometricas: translacao, reflexao e rotacao no plano cartesiano e na malha objetivo da aula ao final da aula, o aluno reconhece e constroi figuras obtidas por translacao, reflexao e rotacao, descrevendo o que muda e o que nao muda em cada transformacao (a figura mantem forma e tamanho; mudam posicao e, na reflexao e na rotacao, orientacao). ef08ma18"
+  },
+  {
+    "id": "8o-ano-matematica#27",
+    "vol": "8o-ano-matematica",
+    "n": 27,
+    "title": "Composição de transformações: o mosaico da turma",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "composicao de transformacoes: o mosaico da turma geometria — composicao de transformacoes geometricas: frisos, mosaicos e padroes objetivo da aula ao final da aula, o aluno compoe duas ou mais transformacoes (translacao com reflexao, rotacao com rotacao, translacao com translacao) para construir um padrao — friso ou mosaico — e identifica as transformacoes que geram um padrao dado. ef08ma18"
+  },
+  {
+    "id": "8o-ano-matematica#28",
+    "vol": "8o-ano-matematica",
+    "n": 28,
+    "title": "Mediatriz e bissetriz: construir com régua e compasso",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "mediatriz e bissetriz: construir com regua e compasso geometria — construcoes geometricas: mediatriz, bissetriz e angulos de 90°, 60°, 45° e 30° objetivo da aula ao final da aula, o aluno constroi com regua e compasso a mediatriz de um segmento, a bissetriz de um angulo e os angulos de 90°, 60°, 45° e 30°, explicando cada passo da construcao. ef08ma15"
+  },
+  {
+    "id": "8o-ano-matematica#29",
+    "vol": "8o-ano-matematica",
+    "n": 29,
+    "title": "Mediatriz e bissetriz como lugares geométricos: onde fica o ponto?",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "mediatriz e bissetriz como lugares geometricos: onde fica o ponto? geometria — mediatriz e bissetriz como lugares geometricos na resolucao de problemas objetivo da aula ao final da aula, o aluno usa a mediatriz e a bissetriz como lugares geometricos para encontrar pontos equidistantes — o ponto a mesma distancia de dois lugares, o centro da circunferencia que passa por tres pontos e o ponto a mesma distancia dos dois lados de um angulo. ef08ma17"
+  },
+  {
+    "id": "8o-ano-matematica#30",
+    "vol": "8o-ano-matematica",
+    "n": 30,
+    "title": "Polígonos regulares e o hexágono: o algoritmo em fluxograma",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "poligonos regulares e o hexagono: o algoritmo em fluxograma geometria — poligonos regulares: angulo central, construcao do hexagono regular e algoritmo em fluxograma objetivo da aula ao final da aula, o aluno calcula o angulo central de um poligono regular, constroi um hexagono regular com regua e compasso e descreve, por escrito e por meio de um fluxograma, o algoritmo da construcao do hexagono regular de qualquer tamanho. ef08ma15 ef08ma16"
+  },
+  {
+    "id": "8o-ano-matematica#31",
+    "vol": "8o-ano-matematica",
+    "n": 31,
+    "title": "Área de quadriláteros e triângulos: medindo terrenos",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "area de quadrilateros e triangulos: medindo terrenos grandezas e medidas — medidas de area de quadrilateros e triangulos: retangulo, paralelogramo, triangulo, trapezio e losango objetivo da aula ao final da aula, o aluno resolve problemas que envolvem medidas de area de quadrilateros e triangulos, usando as expressoes de calculo de area — retangulo, paralelogramo, triangulo, trapezio e losango — em situacoes como determinar a medida de terrenos. ef08ma19"
+  },
+  {
+    "id": "8o-ano-matematica#32",
+    "vol": "8o-ano-matematica",
+    "n": 32,
+    "title": "O círculo: comprimento da circunferência e área",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "o circulo: comprimento da circunferencia e area grandezas e medidas — area do circulo e comprimento de sua circunferencia objetivo da aula ao final da aula, o aluno resolve problemas que envolvem o comprimento da circunferencia (c = 2πr) e a area do circulo (a = πr2), usando π ≈ 3,14, em situacoes como medir mesas redondas, pizzas e canteiros circulares. ef08ma19"
+  },
+  {
+    "id": "8o-ano-matematica#33",
+    "vol": "8o-ano-matematica",
+    "n": 33,
+    "title": "Volume do bloco retangular: quantos cubos cabem?",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "volume do bloco retangular: quantos cubos cabem? grandezas e medidas — volume de recipiente cujo formato e o de um bloco retangular objetivo da aula ao final da aula, o aluno resolve problemas que envolvem o calculo do volume de recipiente cujo formato e o de um bloco retangular, usando v = comprimento × largura × altura, e explica por que o volume e medido em unidades cubicas. ef08ma21"
+  },
+  {
+    "id": "8o-ano-matematica#34",
+    "vol": "8o-ano-matematica",
+    "n": 34,
+    "title": "Capacidade: litro, decímetro cúbico e metro cúbico — quantos litros cabem aqui?",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "capacidade: litro, decimetro cubico e metro cubico — quantos litros cabem aqui? grandezas e medidas — medidas de capacidade: relacao entre litro e decimetro cubico e entre litro e metro cubico objetivo da aula ao final da aula, o aluno reconhece que 1 litro e 1 decimetro cubico e que 1 metro cubico e 1.000 litros, e resolve problemas de calculo de capacidade de recipientes usando essas relacoes. ef08ma20"
+  },
+  {
+    "id": "8o-ano-matematica#35",
+    "vol": "8o-ano-matematica",
+    "n": 35,
+    "title": "Volume de prismas e cilindros: a lata e o prisma",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "volume de prismas e cilindros: a lata e o prisma grandezas e medidas — volume de prismas e de cilindros: area da base vezes altura objetivo da aula ao final da aula, o aluno calcula o volume de prismas e de cilindros retos usando v = area da base × altura, e resolve problemas de capacidade com esses volumes (quantos litros cabem na lata, no tubo e na caixa triangular). ef09ma19"
+  },
+  {
+    "id": "8o-ano-matematica#36",
+    "vol": "8o-ano-matematica",
+    "n": 36,
+    "title": "Gráficos: qual gráfico usar? — barras, linhas ou setores?",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "graficos: qual grafico usar? — barras, linhas ou setores? probabilidade e estatistica — graficos de barras, colunas, linhas e setores: adequacao para cada conjunto de dados objetivo da aula ao final da aula, o aluno avalia a adequacao de diferentes tipos de graficos para representar um conjunto de dados de uma pesquisa — escolhendo barras ou colunas para comparar categorias, linhas para mostrar evolucao no tempo e setores para mostrar partes de um todo — e identifica graficos inadequados. ef08ma23"
+  },
+  {
+    "id": "8o-ano-matematica#37",
+    "vol": "8o-ano-matematica",
+    "n": 37,
+    "title": "Média, moda e mediana: três centros, três histórias",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "media, moda e mediana: tres centros, tres historias probabilidade e estatistica — medidas de tendencia central: media, moda e mediana objetivo da aula ao final da aula, o aluno obtem os valores de media, moda e mediana de uma pesquisa estatistica, compreende o significado de cada medida e explica por que a media pode enganar quando ha valores muito diferentes dos outros. ef08ma25"
+  },
+  {
+    "id": "8o-ano-matematica#38",
+    "vol": "8o-ano-matematica",
+    "n": 38,
+    "title": "Amplitude: o quanto os dados espalham — a média sozinha engana",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "amplitude: o quanto os dados espalham — a media sozinha engana probabilidade e estatistica — medidas de dispersao: amplitude e sua relacao com a media, a moda e a mediana objetivo da aula ao final da aula, o aluno calcula a amplitude de um conjunto de dados (maior valor menos o menor valor), relaciona a amplitude com as medidas de tendencia central e explica por que duas turmas com a mesma media podem ser muito diferentes. ef08ma25"
+  },
+  {
+    "id": "8o-ano-matematica#39",
+    "vol": "8o-ano-matematica",
+    "n": 39,
+    "title": "Variável contínua e classes de frequência: as alturas da turma",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "variavel continua e classes de frequencia: as alturas da turma probabilidade e estatistica — variavel continua: organizacao dos dados em classes de frequencia e histograma objetivo da aula ao final da aula, o aluno classifica as frequencias de uma variavel continua em classes, monta a tabela de frequencias com as classes e constroi o histograma correspondente, explicando como as classes resumem os dados para a tomada de decisoes. ef08ma24"
+  },
+  {
+    "id": "8o-ano-matematica#40",
+    "vol": "8o-ano-matematica",
+    "n": 40,
+    "title": "Pesquisa amostral: planejar, executar e contar a história dos dados",
+    "subject": "Matemática",
+    "yearLabel": "8º ano",
+    "level": "fii",
+    "text": "pesquisa amostral: planejar, executar e contar a historia dos dados probabilidade e estatistica — pesquisa amostral: planejamento, tecnicas de amostragem, execucao e relatorio objetivo da aula ao final da aula, o aluno planeja e executa uma pesquisa amostral sobre a turma — escolhendo a pergunta, a tecnica de amostragem (casual simples, sistematica ou estratificada), coletando os dados, organizando-os em tabela e grafico, calculando media, moda, mediana e amplitude e escrevendo as conclusoes num relatorio curto. ef08ma26 ef08ma27"
+  },
+  {
     "id": "8o-ano-projeto-de-vida#1",
     "vol": "8o-ano-projeto-de-vida",
     "n": 1,
@@ -8449,6 +9499,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "9º ano",
     "level": "fii",
     "text": "matematica financeira: percentuais sucessivos, juros e o preco do parcelamento matematica financeira — porcentagens com percentuais sucessivos, taxas percentuais, juros simples e o preco do parcelamento objetivo da aula ao final da aula, o aluno resolve problemas que envolvem porcentagens, com a ideia de aplicacao de percentuais sucessivos e a determinacao das taxas percentuais, no contexto da educacao financeira, e compara o preco a vista com o preco parcelado, calculando o juro embutido. ef09ma05 ef09ma04"
+  },
+  {
+    "id": "9o-ano-matematica#6",
+    "vol": "9o-ano-matematica",
+    "n": 6,
+    "title": "Potências com expoentes fracionários e negativos: a raiz vira potência",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "potencias com expoentes fracionarios e negativos: a raiz vira potencia numeros reais — potencias com expoentes fracionarios e negativos, a relacao entre radiciacao e potenciacao objetivo da aula ao final da aula, o aluno calcula potencias com expoentes fracionarios e negativos, reconhece que um expoente fracionario e uma raiz (a^(m/n) = n√a^m) e usa as propriedades da potenciacao para simplificar calculos com numeros reais. ef09ma03"
+  },
+  {
+    "id": "9o-ano-matematica#7",
+    "vol": "9o-ano-matematica",
+    "n": 7,
+    "title": "Radicais: simplificar, somar e multiplicar raízes",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "radicais: simplificar, somar e multiplicar raizes numeros reais — simplificacao de radicais, adicao, subtracao, multiplicacao e divisao de radicais objetivo da aula ao final da aula, o aluno simplifica radicais extraindo fatores do radicando, soma e subtrai radicais semelhantes e multiplica e divide radicais usando as propriedades da radiciacao. ef09ma03"
+  },
+  {
+    "id": "9o-ano-matematica#8",
+    "vol": "9o-ano-matematica",
+    "n": 8,
+    "title": "Racionalização de denominadores: tirar a raiz de baixo da fração",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "racionalizacao de denominadores: tirar a raiz de baixo da fracao numeros reais — racionalizacao de denominadores com raiz quadrada simples e com soma ou diferenca de radicais (conjugado) objetivo da aula ao final da aula, o aluno racionaliza denominadores com raiz quadrada multiplicando numerador e denominador pelo radical (ou pelo conjugado) e explica por que a fracao nao muda de valor. ef09ma03"
+  },
+  {
+    "id": "9o-ano-matematica#9",
+    "vol": "9o-ano-matematica",
+    "n": 9,
+    "title": "Notação científica: números gigantes e minúsculos",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "notacao cientifica: numeros gigantes e minusculos numeros reais — notacao cientifica, ordem de grandeza e operacoes com numeros em notacao cientifica objetivo da aula ao final da aula, o aluno escreve numeros muito grandes e muito pequenos em notacao cientifica, compara ordens de grandeza e resolve problemas com multiplicacao e divisao de numeros em notacao cientifica. ef09ma04"
+  },
+  {
+    "id": "9o-ano-matematica#10",
+    "vol": "9o-ano-matematica",
+    "n": 10,
+    "title": "Problemas com números reais: estimar, ordenar e arredondar sem calculadora",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "problemas com numeros reais: estimar, ordenar e arredondar sem calculadora numeros reais — comparacao e ordenacao de reais, estimativas com raizes e π, aproximacoes e erro de arredondamento em problemas objetivo da aula ao final da aula, o aluno compara e ordena numeros reais em diferentes representacoes (fracao, decimal, raiz, π), estima valores de raizes quadradas sem calculadora e avalia o erro de uma aproximacao em um problema. ef09ma04"
+  },
+  {
+    "id": "9o-ano-matematica#11",
+    "vol": "9o-ano-matematica",
+    "n": 11,
+    "title": "Função afim: a reta — lei de formação e taxa de variação",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "funcao afim: a reta — lei de formacao e taxa de variacao algebra — funcao afim, lei de formacao y = ax + b, taxa de variacao constante e representacoes numerica, algebrica e grafica objetivo da aula ao final da aula, o aluno reconhece uma funcao afim como relacao de dependencia com taxa de variacao constante, escreve a sua lei de formacao a partir de uma tabela ou de um problema e calcula valores da funcao. ef09ma06"
+  },
+  {
+    "id": "9o-ano-matematica#12",
+    "vol": "9o-ano-matematica",
+    "n": 12,
+    "title": "O gráfico da função afim: coeficiente angular, coeficiente linear e o zero da função",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "o grafico da funcao afim: coeficiente angular, coeficiente linear e o zero da funcao algebra — grafico da funcao afim, coeficiente angular (crescente/decrescente), coeficiente linear e zero (raiz) da funcao objetivo da aula ao final da aula, o aluno constroi o grafico de uma funcao afim, identifica o coeficiente angular e o coeficiente linear no grafico, decide se a funcao e crescente ou decrescente e calcula o zero da funcao. ef09ma06"
+  },
+  {
+    "id": "9o-ano-matematica#13",
+    "vol": "9o-ano-matematica",
+    "n": 13,
+    "title": "Razão entre grandezas de espécies diferentes: velocidade, densidade e preço por quilo",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "razao entre grandezas de especies diferentes: velocidade, densidade e preco por quilo algebra — razao entre grandezas de especies diferentes: velocidade media, densidade demografica, consumo e preco unitario objetivo da aula ao final da aula, o aluno calcula razoes entre grandezas de especies diferentes (velocidade, densidade demografica, consumo, preco por unidade), interpreta a unidade do resultado e compara razoes para decidir. ef09ma07"
+  },
+  {
+    "id": "9o-ano-matematica#14",
+    "vol": "9o-ano-matematica",
+    "n": 14,
+    "title": "Proporcionalidade direta e inversa: quando dobra, dobra — e quando dobra, cai pela metade",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "proporcionalidade direta e inversa: quando dobra, dobra — e quando dobra, cai pela metade algebra — grandezas diretamente e inversamente proporcionais, regra de tres simples e taxa de variacao objetivo da aula ao final da aula, o aluno distingue grandezas diretamente proporcionais de inversamente proporcionais, monta a regra de tres simples nos dois casos e resolve problemas de proporcionalidade com a taxa de variacao. ef09ma08"
+  },
+  {
+    "id": "9o-ano-matematica#15",
+    "vol": "9o-ano-matematica",
+    "n": 15,
+    "title": "Escalas e divisão em partes proporcionais: o mapa e a herança",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "escalas e divisao em partes proporcionais: o mapa e a heranca algebra — escalas (mapas e maquetes) e divisao em partes diretamente proporcionais objetivo da aula ao final da aula, o aluno usa a escala para converter medidas do mapa (ou da maquete) em medidas reais e vice-versa, e divide um valor em partes diretamente proporcionais a numeros dados. ef09ma08"
+  },
+  {
+    "id": "9o-ano-matematica#16",
+    "vol": "9o-ano-matematica",
+    "n": 16,
+    "title": "Produtos notáveis: o quadrado da soma, da diferença e o produto da soma pela diferença",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "produtos notaveis: o quadrado da soma, da diferenca e o produto da soma pela diferenca algebra — produtos notaveis: quadrado da soma, quadrado da diferenca e produto da soma pela diferenca, com o modelo geometrico da area objetivo da aula ao final da aula, o aluno desenvolve os produtos notaveis (a + b)2, (a − b)2 e (a + b)(a − b), explica cada termo com o modelo geometrico da area e usa os produtos notaveis para calcular mentalmente. ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#17",
+    "vol": "9o-ano-matematica",
+    "n": 17,
+    "title": "Fatoração: desfazer o produto notável e colocar o fator comum em evidência",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "fatoracao: desfazer o produto notavel e colocar o fator comum em evidencia algebra — fatoracao de expressoes algebricas: fator comum em evidencia, agrupamento, trinomio quadrado perfeito e diferenca de dois quadrados objetivo da aula ao final da aula, o aluno fatora expressoes algebricas colocando o fator comum em evidencia, por agrupamento, reconhecendo o trinomio quadrado perfeito e a diferenca de dois quadrados, e confere a fatoracao desenvolvendo o produto. ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#18",
+    "vol": "9o-ano-matematica",
+    "n": 18,
+    "title": "Equações do 2º grau incompletas: quando falta o termo, a fatoração resolve",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "equacoes do 2o grau incompletas: quando falta o termo, a fatoracao resolve algebra — equacoes polinomiais do 2o grau incompletas (falta o termo em x ou o termo independente), resolvidas por fatoracao e por raiz quadrada objetivo da aula ao final da aula, o aluno reconhece uma equacao do 2o grau incompleta, resolve por fatoracao (fator comum) ou por raiz quadrada e verifica as raizes substituindo na equacao. ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#19",
+    "vol": "9o-ano-matematica",
+    "n": 19,
+    "title": "Equações do 2º grau completas: a fórmula de Bhaskara e o discriminante",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "equacoes do 2o grau completas: a formula de bhaskara e o discriminante algebra — equacoes polinomiais do 2o grau completas, formula de bhaskara, discriminante (δ) e numero de raizes reais objetivo da aula ao final da aula, o aluno identifica os coeficientes a, b e c de uma equacao do 2o grau completa, calcula o discriminante, aplica a formula de bhaskara e interpreta o numero de raizes reais pelo sinal de δ. ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#20",
+    "vol": "9o-ano-matematica",
+    "n": 20,
+    "title": "Problemas com equações do 2º grau: modelar, resolver e descartar a raiz que não serve",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "problemas com equacoes do 2o grau: modelar, resolver e descartar a raiz que nao serve algebra — problemas representados por equacoes polinomiais do 2o grau: modelagem, resolucao e interpretacao do significado das raizes no contexto objetivo da aula ao final da aula, o aluno traduz um problema para uma equacao do 2o grau, resolve com o metodo adequado (fatoracao ou bhaskara) e interpreta as raizes no contexto, descartando a que nao faz sentido. ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#21",
+    "vol": "9o-ano-matematica",
+    "n": 21,
+    "title": "Sistemas com equação do 2º grau: duas equações, dois pares ordenados",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "sistemas com equacao do 2o grau: duas equacoes, dois pares ordenados algebra — sistemas de equacoes com uma equacao do 2o grau, resolvidos por substituicao, e interpretacao geometrica (reta e parabola) objetivo da aula ao final da aula, o aluno resolve sistemas com uma equacao do 2o grau por substituicao, encontra os pares ordenados que satisfazem as duas equacoes e interpreta a solucao no plano cartesiano (intersecao de reta e parabola). ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#22",
+    "vol": "9o-ano-matematica",
+    "n": 22,
+    "title": "Função quadrática: as raízes da equação moram no gráfico da parábola",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "funcao quadratica: as raizes da equacao moram no grafico da parabola algebra — funcao quadratica: raizes (zeros) da funcao, discriminante e grafico, vertice e o encontro entre a equacao do 2o grau e a parabola objetivo da aula ao final da aula, o aluno relaciona as raizes de uma equacao do 2o grau com os pontos onde a parabola cruza o eixo x, usa o discriminante para prever quantos cruzamentos existem e esboca o grafico de uma funcao quadratica marcando raizes e vertice. ef09ma06 ef09ma09"
+  },
+  {
+    "id": "9o-ano-matematica#23",
+    "vol": "9o-ano-matematica",
+    "n": 23,
+    "title": "Retas paralelas cortadas por uma transversal: os ângulos que se repetem",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "retas paralelas cortadas por uma transversal: os angulos que se repetem geometria — relacoes entre os angulos formados por retas paralelas cortadas por uma transversal (correspondentes, alternos internos, alternos externos e colaterais) objetivo da aula ao final da aula, o aluno demonstra as relacoes simples entre os angulos formados por retas paralelas cortadas por uma transversal, identifica angulos correspondentes, alternos e colaterais e usa essas relacoes para calcular medidas de angulos desconhecidos. ef09ma10"
+  },
+  {
+    "id": "9o-ano-matematica#24",
+    "vol": "9o-ano-matematica",
+    "n": 24,
+    "title": "Teorema de Tales: o feixe de paralelas e a proporção que atravessa",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "teorema de tales: o feixe de paralelas e a proporcao que atravessa geometria — teorema de tales: feixe de retas paralelas cortadas por transversais, proporcionalidade entre os segmentos e aplicacoes (alturas inacessiveis) objetivo da aula ao final da aula, o aluno resolve problemas de proporcionalidade envolvendo retas paralelas cortadas por secantes, aplica o teorema de tales para calcular segmentos desconhecidos e usa a semelhanca de triangulos para medir alturas inacessiveis. ef09ma14"
+  },
+  {
+    "id": "9o-ano-matematica#25",
+    "vol": "9o-ano-matematica",
+    "n": 25,
+    "title": "Semelhança de polígonos: ampliar e reduzir sem deformar",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "semelhanca de poligonos: ampliar e reduzir sem deformar geometria — semelhanca de poligonos: figuras semelhantes, razao de semelhanca, ampliacao e reducao, perimetro e area de figuras semelhantes objetivo da aula ao final da aula, o aluno reconhece as condicoes necessarias e suficientes para que dois poligonos sejam semelhantes (angulos correspondentes iguais e lados correspondentes proporcionais), calcula a razao de semelhanca e usa esse conhecimento para calcular medidas de perimetros e areas de figuras semelhantes. ef09ma12"
+  },
+  {
+    "id": "9o-ano-matematica#26",
+    "vol": "9o-ano-matematica",
+    "n": 26,
+    "title": "Semelhança de triângulos: os três casos que bastam",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "semelhanca de triangulos: os tres casos que bastam geometria — semelhanca de triangulos: casos aa (angulo-angulo), lal (lado-angulo-lado) e lll (lado-lado-lado), e calculo de lados desconhecidos objetivo da aula ao final da aula, o aluno reconhece as condicoes necessarias e suficientes para que dois triangulos sejam semelhantes, aplica os casos aa, lal e lll para decidir se dois triangulos sao semelhantes e calcula medidas desconhecidas usando a razao de semelhanca. ef09ma12"
+  },
+  {
+    "id": "9o-ano-matematica#27",
+    "vol": "9o-ano-matematica",
+    "n": 27,
+    "title": "Relações métricas no triângulo retângulo: a altura que divide tudo",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "relacoes metricas no triangulo retangulo: a altura que divide tudo geometria — relacoes metricas no triangulo retangulo: altura relativa a hipotenusa, projecoes dos catetos, as quatro relacoes metricas e a demonstracao do teorema de pitagoras pela semelhanca objetivo da aula ao final da aula, o aluno demonstra as relacoes metricas do triangulo retangulo, entre elas o teorema de pitagoras, utilizando a semelhanca de triangulos, e resolve problemas com a altura relativa a hipotenusa e as projecoes dos catetos. ef09ma13"
+  },
+  {
+    "id": "9o-ano-matematica#28",
+    "vol": "9o-ano-matematica",
+    "n": 28,
+    "title": "Pitágoras aplicado: a escada, a rampa e a diagonal",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "pitagoras aplicado: a escada, a rampa e a diagonal geometria — teorema de pitagoras aplicado a problemas reais: escada encostada no muro, rampa, diagonal de retangulo e de quadrado, verificacao de angulo reto objetivo da aula ao final da aula, o aluno resolve e elabora problemas de aplicacao do teorema de pitagoras em situacoes cotidianas, identifica o triangulo retangulo escondido no problema e verifica se um triangulo e retangulo usando a reciproca do teorema. ef09ma14"
+  },
+  {
+    "id": "9o-ano-matematica#29",
+    "vol": "9o-ano-matematica",
+    "n": 29,
+    "title": "Circunferência: ângulo central, ângulo inscrito e o arco que eles veem",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "circunferencia: angulo central, angulo inscrito e o arco que eles veem geometria — relacoes entre arcos e angulos na circunferencia: angulo central, angulo inscrito, medida do arco e o angulo inscrito no semicirculo objetivo da aula ao final da aula, o aluno resolve problemas por meio do estabelecimento de relacoes entre arcos, angulos centrais e angulos inscritos na circunferencia, calcula a medida do arco a partir do angulo central e usa a relacao de que o angulo inscrito mede a metade do angulo central que ve o mesmo arco. ef09ma11"
+  },
+  {
+    "id": "9o-ano-matematica#30",
+    "vol": "9o-ano-matematica",
+    "n": 30,
+    "title": "Arcos e setores circulares: o pedaço da pizza e o comprimento do arco",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "arcos e setores circulares: o pedaco da pizza e o comprimento do arco geometria — comprimento de arco e area de setor circular: proporcao com a circunferencia e com o circulo, aplicacoes (pizza, roda, relogio) objetivo da aula ao final da aula, o aluno resolve problemas envolvendo arcos e setores circulares, calcula o comprimento de um arco e a area de um setor usando a proporcao com a circunferencia e com a area do circulo, e aplica esses calculos a situacoes cotidianas. ef09ma11"
+  },
+  {
+    "id": "9o-ano-matematica#31",
+    "vol": "9o-ano-matematica",
+    "n": 31,
+    "title": "Polígonos regulares: construir com régua e compasso e escrever o passo a passo",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "poligonos regulares: construir com regua e compasso e escrever o passo a passo geometria — poligonos regulares: angulos internos e centrais, construcao com regua e compasso e descricao do algoritmo por escrito e por fluxograma objetivo da aula ao final da aula, o aluno descreve, por escrito e por meio de um fluxograma, um algoritmo para a construcao de um poligono regular cuja medida do lado e conhecida, utilizando regua e compasso, e calcula os angulos internos e centrais de poligonos regulares. ef09ma15"
+  },
+  {
+    "id": "9o-ano-matematica#32",
+    "vol": "9o-ano-matematica",
+    "n": 32,
+    "title": "Vistas ortogonais e perspectiva: desenhar o sólido que eu vejo",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "vistas ortogonais e perspectiva: desenhar o solido que eu vejo geometria — vistas ortogonais de figuras espaciais (vista frontal, superior e lateral) e desenho de objetos em perspectiva objetivo da aula ao final da aula, o aluno reconhece vistas ortogonais de figuras espaciais, desenha a vista frontal, a vista superior e a vista lateral de um solido formado por cubos e aplica esse conhecimento para desenhar objetos em perspectiva. ef09ma17"
+  },
+  {
+    "id": "9o-ano-matematica#33",
+    "vol": "9o-ano-matematica",
+    "n": 33,
+    "title": "Volume de prismas: quantos cubinhos cabem na caixa?",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "volume de prismas: quantos cubinhos cabem na caixa? grandezas e medidas — volume de prismas retos: paralelepipedo, prisma de base triangular, unidades de volume e conversao para litros objetivo da aula ao final da aula, o aluno resolve e elabora problemas que envolvam medidas de volumes de prismas retos, calcula o volume pela area da base vezes a altura, converte centimetros cubicos em litros e aplica o calculo a caixas, aquarios e reservatorios. ef09ma19"
+  },
+  {
+    "id": "9o-ano-matematica#34",
+    "vol": "9o-ano-matematica",
+    "n": 34,
+    "title": "Volume do cilindro: a lata, o tubo e a piscina",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "volume do cilindro: a lata, o tubo e a piscina grandezas e medidas — volume de cilindros retos: area da base circular, volume, conversao para litros e comparacao entre recipientes objetivo da aula ao final da aula, o aluno resolve e elabora problemas que envolvam medidas de volumes de cilindros retos, calcula o volume pela area do circulo da base vezes a altura, converte para litros e compara a capacidade de recipientes cilindricos. ef09ma19"
+  },
+  {
+    "id": "9o-ano-matematica#35",
+    "vol": "9o-ano-matematica",
+    "n": 35,
+    "title": "A esfera: o volume da bola e a área da sua superfície",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "a esfera: o volume da bola e a area da sua superficie grandezas e medidas — volume e area da superficie da esfera: a formula, aplicacoes (bola, laranja, planeta) e comparacao com o cilindro que a contem objetivo da aula ao final da aula, o aluno resolve problemas que envolvam o volume e a area da superficie da esfera, calcula o volume com a formula v = 4/3 × πr3, calcula a area da superficie com a = 4πr2 e compara a esfera com o cilindro que a contem. ef09ma19"
+  },
+  {
+    "id": "9o-ano-matematica#36",
+    "vol": "9o-ano-matematica",
+    "n": 36,
+    "title": "Medidas muito grandes e muito pequenas: anos-luz, vírus e gigabytes",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "medidas muito grandes e muito pequenas: anos-luz, virus e gigabytes grandezas e medidas — unidades para expressar medidas muito grandes ou muito pequenas: distancia entre planetas, tamanho de virus e celulas, capacidade de armazenamento de computadores objetivo da aula ao final da aula, o aluno reconhece e emprega unidades usadas para expressar medidas muito grandes ou muito pequenas, converte entre unidades (km, ano-luz, micrometro, nanometro, byte, gigabyte) e usa a notacao cientifica para escrever e comparar essas medidas. ef09ma18"
+  },
+  {
+    "id": "9o-ano-matematica#37",
+    "vol": "9o-ano-matematica",
+    "n": 37,
+    "title": "Tabela de dupla entrada: cruzar os dados e ler o que eles escondem",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "tabela de dupla entrada: cruzar os dados e ler o que eles escondem probabilidade e estatistica — leitura, interpretacao e representacao de dados de pesquisa em tabelas de dupla entrada: frequencias, totais marginais e probabilidade condicional lida na tabela objetivo da aula ao final da aula, o aluno le, interpreta e representa dados de pesquisa expressos em tabelas de dupla entrada, calcula frequencias e totais marginais, compara grupos dentro da tabela e usa a tabela para calcular probabilidades de eventos condicionados. ef09ma22"
+  },
+  {
+    "id": "9o-ano-matematica#38",
+    "vol": "9o-ano-matematica",
+    "n": 38,
+    "title": "Média, mediana e moda: quando cada uma conta a verdade",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "media, mediana e moda: quando cada uma conta a verdade probabilidade e estatistica — medidas de tendencia central (media, mediana e moda) e amplitude: calculo, interpretacao e escolha da medida certa para cada conjunto de dados objetivo da aula ao final da aula, o aluno calcula e interpreta as medidas de tendencia central (media, mediana e moda) e a amplitude de um conjunto de dados, identifica quando a media e enganada por valores extremos e escolhe a medida mais adequada para resumir os dados. ef09ma23"
+  },
+  {
+    "id": "9o-ano-matematica#39",
+    "vol": "9o-ano-matematica",
+    "n": 39,
+    "title": "Pesquisa amostral I: planejar — quem eu pergunto e por quê",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "pesquisa amostral i: planejar — quem eu pergunto e por que probabilidade e estatistica — planejamento de pesquisa amostral: populacao e amostra, amostra aleatoria e representativa, vies de selecao, elaboracao do questionario objetivo da aula ao final da aula, o aluno planeja uma pesquisa amostral envolvendo um tema da realidade social, define a populacao e a amostra, escolhe um metodo de selecao que evite o vies e elabora um questionario com perguntas claras e sem inducao. ef09ma23"
+  },
+  {
+    "id": "9o-ano-matematica#40",
+    "vol": "9o-ano-matematica",
+    "n": 40,
+    "title": "Pesquisa amostral II: executar, analisar e apresentar o relatório",
+    "subject": "Matemática",
+    "yearLabel": "9º ano",
+    "level": "fii",
+    "text": "pesquisa amostral ii: executar, analisar e apresentar o relatorio probabilidade e estatistica — execucao de pesquisa amostral e relatorio: coleta, tabela e grafico adequados, medidas de tendencia central e amplitude, conclusoes e comunicacao dos resultados objetivo da aula ao final da aula, o aluno executa a pesquisa amostral planejada na aula anterior, organiza os dados em tabela e grafico adequados, calcula as medidas de tendencia central e a amplitude e comunica os resultados por meio de um relatorio com conclusao. ef09ma23"
   },
   {
     "id": "9o-ano-projeto-de-vida#1",
