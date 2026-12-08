@@ -451,6 +451,356 @@ PACK_DATA.searchIndex = [
     "text": "literatura: romantismo — o brasil que se inventou literatura: romantismo — o brasil que se inventou, e a sua versao dele (producao de texto) objetivo da aula ao final da aula, o aluno explica em uma frase por que o romantismo foi um projeto de identidade nacional depois da independencia (1822), identifica as marcas romanticas num trecho de goncalves dias ou jose de alencar (natureza, sentimento, exagero, nacionalismo) e produz um texto curto (poema, carta ou cronica) com marcas romanticas sobre um tema atual. em13lp47 em13lp48 em13lp13"
   },
   {
+    "id": "1a-serie-lingua-portuguesa#6",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 6,
+    "title": "Romance: ler um romance — narrador, tempo e personagem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "romance: ler um romance — narrador, tempo e personagem romance — ler um romance: quem conta, quando conta e quem e o personagem; leitura e analise do capitulo xxxii de dom casmurro, de machado de assis objetivo da aula ao final da aula, o aluno identifica quem e o narrador do trecho lido e que posicao ele assume diante do que conta, explica como o tempo da narrativa funciona no capitulo (o narrador adulto lembrando o adolescente) e formula, com apoio no texto, uma leitura do personagem capitu — o que da para afirmar sobre ela e o que fica em duvida. em13lp48 em13lp51 em13lp52 em13lp01"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#7",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 7,
+    "title": "Poesia: ler poesia — eu lírico, imagem e som",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "poesia: ler poesia — eu lirico, imagem e som poesia — ler poesia: quem fala no poema (eu lirico), as imagens que ele constroi e o som das palavras; leitura e analise de \"meus oito anos\", de casimiro de abreu objetivo da aula ao final da aula, o aluno distingue o eu lirico do poeta (quem fala no poema nao e casimiro de abreu, e uma voz construida), identifica pelo menos duas imagens do poema e explica o que cada uma sugere, e percebe um efeito sonoro (rima, repeticao ou ritmo) e diz o que ele reforca no sentido. em13lp48 em13lp06 em13lp45 em13lp49"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#8",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 8,
+    "title": "Texto dissertativo-argumentativo: ler a tese e os argumentos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "texto dissertativo-argumentativo: ler a tese e os argumentos texto dissertativo-argumentativo — ler a tese e os argumentos: o que o autor defende, como ele sustenta e o que ele responde a quem discorda objetivo da aula ao final da aula, o aluno identifica a tese de um texto dissertativo-argumentativo em uma frase, separa os argumentos que a sustentam e diz qual e o mais forte e por que, e reconhece o contra-argumento — o que o autor responde a quem discorda dele. em13lp05 em13lp04 em13lp02"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#9",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 9,
+    "title": "Notícia: ler notícia com desconfiança — fato, fonte e recorte",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "noticia: ler noticia com desconfianca — fato, fonte e recorte noticia — ler noticia com desconfianca: o fato, a fonte e o recorte; comparar duas versoes do mesmo fato e checar a informacao objetivo da aula ao final da aula, o aluno compara duas noticias sobre o mesmo fato e aponta pelo menos duas diferencas entre elas (o que cada uma destaca, o que cada uma omite), identifica a fonte da informacao em cada versao e diz se ela e confiavel, e aplica um roteiro de checagem em uma noticia curta (veiculo, fonte, data, autor). em13lp37 em13lp38 em13lp35"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#10",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 10,
+    "title": "Reportagem: ler reportagem — além do fato, o contexto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "reportagem: ler reportagem — alem do fato, o contexto reportagem — ler reportagem: o que a noticia nao cabe — contexto, vozes e aprofundamento; leitura e analise de uma reportagem sobre o trajeto dos estudantes ate a escola objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre noticia e reportagem (fato imediato × fato com contexto), identifica pelo menos tres vozes diferentes na reportagem (quem fala e de que lugar fala) e resume o contexto que a reportagem constroi ao redor do fato. em13lp41 em13lp37 em13lp44"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#11",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 11,
+    "title": "Texto de divulgação científica: ler ciência com senso crítico",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "texto de divulgacao cientifica: ler ciencia com senso critico texto de divulgacao cientifica — ler ciencia com senso critico: o que o estudo diz, o que o titulo promete e o que a fonte esconde; leitura e analise de um texto sobre o sono dos adolescentes objetivo da aula ao final da aula, o aluno identifica a organizacao do texto de divulgacao cientifica (o que o estudo diz, como foi feito e o que ele recomenda), distingue o que o estudo afirma do que o titulo promete, e avalia a confiabilidade da fonte (quem publicou, quem pesquisou, onde esta o estudo). em13lp30 em13lp31 em13lp27"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#12",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 12,
+    "title": "Charge: ler charge — humor, imagem e crítica",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "charge: ler charge — humor, imagem e critica charge — ler charge: humor, imagem e critica; o que a charge diz sem escrever — desenho, exagero e contexto; leitura e analise de uma charge sobre a prova objetivo da aula ao final da aula, o aluno explica em uma frase o que a charge critica, identifica os elementos visuais que constroem a critica (exagero, simbolo, expressao) e explica por que a charge so funciona para quem conhece o contexto. em13lp12 em13lp07 em13lp06"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#13",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 13,
+    "title": "Anúncio publicitário: ler anúncio — o que ele vende além do produto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "anuncio publicitario: ler anuncio — o que ele vende alem do produto anuncio publicitario — ler anuncio: o que ele vende alem do produto — persuasao, imagem, slogan e o publico-alvo; leitura e analise de um anuncio de tenis objetivo da aula ao final da aula, o aluno identifica o que o anuncio vende alem do produto (o valor, o estilo de vida, o pertencimento), explica pelo menos dois mecanismos de persuasao usados (imagem, slogan, cor, musica, celebridade, urgencia) e diz quem e o publico-alvo e como o anuncio fala com ele. em13lp43 em13lp12 em13lp07"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#14",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 14,
+    "title": "Período composto: coordenação e subordinação — o efeito de ligar as ideias",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "periodo composto: coordenacao e subordinacao — o efeito de ligar as ideias periodo composto — coordenacao e subordinacao: ligar ideias muda o sentido; ler e analisar periodos em textos reais objetivo da aula ao final da aula, o aluno distingue coordenacao de subordinacao num periodo, explica o efeito de sentido de cada tipo de ligacao (somar, opor, explicar, condicionar) e reescreve um periodo trocando a ligacao para produzir outro efeito. em13lp08 em13lp02"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#15",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 15,
+    "title": "Regência verbal e nominal: quem manda na frase",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "regencia verbal e nominal: quem manda na frase regencia verbal e nominal — quem manda na frase: o verbo e o nome pedem preposicao; ler e corrigir regencias em textos reais objetivo da aula ao final da aula, o aluno explica, com um exemplo proprio, que a regencia e a preposicao exigida pelo verbo ou pelo nome, corrige pelo menos dois desvios de regencia num texto curto e explica por que a correcao muda o sentido ou a adequacao a norma-padrao. em13lp08 em13lp06"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#16",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 16,
+    "title": "Concordância verbal e nominal: os casos que mais caem em prova",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "concordancia verbal e nominal: os casos que mais caem em prova concordancia verbal e nominal — os casos que mais caem em prova: sujeito distante, verbo \"haver\" e \"fazer\", concordancia do adjetivo; ler e corrigir concordancias em textos reais objetivo da aula ao final da aula, o aluno explica, com um exemplo proprio, por que o verbo concorda com o sujeito e o adjetivo com o nome, corrige pelo menos tres desvios de concordancia num texto curto (verbal e nominal) e identifica o sujeito distante do verbo num periodo. em13lp08 em13lp06"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#17",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 17,
+    "title": "Colocação pronominal: próclise, ênclise e mesóclise",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "colocacao pronominal: proclise, enclise e mesoclise colocacao pronominal — proclise, enclise e mesoclise: onde o pronome fica — antes, depois ou no meio do verbo; ler e corrigir colocacoes em textos reais objetivo da aula ao final da aula, o aluno explica a diferenca entre proclise, enclise e mesoclise com um exemplo de cada uma, corrige pelo menos dois desvios de colocacao num texto curto e explica por que a norma-padrao proibe comecar frase com pronome atono. em13lp08 em13lp06"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#18",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 18,
+    "title": "Pontuação: a vírgula e o ponto que mudam o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "pontuacao: a virgula e o ponto que mudam o sentido pontuacao — a virgula e o ponto que mudam o sentido: virgula no aposto e no vocativo, ponto e virgula e dois-pontos; ler e corrigir pontuacoes em textos reais objetivo da aula ao final da aula, o aluno explica, com um exemplo proprio, como a virgula, o ponto e virgula e os dois-pontos mudam o sentido de uma frase, corrige pelo menos tres desvios de pontuacao num texto curto e reescreve uma frase trocando a pontuacao para produzir outro efeito. em13lp08 em13lp06"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#19",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 19,
+    "title": "Coesão: conectivos e retomadas — o texto que anda",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "coesao: conectivos e retomadas — o texto que anda coesao — conectivos e retomadas: o texto que anda; como as palavras ligam as frases e como os pronomes retomam o que ja foi dito; ler e analisar a progressao de um texto objetivo da aula ao final da aula, o aluno identifica os conectivos de um texto e diz que relacao cada um marca (adicao, oposicao, causa, consequencia, conclusao), explica como os pronomes e as expressoes retomam o que ja foi dito sem repetir e reescreve um trecho trocando a repeticao por retomada. em13lp02 em13lp08"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#20",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 20,
+    "title": "Variação linguística: as muitas línguas dentro do português",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "variacao linguistica: as muitas linguas dentro do portugues variacao linguistica — as muitas linguas dentro do portugues: variacao regional, social, historica e situacional; o preconceito linguistico e a adequacao ao contexto objetivo da aula ao final da aula, o aluno explica a diferenca entre variacao regional, social, historica e situacional com um exemplo de cada uma, distingue variacao de erro com o criterio do contexto e explica o que e preconceito linguistico com um exemplo. em13lp17 em13lp01"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#21",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 21,
+    "title": "Figuras de linguagem: metáfora, metonímia, ironia e hipérbole",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "figuras de linguagem: metafora, metonimia, ironia e hiperbole figuras de linguagem — metafora, metonimia, ironia e hiperbole: ler o sentido figurado; o que a palavra diz alem do que diz; leitura e analise de figuras em poemas, musicas e anuncios objetivo da aula ao final da aula, o aluno distingue metafora, metonimia, ironia e hiperbole com um exemplo de cada uma, explica o efeito de sentido de uma figura num texto (o que ela sugere alem do sentido literal) e identifica pelo menos duas figuras num texto curto. em13lp06 em13lp48"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#22",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 22,
+    "title": "Modernismo: a Semana de 22 — a quebra com o passado",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "modernismo: a semana de 22 — a quebra com o passado modernismo — a semana de arte moderna de 1922 e a quebra com o passado: ler e analisar \"pronominais\", de oswald de andrade; o romantismo que se rompe e a fala brasileira que entra na literatura objetivo da aula ao final da aula, o aluno explica em uma frase por que o modernismo foi uma ruptura com o romantismo e com a tradicao europeia, identifica as marcas modernistas em \"pronominais\" (linguagem direta, fala brasileira, humor, ironia) e compara o projeto romantico com o projeto modernista em uma frase cada um. em13lp47 em13lp49 em13lp51 em13lp48"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#23",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 23,
+    "title": "Dissertação argumentativa: planejar antes de escrever",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "dissertacao argumentativa: planejar antes de escrever dissertacao argumentativa — o planejamento: tese, argumentos e repertorio antes da primeira linha objetivo da aula ao final da aula, o aluno formula uma tese clara sobre um tema polemico em uma frase, sustenta essa tese com pelo menos dois argumentos diferentes e indica um dado, um exemplo ou uma referencia de repertorio para cada argumento, montando o mapa completo de uma dissertacao antes de escreve-la. em13lp13 em13lp05 em13lp10"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#24",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 24,
+    "title": "Texto de opinião nas redes sociais: dizer o que penso com fundamento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "texto de opiniao nas redes sociais: dizer o que penso com fundamento texto de opiniao nas redes sociais — dizer o que penso com fundamento, sem achismo e sem ataque pessoal objetivo da aula ao final da aula, o aluno escreve um texto de opiniao curto (ate 900 caracteres) com fato, opiniao e pelo menos um argumento com prova, distingue opiniao fundamentada de achismo e de ataque pessoal, e responde a uma opiniao contraria com um contra-argumento respeitoso, sem ofender quem pensa diferente. em13lp42 em13lp05 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#25",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 25,
+    "title": "Resenha crítica: escrever sobre um livro, um filme ou uma série",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "resenha critica: escrever sobre um livro, um filme ou uma serie resenha critica — escrever sobre um livro, um filme ou uma serie: resumir sem estragar, opinar com criterio e recomendar com motivo objetivo da aula ao final da aula, o aluno escreve uma resenha de 12 a 18 linhas sobre um livro, filme ou serie que conhece, apresentando a obra sem revelar o final, avaliando-a com pelo menos dois criterios (historia, personagens, ritmo, tema, por exemplo) e recomendando-a — ou nao — para um publico especifico, com motivo. em13lp52 em13lp28 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#26",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 26,
+    "title": "Carta aberta: escrever para convencer a comunidade",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "carta aberta: escrever para convencer a comunidade carta aberta — escrever para convencer a comunidade: um problema real, um pedido claro e argumentos que respeitam quem le objetivo da aula ao final da aula, o aluno escreve uma carta aberta de 15 a 20 linhas sobre um problema real da escola ou do bairro, apresentando o problema com um fato concreto, fazendo um pedido claro a um destinatario identificado e sustentando o pedido com pelo menos dois argumentos, em tom respeitoso. em13lp26 em13lp13 em13lp01"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#27",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 27,
+    "title": "Artigo de opinião: defender um ponto de vista no jornal da escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "artigo de opiniao: defender um ponto de vista no jornal da escola artigo de opiniao — defender um ponto de vista no jornal da escola: tese, argumentos, contra-argumento e titulo que chama o leitor objetivo da aula ao final da aula, o aluno escreve um artigo de opiniao de 20 a 25 linhas sobre um tema de interesse da escola ou da cidade, com tese clara, dois argumentos desenvolvidos com repertorio, um contra-argumento respondido e um titulo que resume a posicao defendida. em13lp44 em13lp05 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#28",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 28,
+    "title": "Texto de divulgação científica: explicar ciência sem complicar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "texto de divulgacao cientifica: explicar ciencia sem complicar texto de divulgacao cientifica — explicar ciencia sem complicar: linguagem simples, exemplo do cotidiano e fonte confiavel objetivo da aula ao final da aula, o aluno escreve um texto de divulgacao cientifica de 12 a 18 linhas sobre um fenomeno do cotidiano, explicando-o com linguagem simples, um exemplo ou comparacao do dia a dia e uma informacao verificavel, sem copiar o texto da fonte e sem usar jargao sem explicar. em13lp33 em13lp30 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#29",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 29,
+    "title": "Roteiro de vídeo: escrever um curta para as redes da escola",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "roteiro de video: escrever um curta para as redes da escola roteiro de video — escrever um curta para as redes da escola: cena, imagem, som e texto, tudo planejado antes de gravar objetivo da aula ao final da aula, o aluno escreve um roteiro de videominuto (ate 1 minuto) sobre a escola, organizando-o em cenas com imagem, som e texto ou fala, e explica por que cada cena esta naquela ordem — o que ela mostra e o que ela faz o espectador sentir. em13lp15 em13lp16 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#30",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 30,
+    "title": "Campanha de conscientização: criar cartaz e texto que mudam comportamento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "campanha de conscientizacao: criar cartaz e texto que mudam comportamento campanha de conscientizacao — criar cartaz e texto que mudam comportamento: uma mensagem, um publico e uma chamada para a acao objetivo da aula ao final da aula, o aluno cria, em grupo, uma campanha de conscientizacao sobre um problema da escola, com um slogan de ate 8 palavras, um texto curto de apoio (6 a 10 linhas) com um fato e uma chamada para a acao, e explica quem e o publico da campanha e onde ela deve circular. em13lp43 em13lp26 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#31",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 31,
+    "title": "Revisão em pares: ler o texto do colega e devolver com critério",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "revisao em pares: ler o texto do colega e devolver com criterio revisao em pares — ler o texto do colega e devolver com criterio: a ficha de revisao, o elogio preciso e a sugestao concreta objetivo da aula ao final da aula, o aluno revisa o texto de um colega usando uma ficha com quatro criterios (tese ou ideia central, progressao, coesao e norma), devolve pelo menos um elogio preciso e duas sugestoes concretas de melhoria, e reescreve um trecho do proprio texto a partir da devolucao recebida. em13lp13 em13lp07 em13lp02"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#32",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 32,
+    "title": "Carta de apresentação e currículo: escrever para o mundo do trabalho",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "carta de apresentacao e curriculo: escrever para o mundo do trabalho carta de apresentacao e curriculo — escrever para o mundo do trabalho: apresentar-se com verdade, sem enfeite e sem mentira objetivo da aula ao final da aula, o aluno escreve o proprio curriculo em uma pagina, com dados pessoais, objetivo, escolaridade e experiencias ou atividades relevantes, e uma carta de apresentacao de 3 paragrafos para uma vaga ficticia de jovem aprendiz, explicando por que se candidata e o que pode oferecer, sem mentir e sem enfeitar. em13lp18 em13lp13 em13lp01"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#33",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 33,
+    "title": "Debate regrado: defender e refutar com argumentos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "debate regrado: defender e refutar com argumentos debate regrado — defender e refutar com argumentos: turno de fala, escuta atenta e refutacao sem ataque pessoal objetivo da aula ao final da aula, o aluno participa de um debate regrado sobre um tema polemico, defendendo uma posicao com pelo menos dois argumentos, refutando um argumento do time contrario com um contra-argumento, e respeitando o turno de fala e o tempo de cada intervencao, sem interromper e sem atacar a pessoa. em13lp24 em13lp05 em13lp14"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#34",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 34,
+    "title": "Seminário: apresentar uma pesquisa em grupo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "seminario: apresentar uma pesquisa em grupo seminario — apresentar uma pesquisa em grupo: pergunta, dados, conclusao e slides que ajudam, nao atrapalham objetivo da aula ao final da aula, o aluno apresenta, em grupo, o esqueleto de um seminario sobre um tema pesquisado, com pergunta de pesquisa, pelo menos dois dados com fonte e uma conclusao, usando slides com pouco texto e imagem, e falando para a turma — sem ler o slide. em13lp33 em13lp34 em13lp14"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#35",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 35,
+    "title": "Falar em público: apresentação oral sem ler o papel",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "falar em publico: apresentacao oral sem ler o papel falar em publico — apresentacao oral sem ler o papel: voz, pausa, olhar e o roteiro de bolso objetivo da aula ao final da aula, o aluno faz uma apresentacao oral de 1 minuto sobre um livro, filme ou serie que marcou, sem ler o papel, usando um roteiro de bolso com 3 palavras-chave, e demonstra pelo menos duas tecnicas de fala — pausa, variacao de voz, olhar para a plateia ou postura aberta. em13lp14 em13lp34 em13lp11"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#36",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 36,
+    "title": "Entrevista: perguntar, ouvir e registrar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "entrevista: perguntar, ouvir e registrar entrevista — perguntar, ouvir e registrar: pergunta aberta, escuta atenta e o registro fiel do que foi dito objetivo da aula ao final da aula, o aluno entrevista um colega com um roteiro de 5 perguntas — pelo menos 3 abertas —, ouve sem interromper, registra as respostas com as palavras do entrevistado e apresenta um trecho da entrevista para a turma, citando a fonte. em13lp14 em13lp32 em13lp29"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#37",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 37,
+    "title": "Podcast: roteirizar e gravar um episódio",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "podcast: roteirizar e gravar um episodio podcast — roteirizar e gravar um episodio: abertura, blocos, encerramento e o som que ajuda a contar objetivo da aula ao final da aula, o aluno escreve, em dupla, o roteiro de um episodio de podcast de 3 minutos sobre um tema da escola, com abertura, dois blocos e encerramento, indica os sons — vinheta, pausa, efeito — em cada parte, e grava a leitura do roteiro no celular, com voz clara e ritmo adequado. em13lp15 em13lp11 em13lp14"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#38",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 38,
+    "title": "Sarau: ler textos autorais em voz alta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "sarau: ler textos autorais em voz alta sarau — ler textos autorais em voz alta: a voz que da corpo ao texto e a escuta que respeita quem le objetivo da aula ao final da aula, o aluno escolhe um texto autoral que escreveu neste lote — cronica, texto romantico, poema ou outro —, ensaia a leitura em voz alta com pausa, ritmo e olhar, e apresenta o texto no sarau da turma, ouvindo os colegas com atencao e apontando uma qualidade da leitura de cada um. em13lp46 em13lp45 em13lp14"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#39",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 39,
+    "title": "Discurso: escrever e proferir um discurso",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "discurso: escrever e proferir um discurso discurso — escrever e proferir um discurso: saudacao, ideia central, historia e fechamento que fica na memoria objetivo da aula ao final da aula, o aluno escreve um discurso curto de 1 minuto para homenagear alguem ou abrir um evento da escola, com saudacao, ideia central, uma historia breve e fechamento memoravel, e o profere em pe, sem ler o papel, usando pausa e olhar para a plateia. em13lp14 em13lp05 em13lp13"
+  },
+  {
+    "id": "1a-serie-lingua-portuguesa#40",
+    "vol": "1a-serie-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra de textos: o portfólio da turma em cena",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "mostra de textos: o portfolio da turma em cena mostra de textos — o portfolio da turma em cena: escolher, organizar e apresentar o melhor do lote, para uma plateia de verdade objetivo da aula ao final da aula, o aluno escolhe dois textos que escreveu neste lote para o proprio portfolio, justificando a escolha com um criterio — o texto que mais cresceu, o que mais gostou de escrever ou o que mais convenceu —, apresenta um deles em voz alta na mostra da turma e avalia a apresentacao de um colega com um elogio preciso. em13lp46 em13lp50 em13lp14"
+  },
+  {
     "id": "1a-serie-matematica#1",
     "vol": "1a-serie-matematica",
     "n": 1,
@@ -499,6 +849,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "1ª série",
     "level": "em",
     "text": "estatistica: a pesquisa e da turma, a conclusao tambem estatistica — pesquisa amostral, tabelas e graficos de frequencias, medidas de tendencia central e de dispersao, e leitura critica de graficos da midia objetivo da aula ao final da aula, o aluno planeja uma pesquisa simples (pergunta, populacao, amostra), organiza os dados em tabela e grafico de frequencias, calcula media, mediana e moda e amplitude, e aponta, num grafico da midia, pelo menos uma inadequacao — escala cortada, amostra pequena ou titulo que induz ao erro. em13mat202 em13mat102 em13mat406"
+  },
+  {
+    "id": "1a-serie-matematica#6",
+    "vol": "1a-serie-matematica",
+    "n": 6,
+    "title": "Função afim: taxa de variação, zero e sinal",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcao afim: taxa de variacao, zero e sinal funcao afim aprofundada — taxa de variacao, zero da funcao e estudo do sinal: quanto custa cada unidade a mais e a partir de quando um plano vale a pena objetivo da aula ao final da aula, o aluno calcula a taxa de variacao de uma funcao afim a partir de dois pontos, encontra o zero da funcao e diz para quais valores de x a funcao e positiva ou negativa, e compara dois planos (duas funcoes afins) decidindo, com a conta, a partir de quantas unidades um deles passa a valer mais a pena. em13mat401 em13mat501 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#7",
+    "vol": "1a-serie-matematica",
+    "n": 7,
+    "title": "Função quadrática: vértice, raízes e estudo do sinal",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcao quadratica: vertice, raizes e estudo do sinal funcao quadratica aprofundada — raizes, vertice, concavidade e estudo do sinal: onde a parabola corta o eixo, onde ela vira e onde ela e positiva ou negativa objetivo da aula ao final da aula, o aluno calcula as raizes de uma funcao quadratica, encontra o vertice com as formulas xv = −b/2a e yv = −δ/4a, diz se a parabola abre para cima ou para baixo pelo sinal de a, e faz o estudo do sinal — para quais valores de x a funcao e positiva, negativa ou nula. em13mat402 em13mat502 em13mat503"
+  },
+  {
+    "id": "1a-serie-matematica#8",
+    "vol": "1a-serie-matematica",
+    "n": 8,
+    "title": "Equações e inequações do 1º grau: a balança e a régua",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "equacoes e inequacoes do 1o grau: a balanca e a regua equacoes e inequacoes do 1o grau — resolver, representar na reta e interpretar: quanto posso gastar, quanto preciso vender, onde fica o limite objetivo da aula ao final da aula, o aluno resolve equacoes do 1o grau com a ideia da balanca, resolve inequacoes do 1o grau e representa a solucao na reta numerica e em notacao de intervalo, e traduz uma situacao de limite — orcamento, meta, nota minima — numa inequacao e interpreta a resposta como intervalo. em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#9",
+    "vol": "1a-serie-matematica",
+    "n": 9,
+    "title": "Sistemas de equações lineares: duas incógnitas, um encontro",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "sistemas de equacoes lineares: duas incognitas, um encontro sistemas de equacoes lineares 2×2 — resolver por substituicao e adicao e interpretar graficamente: o ponto onde duas retas se encontram objetivo da aula ao final da aula, o aluno resolve um sistema linear 2×2 pelo metodo da substituicao e pelo metodo da adicao, representa as duas equacoes como retas no plano cartesiano e interpreta a solucao como o ponto de intersecao, e classifica o sistema em possivel e determinado, impossivel ou possivel e indeterminado. em13mat301 em13mat401"
+  },
+  {
+    "id": "1a-serie-matematica#10",
+    "vol": "1a-serie-matematica",
+    "n": 10,
+    "title": "Função exponencial: o crescimento que dobra",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcao exponencial: o crescimento que dobra funcao exponencial — crescimento e decrescimento exponencial: dobrar, triplicar e cair pela metade; bacterias, videos virais e remedio no sangue objetivo da aula ao final da aula, o aluno reconhece uma funcao exponencial pela forma f(x) = a·bx, calcula valores para tempos inteiros e decide se a funcao cresce (b > 1) ou decresce (0 < b < 1), monta a tabela e esboca o grafico, e resolve um problema de crescimento ou de decaimento — bacterias, viralizacao ou meia-vida — com a conta justificada. em13mat304 em13mat403"
+  },
+  {
+    "id": "1a-serie-matematica#11",
+    "vol": "1a-serie-matematica",
+    "n": 11,
+    "title": "Função logarítmica: a inversa que mede terremotos e acidez",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcao logaritmica: a inversa que mede terremotos e acidez funcao logaritmica — a inversa da exponencial: logaritmo como pergunta \"a que expoente?\", escala richter e ph objetivo da aula ao final da aula, o aluno define o logaritmo como o expoente — log_b(a) = x significa bx = a — calcula logaritmos simples de cabeca (base 2 e base 10), reconhece a funcao logaritmica como inversa da exponencial e le o seu grafico, e aplica o logaritmo na escala richter e no ph com a conta justificada. em13mat305 em13mat403"
+  },
+  {
+    "id": "1a-serie-matematica#12",
+    "vol": "1a-serie-matematica",
+    "n": 12,
+    "title": "Função modular: o valor absoluto e o gráfico em V",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcao modular: o valor absoluto e o grafico em v funcao modular — valor absoluto, distancia na reta e o grafico em v: quando o sinal nao importa, so a distancia objetivo da aula ao final da aula, o aluno define o modulo como a distancia de um numero ate o zero na reta, calcula |x| para valores positivos, negativos e zero, esboca o grafico de f(x) = |x| e de f(x) = |x − a| + b identificando o vertice do v, e resolve equacoes e inequacoes modulares simples interpretando-as como distancia. em13mat404 em13mat302"
+  },
+  {
+    "id": "1a-serie-matematica#13",
+    "vol": "1a-serie-matematica",
+    "n": 13,
+    "title": "Funções definidas por partes: a conta de luz e o Imposto de Renda",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "funcoes definidas por partes: a conta de luz e o imposto de renda funcoes definidas por mais de uma sentenca — conta de luz, imposto de renda e plano de celular: uma regra para cada faixa objetivo da aula ao final da aula, o aluno le uma tabela de faixas e escreve a funcao definida por partes correspondente, calcula o valor da funcao para um x dado identificando a faixa certa, esboca o grafico por trechos, e explica por que o grafico pode ter um salto — ou ser continuo — na troca de faixa. em13mat404 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#14",
+    "vol": "1a-serie-matematica",
+    "n": 14,
+    "title": "Conjuntos numéricos e intervalos: onde mora cada número",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "conjuntos numericos e intervalos: onde mora cada numero conjuntos numericos e intervalos na reta real — naturais, inteiros, racionais, irracionais e reais; uniao, intersecao e diferenca de intervalos objetivo da aula ao final da aula, o aluno identifica a que conjuntos numericos um numero pertence — natural, inteiro, racional, irracional ou real — representa intervalos na reta, em notacao de colchetes e em desigualdades, e calcula a uniao, a intersecao e a diferenca de dois intervalos, interpretando o resultado. em13mat404"
+  },
+  {
+    "id": "1a-serie-matematica#15",
+    "vol": "1a-serie-matematica",
+    "n": 15,
+    "title": "Porcentagem: o fator multiplicativo, aumentos e descontos sucessivos",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "porcentagem: o fator multiplicativo, aumentos e descontos sucessivos porcentagem aprofundada — fator multiplicativo, aumentos e descontos sucessivos, e o poder de compra: por que 10% de aumento e 10% de desconto nao se cancelam objetivo da aula ao final da aula, o aluno escreve um aumento ou desconto como fator multiplicativo (1 + i ou 1 − i), calcula aumentos e descontos sucessivos multiplicando os fatores, e explica por que um aumento seguido de um desconto igual nao volta ao preco original — e o que isso significa para o poder de compra. em13mat104 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#16",
+    "vol": "1a-serie-matematica",
+    "n": 16,
+    "title": "Juros simples: o dinheiro que cresce em linha reta",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "juros simples: o dinheiro que cresce em linha reta juros simples — o juro que incide sempre sobre o capital inicial: montante, taxa, tempo e o grafico linear objetivo da aula ao final da aula, o aluno calcula o juro simples com j = c · i · t e o montante com m = c + j, monta a tabela do montante mes a mes e reconhece o crescimento linear no grafico, e decide, com a conta, quanto tempo leva para dobrar um capital ou quanto rende uma aplicacao. em13mat303 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#17",
+    "vol": "1a-serie-matematica",
+    "n": 17,
+    "title": "Juros compostos: o dinheiro que cresce em curva",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "juros compostos: o dinheiro que cresce em curva juros compostos — o juro que incide sobre o montante acumulado: \"juros sobre juros\", o grafico exponencial e a comparacao com o juro simples objetivo da aula ao final da aula, o aluno calcula o montante com juros compostos com m = c · (1 + i)t, monta a tabela do montante mes a mes e reconhece o crescimento exponencial no grafico, e compara juro simples e juro composto com os mesmos numeros — dizendo a partir de quando o composto passa o simples e por que. em13mat303 em13mat304"
+  },
+  {
+    "id": "1a-serie-matematica#18",
+    "vol": "1a-serie-matematica",
+    "n": 18,
+    "title": "À vista ou a prazo: a matemática da decisão",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "a vista ou a prazo: a matematica da decisao matematica financeira na pratica — comparar a vista e a prazo, taxa embutida e o custo real do parcelamento: o preco que nao esta na etiqueta objetivo da aula ao final da aula, o aluno compara uma compra a vista com a mesma compra a prazo calculando o total pago e a diferenca, estima a taxa de juro embutida no parcelamento, e decide entre pagar a vista, parcelar ou esperar — justificando a decisao com a conta e com o orcamento. em13mat203 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#19",
+    "vol": "1a-serie-matematica",
+    "n": 19,
+    "title": "Soma dos termos da PA e da PG: quanto vale o total",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "soma dos termos da pa e da pg: quanto vale o total soma dos termos da pa e da pg — quanto se paga no total, quanto se guarda no total: a soma que decide o orcamento objetivo da aula ao final da aula, o aluno calcula a soma dos n primeiros termos de uma pa com s_n = n(a1 + a_n)/2, calcula a soma dos n primeiros termos de uma pg com s_n = a1(qn − 1)/(q − 1), e decide, com a conta, qual e o total de uma poupanca crescente, de um salario ao longo dos anos ou de uma sequencia que dobra. em13mat507 em13mat508"
+  },
+  {
+    "id": "1a-serie-matematica#20",
+    "vol": "1a-serie-matematica",
+    "n": 20,
+    "title": "Inequações do 2º grau e o estudo do sinal",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "inequacoes do 2o grau e o estudo do sinal inequacoes do 2o grau — resolver com o estudo do sinal da parabola: quando o lucro e positivo, quando a bola esta acima de certa altura, onde a funcao e maior que zero objetivo da aula ao final da aula, o aluno resolve inequacoes do 2o grau usando as raizes e o estudo do sinal da parabola, representa a solucao na reta e em notacao de intervalo, e traduz uma situacao — lucro positivo, altura acima de um valor, area maior que um limite — numa inequacao do 2o grau e interpreta a resposta. em13mat302 em13mat402"
+  },
+  {
+    "id": "1a-serie-matematica#21",
+    "vol": "1a-serie-matematica",
+    "n": 21,
+    "title": "Equações exponenciais e logarítmicas: desfazer o crescimento",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "equacoes exponenciais e logaritmicas: desfazer o crescimento equacoes exponenciais e logaritmicas — resolver igualando bases e aplicando a definicao de logaritmo: quanto tempo leva para dobrar, para cair a metade, para chegar a um valor objetivo da aula ao final da aula, o aluno resolve equacoes exponenciais igualando as bases ou aplicando o logaritmo, resolve equacoes logaritmicas simples aplicando a definicao (log_b(a) = x significa bx = a), e aplica as duas para calcular tempo de duplicacao, tempo de meia-vida e tempo para atingir um valor. em13mat304 em13mat305"
+  },
+  {
+    "id": "1a-serie-matematica#22",
+    "vol": "1a-serie-matematica",
+    "n": 22,
+    "title": "Projeto de fechamento: o orçamento da formatura",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "projeto de fechamento: o orcamento da formatura projeto integrador de numeros e algebra — o orcamento da formatura: funcoes, progressoes e juros num so problema, com decisao final em grupo objetivo da aula ao final da aula, o aluno monta o modelo de custo e de receita da formatura com funcoes afins, calcula o ponto de equilibrio com sistema ou com equacao, projeta a arrecadacao da rifa com soma de pg, compara o parcelamento do som com o juro composto, e apresenta a decisao final do grupo — com os numeros e com a justificativa. em13mat203 em13mat302 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#23",
+    "vol": "1a-serie-matematica",
+    "n": 23,
+    "title": "Semelhança de triângulos: a foto, a sombra e o mapa",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "semelhanca de triangulos: a foto, a sombra e o mapa semelhanca de triangulos — razao de semelhanca, lados correspondentes e proporcao: medir alturas com sombras, ampliar fotos e ler escalas de mapa objetivo da aula ao final da aula, o aluno reconhece dois triangulos semelhantes pelos angulos iguais, monta a proporcao entre os lados correspondentes, calcula um lado desconhecido usando a razao de semelhanca e aplica a semelhanca a uma situacao real — altura por sombra, ampliacao de foto ou distancia no mapa. em13mat308 em13mat105"
+  },
+  {
+    "id": "1a-serie-matematica#24",
+    "vol": "1a-serie-matematica",
+    "n": 24,
+    "title": "Teorema de Tales: paralelas que cortam na mesma proporção",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "teorema de tales: paralelas que cortam na mesma proporcao teorema de tales — feixe de retas paralelas cortado por transversais: os segmentos correspondentes sao proporcionais; aplicacao em terrenos, ruas e divisao de segmentos objetivo da aula ao final da aula, o aluno enuncia o teorema de tales com as proprias palavras, identifica os segmentos correspondentes num feixe de paralelas cortado por transversais, monta a proporcao e calcula um segmento desconhecido, e aplica o teorema a uma situacao real — divisao de terreno, ruas paralelas ou altura por sombra. em13mat308 em13mat105"
+  },
+  {
+    "id": "1a-serie-matematica#25",
+    "vol": "1a-serie-matematica",
+    "n": 25,
+    "title": "Áreas que se somam: trapézio, polígono regular e figura composta",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "areas que se somam: trapezio, poligono regular e figura composta areas de figuras planas — trapezio, poligono regular (apotema e perimetro) e figuras compostas por soma e subtracao; variacao da area e do perimetro quando o lado muda objetivo da aula ao final da aula, o aluno calcula a area do trapezio e do poligono regular usando as formulas certas, decompoe uma figura composta em pedacos conhecidos e soma (ou subtrai) as areas, e explica o que acontece com a area e o perimetro de um poligono regular quando o lado dobra. em13mat307 em13mat506"
+  },
+  {
+    "id": "1a-serie-matematica#26",
+    "vol": "1a-serie-matematica",
+    "n": 26,
+    "title": "Circunferência: comprimento, arco e setor circular",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "circunferencia: comprimento, arco e setor circular circunferencia e circulo — comprimento da circunferencia, comprimento de arco, area do setor circular e angulo central; aplicacao na roda da bicicleta, na pizza e no relogio objetivo da aula ao final da aula, o aluno calcula o comprimento de uma circunferencia e de um arco usando o angulo central, calcula a area de um setor circular, relaciona o numero de voltas de uma roda com a distancia percorrida e resolve um problema real com pizza, relogio ou bicicleta. em13mat307 em13mat101"
+  },
+  {
+    "id": "1a-serie-matematica#27",
+    "vol": "1a-serie-matematica",
+    "n": 27,
+    "title": "Relações métricas no triângulo retângulo: a altura que nasce do triângulo",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "relacoes metricas no triangulo retangulo: a altura que nasce do triangulo relacoes metricas no triangulo retangulo — altura relativa a hipotenusa, projecoes dos catetos e teorema de pitagoras como consequencia; aplicacao em telhados, rampas e escadas objetivo da aula ao final da aula, o aluno identifica a altura relativa a hipotenusa e as projecoes dos catetos num triangulo retangulo, aplica as relacoes metricas (b2 = a·m, c2 = a·n, h2 = m·n, b·c = a·h) para calcular um elemento desconhecido e verifica o resultado com o teorema de pitagoras. em13mat308"
+  },
+  {
+    "id": "1a-serie-matematica#28",
+    "vol": "1a-serie-matematica",
+    "n": 28,
+    "title": "Lei dos senos: quando o triângulo não é retângulo",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "lei dos senos: quando o triangulo nao e retangulo lei dos senos — a proporcao entre cada lado e o seno do seu angulo oposto (a ÷ sen a = b ÷ sen b = c ÷ sen c); aplicacao em navegacao, topografia e distancias inacessiveis sem angulo reto objetivo da aula ao final da aula, o aluno escreve a lei dos senos para um triangulo qualquer, identifica cada lado com o seu angulo oposto, calcula um lado ou um angulo desconhecido usando a proporcao e resolve um problema real sem angulo reto — distancia entre dois barcos, largura de um rio ou posicao de um farol. em13mat308"
+  },
+  {
+    "id": "1a-serie-matematica#29",
+    "vol": "1a-serie-matematica",
+    "n": 29,
+    "title": "Lei dos cossenos: o lado que falta",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "lei dos cossenos: o lado que falta lei dos cossenos — a2 = b2 + c2 − 2bc·cos a: calcular o terceiro lado quando se conhecem dois lados e o angulo entre eles, e descobrir um angulo quando se conhecem os tres lados; pitagoras como caso particular objetivo da aula ao final da aula, o aluno escreve a lei dos cossenos para um triangulo qualquer, calcula o terceiro lado conhecendo dois lados e o angulo entre eles, calcula um angulo conhecendo os tres lados e decide, diante de um problema, se usa a lei dos senos ou a lei dos cossenos. em13mat308"
+  },
+  {
+    "id": "1a-serie-matematica#30",
+    "vol": "1a-serie-matematica",
+    "n": 30,
+    "title": "Ciclo trigonométrico: seno e cosseno dão a volta",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "ciclo trigonometrico: seno e cosseno dao a volta ciclo trigonometrico introdutorio — seno e cosseno no circulo unitario, valores nos angulos notaveis e nos quadrantes, reducao ao primeiro quadrante e fenomenos periodicos (mare, roda-gigante, som) objetivo da aula ao final da aula, o aluno localiza um angulo no ciclo trigonometrico, le o seno e o cosseno como coordenadas do ponto, calcula seno e cosseno de angulos nos quatro quadrantes por reducao ao primeiro e reconhece um fenomeno periodico na vida real, dizendo o que se repete e em quanto tempo. em13mat306"
+  },
+  {
+    "id": "1a-serie-matematica#31",
+    "vol": "1a-serie-matematica",
+    "n": 31,
+    "title": "Prismas: volume e área total — a caixa que cabe",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "prismas: volume e area total — a caixa que cabe geometria espacial introdutoria — prismas: volume (area da base × altura), area total (duas bases + area lateral) e o principio de cavalieri; aplicacao em caixas, aquarios e predios objetivo da aula ao final da aula, o aluno calcula o volume de um prisma como area da base vezes a altura, calcula a area total somando as duas bases e a area lateral, explica o principio de cavalieri com as proprias palavras e resolve um problema real de capacidade ou de material — caixa, aquario ou predio. em13mat309 em13mat504"
+  },
+  {
+    "id": "1a-serie-matematica#32",
+    "vol": "1a-serie-matematica",
+    "n": 32,
+    "title": "Cilindros: o volume da lata e da caixa d'água",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "cilindros: o volume da lata e da caixa d'agua cilindro — volume (π r2 × altura) e area total (duas bases circulares + area lateral 2π r × altura); aplicacao em latas, tubos e caixas d'agua objetivo da aula ao final da aula, o aluno calcula o volume de um cilindro como πr2 vezes a altura, calcula a area total somando as duas bases e a area lateral, converte o volume entre cm3, litros e m3 e resolve um problema real — lata, tubo ou caixa d'agua — com a resposta em litros. em13mat309 em13mat504"
+  },
+  {
+    "id": "1a-serie-matematica#33",
+    "vol": "1a-serie-matematica",
+    "n": 33,
+    "title": "Pirâmides e cones: por que o volume é um terço",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "piramides e cones: por que o volume e um terco piramide e cone — volume como um terco da area da base vezes a altura (v = ab × h ÷ 3), area lateral do cone (π r × geratriz) e o principio de cavalieri; aplicacao em telhados de piramide, funis e sorvetes objetivo da aula ao final da aula, o aluno calcula o volume de uma piramide e de um cone como um terco da area da base vezes a altura, calcula a area lateral do cone usando a geratriz, explica por que o fator e um terco (tres piramides enchem um prisma) e resolve um problema real — telhado, funil ou casquinha de sorvete. em13mat309 em13mat504"
+  },
+  {
+    "id": "1a-serie-matematica#34",
+    "vol": "1a-serie-matematica",
+    "n": 34,
+    "title": "Esfera: a bola, o tanque e a área que envolve",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "esfera: a bola, o tanque e a area que envolve esfera — volume (4π r3 ÷ 3) e area da superficie (4π r2); aplicacao em bolas, tanques esfericos e tigelas (semiesfera) objetivo da aula ao final da aula, o aluno calcula o volume de uma esfera como 4πr3 ÷ 3, calcula a area da superficie como 4πr2, calcula o volume de uma semiesfera (metade da esfera) e resolve um problema real — bola, tanque esferico ou tigela — com a resposta em litros quando for capacidade. em13mat309"
+  },
+  {
+    "id": "1a-serie-matematica#35",
+    "vol": "1a-serie-matematica",
+    "n": 35,
+    "title": "Grandezas e medidas: unidades, conversão e escala",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "grandezas e medidas: unidades, conversao e escala grandezas e medidas — unidades do sistema internacional e conversoes (comprimento, area, volume, capacidade, massa, tempo), grandezas determinadas por razao (velocidade, densidade demografica) e por produto (energia eletrica) e escala objetivo da aula ao final da aula, o aluno converte unidades de comprimento, area, volume, capacidade, massa e tempo (inclusive entre si e unidades de uso cotidiano), calcula grandezas determinadas por razao (velocidade, densidade demografica) e por produto (energia eletrica em kwh) e usa escala para passar do mapa para a realidade. em13mat103 em13mat314 em13mat201"
+  },
+  {
+    "id": "1a-serie-matematica#36",
+    "vol": "1a-serie-matematica",
+    "n": 36,
+    "title": "Tendência central: média, mediana e moda — qual conta a verdade?",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "tendencia central: media, mediana e moda — qual conta a verdade? medidas de tendencia central — media aritmetica, mediana e moda: quando cada uma representa bem o grupo, o efeito de valores extremos e a media ponderada objetivo da aula ao final da aula, o aluno calcula media, mediana e moda de um conjunto de dados, explica por que a media e sensivel a valores extremos e a mediana nao, escolhe a medida mais adequada para representar um grupo e calcula uma media ponderada com pesos. em13mat316 em13mat102"
+  },
+  {
+    "id": "1a-serie-matematica#37",
+    "vol": "1a-serie-matematica",
+    "n": 37,
+    "title": "Dispersão: amplitude, variância e desvio padrão",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "dispersao: amplitude, variancia e desvio padrao medidas de dispersao — amplitude, variancia e desvio padrao: o quanto os dados se espalham ao redor da media; regularidade e comparacao entre grupos objetivo da aula ao final da aula, o aluno calcula amplitude, variancia e desvio padrao de um conjunto de dados, interpreta o desvio padrao como a distancia tipica dos dados ate a media, compara dois grupos com a mesma media e decide qual e mais regular, e explica por que a media sozinha nao basta para descrever um grupo. em13mat316"
+  },
+  {
+    "id": "1a-serie-matematica#38",
+    "vol": "1a-serie-matematica",
+    "n": 38,
+    "title": "Histograma e box-plot: o gráfico que mostra a turma inteira",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "histograma e box-plot: o grafico que mostra a turma inteira graficos estatisticos — histograma (dados agrupados em classes) e diagrama de caixa (box-plot: minimo, quartis e maximo); leitura e comparacao de distribuicoes objetivo da aula ao final da aula, o aluno agrupa dados em classes e constroi um histograma, calcula os quartis e constroi um box-plot, le um histograma e um box-plot dizendo onde os dados se concentram e onde estao os extremos, e compara duas distribuicoes escolhendo o grafico mais eficiente para a comparacao. em13mat407 em13mat406"
+  },
+  {
+    "id": "1a-serie-matematica#39",
+    "vol": "1a-serie-matematica",
+    "n": 39,
+    "title": "Pesquisa amostral: planejar, coletar e concluir",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "pesquisa amostral: planejar, coletar e concluir pesquisa amostral — populacao e amostra, tipos de amostragem (aleatoria simples, estratificada, por conveniencia, voluntaria), vies, tamanho da amostra e relatorio com grafico e medidas objetivo da aula ao final da aula, o aluno distingue populacao de amostra, identifica o tipo de amostragem de uma pesquisa e o vies que ele pode trazer, planeja uma pesquisa na escola (pergunta, populacao, amostra estratificada, coleta e relatorio) e explica por que uma amostra enviesada nao sustenta uma conclusao geral. em13mat202 em13mat406 em13mat102"
+  },
+  {
+    "id": "1a-serie-matematica#40",
+    "vol": "1a-serie-matematica",
+    "n": 40,
+    "title": "Probabilidade: espaço amostral, eventos e a chance de acontecer",
+    "subject": "Matemática",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "probabilidade: espaco amostral, eventos e a chance de acontecer probabilidade introdutoria — espaco amostral, eventos equiprovaveis e nao equiprovaveis, contagem com o principio multiplicativo e o diagrama de arvore, probabilidade de eventos sucessivos e probabilidade condicional introdutoria objetivo da aula ao final da aula, o aluno descreve o espaco amostral de um experimento aleatorio, conta as possibilidades com o principio multiplicativo e o diagrama de arvore, calcula a probabilidade de um evento como casos favoraveis sobre casos possiveis, calcula probabilidades em experimentos sucessivos (com e sem reposicao) e resolve um problema de probabilidade condicional introdutoria (\"dado que aconteceu isto, qual e a chance daquilo?\"). em13mat311 em13mat310 em13mat312 em13mat511 em13mat106"
   },
   {
     "id": "1a-serie-projeto-de-vida#1",
@@ -1651,6 +2351,356 @@ PACK_DATA.searchIndex = [
     "text": "debate: defender uma ideia em publico debate — defender uma ideia em publico: argumento, replica e escuta objetivo da aula ao final da aula, o aluno defende uma posicao num debate estruturado, com pelo menos dois argumentos e uma replica ao argumento do outro lado, respeita o turno de fala e a escuta, e avalia, em uma frase, qual foi o argumento mais forte do debate — mesmo que seja do lado contrario. em13lp14 em13lp24 em13lp05"
   },
   {
+    "id": "2a-serie-lingua-portuguesa#6",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 6,
+    "title": "Leitura: O Cortiço — o ambiente que manda nas pessoas",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: o cortico — o ambiente que manda nas pessoas leitura e analise de romance naturalista — o cortico (1890), de aluisio azevedo: o determinismo, o ambiente como personagem e a zoomorfizacao objetivo da aula ao final da aula, o aluno explica em uma frase o que e o determinismo naturalista (o meio, a raca e o momento historico decidindo o destino das personagens), identifica no trecho lido pelo menos tres marcas naturalistas (o ambiente descrito como ser vivo, a comparacao com animais, o corpo e os sentidos no centro da cena) e compara, em duas frases, o olhar realista de machado com o olhar naturalista de aluisio sobre o brasil. em13lp51 em13lp47 em13lp48"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#7",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 7,
+    "title": "Leitura: \"A Cartomante\", de Machado de Assis — a ironia até a última linha",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: \"a cartomante\", de machado de assis — a ironia ate a ultima linha leitura e analise de conto — \"a cartomante\" (1884), de machado de assis: estrutura do conto, ironia, pistas e reviravolta objetivo da aula ao final da aula, o aluno resume o enredo de \"a cartomante\" em tres frases (situacao, complicacao, desfecho), identifica pelo menos tres pistas que o narrador planta ao longo do conto e que so fazem sentido no final, e explica em uma frase por que o desfecho e ironico — o que camilo acreditava, o que a cartomante prometeu e o que de fato aconteceu. em13lp48 em13lp51 em13lp45"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#8",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 8,
+    "title": "Leitura: poesia parnasiana — Olavo Bilac e o culto à forma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: poesia parnasiana — olavo bilac e o culto a forma leitura e analise de poesia parnasiana — \"profissao de fe\" (1888), de olavo bilac: a forma como conteudo, o poeta-ourives, a \"arte pela arte\" objetivo da aula ao final da aula, o aluno explica em uma frase o que e o parnasianismo (o culto a forma perfeita, a metrica, a rima e a palavra precisa, contra o sentimentalismo romantico), identifica no poema pelo menos tres marcas parnasianas (a comparacao do poeta com o ourives, o vocabulario de lapidacao, a forma fixa e trabalhada) e explica em uma frase por que \"profissao de fe\" fala da propria poesia — o poema que tem como tema o fazer do poema. em13lp51 em13lp48 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#9",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 9,
+    "title": "Leitura: poesia simbolista — Cruz e Sousa e o som antes do sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: poesia simbolista — cruz e sousa e o som antes do sentido leitura e analise de poesia simbolista — \"antifona\" (1893), de cruz e sousa: musicalidade, sinestesia, sugestao e o branco como obsessao objetivo da aula ao final da aula, o aluno explica em uma frase o que e o simbolismo (a poesia da sugestao: som, cor e cheiro no lugar da descricao direta; o misterio no lugar da clareza), identifica no poema pelo menos tres marcas simbolistas (a aliteracao e a musicalidade, a sinestesia, a obsessao pelo branco e pelo vago) e explica em uma frase por que \"antifona\" parece uma oracao — o que o vocabulario religioso faz no poema. em13lp51 em13lp48 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#10",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 10,
+    "title": "Leitura comparada: Parnasianismo × Simbolismo — dois poemas, dois mundos",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura comparada: parnasianismo × simbolismo — dois poemas, dois mundos leitura comparada — parnasianismo × simbolismo: \"profissao de fe\", de olavo bilac, e \"antifona\", de cruz e sousa, lado a lado objetivo da aula ao final da aula, o aluno compara os dois poemas em pelo menos tres aspectos (o que cada um faz com a palavra, o que cada um faz com a forma, o que cada um sugere sobre o mundo), identifica um ponto de contato entre os dois movimentos (a fuga do realismo e do sentimentalismo romantico) e um ponto de ruptura (a forma exata contra a sugestao vaga), e defende em duas frases qual dos dois poemas chega mais perto da sua experiencia de leitor — com um verso de prova. em13lp49 em13lp47 em13lp51"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#11",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 11,
+    "title": "Leitura: pré-Modernismo — Lima Barreto e o Brasil que o Modernismo herdou",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: pre-modernismo — lima barreto e o brasil que o modernismo herdou leitura e analise de romance pre-modernista — triste fim de policarpo quaresma (1915), de lima barreto: o patriota ridicularizado, a satira e a lingua simples contra o academicismo objetivo da aula ao final da aula, o aluno explica em uma frase o que e o pre-modernismo (o periodo de transicao entre o seculo xix e o modernismo: denuncia social, satira e lingua simples, sem um programa unico), identifica no trecho lido pelo menos tres marcas de lima barreto (a rotina obsessiva do major, a ironia do narrador, a lingua direta e coloquial) e explica em uma frase por que quaresma e um heroi ao contrario — o patriota que o brasil ridiculariza. em13lp47 em13lp51 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#12",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 12,
+    "title": "Leitura: editorial de jornal — a opinião que não assina nome",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: editorial de jornal — a opiniao que nao assina nome leitura e analise de editorial de jornal: a voz institucional, a tese do veiculo, a impessoalidade e a modalizacao objetivo da aula ao final da aula, o aluno explica em uma frase o que e um editorial (o texto em que o jornal expressa a sua posicao institucional sobre um fato, sem assinatura), identifica a tese do editorial lido e pelo menos dois argumentos que a sustentam, e aponta pelo menos duas marcas de impessoalidade ou de modalizacao que escondem o autor e suavizam ou reforcam a posicao do veiculo. em13lp44 em13lp37 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#13",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 13,
+    "title": "Leitura: resenha crítica — como o resenhista julga um livro",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: resenha critica — como o resenhista julga um livro leitura e analise de resenha critica: resumo, avaliacao e recomendacao — como o resenhista resume sem contar tudo e julga sem ser injusto objetivo da aula ao final da aula, o aluno explica em uma frase o que e uma resenha critica (o texto que resume uma obra e a avalia, com argumentos, para orientar o leitor), separa no texto lido o que e resumo do que e avaliacao, e identifica pelo menos dois argumentos do resenhista — um a favor e um contra a obra — com a prova de cada um. em13lp44 em13lp28 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#14",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 14,
+    "title": "Leitura: texto jurídico — ler a lei sem medo: o ECA",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: texto juridico — ler a lei sem medo: o eca leitura e analise de texto juridico — o estatuto da crianca e do adolescente (lei no 8.069/1990): artigos, incisos, deveres e direitos objetivo da aula ao final da aula, o aluno explica em uma frase como se le um texto juridico (artigo, inciso e paragrafo; verbo no presente com valor de obrigacao; sujeito de quem tem o dever e de quem tem o direito), identifica nos artigos lidos quem tem o dever e quem tem o direito em pelo menos dois casos, e traduz um artigo do eca para a linguagem do dia a dia sem perder o sentido — e diz o que se perdeu na traducao. em13lp25 em13lp01 em13lp02"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#15",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 15,
+    "title": "Leitura: infográfico — os dados contam uma história",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: infografico — os dados contam uma historia leitura e analise de infografico: titulo, dados, imagem e a historia que os numeros contam — como o desenho muda o sentido do dado objetivo da aula ao final da aula, o aluno explica em uma frase o que e um infografico (um texto multissemiotico que combina palavras, numeros e imagens para apresentar dados de forma rapida e visual), le os dados do infografico trabalhado e diz em uma frase qual e a historia que eles contam, e aponta pelo menos duas escolhas do autor do infografico (a escala, a cor, o titulo, o dado que ficou de fora) e o efeito de cada uma. em13lp44 em13lp12 em13lp30"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#16",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 16,
+    "title": "Leitura: charge — rir, entender e criticar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "leitura: charge — rir, entender e criticar leitura e analise de charge: humor, intertextualidade, exagero e critica — como um desenho de poucos tracos diz o que um editorial nao diz objetivo da aula ao final da aula, o aluno explica em uma frase o que e uma charge (um desenho humoristico de jornal que critica um fato atual por meio do exagero e da intertextualidade), identifica o fato que a charge comenta e pelo menos dois elementos do desenho que fazem a critica (o exagero do traco, o balao, a legenda, o simbolo), e explica em uma frase por que a charge faz rir — e o que o riso esconde de critica. em13lp12 em13lp03 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#17",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 17,
+    "title": "Análise linguística: período composto — coordenação e subordinação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: periodo composto — coordenacao e subordinacao analise linguistica — periodo composto por coordenacao e subordinacao: quem manda na frase e o efeito de cada ligacao objetivo da aula ao final da aula, o aluno explica em uma frase a diferenca entre coordenacao e subordinacao (na coordenacao, as oracoes tem o mesmo nivel; na subordinacao, uma depende da outra), classifica pelo menos quatro oracoes de frases de textos conhecidos — duas coordenadas e duas subordinadas — e explica em uma frase o efeito de sentido de trocar uma ligacao pela outra (o que muda quando o \"porque\" vira \"e\", ou quando o \"mas\" vira \"embora\"). em13lp08 em13lp02 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#18",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 18,
+    "title": "Análise linguística: regência e concordância — o verbo e o nome pedem companhia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: regencia e concordancia — o verbo e o nome pedem companhia analise linguistica — regencia verbal e nominal e concordancia verbal e nominal: o que o verbo e o nome pedem, e o efeito de obedecer ou desobedecer objetivo da aula ao final da aula, o aluno explica em uma frase o que e regencia (o verbo ou o nome pedindo uma preposicao ou um complemento) e o que e concordancia (o verbo e o nome combinando com o sujeito e com o nucleo em numero e pessoa), identifica em frases reais pelo menos dois casos de regencia e dois de concordancia — e diz o que cada um pede — e explica em uma frase o efeito de sentido de trocar a regencia de um verbo (o que muda quando \"assistir ao filme\" vira \"assistir o filme\", ou \"chegar em casa\" vira \"chegar a casa\"). em13lp08 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#19",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 19,
+    "title": "Análise linguística: colocação pronominal e pontuação — o lugar da palavra muda o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: colocacao pronominal e pontuacao — o lugar da palavra muda o sentido analise linguistica — colocacao pronominal (proclise, enclise e mesoclise) e pontuacao: a posicao do pronome e da virgula, e o efeito de cada escolha objetivo da aula ao final da aula, o aluno explica em uma frase o que e colocacao pronominal (a posicao do pronome obliquo atono — antes, depois ou no meio do verbo) e o que a virgula faz (separar, isolar e hierarquizar as partes da frase), identifica em pares de frases pelo menos dois casos de proclise e enclise e dois casos de virgula que muda o sentido, e explica em uma frase o efeito de cada escolha — o que muda no registro e no sentido. em13lp08 em13lp13 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#20",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 20,
+    "title": "Análise linguística: modalização — o \"talvez\" que muda tudo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: modalizacao — o \"talvez\" que muda tudo analise linguistica — modalizacao: verbos modais, adverbios, tempo e modo verbal, impessoalizacao — como o enunciador mostra (ou esconde) a sua posicao objetivo da aula ao final da aula, o aluno explica em uma frase o que e modalizacao (as marcas que mostram a posicao do enunciador diante do que ele diz: certeza, duvida, obrigacao, avaliacao), identifica em frases de textos conhecidos pelo menos tres tipos de modalizadores (um verbo modal, um adverbio, uma estrategia de impessoalizacao) e explica em uma frase o efeito de trocar um modalizador por outro (o que muda quando \"e preciso\" vira \"talvez seja preciso\", ou \"e certo\" vira \"parece certo\"). em13lp07 em13lp06 em13lp05"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#21",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 21,
+    "title": "Análise linguística: variação linguística — o português que muda de lugar para lugar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: variacao linguistica — o portugues que muda de lugar para lugar analise linguistica — variacao linguistica: os niveis (fonetico-fonologica, lexical, sintatica, semantica e estilistico-pragmatica) e as dimensoes (regional, social, historica, situacional) — e o combate ao preconceito linguistico objetivo da aula ao final da aula, o aluno explica em uma frase o que e variacao linguistica (a lingua muda conforme o lugar, o grupo, a epoca e a situacao — e muda no som, na palavra, na frase e no sentido), identifica em exemplos reais pelo menos tres tipos de variacao (uma regional, uma social e uma situacional) e explica em uma frase por que corrigir uma variedade como se fosse erro e preconceito linguistico — e quando a norma-padrao e exigida. em13lp17 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#22",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 22,
+    "title": "Análise linguística: figuras de linguagem — metáfora, ironia e companhia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "analise linguistica: figuras de linguagem — metafora, ironia e companhia analise linguistica — figuras de linguagem: metafora, comparacao, personificacao, hiperbole, ironia, sinestesia e antitese — como a palavra diz mais do que diz objetivo da aula ao final da aula, o aluno explica em uma frase o que e uma figura de linguagem (um desvio expressivo: a palavra usada fora do sentido literal para criar um efeito), identifica em versos e frases de textos ja lidos pelo menos cinco figuras diferentes (metafora, comparacao, personificacao, hiperbole, ironia, sinestesia, antitese), e explica em uma frase o efeito de cada uma — o que a figura faz o leitor sentir, ver ou entender que a palavra literal nao faria. em13lp06 em13lp03 em13lp48"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#23",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 23,
+    "title": "Artigo de opinião: escrever para convencer o leitor do jornal",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "artigo de opiniao: escrever para convencer o leitor do jornal artigo de opiniao — escrever para convencer o leitor: tese, argumento e voz propria num texto que circula de verdade objetivo da aula ao final da aula, o aluno escreve um artigo de opiniao curto (4 a 5 paragrafos) sobre um tema da escola ou da cidade, com tese assumida em primeira pessoa, pelo menos dois argumentos com fonte ou exemplo concreto, e um fecho que convoca o leitor a pensar ou a agir — e explica em uma frase o que muda entre a dissertacao e o artigo de opiniao. em13lp44 em13lp13 em13lp05 em13lp07"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#24",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 24,
+    "title": "Resenha crítica: avaliar um livro, um filme ou uma série por escrito",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "resenha critica: avaliar um livro, um filme ou uma serie por escrito resenha critica — avaliar um livro, um filme ou uma serie por escrito: resumir sem contar o final, julgar com criterio e recomendar com argumento objetivo da aula ao final da aula, o aluno escreve uma resenha critica curta (3 a 4 paragrafos) de um livro, filme ou serie que conhece, com resumo sem revelar o desfecho, pelo menos dois criterios de avaliacao explicitos (historia, personagens, linguagem, ritmo, tema) com exemplo de cada um, e uma recomendacao final com o publico indicado — e explica em uma frase a diferenca entre resumo e resenha. em13lp52 em13lp20 em13lp28 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#25",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 25,
+    "title": "Carta aberta: escrever para quem decide",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "carta aberta: escrever para quem decide carta aberta — escrever para quem decide: um problema da comunidade, um pedido com argumento e um destinatario nomeado objetivo da aula ao final da aula, o aluno escreve uma carta aberta curta (4 a 5 paragrafos) sobre um problema da escola ou da comunidade, com destinatario nomeado (cargo e instituicao), apresentacao do problema com um fato concreto, pelo menos dois argumentos e um pedido claro e viavel — e explica em uma frase a diferenca entre reclamar e reivindicar por escrito. em13lp26 em13lp25 em13lp13 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#26",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 26,
+    "title": "Abaixo-assinado: escrever para mobilizar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "abaixo-assinado: escrever para mobilizar abaixo-assinado — escrever para mobilizar: um pedido coletivo, uma lista de assinaturas e a forca do numero objetivo da aula ao final da aula, o aluno escreve o texto de um abaixo-assinado (cabecalho com o pedido, justificativa curta com dois argumentos e campo de assinaturas) sobre um problema da escola ou da comunidade, explica em uma frase por que o abaixo-assinado precisa de um pedido unico e claro, e simula a coleta de assinaturas com uma pergunta de apresentacao de 30 segundos. em13lp26 em13lp25 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#27",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 27,
+    "title": "Texto de divulgação científica: explicar ciência para quem não é da área",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "texto de divulgacao cientifica: explicar ciencia para quem nao e da area texto de divulgacao cientifica — explicar ciencia para quem nao e da area: traduzir sem simplificar demais objetivo da aula ao final da aula, o aluno escreve um texto curto de divulgacao cientifica (3 a 4 paragrafos) sobre um fenomeno do cotidiano, com pergunta de abertura, explicacao em linguagem simples sem termo tecnico sem explicacao, pelo menos uma analogia, e a fonte de onde tirou a informacao — e explica em uma frase a diferenca entre divulgar ciencia e dar opiniao sobre ciencia. em13lp33 em13lp30 em13lp31 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#28",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 28,
+    "title": "Roteiro de vídeo: escrever para a tela",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "roteiro de video: escrever para a tela roteiro de video — escrever para a tela: o videominuto, a cena, a fala e a imagem em duas colunas objetivo da aula ao final da aula, o aluno escreve o roteiro de um videominuto (60 segundos) sobre um tema da escola ou da comunidade, em duas colunas (imagem e audio/fala), com abertura que prende nos primeiros 5 segundos, desenvolvimento em no maximo 3 blocos e fecho com chamada — e explica em uma frase a diferenca entre escrever para ler e escrever para a tela. em13lp15 em13lp12 em13lp16"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#29",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 29,
+    "title": "Campanha de conscientização: criar cartaz, slogan e texto para mudar um comportamento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "campanha de conscientizacao: criar cartaz, slogan e texto para mudar um comportamento campanha de conscientizacao — criar cartaz, slogan e texto para mudar um comportamento: persuadir sem gritar objetivo da aula ao final da aula, o aluno cria uma campanha de conscientizacao em grupo (slogan, cartaz com texto curto e um spot de 30 segundos) sobre um comportamento da escola ou da comunidade, com publico definido, um argumento central e uma chamada para a acao — e explica em uma frase a diferenca entre informar e persuadir. em13lp43 em13lp42 em13lp26 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#30",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 30,
+    "title": "Dissertação com repertório: a prova que vem de fora do senso comum",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "dissertacao com repertorio: a prova que vem de fora do senso comum dissertacao com repertorio — a prova que vem de fora do senso comum: citacao, parafrase e repertorio sociocultural no texto argumentativo objetivo da aula ao final da aula, o aluno reescreve um paragrafo argumentativo inserindo um repertorio sociocultural pertinente (citacao curta marcada, parafrase ou referencia a fato historico, lei ou obra), distingue citacao de parafrase e de plagio, e explica em uma frase por que o repertorio precisa conversar com a tese — e nao so aparecer no texto. em13lp04 em13lp10 em13lp09 em13lp13"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#31",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 31,
+    "title": "Revisão e reescrita: o texto volta melhor",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "revisao e reescrita: o texto volta melhor revisao e reescrita — o texto volta melhor: a oficina de revisao por pares, com criterios, marcacoes e segunda versao objetivo da aula ao final da aula, o aluno revisa o artigo de opiniao de um colega com uma lista de checagem de 5 criterios (tese, argumento, repertorio, coesao, adequacao ao leitor), escreve 2 sugestoes concretas na margem, e reescreve o proprio artigo incorporando pelo menos 2 sugestoes recebidas — e explica em uma frase a diferenca entre corrigir e reescrever. em13lp13 em13lp02 em13lp06"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#32",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 32,
+    "title": "Júri simulado: acusar e defender com argumento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "juri simulado: acusar e defender com argumento juri simulado — acusar e defender com argumento: os papeis do tribunal, a prova e o veredito objetivo da aula ao final da aula, o aluno participa de um juri simulado assumindo um papel (acusacao, defesa, testemunha, juiz ou jurado), apresenta pelo menos dois argumentos com prova no seu papel, respeita o turno de fala e as regras do tribunal, e explica em uma frase a diferenca entre debater e julgar. em13lp14 em13lp24 em13lp05"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#33",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 33,
+    "title": "Seminário: apresentar um tema com clareza",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "seminario: apresentar um tema com clareza seminario — apresentar um tema com clareza: pesquisar, organizar e falar para quem esta ouvindo objetivo da aula ao final da aula, o aluno apresenta um seminario curto (5 minutos) em grupo sobre um tema pesquisado, com roteiro em 3 partes (pergunta, desenvolvimento, conclusao), slide de apoio com pouco texto e imagem, e responde a pelo menos uma pergunta da plateia — e explica em uma frase a diferenca entre ler o slide e apresentar o tema. em13lp33 em13lp34 em13lp14 em13lp29"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#34",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 34,
+    "title": "Entrevista: perguntar bem e responder bem",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "entrevista: perguntar bem e responder bem entrevista — perguntar bem e responder bem: a pergunta que abre, a escuta que aprofunda e a resposta que nao foge objetivo da aula ao final da aula, o aluno conduz uma entrevista curta (5 perguntas) com um colega ou convidado, com pergunta de abertura, perguntas de aprofundamento e pergunta de fecho, escuta sem interromper e anota as respostas — e, como entrevistado, responde sem fugir da pergunta, com exemplo concreto — e explica em uma frase a diferenca entre perguntar e interrogar. em13lp14 em13lp31 em13lp01"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#35",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 35,
+    "title": "Podcast: gravar um episódio em áudio",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "podcast: gravar um episodio em audio podcast — gravar um episodio em audio: o roteiro falado, a voz, o som e a escuta de quem nao ve objetivo da aula ao final da aula, o aluno grava (ou ensaia a gravacao de) um episodio curto de podcast (3 a 5 minutos) em grupo, com roteiro em 3 blocos (abertura, desenvolvimento, fecho), fala clara com variacao de ritmo e pausa, e pelo menos um recurso sonoro (vinheta, efeito ou musica de fundo) — e explica em uma frase a diferenca entre falar para a camera e falar para o ouvido. em13lp15 em13lp11 em13lp16 em13lp14"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#36",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 36,
+    "title": "Apresentação de projeto: o pitch",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "apresentacao de projeto: o pitch apresentacao de projeto — o pitch: vender uma ideia em 3 minutos, com problema, solucao e pedido objetivo da aula ao final da aula, o aluno apresenta um pitch de 3 minutos em grupo para um projeto da escola ou da comunidade, com problema em uma frase, solucao em uma frase, o que precisa (apoio, recurso, prazo) e o que muda se der certo — e explica em uma frase a diferenca entre apresentar um tema e vender uma ideia. em13lp14 em13lp34 em13lp33"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#37",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 37,
+    "title": "Mesa-redonda: conversar com papéis diferentes sobre o mesmo tema",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "mesa-redonda: conversar com papeis diferentes sobre o mesmo tema mesa-redonda — conversar com papeis diferentes sobre o mesmo tema: o mediador, os convidados e a pergunta que nao tem uma resposta so objetivo da aula ao final da aula, o aluno participa de uma mesa-redonda assumindo um papel (mediador ou convidado), apresenta a sua posicao sobre o tema em 2 minutos, responde a uma pergunta do mediador ou da plateia, e retoma a fala de outro convidado para concordar, complementar ou discordar com respeito — e explica em uma frase a diferenca entre mesa-redonda e debate. em13lp33 em13lp14 em13lp24"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#38",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 38,
+    "title": "Discurso: falar em público para convencer e emocionar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "discurso: falar em publico para convencer e emocionar discurso — falar em publico para convencer e emocionar: a abertura, a historia e o fecho que fica objetivo da aula ao final da aula, o aluno escreve e apresenta um discurso curto (2 a 3 minutos) para uma ocasiao da escola (formatura, homenagem, abertura de evento), com abertura que prende, uma historia ou exemplo concreto, uma ideia central e um fecho memoravel — e explica em uma frase a diferenca entre argumentar e emocionar. em13lp14 em13lp06 em13lp07"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#39",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 39,
+    "title": "Slam: a palavra falada no palco",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "slam: a palavra falada no palco slam — a palavra falada no palco: o poema dito em voz alta, com corpo, ritmo e plateia objetivo da aula ao final da aula, o aluno escreve e apresenta um poema curto para slam (1 a 2 minutos) sobre um tema da sua vida ou da comunidade, com ritmo marcado, repeticao e imagem concreta, apresenta em pe, olhando para a plateia, e escuta os poemas dos colegas sem interromper — e explica em uma frase a diferenca entre ler um poema e dizer um poema. em13lp14 em13lp53 em13lp19"
+  },
+  {
+    "id": "2a-serie-lingua-portuguesa#40",
+    "vol": "2a-serie-lingua-portuguesa",
+    "n": 40,
+    "title": "Mostra de textos e vozes: apresentar o portfólio da turma",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "mostra de textos e vozes: apresentar o portfolio da turma mostra de textos e vozes — apresentar o portfolio da turma: o melhor texto, a melhor voz e o que o ano ensinou objetivo da aula ao final da aula, o aluno apresenta o seu portfolio — o melhor texto escrito (segunda versao) e a melhor apresentacao oral do ano — em 3 minutos, explica em uma frase por que escolheu cada um e o que aprendeu com ele, e avalia o portfolio de um colega com 1 elogio e 1 sugestao — e explica em uma frase o que e um portfolio. em13lp13 em13lp14 em13lp20"
+  },
+  {
     "id": "2a-serie-matematica#1",
     "vol": "2a-serie-matematica",
     "n": 1,
@@ -1699,6 +2749,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "2ª série",
     "level": "em",
     "text": "analise combinatoria: quantas senhas cabem no mundo? analise combinatoria — principio multiplicativo e aditivo, permutacao, arranjo e combinacao, com diagrama de arvore, aplicados a senhas, times e sorteios objetivo da aula ao final da aula, o aluno usa o principio multiplicativo para contar possibilidades, decide quando a ordem importa (arranjo e permutacao) e quando nao importa (combinacao), usa o diagrama de arvore para organizar a contagem, e aplica a contagem a uma situacao real — senha, time ou sorteio — justificando a escolha do metodo. em13mat310"
+  },
+  {
+    "id": "2a-serie-matematica#6",
+    "vol": "2a-serie-matematica",
+    "n": 6,
+    "title": "Determinante: o número que diz se o sistema tem solução",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "determinante: o numero que diz se o sistema tem solucao determinante de matrizes 2×2 e 3×3 (regra de sarrus), regra de cramer e o que o determinante zero revela sobre o sistema: solucao unica, infinitas solucoes ou nenhuma solucao objetivo da aula ao final da aula, o aluno calcula o determinante de matrizes 2×2 e 3×3 pela regra de sarrus, resolve sistemas 2×2 pela regra de cramer, e interpreta o determinante zero: se det = 0, o sistema nao tem solucao unica — e explica, com o grafico das retas, por que isso acontece. em13mat301"
+  },
+  {
+    "id": "2a-serie-matematica#7",
+    "vol": "2a-serie-matematica",
+    "n": 7,
+    "title": "Sistemas 3×3: escalonar até o fim",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "sistemas 3×3: escalonar ate o fim sistemas lineares 3×3 — resolucao por escalonamento completo, classificacao em sistema possivel e determinado (spd), possivel e indeterminado (spi) e impossivel (si), com aplicacao a precos de ingressos objetivo da aula ao final da aula, o aluno resolve sistemas lineares 3×3 por escalonamento ate chegar a uma incognita so, classifica o sistema em spd, spi ou si, e monta um sistema 3×3 a partir de uma situacao real com tres precos, resolvendo-o e conferindo a resposta nas tres equacoes. em13mat301"
+  },
+  {
+    "id": "2a-serie-matematica#8",
+    "vol": "2a-serie-matematica",
+    "n": 8,
+    "title": "Matriz inversa: desfazer a conta",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "matriz inversa: desfazer a conta matriz inversa 2×2 — calculo pela formula com o determinante, verificacao por a · a−1 = i, e resolucao de sistemas lineares com a matriz inversa objetivo da aula ao final da aula, o aluno calcula a matriz inversa 2×2 pela formula com o determinante, verifica que a · a−1 = i, usa a inversa para resolver um sistema linear 2×2, e explica por que uma matriz com determinante zero nao tem inversa. em13mat301"
+  },
+  {
+    "id": "2a-serie-matematica#9",
+    "vol": "2a-serie-matematica",
+    "n": 9,
+    "title": "Permutação com repetição: anagramas de verdade",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "permutacao com repeticao: anagramas de verdade permutacao com repeticao — contar anagramas quando as letras se repetem, dividindo o fatorial total pelos fatoriais das repeticoes objetivo da aula ao final da aula, o aluno conta os anagramas de uma palavra com letras repetidas usando a formula n! / (a! · b! · ...), explica por que e preciso dividir — as trocas entre letras iguais nao criam palavra nova — e aplica a contagem a palavras, senhas e placas com elementos repetidos. em13mat310"
+  },
+  {
+    "id": "2a-serie-matematica#10",
+    "vol": "2a-serie-matematica",
+    "n": 10,
+    "title": "Contar quando pode repetir: arranjo e combinação com repetição",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "contar quando pode repetir: arranjo e combinacao com repeticao arranjo com repeticao (n^k) e combinacao com repeticao (c(n + k − 1, k)) — quando cada escolha pode ser reutilizada, com e sem ordem objetivo da aula ao final da aula, o aluno conta possibilidades com repeticao permitida usando n^k quando a ordem importa (arranjo com repeticao) e c(n + k − 1, k) quando a ordem nao importa (combinacao com repeticao), decide qual dos dois usar numa situacao real, e explica a diferenca com um exemplo. em13mat310"
+  },
+  {
+    "id": "2a-serie-matematica#11",
+    "vol": "2a-serie-matematica",
+    "n": 11,
+    "title": "Binômio de Newton: o triângulo de Pascal",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "binomio de newton: o triangulo de pascal binomio de newton — expansao de (a + b)^n com os coeficientes binomiais, triangulo de pascal e termo geral, com aplicacoes a produtos notaveis e contagem objetivo da aula ao final da aula, o aluno expande (a + b)^n usando o triangulo de pascal ou os coeficientes binomiais c(n, k), encontra um termo qualquer da expansao com o termo geral, e explica por que os coeficientes sao combinacoes — cada termo conta quantas vezes cada letra aparece. em13mat310"
+  },
+  {
+    "id": "2a-serie-matematica#12",
+    "vol": "2a-serie-matematica",
+    "n": 12,
+    "title": "Probabilidade condicional: saber muda a chance",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "probabilidade condicional: saber muda a chance probabilidade condicional — p(a|b) = p(a ∩ b) / p(b), com tabela de dupla entrada, e a ideia de que saber o que ja aconteceu muda o universo dos casos possiveis objetivo da aula ao final da aula, o aluno calcula probabilidades condicionais com a formula p(a|b) = p(a ∩ b) / p(b), le uma tabela de dupla entrada para restringir o universo, e explica por que a probabilidade muda quando se sabe que b aconteceu — e por que p(a|b) nao e o mesmo que p(b|a). em13mat311 em13mat312"
+  },
+  {
+    "id": "2a-serie-matematica#13",
+    "vol": "2a-serie-matematica",
+    "n": 13,
+    "title": "Eventos independentes e dependentes: multiplicar ou não",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "eventos independentes e dependentes: multiplicar ou nao eventos independentes e dependentes — o teste p(a|b) = p(a), a regra do produto p(a ∩ b) = p(a) · p(b) para eventos independentes, e o erro de multiplicar quando nao se pode objetivo da aula ao final da aula, o aluno testa se dois eventos sao independentes comparando p(a|b) com p(a), aplica a regra do produto p(a ∩ b) = p(a) · p(b) quando os eventos sao independentes, e identifica situacoes dependentes — sem reposicao, sorteio de pessoas, cartas sem devolver — em que a multiplicacao direta esta errada. em13mat312 em13mat311"
+  },
+  {
+    "id": "2a-serie-matematica#14",
+    "vol": "2a-serie-matematica",
+    "n": 14,
+    "title": "Distribuição binomial: quantos acertos em n tentativas",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "distribuicao binomial: quantos acertos em n tentativas distribuicao binomial (introdutoria) — p(x = k) = c(n, k) · p^k · (1 − p)^(n−k), para n tentativas independentes com dois resultados possiveis: sucesso ou fracasso objetivo da aula ao final da aula, o aluno calcula a probabilidade de exatamente k sucessos em n tentativas independentes com a formula binomial, identifica as tres condicoes da binomial — tentativas independentes, dois resultados, mesma probabilidade p — e aplica a formula a provas de multipla escolha, moedas e lances livres. em13mat312 em13mat310"
+  },
+  {
+    "id": "2a-serie-matematica#15",
+    "vol": "2a-serie-matematica",
+    "n": 15,
+    "title": "Função exponencial: crescer multiplicando",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "funcao exponencial: crescer multiplicando funcao exponencial f(x) = a · b^x — crescimento e decaimento, com aplicacoes a bacterias, desvalorizacao de carro, meia-vida e juros compostos objetivo da aula ao final da aula, o aluno identifica uma funcao exponencial pela forma f(x) = a · b^x, decide se ela e crescente (b > 1) ou decrescente (0 < b < 1), esboca o grafico marcando o valor inicial e o comportamento, e modela um fenomeno de crescimento ou decaimento com a funcao, calculando valores em instantes dados. em13mat304 em13mat403"
+  },
+  {
+    "id": "2a-serie-matematica#16",
+    "vol": "2a-serie-matematica",
+    "n": 16,
+    "title": "Função logarítmica: desfazer a exponencial",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "funcao logaritmica: desfazer a exponencial funcao logaritmica — definicao de logaritmo como inverso da exponencial, propriedades basicas, e aplicacoes a ph, escala richter e tempo de crescimento objetivo da aula ao final da aula, o aluno calcula logaritmos simples pela definicao (log_b(x) e o expoente que faz b virar x), usa o logaritmo para resolver equacoes exponenciais do tipo b^x = n, e aplica o logaritmo a contextos reais — ph, escala richter e tempo de crescimento — explicando por que a escala logaritmica comprime numeros muito grandes. em13mat305 em13mat403"
+  },
+  {
+    "id": "2a-serie-matematica#17",
+    "vol": "2a-serie-matematica",
+    "n": 17,
+    "title": "Função composta e inversa: função dentro de função",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "funcao composta e inversa: funcao dentro de funcao funcao composta (f ∘ g) e funcao inversa (f−1) — compor funcoes em cadeia, inverter o processo, e aplicar a conversao de temperaturas e ao desconto com imposto objetivo da aula ao final da aula, o aluno calcula funcoes compostas (f ∘ g)(x) e (g ∘ f)(x), explica por que a ordem da composicao muda o resultado, encontra a funcao inversa de funcoes afins simples trocando x por y e isolando, e verifica que f(f−1(x)) = x. em13mat403"
+  },
+  {
+    "id": "2a-serie-matematica#18",
+    "vol": "2a-serie-matematica",
+    "n": 18,
+    "title": "PG e função exponencial: o juro é uma PG",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "pg e funcao exponencial: o juro e uma pg progressao geometrica associada a funcao exponencial de dominio discreto — termo geral, soma dos n primeiros termos, e o montante de juros compostos como pg de razao (1 + i), com depositos mensais objetivo da aula ao final da aula, o aluno associa uma pg a uma funcao exponencial de dominio discreto, calcula o termo geral e a soma dos n primeiros termos de uma pg, modela o montante de juros compostos como pg de razao (1 + i), e calcula o valor acumulado de depositos mensais iguais com a soma da pg. em13mat508 em13mat304"
+  },
+  {
+    "id": "2a-serie-matematica#19",
+    "vol": "2a-serie-matematica",
+    "n": 19,
+    "title": "Juros compostos: o dinheiro que cresce sozinho",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "juros compostos: o dinheiro que cresce sozinho juros compostos — montante m = c · (1 + i)^t, juros do periodo, capital inicial e tempo, com aplicacoes a poupanca, emprestimo e cartao de credito objetivo da aula ao final da aula, o aluno calcula o montante de juros compostos com m = c · (1 + i)^t, separa o montante em capital e juros, encontra o tempo necessario para atingir um montante com o logaritmo, e compara propostas de emprestimo e de investimento com a conta — decidindo qual vale mais a pena. em13mat304 em13mat203"
+  },
+  {
+    "id": "2a-serie-matematica#20",
+    "vol": "2a-serie-matematica",
+    "n": 20,
+    "title": "Juros simples × compostos: quem ganha no tempo",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "juros simples × compostos: quem ganha no tempo comparacao entre juros simples e juros compostos — crescimento linear e exponencial, com grafico, tabela e planilha, e a decisao de qual regime vale a pena para investir e para tomar emprestado objetivo da aula ao final da aula, o aluno compara juros simples e compostos numa tabela e num grafico, identificando o crescimento linear de um e o exponencial do outro, explica por que os dois coincidem no primeiro periodo e se separam depois, e decide, com a conta, qual regime vale a pena para investir e qual custa mais caro para tomar emprestado. em13mat303 em13mat203"
+  },
+  {
+    "id": "2a-serie-matematica#21",
+    "vol": "2a-serie-matematica",
+    "n": 21,
+    "title": "Taxas: nominal, efetiva e equivalente",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "taxas: nominal, efetiva e equivalente taxas de juros — taxa proporcional (juros simples), taxa equivalente (juros compostos), taxa nominal e taxa efetiva, com conversao entre periodos e leitura critica de anuncios de credito objetivo da aula ao final da aula, o aluno converte taxas entre periodos com a formula da equivalencia (1 + i_maior) = (1 + i_menor)^n, distingue taxa proporcional de taxa equivalente, distingue taxa nominal de taxa efetiva, e calcula a taxa efetiva anual de um anuncio, decidindo se a proposta e boa ou ruim. em13mat203 em13mat304"
+  },
+  {
+    "id": "2a-serie-matematica#22",
+    "vol": "2a-serie-matematica",
+    "n": 22,
+    "title": "Financiamento: prestação, amortização e o preço real",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "financiamento: prestacao, amortizacao e o preco real financiamento — prestacao fixa (tabela price), amortizacao constante (sac), comparacao entre os dois sistemas e o calculo do preco real de um bem parcelado objetivo da aula ao final da aula, o aluno calcula a prestacao fixa de um financiamento pela formula da tabela price, monta a tabela de amortizacao do sac, compara os dois sistemas em total de juros e valor das prestacoes, e calcula o preco real de um bem parcelado, decidindo entre pagar a vista e parcelar. em13mat203 em13mat304"
+  },
+  {
+    "id": "2a-serie-matematica#23",
+    "vol": "2a-serie-matematica",
+    "n": 23,
+    "title": "Prismas: quanto cabe no armário",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "prismas: quanto cabe no armario prismas — volume e area total de prismas retos (paralelepipedo, prisma triangular, prisma hexagonal), com comparacao entre o que o volume promete e o que o empilhamento permite objetivo da aula ao final da aula, o aluno calcula o volume e a area total de prismas retos (paralelepipedo, prisma triangular e prisma hexagonal), decide quantos objetos cabem num recipiente comparando o volume com o empilhamento real, e explica por que a area total — e nao o volume — decide o gasto de material de uma embalagem. em13mat309 em13mat504"
+  },
+  {
+    "id": "2a-serie-matematica#24",
+    "vol": "2a-serie-matematica",
+    "n": 24,
+    "title": "Pirâmides: o telhado e a ponta",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "piramides: o telhado e a ponta piramides — altura, apotema, area lateral, area total e volume da piramide de base quadrada e do tetraedro, com a relacao de 1/3 com o prisma de mesma base e altura, aplicada a telhados e coberturas objetivo da aula ao final da aula, o aluno calcula a altura, o apotema, a area lateral, a area total e o volume de piramides de base quadrada, usa o teorema de pitagoras para encontrar o apotema a partir da altura, e explica por que o volume da piramide e um terco do volume do prisma de mesma base e altura. em13mat309 em13mat504"
+  },
+  {
+    "id": "2a-serie-matematica#25",
+    "vol": "2a-serie-matematica",
+    "n": 25,
+    "title": "Cilindros e cones: a lata e o funil",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "cilindros e cones: a lata e o funil cilindros e cones — raio, geratriz, area lateral, area total e volume, com a relacao de 1/3 entre cone e cilindro de mesma base e altura, aplicada a latas, copos, funis e reservatorios objetivo da aula ao final da aula, o aluno calcula area lateral, area total e volume de cilindros e de cones, encontra a geratriz do cone com pitagoras, e compara cilindro e cone de mesma base e altura, explicando a razao 1/3 entre os volumes. em13mat309 em13mat504"
+  },
+  {
+    "id": "2a-serie-matematica#26",
+    "vol": "2a-serie-matematica",
+    "n": 26,
+    "title": "Esferas: a bola, o tanque e a densidade",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "esferas: a bola, o tanque e a densidade esferas — volume e area da superficie esferica, com densidade (massa ÷ volume) para decidir o que flutua e o que afunda, aplicada a bolas, tanques esfericos e embalagens objetivo da aula ao final da aula, o aluno calcula o volume e a area da superficie de esferas, usa a densidade (massa ÷ volume) para comparar objetos do mesmo tamanho e prever se flutuam ou afundam, e explica por que a esfera e o solido de menor area para o mesmo volume. em13mat309 em13mat314"
+  },
+  {
+    "id": "2a-serie-matematica#27",
+    "vol": "2a-serie-matematica",
+    "n": 27,
+    "title": "Troncos: quando o sólido é cortado",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "troncos: quando o solido e cortado troncos de piramide e de cone — volume por diferenca entre o solido inteiro e a parte cortada, com semelhanca para encontrar a altura do solido completo, aplicado a baldes, copos e vasos objetivo da aula ao final da aula, o aluno calcula o volume de troncos de piramide e de cone pela diferenca entre o solido completo e a parte cortada, usa a semelhanca para encontrar a altura do solido completo a partir das medidas do tronco, e explica por que o tronco nao segue a formula do solido inteiro. em13mat309 em13mat308"
+  },
+  {
+    "id": "2a-serie-matematica#28",
+    "vol": "2a-serie-matematica",
+    "n": 28,
+    "title": "Sólidos compostos e o princípio de Cavalieri",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "solidos compostos e o principio de cavalieri solidos compostos — volume e area de objetos formados por dois ou mais solidos (silo, tanque, casa), e o principio de cavalieri para explicar por que piramide e cone tem volume igual a um terco do prisma e do cilindro objetivo da aula ao final da aula, o aluno calcula o volume e a area de solidos compostos somando (ou subtraindo) os volumes e as areas das partes, identifica a interface entre as partes para nao contar area interna duas vezes, e explica o principio de cavalieri e usa-o para justificar o volume da piramide e do cone. em13mat504 em13mat309"
+  },
+  {
+    "id": "2a-serie-matematica#29",
+    "vol": "2a-serie-matematica",
+    "n": 29,
+    "title": "Lei dos senos e dos cossenos: medir sem chegar perto",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "lei dos senos e dos cossenos: medir sem chegar perto lei dos senos e lei dos cossenos — medir distancias inacessiveis e resolver triangulos quaisquer, com a area do triangulo por dois lados e o angulo entre eles, aplicada a rios, torres e navegacao objetivo da aula ao final da aula, o aluno aplica a lei dos cossenos para encontrar um lado conhecendo dois lados e o angulo entre eles, aplica a lei dos senos para encontrar lados e angulos conhecendo um par lado-angulo, e calcula a area de um triangulo por dois lados e o angulo entre eles. em13mat308"
+  },
+  {
+    "id": "2a-serie-matematica#30",
+    "vol": "2a-serie-matematica",
+    "n": 30,
+    "title": "Equações trigonométricas: quando o seno volta",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "equacoes trigonometricas: quando o seno volta equacoes trigonometricas — resolver sen x = a, cos x = a e tg x = a no intervalo [0, 2π], com as duas solucoes de cada equacao e o uso do ciclo trigonometrico, aplicada a mare e ao som objetivo da aula ao final da aula, o aluno resolve equacoes do tipo sen x = a, cos x = a e tg x = a no intervalo [0, 2π], encontra as duas solucoes de cada equacao usando o ciclo trigonometrico, e aplica a resolucao a um fenomeno periodico — a que horas a mare atinge uma certa altura. em13mat306"
+  },
+  {
+    "id": "2a-serie-matematica#31",
+    "vol": "2a-serie-matematica",
+    "n": 31,
+    "title": "A função tangente e o gráfico das três funções",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "a funcao tangente e o grafico das tres funcoes funcao tangente — periodo π, assintotas, imagem real, e a comparacao dos graficos de seno, cosseno e tangente (periodo, imagem, zeros e maximos), aplicada a inclinacao de rampas e telhados objetivo da aula ao final da aula, o aluno esboca o grafico da funcao tangente identificando periodo π, assintotas e zeros, compara os graficos de seno, cosseno e tangente (periodo, imagem, zeros e maximos), e usa a tangente para calcular a inclinacao de rampas e telhados."
+  },
+  {
+    "id": "2a-serie-matematica#32",
+    "vol": "2a-serie-matematica",
+    "n": 32,
+    "title": "Funções trigonométricas deslocadas: esticar, comprimir e deslocar a onda",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "funcoes trigonometricas deslocadas: esticar, comprimir e deslocar a onda transformacoes das funcoes seno e cosseno — amplitude, periodo, deslocamento de fase e deslocamento vertical em f(x) = a·sen(bx + c) + d, aplicada a mare, ao som e a roda-gigante objetivo da aula ao final da aula, o aluno identifica amplitude, periodo, deslocamento de fase e deslocamento vertical em funcoes do tipo f(x) = a·sen(bx + c) + d, esboca o grafico da funcao transformada, e modela um fenomeno periodico real com os quatro parametros, lendo no grafico o valor maximo, o minimo e o periodo. em13mat306"
+  },
+  {
+    "id": "2a-serie-matematica#33",
+    "vol": "2a-serie-matematica",
+    "n": 33,
+    "title": "Distância entre dois pontos: o mapa vira conta",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "distancia entre dois pontos: o mapa vira conta geometria analitica introdutoria — distancia entre dois pontos no plano cartesiano, com o teorema de pitagoras no plano, aplicada a mapas, perimetros de figuras e verificacao de triangulos retangulos objetivo da aula ao final da aula, o aluno calcula a distancia entre dois pontos no plano cartesiano usando a formula da distancia, usa a distancia para calcular o perimetro de figuras desenhadas no plano, e verifica se um triangulo e retangulo comparando os quadrados dos lados."
+  },
+  {
+    "id": "2a-serie-matematica#34",
+    "vol": "2a-serie-matematica",
+    "n": 34,
+    "title": "Ponto médio e baricentro: o meio do caminho",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "ponto medio e baricentro: o meio do caminho ponto medio de um segmento e baricentro de um triangulo — a media das coordenadas, com a mediana e o centro de massa, aplicada ao ponto de encontro e ao equilibrio de figuras objetivo da aula ao final da aula, o aluno calcula o ponto medio de um segmento como a media das coordenadas dos extremos, calcula o baricentro de um triangulo como a media das coordenadas dos tres vertices, e usa o ponto medio para encontrar o ponto de encontro equidistante e a mediana de um triangulo."
+  },
+  {
+    "id": "2a-serie-matematica#35",
+    "vol": "2a-serie-matematica",
+    "n": 35,
+    "title": "A reta no plano: inclinação e equação",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "a reta no plano: inclinacao e equacao a reta no plano cartesiano — coeficiente angular, equacao reduzida y = mx + n, reta por dois pontos, retas paralelas e perpendiculares, aplicada a tarifas, contas e trajetos objetivo da aula ao final da aula, o aluno calcula o coeficiente angular de uma reta por dois pontos, escreve a equacao reduzida y = mx + n, identifica retas paralelas (mesmo coeficiente angular) e perpendiculares (coeficientes inversos e opostos), e usa a equacao da reta para modelar tarifas e trajetos. em13mat401 em13mat302"
+  },
+  {
+    "id": "2a-serie-matematica#36",
+    "vol": "2a-serie-matematica",
+    "n": 36,
+    "title": "Área no plano cartesiano: o terreno desenhado",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "area no plano cartesiano: o terreno desenhado area de figuras no plano cartesiano — area do triangulo e do poligono pelas coordenadas dos vertices (metodo do determinante e do cadarco), com a distancia ponto-reta, aplicada a terrenos e lotes objetivo da aula ao final da aula, o aluno calcula a area de triangulos e de poligonos no plano cartesiano usando as coordenadas dos vertices, aplica o metodo do determinante (ou do cadarco) sem trocar a ordem dos vertices, e usa a area para calcular o valor de um terreno. em13mat307"
+  },
+  {
+    "id": "2a-serie-matematica#37",
+    "vol": "2a-serie-matematica",
+    "n": 37,
+    "title": "Distribuição de frequências: a tabela que conta",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "distribuicao de frequencias: a tabela que conta distribuicao de frequencias — frequencia absoluta, relativa e acumulada, classes e intervalos, tabela de frequencias e histograma, aplicada a tempos de deslocamento, meios de transporte e alturas da turma objetivo da aula ao final da aula, o aluno organiza dados em uma tabela de frequencias (absoluta, relativa e acumulada), agrupa dados numericos em classes, constroi e interpreta um histograma, e planeja uma pesquisa amostral simples com a turma, coletando e organizando os dados. em13mat406 em13mat202"
+  },
+  {
+    "id": "2a-serie-matematica#38",
+    "vol": "2a-serie-matematica",
+    "n": 38,
+    "title": "Medidas de tendência central e de dispersão: a média não conta tudo",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "medidas de tendencia central e de dispersao: a media nao conta tudo medidas de tendencia central (media, mediana, moda) e de dispersao (amplitude, variancia e desvio padrao) — com a comparacao de dois conjuntos com a mesma media e dispersoes diferentes, aplicada a notas, salarios e tempos objetivo da aula ao final da aula, o aluno calcula media, mediana e moda de um conjunto de dados, calcula amplitude, variancia e desvio padrao, e compara dois conjuntos com a mesma media e dispersoes diferentes, explicando por que a media sozinha nao descreve os dados. em13mat316 em13mat202"
+  },
+  {
+    "id": "2a-serie-matematica#39",
+    "vol": "2a-serie-matematica",
+    "n": 39,
+    "title": "Ler gráficos e pesquisas: o que o gráfico esconde",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "ler graficos e pesquisas: o que o grafico esconde leitura critica de graficos e pesquisas — escalas, amostras, margem de erro, correlacao e causalidade, e a relacao entre duas variaveis numericas com a reta de tendencia, aplicada a noticias, eleicoes e redes sociais objetivo da aula ao final da aula, o aluno identifica inadequacoes em graficos e pesquisas (escala cortada, amostra pequena ou enviesada, margem de erro), compara conjuntos de dados por diferentes diagramas e graficos (histograma, box-plot, ramos e folhas), e investiga a relacao entre duas variaveis numericas, descrevendo-a com uma reta de tendencia quando apropriado. em13mat102 em13mat407 em13mat510"
+  },
+  {
+    "id": "2a-serie-matematica#40",
+    "vol": "2a-serie-matematica",
+    "n": 40,
+    "title": "Probabilidade geométrica e simulação: quando o acaso vira área",
+    "subject": "Matemática",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "probabilidade geometrica e simulacao: quando o acaso vira area probabilidade geometrica e simulacao — probabilidade como razao entre areas (e comprimentos), experimentos com dados e moedas, frequencia relativa e a lei dos grandes numeros, aplicada a alvos, onibus e sorteios objetivo da aula ao final da aula, o aluno calcula probabilidades geometricas como a razao entre areas (ou comprimentos), realiza experimentos de simulacao com dados e moedas, compara a frequencia relativa observada com a probabilidade teorica, e explica a lei dos grandes numeros: quanto mais repeticoes, mais a frequencia se aproxima da probabilidade. em13mat511 em13mat311"
   },
   {
     "id": "2a-serie-projeto-de-vida#1",
@@ -2851,6 +4251,356 @@ PACK_DATA.searchIndex = [
     "text": "simulado de redacao enem: 1 hora, 1 tema, 1 texto simulado de redacao enem — 1 hora, 1 tema, 1 texto: escrever sob pressao, com metodo objetivo da aula ao final da aula, o aluno escreve uma redacao dissertativa-argumentativa completa (4 paragrafos, 20 a 30 linhas) sobre um tema inedito, em tempo marcado, seguindo o metodo do lote — esqueleto antes do texto, repertorio com fonte, proposta de intervencao completa — e avalia a propria redacao com a grade das 5 competencias, marcando o que treinar ate o enem. em13lp13 em13lp02 em13lp27"
   },
   {
+    "id": "3a-serie-lingua-portuguesa#6",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 6,
+    "title": "Notícia: ler além da manchete — análise da notícia e do lead",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "noticia: ler alem da manchete — analise da noticia e do lead leitura e analise de noticia — manchete, lead e corpo: o que a noticia conta, o que ela escolhe contar e o que ela deixa de fora objetivo da aula ao final da aula, o aluno identifica a estrutura da noticia (manchete, lead e corpo) num texto real, distingue fato de opiniao dentro da noticia, compara a manchete com o lead e aponta pelo menos uma escolha do autor — um verbo, um dado, uma ausencia — que muda o sentido do que foi noticiado. em13lp01 em13lp35 em13lp37"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#7",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 7,
+    "title": "Editorial e artigo de opinião: análise do posicionamento do jornal",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "editorial e artigo de opiniao: analise do posicionamento do jornal leitura e analise de editorial e artigo de opiniao — tese, argumentos e a voz de quem assina: como o jornal toma partido sem dizer que tomou objetivo da aula ao final da aula, o aluno identifica a tese de um editorial e de um artigo de opiniao, distingue os tipos de argumento usados (autoridade, dado, exemplo, comparacao), aponta pelo menos um recurso linguistico que revela o posicionamento do autor — um adjetivo, um verbo modal, uma ironia — e compara o posicionamento dos dois textos sobre o mesmo tema. em13lp05 em13lp37 em13lp01"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#8",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 8,
+    "title": "Charge: leitura e análise do humor que argumenta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "charge: leitura e analise do humor que argumenta leitura e analise de charge — imagem, palavra e contexto: como o humor condensa uma opiniao inteira num quadro so objetivo da aula ao final da aula, o aluno descreve os elementos visuais de uma charge (personagens, cenario, simbolos), explica a relacao entre imagem e palavra nela, identifica a critica que a charge faz e o seu alvo, e relaciona a charge ao contexto — o fato ou o debate que ela comenta — em duas frases. em13lp12 em13lp06 em13lp01"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#9",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 9,
+    "title": "Infográfico: leitura e análise de dados antes de opinar",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "infografico: leitura e analise de dados antes de opinar leitura e analise de infografico e grafico — titulo, fonte, escala e recorte: o que o dado mostra, o que ele esconde e o que da para concluir objetivo da aula ao final da aula, o aluno identifica os elementos de um infografico (titulo, fonte, periodo, escala), compara dois graficos sobre o mesmo tema e aponta uma diferenca de recorte ou de escala, e formula uma conclusao sustentada pelos dados — distinguindo o que o dado prova do que ele apenas sugere. em13lp30 em13lp31 em13lp01"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#10",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 10,
+    "title": "Modernismo 2ª geração: leitura de Graciliano Ramos e o sertão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "modernismo 2a geracao: leitura de graciliano ramos e o sertao leitura e analise da prosa regionalista da 2a geracao modernista — graciliano ramos, vidas secas (1938): a seca, a linguagem enxuta e o brasil do interior objetivo da aula ao final da aula, o aluno explica em uma frase o que muda da 1a para a 2a geracao modernista, identifica as marcas da prosa de graciliano ramos num trecho de vidas secas (frases curtas, linguagem enxuta, discurso indireto livre, seca como personagem), e relaciona o romance ao brasil de hoje — escrevendo duas frases sobre o que a seca de 1938 diz sobre a desigualdade atual. em13lp47 em13lp51 em13lp45"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#11",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 11,
+    "title": "Modernismo 3ª geração: leitura e análise de João Cabral e Clarice Lispector",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "modernismo 3a geracao: leitura e analise de joao cabral e clarice lispector leitura e analise da 3a geracao modernista — joao cabral de melo neto e clarice lispector: a poesia que pesa cada palavra e a prosa que olha para dentro objetivo da aula ao final da aula, o aluno explica em uma frase o que muda da 2a para a 3a geracao modernista, identifica as marcas da poesia de joao cabral (palavra exata, imagem construida, ausencia de sentimentalismo) e da prosa de clarice lispector (introspeccao, epifania, fluxo de consciencia) em dois textos curtos, e compara os dois autores em duas frases — o que eles tem em comum e no que se opoem. em13lp51 em13lp48 em13lp49"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#12",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 12,
+    "title": "Literatura contemporânea: leitura de Conceição Evaristo e a escrevivência",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "literatura contemporanea: leitura de conceicao evaristo e a escrevivencia leitura e analise da literatura contemporanea — conceicao evaristo e a escrevivencia: a memoria, o corpo e a voz de quem escreve a propria historia objetivo da aula ao final da aula, o aluno explica em uma frase o que e escrevivencia, identifica as marcas da escrita de conceicao evaristo num texto curto (memoria, corpo, oralidade, ancestralidade), e relaciona a literatura contemporanea a sua propria vida — escrevendo duas frases sobre uma memoria sua que viraria literatura. em13lp48 em13lp51 em13lp50"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#13",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 13,
+    "title": "Poesia concreta: leitura e análise do poema como objeto visual",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "poesia concreta: leitura e analise do poema como objeto visual leitura e analise de poesia concreta — o poema como objeto visual: espaco, forma e palavra trabalhando juntos objetivo da aula ao final da aula, o aluno explica em uma frase o que e poesia concreta, descreve como o espaco, a forma e a repeticao constroem o sentido em dois poemas visuais, e relaciona a poesia concreta a cultura digital de hoje — escrevendo duas frases sobre o que um poema visual tem em comum com um meme ou um cartaz. em13lp12 em13lp48 em13lp45"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#14",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 14,
+    "title": "Período composto: análise da coordenação e da subordinação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "periodo composto: analise da coordenacao e da subordinacao analise linguistica do periodo composto — coordenacao e subordinacao: como a frase se monta e o que cada encaixe muda no sentido objetivo da aula ao final da aula, o aluno distingue oracao coordenada de oracao subordinada em frases de textos reais, classifica as subordinadas (substantiva, adjetiva e adverbial) e explica o efeito de sentido da escolha — por que o autor coordenou aqui e subordinou ali — em duas frases. em13lp08 em13lp02 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#15",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 15,
+    "title": "Regência verbal e nominal: análise de quem o verbo manda",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "regencia verbal e nominal: analise de quem o verbo manda analise linguistica da regencia verbal e nominal — a preposicao que o verbo e o nome exigem: assistir, visar, preferir, obedecer e os erros que a prova cobra objetivo da aula ao final da aula, o aluno identifica a regencia de verbos frequentes na prova (assistir, visar, preferir, obedecer, aspirar, implicar), corrige frases com regencia inadequada explicando a regra em uma frase, e distingue regencia verbal de regencia nominal em exemplos de textos reais. em13lp08 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#16",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 16,
+    "title": "Concordância verbal e nominal: análise dos erros que a prova cobra",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "concordancia verbal e nominal: analise dos erros que a prova cobra analise linguistica da concordancia verbal e nominal — sujeito e verbo, nome e determinante: os casos que o enem mais cobra objetivo da aula ao final da aula, o aluno identifica o nucleo do sujeito e faz o verbo concordar com ele em frases com sujeito composto, sujeito distante e expressoes partitivas, corrige frases com concordancia inadequada explicando a regra em uma frase, e distingue concordancia verbal de concordancia nominal em exemplos de textos reais. em13lp08 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#17",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 17,
+    "title": "Colocação pronominal: análise da próclise, da ênclise e da mesóclise",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "colocacao pronominal: analise da proclise, da enclise e da mesoclise analise linguistica da colocacao pronominal — proclise, enclise e mesoclise: onde o pronome fica e por que ele muda de lugar objetivo da aula ao final da aula, o aluno identifica os fatores de proclise (palavra negativa, adverbio, pronome relativo, conjuncao subordinativa), aplica a enclise quando nao ha fator de atracao, reconhece a mesoclise com futuro do presente e do preterito, e corrige frases com colocacao inadequada explicando a regra em uma frase. em13lp08 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#18",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 18,
+    "title": "Pontuação: análise da vírgula que muda o sentido",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "pontuacao: analise da virgula que muda o sentido analise linguistica da pontuacao — a virgula, o ponto e virgula e os dois-pontos: como a pausa muda o sentido e a prova cobra isso objetivo da aula ao final da aula, o aluno identifica os usos obrigatorios da virgula (aposto, vocativo, adjunto adverbial deslocado, oracao subordinada adjetiva explicativa), corrige frases com pontuacao inadequada explicando a regra em uma frase, e explica como a mudanca de uma virgula muda o sentido de uma frase — com exemplo. em13lp08 em13lp06 em13lp02"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#19",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 19,
+    "title": "Coesão: análise dos conectivos e da progressão temática",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "coesao: analise dos conectivos e da progressao tematica analise linguistica da coesao — conectivos, retomadas e progressao tematica: como o texto se liga e avanca sem se repetir objetivo da aula ao final da aula, o aluno identifica os conectivos de um texto e a relacao que cada um marca (adicao, oposicao, causa, consequencia, conclusao), reconhece as retomadas (pronomes, sinonimos, elipses) que evitam a repeticao, e avalia a progressao tematica de um paragrafo — dizendo onde ele avanca e onde ele repete. em13lp02 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#20",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 20,
+    "title": "Modalização: análise do grau de certeza do autor",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "modalizacao: analise do grau de certeza do autor analise linguistica da modalizacao — verbos modais, adverbios e impessoalizacao: como o autor diz o quanto tem certeza do que diz objetivo da aula ao final da aula, o aluno identifica as marcas de modalizacao num texto argumentativo (verbos modais, adverbios, tempos e modos verbais, impessoalizacao), distingue modalizacao epistemica (certeza e duvida), deontica (obrigacao e permissao) e apreciativa (juizo de valor), e explica o efeito de sentido da escolha — por que o autor disse \"e possivel\" em vez de \"e certo\" — em duas frases. em13lp07 em13lp05 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#21",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 21,
+    "title": "Variação linguística: análise das variedades e combate ao preconceito linguístico",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "variacao linguistica: analise das variedades e combate ao preconceito linguistico analise da variacao linguistica — variedades regionais, sociais e situacionais: por que a lingua muda e por que nenhuma variedade e erro objetivo da aula ao final da aula, o aluno distingue variacao de erro em exemplos reais, identifica os niveis da variacao (fonetico-fonologica, lexical, sintatica, semantica e estilistico-pragmatica) e as suas dimensoes (regional, historica, social, situacional), e explica em duas frases por que corrigir uma variedade como se fosse erro e preconceito linguistico. em13lp17 em13lp01"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#22",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 22,
+    "title": "Fake news e pós-verdade: análise e checagem de textos de mídia",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "fake news e pos-verdade: analise e checagem de textos de midia leitura e analise de textos de midia — fake news e pos-verdade: como reconhecer, checar e nao compartilhar objetivo da aula ao final da aula, o aluno identifica as marcas de uma noticia falsa num texto (fonte ausente, dado sem origem, apelo emocional, pedido de compartilhamento urgente), aplica o roteiro de checagem em 5 passos a um texto de midia, e explica em duas frases o que e pos-verdade — e por que a crenca vence o fato quando nao se checa. em13lp38 em13lp39 em13lp35"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#23",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 23,
+    "title": "Competência 1: a norma-padrão na prática — escrever sem perder ponto",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "competencia 1: a norma-padrao na pratica — escrever sem perder ponto competencia 1 da redacao do enem — dominio da norma-padrao: os desvios que mais custam ponto (concordancia, regencia, crase, pontuacao e ortografia) e como corrigi-los escrevendo objetivo da aula ao final da aula, o aluno identifica os desvios de norma-padrao mais frequentes na propria escrita — concordancia, regencia, crase, pontuacao e ortografia —, explica em uma frase por que cada um deles e um desvio, corrige um paragrafo-modelo com desvios marcados e reescreve um paragrafo proprio sem os desvios encontrados. em13lp13 em13lp08 em13lp02"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#24",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 24,
+    "title": "Competência 2: o tema na mira — delimitar, não tangenciar, não fugir",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "competencia 2: o tema na mira — delimitar, nao tangenciar, nao fugir competencia 2 da redacao do enem — compreender o tema e o genero: delimitar o tema, nao tangenciar e nao fugir; escrever introducoes que ficam no tema objetivo da aula ao final da aula, o aluno explica a diferenca entre abordar o tema, tangenciar o tema e fugir do tema, com um exemplo de cada, delimita um tema de enem em uma frase — dizendo o que o tema pede e o que ele nao pede — e escreve uma introducao que fica no tema delimitado, com tese em uma frase. em13lp13 em13lp01 em13lp02"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#25",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 25,
+    "title": "Competência 3: os tipos de argumento — autoridade, dado, exemplo, causa e comparação",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "competencia 3: os tipos de argumento — autoridade, dado, exemplo, causa e comparacao competencia 3 da redacao do enem — selecao e organizacao dos argumentos: os 5 tipos de argumento (autoridade, dado, exemplo, causa e consequencia, comparacao) e como produzir um paragrafo de desenvolvimento com prova objetivo da aula ao final da aula, o aluno explica os 5 tipos de argumento — autoridade, dado, exemplo, causa e consequencia, comparacao — com um exemplo de cada, escolhe o tipo certo para a tese que defende e escreve um paragrafo de desenvolvimento completo — argumento, prova e fechamento — sobre um tema de enem. em13lp05 em13lp10 em13lp13"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#26",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 26,
+    "title": "Competência 4: a coesão — conectivos que ligam de verdade e progressão temática",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "competencia 4: a coesao — conectivos que ligam de verdade e progressao tematica competencia 4 da redacao do enem — coesao: conectivos e operadores argumentativos que ligam as partes do texto, progressao tematica e o fim do \"e\" e do \"mas\" para tudo objetivo da aula ao final da aula, o aluno explica a funcao de pelo menos 6 conectivos — causa, consequencia, oposicao, adicao, conclusao e exemplificacao —, identifica conectivos inadequados num paragrafo-modelo e reescreve um paragrafo proprio trocando os conectivos genericos por conectivos precisos, mantendo a progressao tematica. em13lp02 em13lp13 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#27",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 27,
+    "title": "Competência 5: a proposta de intervenção que resolve — agente certo, ação viável, detalhamento",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "competencia 5: a proposta de intervencao que resolve — agente certo, acao viavel, detalhamento competencia 5 da redacao do enem — proposta de intervencao: do desejo ao plano — escolher o agente certo, a acao viavel e o detalhamento que prova que a proposta funciona objetivo da aula ao final da aula, o aluno explica a diferenca entre uma proposta completa e uma proposta que resolve — com um exemplo de cada —, testa uma proposta com as 3 perguntas (agente capaz? acao viavel? detalhamento concreto?) e escreve uma proposta de intervencao completa e viavel, com agente, acao, meio, efeito e detalhamento, para um tema de enem. em13lp26 em13lp13 em13lp25"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#28",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 28,
+    "title": "Redação por partes: a introdução sem clichê — contextualizar com dado, fato ou pergunta",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "redacao por partes: a introducao sem cliche — contextualizar com dado, fato ou pergunta redacao por partes — a introducao: contextualizar sem cliche — 3 aberturas que funcionam (dado com fonte, fato historico, pergunta) e a tese em uma frase objetivo da aula ao final da aula, o aluno explica por que o cliche enfraquece a introducao, distingue as 3 aberturas que funcionam — dado com fonte, fato historico, pergunta — e escreve uma introducao completa — contextualizacao sem cliche, tese em uma frase e anuncio dos argumentos — sobre um tema de enem. em13lp13 em13lp01 em13lp03"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#29",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 29,
+    "title": "Redação por partes: o desenvolvimento 1 — do argumento à prova",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "redacao por partes: o desenvolvimento 1 — do argumento a prova redacao por partes — o desenvolvimento 1: escrever o primeiro paragrafo de desenvolvimento — topico frasal, prova com fonte e fechamento que liga a tese objetivo da aula ao final da aula, o aluno explica a estrutura do paragrafo de desenvolvimento — topico frasal, prova, explicacao e fechamento —, escolhe o tipo de argumento e a prova certos para a tese e escreve o desenvolvimento 1 completo sobre o tema da sua redacao, com prova referenciada. em13lp13 em13lp05 em13lp10"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#30",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 30,
+    "title": "Redação por partes: o desenvolvimento 2 — o segundo argumento sem repetir o primeiro",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "redacao por partes: o desenvolvimento 2 — o segundo argumento sem repetir o primeiro redacao por partes — o desenvolvimento 2: escrever o segundo paragrafo de desenvolvimento — um argumento diferente, com outro tipo de prova, sem repetir o desenvolvimento 1 objetivo da aula ao final da aula, o aluno explica a diferenca entre o desenvolvimento 1 e o desenvolvimento 2 — ideia diferente, tipo de prova diferente —, compara os dois paragrafos e aponta o que se repete e escreve o desenvolvimento 2 completo — topico frasal, prova com outro tipo, explicacao e fechamento — sem repetir o desenvolvimento 1. em13lp13 em13lp05 em13lp02"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#31",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 31,
+    "title": "Repertório sociocultural: o banco de repertório da turma — fichas de lei, dado, obra e fato",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "repertorio sociocultural: o banco de repertorio da turma — fichas de lei, dado, obra e fato repertorio sociocultural — o banco de repertorio da turma: construir fichas de repertorio (lei, dado, obra literaria, fato historico) para os temas que mais caem no enem, com fonte e relacao com o tema objetivo da aula ao final da aula, o aluno explica o que e uma ficha de repertorio — referencia, fonte e relacao com o tema —, monta pelo menos 2 fichas completas (de tipos diferentes) para um tema de enem e usa uma ficha do banco para escrever um argumento com repertorio referenciado. em13lp10 em13lp04 em13lp09"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#32",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 32,
+    "title": "Revisão e reescrita: da correção no estilo ENEM à versão final",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "revisao e reescrita: da correcao no estilo enem a versao final revisao e reescrita com correcao no estilo enem: receber a devolutiva por competencia, entender o que cada marca significa e reescrever a redacao inteira — do rascunho a versao final objetivo da aula ao final da aula, o aluno explica o que cada marca da correcao por competencia significa — c1 a c5 —, decide o que mudar no proprio texto a partir da devolutiva e reescreve a redacao inteira, aplicando as correcoes e marcando o que mudou. em13lp13 em13lp27 em13lp06"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#33",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 33,
+    "title": "Redação completa: treino de fôlego — escrever a redação inteira com método e revisão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "redacao completa: treino de folego — escrever a redacao inteira com metodo e revisao redacao completa — treino de folego: escrever a redacao inteira (4 paragrafos, 20 a 30 linhas) sobre um tema novo, com o metodo do lote e revisao em duplas objetivo da aula ao final da aula, o aluno escreve uma redacao dissertativa-argumentativa completa (4 paragrafos, 20 a 30 linhas) sobre um tema novo, seguindo o metodo do lote — esqueleto antes do texto, repertorio com fonte, proposta como plano — e revisa a redacao com a grade das 5 competencias, marcando o que treinar. em13lp13 em13lp02 em13lp27"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#34",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 34,
+    "title": "Artigo de opinião: defender uma tese no jornal — produção de gênero argumentativo",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "artigo de opiniao: defender uma tese no jornal — producao de genero argumentativo artigo de opiniao — producao de genero: defender uma tese para o jornal da escola ou da cidade — titulo, tese, argumentos com prova e fechamento com apelo ao leitor objetivo da aula ao final da aula, o aluno explica a diferenca entre a dissertacao do enem e o artigo de opiniao — leitor, titulo, tom e circulacao —, monta a estrutura do artigo — titulo, tese, argumentos com prova e fechamento com apelo — e escreve um artigo de opiniao completo (15 a 20 linhas) sobre um tema da escola ou da cidade, com assinatura. em13lp44 em13lp13 em13lp05"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#35",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 35,
+    "title": "Debate regrado: defender e refutar com regras — argumentação oral",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "debate regrado: defender e refutar com regras — argumentacao oral debate regrado — argumentacao oral: defender uma tese, refutar o outro lado e respeitar o turno de fala, com tempo marcado e juiz objetivo da aula ao final da aula, o aluno explica as regras do debate — turnos, tempos e o papel do juiz —, prepara uma defesa com tese, 2 argumentos com prova e 1 refutacao prevista e participa do debate respeitando o turno, defendendo a tese e refutando o outro lado com argumento, nao com ataque pessoal. em13lp24 em13lp14 em13lp05"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#36",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 36,
+    "title": "Júri simulado: acusação e defesa — argumentar sob pressão",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "juri simulado: acusacao e defesa — argumentar sob pressao juri simulado — argumentacao oral sob pressao: acusacao e defesa de um caso, com papeis definidos, tempo marcado e veredito do juri objetivo da aula ao final da aula, o aluno explica os papeis do juri simulado — acusacao, defesa, testemunhas, juiz e juri —, prepara a sustentacao do seu papel com tese, 2 argumentos com prova e 1 refutacao prevista e participa do julgamento argumentando com prova e com tom adequado, respeitando o tempo e o outro lado. em13lp14 em13lp24 em13lp07"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#37",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 37,
+    "title": "Seminário: apresentar um tema com roteiro e apoio visual",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "seminario: apresentar um tema com roteiro e apoio visual seminario — apresentar um tema com roteiro e apoio visual: pesquisar, organizar, apresentar em 5 minutos e responder perguntas da plateia objetivo da aula ao final da aula, o aluno explica a estrutura do seminario — abertura, desenvolvimento em 3 pontos e fechamento —, monta um roteiro de apresentacao com apoio visual e apresenta um tema em 5 minutos, com clareza e postura, respondendo pelo menos 1 pergunta da plateia. em13lp33 em13lp34 em13lp14"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#38",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 38,
+    "title": "Apresentação de projeto: o pitch de 3 minutos — defender a proposta de intervenção falando",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "apresentacao de projeto: o pitch de 3 minutos — defender a proposta de intervencao falando apresentacao de projeto — o pitch: apresentar uma proposta de intervencao em 3 minutos — problema, solucao, quem faz e por que funciona objetivo da aula ao final da aula, o aluno explica a estrutura do pitch — problema, solucao, quem faz e por que funciona —, monta o pitch da sua proposta de intervencao em 3 minutos e apresenta o projeto com clareza e postura, respondendo pelo menos 1 pergunta da plateia. em13lp14 em13lp15 em13lp26"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#39",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 39,
+    "title": "Entrevista: responder bem e perguntar melhor — a entrevista de emprego e a entrevista jornalística",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "entrevista: responder bem e perguntar melhor — a entrevista de emprego e a entrevista jornalistica entrevista — responder bem e perguntar melhor: a entrevista de emprego (responder com seguranca) e a entrevista jornalistica (conduzir com perguntas que abrem a conversa) objetivo da aula ao final da aula, o aluno explica a diferenca entre responder e perguntar numa entrevista — e o que cada lado precisa preparar —, responde a 3 perguntas de entrevista de emprego com respostas curtas e com exemplo e conduz uma entrevista jornalistica curta, com 3 perguntas que abrem a conversa. em13lp18 em13lp14 em13lp01"
+  },
+  {
+    "id": "3a-serie-lingua-portuguesa#40",
+    "vol": "3a-serie-lingua-portuguesa",
+    "n": 40,
+    "title": "Portfólio de produção: o que escrevi, o que falei, o que treino até o ENEM",
+    "subject": "Língua Portuguesa",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "portfolio de producao: o que escrevi, o que falei, o que treino ate o enem portfolio de producao — fechamento do lote: organizar o que foi escrito e falado, apresentar o melhor texto e o melhor momento oral e montar o plano de treino ate o enem objetivo da aula ao final da aula, o aluno organiza o portfolio — os textos escritos e os registros orais do lote —, escolhe o melhor texto e o melhor momento oral e explica por que e monta o plano de treino ate o enem — 3 treinos, com a competencia e o prazo de cada um — e apresenta o portfolio em 2 minutos. em13lp13 em13lp14 em13lp27"
+  },
+  {
     "id": "3a-serie-matematica#1",
     "vol": "3a-serie-matematica",
     "n": 1,
@@ -2899,6 +4649,356 @@ PACK_DATA.searchIndex = [
     "yearLabel": "3ª série",
     "level": "em",
     "text": "revisao e enem: ler a questao antes de calcular revisao e enem — leitura critica de questoes, eliminacao de alternativas, mapa de erros pessoais e simulado comentado com os conteudos dos tres anos objetivo da aula ao final da aula, o aluno le uma questao do enem identificando o que e dado, o que e pedido e qual conteudo ela cobra, elimina pelo menos duas alternativas com argumento antes de calcular, resolve a questao com a estrategia certa, e monta o seu mapa de erros — os conteudos em que mais erra — com um plano de revisao para a semana da prova. em13mat101 em13mat102 em13mat407"
+  },
+  {
+    "id": "3a-serie-matematica#6",
+    "vol": "3a-serie-matematica",
+    "n": 6,
+    "title": "Forma trigonométrica: o número complexo vira ângulo",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "forma trigonometrica: o numero complexo vira angulo forma trigonometrica (polar) do numero complexo — modulo e argumento, conversao entre a forma algebrica e a forma trigonometrica, e a leitura do angulo no plano complexo objetivo da aula ao final da aula, o aluno calcula o modulo e o argumento de um numero complexo, escreve o numero na forma trigonometrica z = ρ(cos θ + i sen θ), converte da forma algebrica para a trigonometrica e da trigonometrica para a algebrica, e marca o argumento no plano complexo identificando o quadrante certo."
+  },
+  {
+    "id": "3a-serie-matematica#7",
+    "vol": "3a-serie-matematica",
+    "n": 7,
+    "title": "Multiplicar é girar: De Moivre, potências e raízes",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "multiplicar e girar: de moivre, potencias e raizes operacoes na forma trigonometrica — multiplicacao e divisao de complexos, primeira formula de de moivre, potencias e raizes n-esimas de numeros complexos objetivo da aula ao final da aula, o aluno multiplica e divide numeros complexos na forma trigonometrica (modulos multiplicam, argumentos somam), aplica a primeira formula de de moivre para calcular potencias, calcula as raizes n-esimas de um numero complexo e representa as raizes no plano complexo como vertices de um poligono regular."
+  },
+  {
+    "id": "3a-serie-matematica#8",
+    "vol": "3a-serie-matematica",
+    "n": 8,
+    "title": "Equações no plano complexo: as raízes viram polígono",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "equacoes no plano complexo: as raizes viram poligono equacoes no plano complexo — resolver zn = a, equacoes do 2o grau com raizes complexas na forma trigonometrica, e as raizes como vertices de poligonos regulares objetivo da aula ao final da aula, o aluno resolve equacoes do tipo zn = a encontrando as n raizes no plano complexo, resolve equacoes do 2o grau com raizes complexas escrevendo-as na forma trigonometrica, representa as solucoes como vertices de um poligono regular e relaciona o numero de solucoes com o grau da equacao. em13mat402"
+  },
+  {
+    "id": "3a-serie-matematica#9",
+    "vol": "3a-serie-matematica",
+    "n": 9,
+    "title": "Dividir polinômios: o algoritmo da divisão e o resto que fala",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "dividir polinomios: o algoritmo da divisao e o resto que fala divisao de polinomios — algoritmo da divisao (dividendo = divisor × quociente + resto), divisao por polinomio de grau 2, teorema do resto e teorema de d'alembert objetivo da aula ao final da aula, o aluno divide um polinomio por outro usando o algoritmo da divisao, identifica quociente e resto e confere o resultado pela identidade p(x) = d(x)·q(x) + r(x), divide por (x − a) com briot-ruffini, e usa o teorema do resto para calcular o resto sem dividir."
+  },
+  {
+    "id": "3a-serie-matematica#10",
+    "vol": "3a-serie-matematica",
+    "n": 10,
+    "title": "Equações polinomiais: o teorema das raízes racionais",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "equacoes polinomiais: o teorema das raizes racionais equacoes polinomiais — teorema das raizes racionais, teste de candidatos, fatoracao completa e o caso das raizes irracionais objetivo da aula ao final da aula, o aluno lista os candidatos a raizes racionais de uma equacao polinomial pelo teorema das raizes racionais, testa os candidatos com briot-ruffini e com o valor do polinomio, fatora a equacao ate as raizes, e reconhece quando uma raiz e irracional e nao aparece na lista."
+  },
+  {
+    "id": "3a-serie-matematica#11",
+    "vol": "3a-serie-matematica",
+    "n": 11,
+    "title": "O teorema fundamental da álgebra: todo polinômio tem raízes",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "o teorema fundamental da algebra: todo polinomio tem raizes teorema fundamental da algebra — todo polinomio de grau n tem n raizes (contando multiplicidade), decomposicao em fatores de 1o grau, raizes complexas aos pares e multiplicidade objetivo da aula ao final da aula, o aluno enuncia o teorema fundamental da algebra, conta as raizes de um polinomio pelo grau (contando multiplicidade), decompoe um polinomio em fatores de 1o grau com coeficientes complexos, usa o fato de que as raizes complexas aparecem aos pares (coeficientes reais) para achar a raiz que falta, e identifica a multiplicidade de uma raiz no grafico. em13mat302"
+  },
+  {
+    "id": "3a-serie-matematica#12",
+    "vol": "3a-serie-matematica",
+    "n": 12,
+    "title": "Amortização: SAC x Price — quem paga menos juro?",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "amortizacao: sac x price — quem paga menos juro? sistemas de amortizacao — sac (sistema de amortizacao constante) e price (tabela price): como a parcela e formada, como o juro cai ao longo do tempo e qual sistema cobra menos juro no total objetivo da aula ao final da aula, o aluno monta a tabela de amortizacao de um financiamento no sac e no price, calcula a parcela, o juro e a amortizacao de cada mes, compara o total de juros dos dois sistemas e decide qual sistema convem a cada situacao, justificando com a conta. em13mat303 em13mat203"
+  },
+  {
+    "id": "3a-serie-matematica#13",
+    "vol": "3a-serie-matematica",
+    "n": 13,
+    "title": "Investir: juro real, inflação e o dinheiro que encolhe",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "investir: juro real, inflacao e o dinheiro que encolhe investimentos — juro nominal e juro real, inflacao e poder de compra, comparacao entre poupanca e cdb, e o tempo para o dinheiro dobrar objetivo da aula ao final da aula, o aluno diferencia juro nominal de juro real e calcula o juro real descontando a inflacao, calcula o poder de compra de um montante depois da inflacao, compara dois investimentos (poupanca e cdb) com a conta, e estima o tempo para o dinheiro dobrar com a regra dos 72. em13mat104 em13mat106 em13mat304"
+  },
+  {
+    "id": "3a-serie-matematica#14",
+    "vol": "3a-serie-matematica",
+    "n": 14,
+    "title": "Planejar o futuro: reserva de emergência e o plano financeiro de 1 ano",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "planejar o futuro: reserva de emergencia e o plano financeiro de 1 ano planejamento financeiro — regra 50-30-20, reserva de emergencia de 3 a 6 meses, meta de poupanca mensal e o plano financeiro de 1 ano com depositos mensais objetivo da aula ao final da aula, o aluno divide um salario pela regra 50-30-20 (essenciais, estilo de vida, poupanca), calcula a reserva de emergencia de 3 a 6 meses de despesas, calcula quanto guardar por mes para atingir uma meta em 12 meses (com e sem rendimento), e monta o seu plano financeiro de 1 ano numa planilha. em13mat203 em13mat104"
+  },
+  {
+    "id": "3a-serie-matematica#15",
+    "vol": "3a-serie-matematica",
+    "n": 15,
+    "title": "Contar sem listar: princípio multiplicativo, permutação, arranjo e combinação",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "contar sem listar: principio multiplicativo, permutacao, arranjo e combinacao analise combinatoria — principio multiplicativo e aditivo, permutacao simples e com repeticao, arranjo e combinacao, com o diagrama de arvore como apoio objetivo da aula ao final da aula, o aluno aplica o principio multiplicativo e o aditivo para contar possibilidades, calcula permutacoes (com e sem repeticao), decide se um problema e de arranjo ou de combinacao pela ordem, e resolve problemas de contagem com a ferramenta certa, justificando a escolha. em13mat310"
+  },
+  {
+    "id": "3a-serie-matematica#16",
+    "vol": "3a-serie-matematica",
+    "n": 16,
+    "title": "Probabilidade: o espaço amostral e a chance de acontecer",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "probabilidade: o espaco amostral e a chance de acontecer probabilidade — espaco amostral, eventos, probabilidade classica (casos favoraveis sobre casos possiveis), evento complementar e uniao de eventos objetivo da aula ao final da aula, o aluno descreve o espaco amostral de um experimento aleatorio, calcula a probabilidade de um evento pela razao entre casos favoraveis e casos possiveis, usa o evento complementar para calcular \"pelo menos um\", e calcula a probabilidade da uniao de dois eventos. em13mat311"
+  },
+  {
+    "id": "3a-serie-matematica#17",
+    "vol": "3a-serie-matematica",
+    "n": 17,
+    "title": "Probabilidade condicional e eventos sucessivos: a árvore que decide",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "probabilidade condicional e eventos sucessivos: a arvore que decide probabilidade condicional, eventos sucessivos com e sem reposicao, eventos independentes e dependentes, e o diagrama de arvore (arvore de probabilidades) objetivo da aula ao final da aula, o aluno calcula a probabilidade condicional p(a|b), calcula a probabilidade de eventos sucessivos com e sem reposicao usando a arvore, diferencia eventos independentes de dependentes, e usa o complementar para calcular \"pelo menos um\" em eventos sucessivos. em13mat312 em13mat511"
+  },
+  {
+    "id": "3a-serie-matematica#18",
+    "vol": "3a-serie-matematica",
+    "n": 18,
+    "title": "Combinatória e probabilidade no ENEM: as questões que mais caem",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "combinatoria e probabilidade no enem: as questoes que mais caem combinatoria e probabilidade no enem — as questoes que mais caem: contagem, combinacao, probabilidade simples e sucessiva, com o metodo da aula 5 (dado, pedido, conteudo, eliminacao) objetivo da aula ao final da aula, o aluno resolve questoes no estilo do enem de contagem, combinacao e probabilidade identificando dado, pedido e conteudo, elimina pelo menos duas alternativas com argumento antes de calcular, escolhe a ferramenta certa (principio multiplicativo, combinacao ou arvore) e monta o seu mapa de erros do bloco. em13mat310 em13mat311 em13mat312"
+  },
+  {
+    "id": "3a-serie-matematica#19",
+    "vol": "3a-serie-matematica",
+    "n": 19,
+    "title": "Função composta e função inversa: a ida e a volta",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "funcao composta e funcao inversa: a ida e a volta funcao composta e funcao inversa — compor duas funcoes, inverter uma funcao, a ordem da composicao e a inversa como desfazer, com o exemplo da conversao de temperaturas objetivo da aula ao final da aula, o aluno calcula a composta de duas funcoes nas duas ordens e explica por que a ordem importa, encontra a inversa de uma funcao afim trocando x por y e isolando, verifica que f(f−1(x)) = x, e usa a composta e a inversa num contexto real (conversao de temperaturas)."
+  },
+  {
+    "id": "3a-serie-matematica#20",
+    "vol": "3a-serie-matematica",
+    "n": 20,
+    "title": "Ler o gráfico: crescimento, máximo, mínimo e taxa de variação",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "ler o grafico: crescimento, maximo, minimo e taxa de variacao analise de graficos — crescimento e decrescimento, maximo e minimo (vertice da quadratica), taxa de variacao media, dominio e imagem, com funcoes definidas por partes (tarifa de energia) objetivo da aula ao final da aula, o aluno identifica os intervalos de crescimento e decrescimento de uma funcao pelo grafico, encontra o maximo e o minimo de uma quadratica pelo vertice, calcula a taxa de variacao media num intervalo, le dominio e imagem no grafico, e interpreta uma funcao definida por partes (tarifa de energia). em13mat101 em13mat503 em13mat404"
+  },
+  {
+    "id": "3a-serie-matematica#21",
+    "vol": "3a-serie-matematica",
+    "n": 21,
+    "title": "Exponencial e logaritmo: o par que se espelha",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "exponencial e logaritmo: o par que se espelha funcoes exponencial e logaritmica — crescimento exponencial, logaritmo como inversa da exponencial, graficos espelhados, meia-vida, ph e o tempo para dobrar objetivo da aula ao final da aula, o aluno calcula valores de funcoes exponenciais em contextos de crescimento, usa o logaritmo para encontrar o tempo de um crescimento exponencial, interpreta o grafico da exponencial e do logaritmo como espelhos um do outro, e resolve problemas de meia-vida e de ph com a conta. em13mat304 em13mat305 em13mat403"
+  },
+  {
+    "id": "3a-serie-matematica#22",
+    "vol": "3a-serie-matematica",
+    "n": 22,
+    "title": "Funções periódicas: seno, cosseno e os ciclos da vida real",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "funcoes periodicas: seno, cosseno e os ciclos da vida real funcoes periodicas — seno e cosseno, periodo, amplitude, imagem, e a modelagem de fenomenos ciclicos: mares, temperatura ao longo do dia e fases da lua objetivo da aula ao final da aula, o aluno identifica periodo, amplitude e imagem das funcoes seno e cosseno, calcula valores de f(x) = a + b·sen(cx) e f(x) = a + b·cos(cx), modela um fenomeno ciclico (mare ou temperatura) com uma funcao trigonometrica, e encontra os instantes de maximo e de minimo do ciclo. em13mat306"
+  },
+  {
+    "id": "3a-serie-matematica#23",
+    "vol": "3a-serie-matematica",
+    "n": 23,
+    "title": "Retas no plano: inclinação, paralelismo e perpendicularidade",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "retas no plano: inclinacao, paralelismo e perpendicularidade geometria analitica — equacao geral e reduzida da reta, coeficiente angular, paralelismo, perpendicularidade, distancia de um ponto a uma reta e intersecao de retas como sistema objetivo da aula ao final da aula, o aluno escreve a equacao geral e a reduzida de uma reta, calcula o coeficiente angular e interpreta o seu significado, decide se duas retas sao paralelas, perpendiculares ou concorrentes, calcula a distancia de um ponto a uma reta e encontra a intersecao de duas retas resolvendo o sistema. em13mat401 em13mat301"
+  },
+  {
+    "id": "3a-serie-matematica#24",
+    "vol": "3a-serie-matematica",
+    "n": 24,
+    "title": "Circunferência: da equação geral à posição relativa",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "circunferencia: da equacao geral a posicao relativa geometria analitica — equacao geral da circunferencia, completar quadrados para achar centro e raio, posicao relativa entre reta e circunferencia, entre ponto e circunferencia e entre duas circunferencias objetivo da aula ao final da aula, o aluno passa da equacao geral da circunferencia para a reduzida completando quadrados, identifica centro e raio, decide se um ponto esta dentro, fora ou sobre a circunferencia, decide se uma reta e secante, tangente ou exterior a uma circunferencia, e decide a posicao relativa entre duas circunferencias comparando a distancia entre os centros com os raios. em13mat401"
+  },
+  {
+    "id": "3a-serie-matematica#25",
+    "vol": "3a-serie-matematica",
+    "n": 25,
+    "title": "Cônicas: parábola, elipse e hipérbole — as curvas que a física usa",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "conicas: parabola, elipse e hiperbole — as curvas que a fisica usa conicas — parabola, elipse e hiperbole: definicao por foco e diretriz, equacoes reduzidas, elementos (vertice, focos, eixos, excentricidade, assintotas) e aplicacoes (antena parabolica, orbita eliptica, navegacao hiperbolica) objetivo da aula ao final da aula, o aluno identifica parabola, elipse e hiperbole pelas suas equacoes reduzidas, determina foco, diretriz, vertice e eixos da parabola, focos e excentricidade da elipse, focos e assintotas da hiperbole, e resolve um problema de aplicacao de cada conica com os numeros na mao. em13mat402"
+  },
+  {
+    "id": "3a-serie-matematica#26",
+    "vol": "3a-serie-matematica",
+    "n": 26,
+    "title": "Regiões no plano: inequações, semiplanos e a área da cobertura",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "regioes no plano: inequacoes, semiplanos e a area da cobertura geometria analitica — inequacoes lineares, semiplanos, sistemas de inequacoes, regioes poligonais no plano, vertices e area da regiao, aplicados a restricoes de producao e de cobertura objetivo da aula ao final da aula, o aluno representa uma inequacao linear como um semiplano, decide se um ponto pertence a uma regiao testando as inequacoes, encontra os vertices de uma regiao poligonal resolvendo os sistemas das retas de fronteira, calcula a area da regiao e verifica se uma situacao com restricoes e viavel ou nao. em13mat301"
+  },
+  {
+    "id": "3a-serie-matematica#27",
+    "vol": "3a-serie-matematica",
+    "n": 27,
+    "title": "Volumes de prismas e pirâmides: o princípio de Cavalieri",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "volumes de prismas e piramides: o principio de cavalieri geometria espacial — principio de cavalieri, volume do prisma (area da base vezes altura), volume da piramide (um terco do prisma correspondente), volumes de solidos compostos e aplicacoes (caixa d'agua, embalagem, construcao) objetivo da aula ao final da aula, o aluno explica o principio de cavalieri com as proprias palavras, calcula o volume de prismas retos e obliquos, calcula o volume de piramides com bases variadas, compara volumes de solidos com a mesma base e altura, e resolve problemas de volume em situacoes reais com conversao de unidades (m3 para litros). em13mat504 em13mat309"
+  },
+  {
+    "id": "3a-serie-matematica#28",
+    "vol": "3a-serie-matematica",
+    "n": 28,
+    "title": "Corpos redondos: cilindro, cone e esfera",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "corpos redondos: cilindro, cone e esfera geometria espacial — cilindro, cone e esfera: volume e area total, geratriz do cone, relacao entre cone e cilindro de mesma base e altura, aplicacoes (lata, casquinha, bola, reservatorio) objetivo da aula ao final da aula, o aluno calcula o volume e a area total do cilindro, do cone e da esfera, encontra a geratriz do cone com pitagoras, compara o volume do cone com o do cilindro de mesma base e altura, e resolve problemas de capacidade e de material em situacoes reais. em13mat309 em13mat504"
+  },
+  {
+    "id": "3a-serie-matematica#29",
+    "vol": "3a-serie-matematica",
+    "n": 29,
+    "title": "Sólidos inscritos e compostos: a esfera na caixa",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "solidos inscritos e compostos: a esfera na caixa geometria espacial — solidos inscritos e circunscritos (esfera no cubo, cubo na esfera, cone no cilindro), solidos compostos, tronco de cone, volume livre (o que sobra) e otimizacao com maximo de funcao quadratica objetivo da aula ao final da aula, o aluno relaciona as medidas de um solido inscrito com as do solido que o contem (diametro com aresta, raio com altura), calcula o volume de solidos compostos somando ou subtraindo volumes, calcula o volume do tronco de cone, calcula o volume livre de uma embalagem e resolve um problema de otimizacao simples com o vertice da parabola. em13mat309 em13mat503"
+  },
+  {
+    "id": "3a-serie-matematica#30",
+    "vol": "3a-serie-matematica",
+    "n": 30,
+    "title": "Áreas, escalas e mapas: medir o mundo sem sair do lugar",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "areas, escalas e mapas: medir o mundo sem sair do lugar grandezas e medidas — area por decomposicao e reconfiguracao, escala de mapas e plantas, conversao de unidades de area, projecoes cartograficas e a deformacao de areas (mercator), aplicacoes (terreno, planta de apartamento, mapa da cidade) objetivo da aula ao final da aula, o aluno calcula a area de figuras compostas por decomposicao, usa a escala para converter medidas do mapa e da planta para medidas reais, converte unidades de area (cm2, m2, km2, hectare), explica por que as projecoes cartograficas deformam areas e angulos, e resolve problemas de area em situacoes reais. em13mat307 em13mat509 em13mat201"
+  },
+  {
+    "id": "3a-serie-matematica#31",
+    "vol": "3a-serie-matematica",
+    "n": 31,
+    "title": "O ciclo trigonométrico: o ângulo que dá a volta",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "o ciclo trigonometrico: o angulo que da a volta trigonometria — ciclo trigonometrico, radiano, seno e cosseno como coordenadas no ciclo unitario, quadrantes, angulos notaveis, reducao ao primeiro quadrante e tangente objetivo da aula ao final da aula, o aluno converte graus em radianos e radianos em graus, marca um angulo no ciclo trigonometrico, le o seno e o cosseno de um angulo como coordenadas do ponto no ciclo, reduz angulos de qualquer quadrante ao primeiro quadrante e calcula seno, cosseno e tangente de angulos notaveis em qualquer quadrante. em13mat306"
+  },
+  {
+    "id": "3a-serie-matematica#32",
+    "vol": "3a-serie-matematica",
+    "n": 32,
+    "title": "Funções seno e cosseno: o gráfico que se repete",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "funcoes seno e cosseno: o grafico que se repete trigonometria — funcoes seno e cosseno: grafico, periodo, amplitude, imagem, deslocamento, fenomenos periodicos (mare, som, temperatura ao longo do dia) e comparacao entre seno e cosseno objetivo da aula ao final da aula, o aluno esboca os graficos de seno e cosseno, identifica periodo, amplitude e imagem de f(x) = a · sen(bx) + d e de f(x) = a · cos(bx) + d, calcula valores maximos e minimos e os instantes em que ocorrem, e modela um fenomeno periodico simples com uma funcao seno ou cosseno. em13mat306"
+  },
+  {
+    "id": "3a-serie-matematica#33",
+    "vol": "3a-serie-matematica",
+    "n": 33,
+    "title": "Equações trigonométricas e as leis do seno e do cosseno",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "equacoes trigonometricas e as leis do seno e do cosseno trigonometria — equacoes trigonometricas no intervalo [0, 2π), lei dos senos, lei dos cossenos, aplicacoes (distancia entre navios, altura de predio, triangulo sem angulo reto) objetivo da aula ao final da aula, o aluno resolve equacoes do tipo sen x = a e cos x = a no intervalo [0, 2π), aplica a lei dos senos para encontrar lados e angulos, aplica a lei dos cossenos para encontrar o lado oposto a um angulo conhecido e resolve problemas de distancia e altura com triangulos sem angulo reto. em13mat308"
+  },
+  {
+    "id": "3a-serie-matematica#34",
+    "vol": "3a-serie-matematica",
+    "n": 34,
+    "title": "Média, moda, mediana e desvio padrão: o centro e a dispersão",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "media, moda, mediana e desvio padrao: o centro e a dispersao estatistica — medidas de tendencia central (media, moda, mediana) e medidas de dispersao (amplitude, variancia e desvio padrao), comparacao de conjuntos com mesma media e dispersoes diferentes, interpretacao em contexto (notas, salarios, tempos) objetivo da aula ao final da aula, o aluno calcula media, moda e mediana de um conjunto de dados, calcula amplitude, variancia e desvio padrao, compara dois conjuntos com a mesma media e dispersoes diferentes explicando a diferenca, e interpreta as medidas em contexto — dizendo o que a media esconde e o que o desvio padrao revela. em13mat316"
+  },
+  {
+    "id": "3a-serie-matematica#35",
+    "vol": "3a-serie-matematica",
+    "n": 35,
+    "title": "Gráficos da mídia: a escala que mente",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "graficos da midia: a escala que mente estatistica — leitura critica de graficos e tabelas da midia: eixo cortado, escala inadequada, grafico de setores com soma errada, histograma, box-plot (diagrama de caixa), escolha do grafico certo para cada dado objetivo da aula ao final da aula, o aluno identifica inadequacoes em graficos divulgados na midia (escala cortada, eixo sem zero, soma errada, grafico inadequado), recalcula o crescimento real por tras de um grafico com eixo cortado, le um histograma e um box-plot (mediana, quartis, minimo e maximo), e escolhe o grafico adequado para um conjunto de dados. em13mat102 em13mat407"
+  },
+  {
+    "id": "3a-serie-matematica#36",
+    "vol": "3a-serie-matematica",
+    "n": 36,
+    "title": "Amostras e inferência: o que 1.000 pessoas dizem de 200 milhões",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "amostras e inferencia: o que 1.000 pessoas dizem de 200 milhoes estatistica — populacao e amostra, amostragem representativa, margem de erro, empate tecnico, tabela de frequencias, correlacao e causalidade, reta de tendencia entre duas variaveis objetivo da aula ao final da aula, o aluno distingue populacao de amostra, avalia se uma amostra e representativa, interpreta a margem de erro e identifica um empate tecnico, constroi e interpreta uma tabela de frequencias, distingue correlacao de causalidade e usa uma reta para descrever a relacao entre duas variaveis. em13mat202 em13mat406 em13mat510"
+  },
+  {
+    "id": "3a-serie-matematica#37",
+    "vol": "3a-serie-matematica",
+    "n": 37,
+    "title": "Probabilidade: o espaço amostral e a chance de cada evento",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "probabilidade: o espaco amostral e a chance de cada evento probabilidade — espaco amostral, eventos equiprovaveis e nao equiprovaveis, regra de laplace, uniao e intersecao de eventos, evento complementar, aplicacoes (dados, moedas, baralho, urna, sorteio) objetivo da aula ao final da aula, o aluno lista o espaco amostral de um experimento aleatorio, identifica se os eventos sao equiprovaveis ou nao, calcula probabilidades com a regra de laplace, calcula a probabilidade da uniao e do evento complementar, e resolve problemas de probabilidade em dados, moedas, baralho e urna. em13mat311 em13mat511"
+  },
+  {
+    "id": "3a-serie-matematica#38",
+    "vol": "3a-serie-matematica",
+    "n": 38,
+    "title": "Probabilidade condicional: a chance muda quando eu sei mais",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "probabilidade condicional: a chance muda quando eu sei mais probabilidade — probabilidade condicional, eventos dependentes e independentes, experimentos sucessivos com e sem reposicao, arvore de probabilidades, o teste medico e a decisao com risco objetivo da aula ao final da aula, o aluno calcula probabilidades condicionais, distingue eventos dependentes de independentes, calcula probabilidades de experimentos sucessivos com e sem reposicao usando a arvore, interpreta o resultado de um teste com a probabilidade condicional e toma uma decisao com risco usando a probabilidade. em13mat312 em13mat106"
+  },
+  {
+    "id": "3a-serie-matematica#39",
+    "vol": "3a-serie-matematica",
+    "n": 39,
+    "title": "Taxas e índices: IDH, inflação e densidade — ler a notícia com a conta",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "taxas e indices: idh, inflacao e densidade — ler a noticia com a conta grandezas e medidas — taxas e indices socioeconomicos: idh, inflacao, taxa de desemprego, densidade demografica, pib per capita, unidades de medida e conversoes (si e fora do si), grandezas determinadas por razao e por produto objetivo da aula ao final da aula, o aluno calcula taxas e indices (densidade demografica, taxa de desemprego, inflacao, pib per capita), explica como o idh e calculado e o que ele mede, converte unidades de medida (inclusive as de armazenamento e velocidade de dados) e interpreta uma noticia que usa taxas e indices, dizendo o que o numero mostra e o que ele esconde. em13mat104 em13mat314 em13mat103"
+  },
+  {
+    "id": "3a-serie-matematica#40",
+    "vol": "3a-serie-matematica",
+    "n": 40,
+    "title": "Revisão integrada: geometria e estatística no ENEM",
+    "subject": "Matemática",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "revisao integrada: geometria e estatistica no enem revisao integrada — geometria analitica, geometria espacial, trigonometria, estatistica e probabilidade no enem: leitura da questao, eliminacao de alternativas, mapa de erros final do ano e plano de revisao para a semana da prova objetivo da aula ao final da aula, o aluno resolve questoes no estilo do enem de geometria analitica, geometria espacial, trigonometria, estatistica e probabilidade, identifica dado, pedido e conteudo antes de calcular, elimina pelo menos duas alternativas com argumento, e monta o seu mapa de erros final com um plano de revisao para a semana da prova. em13mat101 em13mat102 em13mat309 em13mat316"
   },
   {
     "id": "3a-serie-projeto-de-vida#1",
