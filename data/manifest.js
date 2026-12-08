@@ -86,7 +86,22 @@ PACK_DATA.manifest = {
         "A química da vida: água, carboidratos, proteínas e lipídios",
         "Fotossíntese e respiração celular: a troca que mantém a vida",
         "Ecologia: teia alimentar e o equilíbrio do ecossistema",
-        "Evolução: seleção natural em ação"
+        "Evolução: seleção natural em ação",
+        "Origem da vida: como tudo começou?",
+        "Vírus: vivo ou não vivo?",
+        "Bactérias: vilãs, aliadas e a resistência aos antibióticos",
+        "Protistas e fungos: os reinos que a gente não vê",
+        "Classificar para entender: a diversidade dos seres vivos",
+        "A membrana plasmática: a fronteira da célula",
+        "Mitose: uma célula vira duas",
+        "Meiose: a divisão que cria a diversidade",
+        "Genética: por que os filhos se parecem com os pais?",
+        "DNA: o manual de instruções da vida",
+        "Biotecnologia: o DNA nas nossas mãos",
+        "Sistema digestório: o caminho da comida",
+        "Coração e pulmão: a dupla que move o corpo",
+        "Sistema nervoso: o comando do corpo",
+        "Imunidade e vacinas: como o corpo aprende a se defender"
       ]
     },
     {
@@ -102,7 +117,22 @@ PACK_DATA.manifest = {
         "Folclore e literatura de cordel: a palavra do povo vira livro — e vira arte",
         "Música brasileira: samba, forró e MPB — a história do Brasil cantada",
         "Festas populares: junho, carnaval e as festas que param a cidade",
-        "Patrimônio imaterial: o que não cabe num museu e precisa de gente viva"
+        "Patrimônio imaterial: o que não cabe num museu e precisa de gente viva",
+        "Danças populares: boi-bumbá, maracatu, carimbó e congada — o Brasil dança a sua história",
+        "Culinária popular: o Brasil na panela — acarajé, feijoada, pamonha e tacacá",
+        "Artesanato: cerâmica, renda e cestaria — as mãos que fazem o Brasil",
+        "Matriz africana: capoeira, jongo e maracatu — a África que dança no Brasil",
+        "Matriz indígena: grafismo, cerâmica e festa — os primeiros artistas do Brasil",
+        "Matriz europeia: Folia de Reis, Cavalhada e Festa do Divino — a Europa que virou festa brasileira",
+        "Teatro popular: mamulengo, circo e teatro de rua — o palco é a praça",
+        "Rap, funk e hip hop: a cultura popular da rua e da periferia",
+        "Brincadeiras e jogos populares: ciranda, amarelinha e pipa — a infância que o Brasil inventou",
+        "Cultura popular na tela: do rádio ao TikTok — como o povo conta a sua história hoje",
+        "Festas religiosas populares: Círio, romarias e festa de Iemanjá — a fé que vira festa",
+        "Mitos, lendas e contadores de histórias: saci, boto e curupira — quem conta, não morre",
+        "Cultura popular e economia: feiras, ofícios e quem vive de cultura",
+        "Cultura popular no mundo: Dia de los Muertos, Holi e carnaval de Trinidad — a festa é de todo mundo",
+        "Projeto final: o festival de cultura popular da escola — a turma vira produtora de cultura"
       ]
     },
     {
@@ -118,7 +148,22 @@ PACK_DATA.manifest = {
         "Do mito ao logos: o nascimento da filosofia",
         "Sócrates: a pergunta que desmonta a certeza",
         "Ética: o que é o bem e como viver bem",
-        "Lógica: argumentar sem cair em falácia"
+        "Lógica: argumentar sem cair em falácia",
+        "Platão: o mito da caverna — realidade e aparência",
+        "Aristóteles: o ser e as quatro causas",
+        "Fé e razão na Idade Média: Agostinho e Tomás de Aquino",
+        "Descartes: a dúvida metódica e o \"penso, logo existo\"",
+        "Empirismo: Locke e Hume — o conhecimento vem dos sentidos",
+        "O que é a verdade? Senso comum, ciência e filosofia",
+        "Estética: o que é o belo — a arte e o juízo estético",
+        "O contrato social: Hobbes, Locke e Rousseau",
+        "Maquiavel: a política como ela é",
+        "Direitos humanos: justiça, igualdade e fraternidade",
+        "Somos livres? Liberdade, determinismo e responsabilidade",
+        "Tecnologia e ética: redes sociais, desinformação e inteligência artificial",
+        "Filosofia e meio ambiente: ética ambiental e consumo",
+        "O trabalho: o que o trabalho faz com a gente",
+        "O outro: alteridade, filosofia africana e indígena"
       ]
     },
     {
@@ -134,7 +179,22 @@ PACK_DATA.manifest = {
         "Leis de Newton: força, inércia e ação e reação",
         "Energia: trabalho, cinética e potencial",
         "Gravitação: por que a Lua não cai?",
-        "Hidrostática: pressão e empuxo"
+        "Hidrostática: pressão e empuxo",
+        "Medir bem: unidades, algarismos e incerteza",
+        "Movimento acelerado: aceleração e movimento uniformemente variado",
+        "Queda livre: a gravidade em ação",
+        "Gráficos do movimento: ler e construir",
+        "Movimento circular: roda, ventilador e satélite",
+        "Atrito: por que as coisas param",
+        "Força elástica: a mola e a Lei de Hooke",
+        "Plano inclinado: a força que desliza",
+        "Impulso e quantidade de movimento: o choque",
+        "Potência e rendimento: quem gasta mais energia",
+        "Matriz energética: de onde vem a energia",
+        "Segurança no trânsito: frenagem e distância de parada",
+        "Ciência e pseudociência: o debate da Terra plana",
+        "Máquinas simples: alavancas e roldanas",
+        "Projeto final: a feira de experimentos da turma"
       ]
     },
     {
@@ -150,7 +210,22 @@ PACK_DATA.manifest = {
         "Relevo e clima: por que faz frio em Erechim e calor em Manaus",
         "População: quantos somos, quem somos e para onde vamos",
         "Urbanização: a cidade que cresce — e quem paga o preço",
-        "Meio ambiente: o Brasil que a gente herda — e o que a gente faz com ele"
+        "Meio ambiente: o Brasil que a gente herda — e o que a gente faz com ele",
+        "Hidrografia e água no Brasil: o rio que passa na minha cidade",
+        "Migrações: quem sai, quem chega e por quê",
+        "Território e fronteiras: onde termina o Brasil — e quem decide isso",
+        "Globalização: o mundo cabe no meu bolso — e quem paga a conta?",
+        "Agropecuária brasileira: do campo à mesa — quem planta, quem lucra e quem come",
+        "Indústria e trabalho: da fábrica ao aplicativo — quem trabalha, como e para quem",
+        "Energia no Brasil: de onde vem a luz da minha casa",
+        "Consumismo e indústria cultural: quem decide o que eu quero comprar",
+        "Desigualdade regional: um Brasil, vários Brasis",
+        "Geopolítica mundial: quem manda no mundo — e onde fica o Brasil nisso",
+        "Territórios indígenas e quilombolas: quem estava aqui antes — e quem ainda resiste",
+        "Campo e cidade: a terra, a reforma agrária e quem vive do campo",
+        "Mudanças climáticas: o clima está mudando — e a conta já chegou",
+        "Tecnologia e espaço: o mapa na tela — GPS, satélite e o território digital",
+        "Cidadania e projeto de vida: o meu lugar no Brasil — e o Brasil que eu quero"
       ]
     },
     {
@@ -166,7 +241,22 @@ PACK_DATA.manifest = {
         "Idade Média: o feudo, a Igreja e as cidades que voltaram",
         "Renascimento: o homem no centro — e a autoridade em xeque",
         "Expansão marítima: quem descobriu o quê — e a que preço?",
-        "Brasil colonial: o engenho, a escravidão e a sociedade que herdamos"
+        "Brasil colonial: o engenho, a escravidão e a sociedade que herdamos",
+        "O que é História? Fontes, memória e o ofício do historiador",
+        "Pré-História: os primeiros humanos e a invenção da agricultura",
+        "Mesopotâmia: a primeira cidade, a primeira escrita, a primeira lei",
+        "Egito antigo: o Nilo, o faraó e a escrita que durou 3 mil anos",
+        "Reinos africanos: ouro, sal e impérios antes da colonização",
+        "Hebreus, fenícios e persas: comércio, escrita e um só Deus",
+        "Império Bizantino: Constantinopla, a ponte entre dois mundos",
+        "Islamismo e o mundo árabe medieval: fé, ciência e comércio",
+        "Reforma Protestante e Contrarreforma: quando a fé rachou a Europa",
+        "Absolutismo e mercantilismo: o rei manda em tudo — e no comércio também",
+        "A Revolução Científica: o céu mudou de lugar",
+        "Povos pré-colombianos: maias, astecas e incas — cidades sem Europa",
+        "Administração colonial: capitanias, governo-geral e quem mandava no Brasil",
+        "Mineração no Brasil colonial: ouro, bandeirantes e a vida nas vilas",
+        "Revoltas coloniais: Inconfidência Mineira e Conjuração Baiana — quem sonhou com o Brasil?"
       ]
     },
     {
@@ -182,7 +272,22 @@ PACK_DATA.manifest = {
         "Arte medieval: a fé mandava — e a arte obedecia?",
         "Renascimento: o homem no centro — e o artista assina a obra",
         "Barroco: luz, drama e movimento",
-        "Neoclassicismo e romantismo: razão contra emoção — e o barroco mineiro"
+        "Neoclassicismo e romantismo: razão contra emoção — e o barroco mineiro",
+        "Arte rupestre brasileira: os primeiros artistas do Brasil",
+        "Arte egípcia: o Livro dos Mortos e a arte para a eternidade",
+        "Arte grega: o corpo ideal — escultura, proporção e o cânone",
+        "Arte romana: retrato, arquitetura e a arte como propaganda do Império",
+        "Arte islâmica: geometria, caligrafia e o sagrado sem figura",
+        "Arte africana: máscaras e esculturas — a arte que atravessou o Atlântico",
+        "Arte indígena brasileira: grafismo, cerâmica e o corpo pintado",
+        "Maneirismo: quando a regra renascentista começa a torcer",
+        "Rococó: leveza, prazer e a arte da aristocracia",
+        "Renascimento no Norte da Europa: Van Eyck, Dürer e o poder do detalhe",
+        "Arte colonial brasileira: igrejas de talha dourada e Mestre Ataíde",
+        "Realismo: pintar a vida como ela é — Courbet e a arte do povo",
+        "Impressionismo: a luz ao ar livre — Monet e a pintura da impressão",
+        "Mulheres artistas na história da arte: Artemísia, Berthe Morisot e Tarsila do Amaral",
+        "Arte pública: do muralismo mexicano ao grafite brasileiro"
       ]
     },
     {
@@ -198,7 +303,22 @@ PACK_DATA.manifest = {
         "Fake news? Check it! — checagem de fontes",
         "My English, my voice — apresentar-se em inglês",
         "Songs that say something — música como discurso",
-        "English at work — inglês no trabalho e no currículo"
+        "English at work — inglês no trabalho e no currículo",
+        "Cognates and false friends — palavras amigas e armadilhas",
+        "Listening: can you hear it? — escuta de podcast em inglês",
+        "Describing people and places — quem é e como é",
+        "I think… — dar opinião e argumentar",
+        "A short story in English — ler literatura",
+        "English on social media — postar em inglês",
+        "Travel English — aeroporto, hotel e cidade",
+        "Debate in English — defender uma ideia",
+        "A message to a friend — escrever em inglês",
+        "Movies and series — inglês na tela",
+        "Our planet in English — meio ambiente e ação",
+        "My daily routine — a rotina em inglês",
+        "English around the world — sotaques e culturas",
+        "Follow the instructions — ler manuais e receitas",
+        "My English portfolio — o projeto final"
       ]
     },
     {
@@ -316,7 +436,22 @@ PACK_DATA.manifest = {
         "Meus valores: o que eu não negocio",
         "Meus sonhos: sonho grande, sonho possível",
         "Profissões que existem: o mapa do mundo do trabalho",
-        "Meu primeiro plano: do sonho ao passo"
+        "Meu primeiro plano: do sonho ao passo",
+        "Sentimentos: o nome do que eu sinto",
+        "Autocuidado: corpo, sono e rotina",
+        "Pressão e ansiedade: lidar com a cobrança",
+        "Escolhas e consequências: a balança da decisão",
+        "Empatia: o sapato do outro",
+        "Comunicação: falar e escutar de verdade",
+        "Conflitos: brigar sem quebrar",
+        "Influências: grupo, redes e o que me empurra",
+        "Diversidade e respeito: gente diferente, lugar para todos",
+        "Organização do tempo: minha semana, minhas horas",
+        "Dinheiro: o que eu faço com o que tenho",
+        "O trabalho está mudando: tecnologia, IA e novas profissões",
+        "Depois do Ensino Médio: os caminhos de estudo",
+        "Primeiro emprego: currículo, entrevista e postura",
+        "Meu projeto revisitado: o plano virou caminho"
       ]
     },
     {
@@ -332,7 +467,22 @@ PACK_DATA.manifest = {
         "O átomo ao longo da história: modelos atômicos",
         "A tabela periódica é um mapa: ler a tabela",
         "Por que os átomos se juntam? Ligações químicas",
-        "A reação aconteceu: evidências e conservação da massa"
+        "A reação aconteceu: evidências e conservação da massa",
+        "Densidade: o que flutua e o que afunda",
+        "Sólido, líquido e gás: a curva de aquecimento da água",
+        "Distribuição eletrônica: onde moram os elétrons",
+        "Íons: quando o átomo ganha ou perde elétrons",
+        "Propriedades periódicas: o que muda ao longo da tabela",
+        "Geometria molecular: o formato decide o comportamento",
+        "Forças intermoleculares: por que a água dissolve o sal e o óleo não",
+        "Ácidos e bases: o pH da vida com repolho roxo",
+        "Sais e óxidos: do sal de cozinha à ferrugem",
+        "Balancear equações: a contabilidade da reação",
+        "Quatro jeitos de reagir: os tipos de reações químicas",
+        "Mol e massa molar: contar átomos aos montes",
+        "Estequiometria: a receita da reação",
+        "Oxirredução: a pilha de limão",
+        "Química e clima: combustão, efeito estufa e o ciclo do carbono"
       ]
     },
     {
@@ -348,7 +498,22 @@ PACK_DATA.manifest = {
         "Cultura: diversidade sem hierarquia",
         "Socialização: família, escola e mídia nos formam",
         "Desigualdade social: medir para entender",
-        "Trabalho: o que o trabalho faz com a gente"
+        "Trabalho: o que o trabalho faz com a gente",
+        "Grupos sociais: status, papéis e pertencimento",
+        "Normas, valores e controle social: por que obedecemos às regras?",
+        "Racismo e preconceito: como a discriminação funciona",
+        "Gênero e sociedade: papéis, desigualdade e respeito",
+        "Culturas juvenis: estilos, tribos e territórios",
+        "Mídia e redes sociais: quem forma a minha opinião?",
+        "Consumo e consumismo: necessidade ou desejo criado?",
+        "Meio ambiente e sociedade: quem paga o preço da degradação?",
+        "Migração: quem sai, quem chega e por quê",
+        "Cidade e campo: território, fronteira e modos de vida",
+        "Poder, Estado e cidadania: quem manda e como participar",
+        "Povos indígenas e quilombolas: protagonismo e direitos",
+        "Direitos humanos: princípios, violações e defesa",
+        "Tecnologia e trabalho: algoritmos, IA e o futuro das profissões",
+        "Ética e dilemas do mundo contemporâneo: verdade, privacidade e escolhas"
       ]
     },
     {
@@ -415,7 +580,22 @@ PACK_DATA.manifest = {
         "Seres vivos ao nosso redor",
         "A água que a gente usa",
         "Dia e noite",
-        "Cuidados com o corpo"
+        "Cuidados com o corpo",
+        "De que é feito?",
+        "Duro, mole, liso e áspero",
+        "Para onde vai o lixo?",
+        "O que flutua e o que afunda?",
+        "O Sol esquenta, o vento empurra",
+        "A semente vira planta",
+        "Os bichos da nossa escola",
+        "Comer bem para crescer",
+        "Eu cresci!",
+        "Animais de dia, animais de noite",
+        "Cuidar dos seres vivos",
+        "Dias, semanas e meses",
+        "O céu de dia e o céu de noite",
+        "O tempo lá fora",
+        "A Terra é a nossa casa"
       ]
     },
     {
@@ -431,7 +611,22 @@ PACK_DATA.manifest = {
         "Cantigas de roda",
         "Festa junina",
         "Brinquedos de antigamente",
-        "Histórias da vovó"
+        "Histórias da vovó",
+        "Carnaval: marchinhas e confete",
+        "Bumba meu boi",
+        "Capoeira: jogo, música e ginga",
+        "Frevo: a dança do guarda-chuva",
+        "Carimbó: a dança do Pará",
+        "Samba de roda e pandeiro",
+        "Instrumentos populares: chocalho, tambor e reco-reco",
+        "Sabores do Brasil: tapioca, cuscuz e pão de queijo",
+        "Artesanato: bonecos de barro e renda",
+        "Lendas do folclore: Saci, Curupira e Cuca",
+        "Teatro de mamulengos: os fantoches do povo",
+        "Parlendas, trava-línguas e adivinhas",
+        "Pipa e bolinha de gude: brincadeiras de rua",
+        "Congada: o rei, a rainha e o tambor",
+        "Nossa festa da cultura popular"
       ]
     },
     {
@@ -447,7 +642,22 @@ PACK_DATA.manifest = {
         "Amarelinha: pular, contar e equilibrar",
         "Ginástica: equilibrar, saltar e girar",
         "Dança de roda: ciranda e roda cantada",
-        "Corrida de saco e boliche de garrafa: mirar e lançar"
+        "Corrida de saco e boliche de garrafa: mirar e lançar",
+        "Cabo de guerra: puxar juntos sem cair",
+        "Mestre mandou e gato e rato: ouvir e reagir",
+        "Corda coletiva: pular sem tropeçar",
+        "Corrida de revezamento: correr e passar o bastão",
+        "Salto em distância e arremesso de saquinho: medir a minha marca",
+        "Queimada dos cones: arremessar, desviar e proteger o campo",
+        "Mini-gol: chutar, passar e defender",
+        "Ginástica com arco e fita: girar, rolar e criar",
+        "Ginástica em duplas: montar a nossa sequência",
+        "Dança da cadeira e estátua: parar no ritmo",
+        "Forró e xote: dançar em par",
+        "Ritmo com o corpo: palmas, pés e percussão",
+        "Caça ao tesouro no pátio: pistas, mapas e cooperação",
+        "Pique-bandeira: correr e proteger a bandeira",
+        "Criar a nossa brincadeira: inventar, ensinar e jogar"
       ]
     },
     {
@@ -463,7 +673,22 @@ PACK_DATA.manifest = {
         "Meu nome, minha história",
         "Cada um do seu jeito: corpo, jeito e gostos",
         "Todas as formas de vida importam",
-        "Sentimentos, lembranças e a minha família"
+        "Sentimentos, lembranças e a minha família",
+        "Minha família é de um jeito, a sua é de outro",
+        "Cada família tem os seus costumes",
+        "Lugares onde as pessoas se encontram para celebrar",
+        "Símbolos que contam histórias",
+        "Festas que celebram a vida",
+        "Histórias que as famílias contam",
+        "A música e a dança nas celebrações",
+        "Comidas que unem as pessoas",
+        "O cuidado com a natureza nas tradições",
+        "Palavras de paz e de carinho",
+        "Roupas e jeitos de se vestir",
+        "Ajudar quem precisa",
+        "Quando a gente erra, a gente conserta",
+        "Quem não tem religião também conta",
+        "O nosso mural da convivência"
       ]
     },
     {
@@ -479,7 +704,22 @@ PACK_DATA.manifest = {
         "As ruas do meu bairro",
         "A paisagem",
         "Dia e noite",
-        "Meios de transporte"
+        "Meios de transporte",
+        "Brincadeiras de ontem e de hoje",
+        "As regras da nossa sala e da escola",
+        "A praça e o parque do bairro",
+        "Quem trabalha na minha escola",
+        "Os trabalhos do meu bairro",
+        "Casas de todo jeito",
+        "De que são feitos os objetos?",
+        "Chuva, vento e calor",
+        "Frio e calor: o que vestir e o que comer",
+        "Dentro e fora, em cima e embaixo",
+        "O mapa da minha sala de aula",
+        "O mapa do meu bairro",
+        "A água que a gente usa",
+        "Cuidar do lugar onde vivemos",
+        "Do meu bairro ao Brasil"
       ]
     },
     {
@@ -495,7 +735,22 @@ PACK_DATA.manifest = {
         "Eu cresci! Minha história em fotos",
         "Linha do tempo da minha vida",
         "Objetos e memórias da família",
-        "A escola ontem e hoje"
+        "A escola ontem e hoje",
+        "Detetives do passado: o que conta a história",
+        "Brincadeiras de ontem e de hoje",
+        "Brinquedos de ontem e de hoje",
+        "Ontem, hoje e amanhã: as palavras do tempo",
+        "Manhã, tarde e noite: o mapa do meu dia",
+        "O calendário da nossa turma",
+        "Meu nome tem história",
+        "Cada um é de um jeito",
+        "Minha casa, minha rua, minha escola",
+        "Quem trabalha na nossa comunidade?",
+        "A história do nosso bairro",
+        "Festas da escola: por que comemoramos?",
+        "Festas da família e da comunidade",
+        "A família de antigamente e a de hoje",
+        "Eu faço história: o que vem depois?"
       ]
     },
     {
@@ -511,7 +766,22 @@ PACK_DATA.manifest = {
         "Arte rupestre: as primeiras artes do mundo",
         "Arte indígena: grafismo e cores da terra",
         "As cores dos artistas",
-        "O museu: a casa da arte"
+        "O museu: a casa da arte",
+        "Tarsila do Amaral: o Brasil nas cores",
+        "Candido Portinari: o trabalho do povo",
+        "Mestre Vitalino: bonecos de barro",
+        "Arte africana: máscaras, padrões e tambores",
+        "Van Gogh: a noite que gira",
+        "Monet: a água e a luz",
+        "Aleijadinho: o escultor da pedra-sabão",
+        "Dança: frevo e maracatu",
+        "Dança de roda: a ciranda",
+        "Música: sons do corpo e da natureza",
+        "Música: cantigas de roda e canções do Brasil",
+        "Teatro: o mamulengo e os bonecos",
+        "Teatro: contar histórias com o corpo e a voz",
+        "Fotografia: olhar, enquadrar e registrar",
+        "Mostra final: a arte de todas as linguagens"
       ]
     },
     {
@@ -629,7 +899,22 @@ PACK_DATA.manifest = {
         "Minhas emoções têm nome",
         "Minha família: quem cuida de mim",
         "Meus amigos: brincar junto é melhor",
-        "Meus sonhos: o que eu quero viver"
+        "Meus sonhos: o que eu quero viver",
+        "O que eu sei fazer bem: os meus talentos",
+        "Quando a raiva chega: como acalmar o corpo",
+        "Meu corpo precisa de cuidado: sono, comida e higiene",
+        "Eu escolho! Fazer escolhas pequenas",
+        "Pedir ajuda e dizer não",
+        "As regras da nossa turma: os nossos combinados",
+        "Eu ajudo em casa: as minhas tarefas",
+        "A minha escola: quem cuida de mim aqui",
+        "Diferentes e iguais: cada um do seu jeito",
+        "Cada um gosta de uma coisa: os gostos dos outros",
+        "Eu cuido da natureza: plantas, bichos e água",
+        "Quando eu erro, eu tento de novo",
+        "Brincar de profissões: o trabalho das pessoas",
+        "O meu caderno de conquistas: o que eu já aprendi",
+        "O meu mapa do ano: celebrar e seguir"
       ]
     },
     {
@@ -645,7 +930,22 @@ PACK_DATA.manifest = {
         "Biotecnologia: DNA, transgênicos e o que a ciência pode fazer",
         "Corpo humano: sistemas que conversam",
         "Saúde e doenças: sistema imune, vacinas e desinformação",
-        "Microbiologia: o mundo invisível"
+        "Microbiologia: o mundo invisível",
+        "DNA: do gene à proteína",
+        "Divisão celular: mitose, meiose e por que você não é um clone",
+        "Herança além de Mendel: dominância incompleta, codominância e sangue",
+        "Origem da vida e as evidências da evolução",
+        "Seleção natural e especiação: quem sobrevive e quem vira espécie nova",
+        "Evolução humana: de onde viemos e por que somos diferentes",
+        "Ecologia: cadeias, teias e o fluxo de energia",
+        "Ciclos biogeoquímicos e mudanças climáticas: o carbono em circulação",
+        "Relações ecológicas: quem ajuda, quem compete e quem vive de quem",
+        "Biodiversidade, extinção e conservação: o que se perde quando uma espécie some",
+        "Fotossíntese: a planta que alimenta o mundo",
+        "Respiração celular e fermentação: de onde vem a sua energia",
+        "Sistema nervoso e hormônios: quem manda no corpo",
+        "Reprodução humana e saúde sexual: decisões com informação",
+        "Genética e sociedade: quando a ciência vira preconceito"
       ]
     },
     {
@@ -661,7 +961,22 @@ PACK_DATA.manifest = {
         "Capoeira e resistência: o corpo que lutou e continua lutando",
         "Cultura popular e mídia: do rádio ao celular — quem escolhe o sucesso?",
         "Funk, rap e hip-hop: a rua falando — e o preconceito ouvindo",
-        "Projeto: mapeamento cultural da cidade — a turma sai da sala e registra o que vive"
+        "Projeto: mapeamento cultural da cidade — a turma sai da sala e registra o que vive",
+        "Festas juninas: fogueira, quadrilha e a festa que atravessa o Brasil",
+        "Carnaval: do entrudo à avenida — quem é o dono da festa?",
+        "Bumba Meu Boi: a festa que conta uma história",
+        "Folia de Reis e Congada: fé, coroa e tambor",
+        "Samba de roda e choro: o som que nasceu no quintal",
+        "Forró e baião: Luiz Gonzaga e o som do sertão",
+        "Frevo e maracatu: Pernambuco em ritmo e cor",
+        "Culinária popular: o Brasil no prato",
+        "Artesanato: renda, cerâmica e bordado — as mãos que fazem",
+        "Literatura de cordel: poesia de feira, rima que conta o Brasil",
+        "Patrimônio cultural: o que o Brasil protege — e por quê",
+        "Cultura popular e identidade: quem eu sou no meio disso tudo",
+        "Festas populares do Brasil: do Círio de Nazaré à Festa do Divino",
+        "Culturas populares do mundo: tango, flamenco, mariachi — e o Brasil no mapa",
+        "Projeto final: Festival da turma — a cultura popular no palco da escola"
       ]
     },
     {
@@ -677,7 +992,22 @@ PACK_DATA.manifest = {
         "Aristóteles: lógica, virtude e felicidade",
         "Fé e razão: a filosofia medieval",
         "Descartes: duvidar de tudo para achar certeza",
-        "Empirismo: Locke, Hume e a experiência"
+        "Empirismo: Locke, Hume e a experiência",
+        "Kant: o dever e a razão prática",
+        "Ética e moral: o que é certo?",
+        "O contrato social: Hobbes, Locke e Rousseau",
+        "Maquiavel: a política como ela é",
+        "Justiça: o que é justo?",
+        "Liberdade: sou livre ou tudo já está decidido?",
+        "Democracia e cidadania: quem decide?",
+        "Estado e poder: quem manda e por quê?",
+        "Marx: ideologia, alienação e trabalho",
+        "Nietzsche: a crítica dos valores",
+        "Estética: o que é belo?",
+        "Filosofia da linguagem: o que as palavras fazem?",
+        "Filosofia da ciência: o que é ciência?",
+        "Bioética: dilemas da vida",
+        "Tecnologia e inteligência artificial: quem pensa?"
       ]
     },
     {
@@ -693,7 +1023,22 @@ PACK_DATA.manifest = {
         "Máquinas térmicas: termodinâmica no motor",
         "Ondas: som, luz e o que vibra",
         "Óptica: espelhos, lentes e a visão",
-        "Eletricidade: corrente, tensão e resistência"
+        "Eletricidade: corrente, tensão e resistência",
+        "Calor latente: quando o gelo derrete sem esquentar",
+        "Propagação do calor: condução, convecção e radiação",
+        "Gases: pressão, volume e temperatura",
+        "Efeito estufa: o planeta esquentando",
+        "Acústica: altura, intensidade e o barulho que faz mal",
+        "Fenômenos ondulatórios: reflexão, interferência e ressonância",
+        "Espectro eletromagnético: do rádio ao raio X",
+        "Radiação e saúde: a energia nuclear em debate",
+        "Lentes e instrumentos ópticos: a câmera escura",
+        "Cores e a luz: por que o céu é azul",
+        "Associação de resistores: em série e em paralelo",
+        "Geradores: a pilha de limão",
+        "Eletromagnetismo: o ímã que vira motor",
+        "Segurança elétrica: o choque, o disjuntor e o aterramento",
+        "Fontes de energia: de onde vem a luz da minha casa"
       ]
     },
     {
@@ -709,7 +1054,22 @@ PACK_DATA.manifest = {
         "Blocos econômicos: quem negocia junto, negocia mais forte",
         "Globalização: o mundo cabe no seu bolso — e o bolso de quem?",
         "Energia e recursos: quem tem energia, tem poder",
-        "Migrações: ninguém deixa a casa onde nasceu à toa"
+        "Migrações: ninguém deixa a casa onde nasceu à toa",
+        "População mundial: o mundo está envelhecendo — e o Brasil também",
+        "Urbanização: a cidade que não para de crescer",
+        "Segregação urbana: quem mora onde — e por quê?",
+        "Indústria: da fumaça ao robô — quem fabrica o mundo?",
+        "Agropecuária: o campo que alimenta — e o campo que lucra",
+        "Água: o recurso que decide guerras e cidades",
+        "Clima em mudança: o aquecimento global chegou na sua rua",
+        "Desmatamento e biodiversidade: a floresta vale mais em pé",
+        "Lixo e consumo: para onde vai o que você joga fora?",
+        "Indústria cultural e consumismo: quem decide o que você quer?",
+        "Desigualdade e desenvolvimento: por que uns países são ricos e outros não?",
+        "Trabalho no mundo globalizado: o emprego que sumiu e o que nasceu",
+        "Turismo e patrimônio: a cultura também é território",
+        "Redes e transportes: o mundo se move por onde?",
+        "Cidades sustentáveis: a cidade em que eu quero morar"
       ]
     },
     {
@@ -725,7 +1085,22 @@ PACK_DATA.manifest = {
         "Independência do Brasil: o grito foi de quem — e quem pagou a conta?",
         "Segundo Reinado: o café pagava a monarquia — e a escravidão sustentava o café",
         "Abolição e Primeira República: a liberdade veio — e a conta ficou com quem?",
-        "Primeira Guerra Mundial: a guerra que ninguém queria — e que todo mundo fez"
+        "Primeira Guerra Mundial: a guerra que ninguém queria — e que todo mundo fez",
+        "Revolução Francesa: liberdade, igualdade e fraternidade — para quem?",
+        "Imperialismo: o mapa da África foi desenhado na Europa — e por quem?",
+        "Revolução Russa: o povo tomou o poder — e depois?",
+        "Crise de 1929: quando a bolsa caiu, quem pagou a conta?",
+        "Era Vargas: o pai dos pobres — e o ditador do Estado Novo",
+        "Segunda Guerra Mundial: o totalitarismo matou em escala industrial",
+        "Guerra Fria: o mundo dividido em dois — e o medo no meio",
+        "Descolonização: as independências que a Europa não deu — os povos tomaram",
+        "Ditadura militar no Brasil: 21 anos de silêncio — e quem resistiu",
+        "Movimentos sociais: quem muda o Brasil não está no palácio — está na rua",
+        "Globalização: o mundo ficou pequeno — e o trabalho ficou precário?",
+        "Indústria cultural: quem decide o que você quer comprar?",
+        "Meio ambiente: o planeta tem limite — e o modelo de desenvolvimento também",
+        "Constituição de 1988: a democracia escrita — e a democracia vivida",
+        "Brasil de hoje: desigualdade em números — e juventude em ação"
       ]
     },
     {
@@ -741,7 +1116,22 @@ PACK_DATA.manifest = {
         "Semana de Arte Moderna de 1922: o Brasil vaiou — e depois aplaudiu",
         "Arte e indústria: quando a arte virou produto",
         "Fotografia e cinema: a máquina que mudou a arte",
-        "Arte latino-americana: o mural, a cor e a identidade"
+        "Arte latino-americana: o mural, a cor e a identidade",
+        "Neoclassicismo: a arte volta a Roma para fazer uma revolução",
+        "Romantismo: a emoção pinta mais forte que a razão",
+        "Realismo: a arte desce do pedestal e olha para o trabalho",
+        "Academismo brasileiro: quem pintou a história do Brasil?",
+        "Pós-impressionismo: a cor vira emoção",
+        "Expressionismo e fauvismo: quando a cor grita",
+        "Arte abstrata: quando a pintura larga o objeto",
+        "Pop Art: a lata de sopa entra no museu",
+        "Concretismo e neoconcretismo: a arte brasileira vira geometria — e depois vira corpo",
+        "Tropicália: a arte que misturou tudo — e incomodou todo mundo",
+        "Arte afro-brasileira: quem conta a história do Brasil negro?",
+        "Arte indígena contemporânea: a arte que é território",
+        "Arte de rua e grafite: do pixo ao museu",
+        "Arquitetura moderna brasileira: a cidade vira obra de arte",
+        "Fechamento: a linha do tempo da arte — do neoclassicismo ao grafite"
       ]
     },
     {
@@ -757,7 +1147,22 @@ PACK_DATA.manifest = {
         "Opinion article — o artigo de opinião em inglês",
         "Media and power — quem ganha com a notícia?",
         "The world speaks English — variedades e preconceito linguístico",
-        "Our campaign — uma campanha em inglês"
+        "Our campaign — uma campanha em inglês",
+        "Listen and understand — a escuta ativa em inglês",
+        "Skimming and scanning — a leitura rápida em inglês",
+        "False friends — os falsos amigos do inglês",
+        "Formal or informal? — o e-mail em inglês",
+        "He said that… — contar o que alguém disse",
+        "Songs in English — a música como texto",
+        "Job interview — a entrevista de emprego em inglês",
+        "Fake news — checar antes de compartilhar",
+        "Posting in English — as redes sociais em inglês",
+        "A short story — ler literatura em inglês",
+        "Our planet — o meio ambiente em inglês",
+        "My story — contar a minha história em inglês",
+        "Science in English — ciência e tecnologia",
+        "Festivals around the world — festas e culturas em inglês",
+        "My English portfolio — o meu portfólio em inglês"
       ]
     },
     {
@@ -875,7 +1280,22 @@ PACK_DATA.manifest = {
         "O mercado de trabalho: como ele funciona de verdade",
         "Faculdade, técnico ou emprego? Três caminhos",
         "Dinheiro e futuro: o primeiro salário não some sozinho",
-        "Redes e reputação: o currículo invisível"
+        "Redes e reputação: o currículo invisível",
+        "Quem eu sou além da escola: identidade e valores",
+        "Sentimentos têm nome: nomear para não explodir",
+        "O que me move: interesses, talentos e pontos fortes",
+        "Meu corpo, minha saúde: autocuidado não é luxo",
+        "Eu e o outro: escuta, empatia e respeito às diferenças",
+        "Conflito sem briga: resolver sem perder ninguém",
+        "Pressão do grupo: dizer não sem perder os amigos",
+        "Sonhos no papel: do sonho à meta",
+        "Metas com prazo: o plano em passos pequenos",
+        "O plano B também é plano: frustração e recomeço",
+        "Tempo é escolha: a semana cabe no papel",
+        "Profissões que eu não conheço: o mapa do mundo do trabalho",
+        "Currículo e entrevista: a primeira impressão é minha",
+        "Cidadania na prática: um problema da minha comunidade",
+        "Meu projeto de vida versão 2.0: revisão final e compromisso"
       ]
     },
     {
@@ -891,7 +1311,22 @@ PACK_DATA.manifest = {
         "A conta da reação: estequiometria na prática",
         "Soluções: concentração que dá para medir",
         "Energia nas reações: termoquímica",
-        "O que acelera uma reação? Cinética química"
+        "O que acelera uma reação? Cinética química",
+        "Reação aconteceu? Os quatro tipos de reação química",
+        "Titulação: medir a acidez do vinagre gota a gota",
+        "Quem acaba primeiro? Reagente limitante e rendimento",
+        "Gases: pressão, volume e temperatura",
+        "Quanto cabe no copo? Solubilidade e solução saturada",
+        "Sal no gelo, açúcar na fervura: propriedades coligativas",
+        "O equilíbrio que se move: Le Chatelier",
+        "O sangue não muda de pH: hidrólise e solução tampão",
+        "Quem perde e quem ganha elétron? Oxirredução e a ferrugem",
+        "Pilhas e baterias: energia que sai da reação",
+        "Eletrólise e corrosão: proteger o metal e separar a água",
+        "Radiação: alfa, beta, gama — risco e remédio",
+        "O carbono viaja: ciclos biogeoquímicos e o efeito estufa",
+        "Combustível fóssil ou renovável? A energia que move o Brasil",
+        "Do petróleo ao copo descartável: polímeros, plásticos e reciclagem"
       ]
     },
     {
@@ -907,7 +1342,22 @@ PACK_DATA.manifest = {
         "Instituições sociais: Estado, escola e família",
         "Poder e democracia: quem decide o quê",
         "Movimentos sociais: quando a rua fala",
-        "Mídia e indústria cultural: quem forma a opinião"
+        "Mídia e indústria cultural: quem forma a opinião",
+        "Trabalho e suas transformações: do artesanato à uberização",
+        "Desigualdade de renda no Brasil: quem ganha o quê",
+        "Racismo estrutural: cor, renda e oportunidade",
+        "Desigualdade de gênero: o trabalho que ninguém vê",
+        "Direitos Humanos: o que são e por que importam",
+        "Constituição de 1988: direitos escritos, direitos vividos",
+        "Violência: formas, vítimas e como combater",
+        "Cultura e identidade: o que é normal para quem",
+        "Juventude e trabalho: o primeiro emprego",
+        "Consumo: quem paga a conta do que eu compro",
+        "A cidade dividida: segregação urbana e o direito à cidade",
+        "Migrações e globalização: quem se move e por quê",
+        "Políticas públicas: saúde, educação e quem decide o acesso",
+        "Ética: o que é certo numa sociedade desigual",
+        "O Brasil no mundo: organismos internacionais e soberania"
       ]
     },
     {
@@ -974,7 +1424,22 @@ PACK_DATA.manifest = {
         "Animais do nosso entorno",
         "O solo embaixo dos nossos pés",
         "Água e ar",
-        "Saúde e higiene"
+        "Saúde e higiene",
+        "De que são feitos os objetos?",
+        "Duro, mole, transparente: as propriedades dos materiais",
+        "O que flutua e o que afunda?",
+        "O lixo vai para onde?",
+        "Os objetos de antigamente",
+        "Ser vivo ou não?",
+        "Como nascem os animais: do ovo e da barriga",
+        "A vida da planta: da semente à semente",
+        "O corpo que sente: os cinco sentidos",
+        "De onde vem a nossa comida?",
+        "Quem come quem na natureza?",
+        "O Sol no céu e a minha sombra",
+        "O Sol esquenta: água, areia e metal",
+        "Dia e noite: o céu muda",
+        "A Lua e as estrelas"
       ]
     },
     {
@@ -990,7 +1455,22 @@ PACK_DATA.manifest = {
         "Carnaval: a festa da rua",
         "Folclore: Saci, Cuca e Curupira",
         "Culinária brasileira",
-        "Artesanato: barro, cesta e renda"
+        "Artesanato: barro, cesta e renda",
+        "Festa Junina: quadrilha, fogueira e comidas da roça",
+        "Ciranda: a dança de roda do mar",
+        "Brinquedos tradicionais: peteca, pião e bola de gude",
+        "Capoeira: a roda, o berimbau e a ginga",
+        "Frevo: a dança da sombrinha",
+        "Folia de Reis: a festa dos três reis",
+        "Congada: a festa dos reis do Congo",
+        "Samba de roda: palmas, tambor e canto",
+        "Brincadeiras de rua: amarelinha, corda e esconde-esconde",
+        "Literatura de cordel: rima e xilogravura",
+        "Doces brasileiros: cocada, pé de moleque e rapadura",
+        "Bonecas de pano e fuxico: o artesanato do tecido",
+        "Maracatu: o cortejo dos tambores",
+        "Festa do Divino Espírito Santo: bandeira, coroa e festa",
+        "Instrumentos populares: tambor, pandeiro e reco-reco"
       ]
     },
     {
@@ -1006,7 +1486,22 @@ PACK_DATA.manifest = {
         "Peteca e bola ao alvo: mirar com precisão",
         "Ginástica geral: nossa primeira coreografia",
         "Lutas de brincadeira: cabo de guerra e empurra-empurra",
-        "Danças do nosso lugar: vanerão e dança gaúcha adaptada"
+        "Danças do nosso lugar: vanerão e dança gaúcha adaptada",
+        "Amarelinha: pular, equilibrar e contar",
+        "Pega-pega com regras: correr, fugir e salvar o colega",
+        "Corrida de revezamento: correr rápido e passar o bastão",
+        "Salto em distância: medir o salto com o corpo",
+        "Arremesso de peso leve: lançar longe com segurança",
+        "Boliche com garrafas: derrubar com precisão",
+        "Mini handebol: passar, receber e arremessar ao gol",
+        "Mini futebol: chutar, passar e jogar em equipe",
+        "Ginástica com arco: girar, rolar e equilibrar o bambolê",
+        "Ginástica no colchonete: rolamentos e pontes com segurança",
+        "Equilíbrio e estátua: o corpo parado e o corpo em movimento",
+        "Ciranda e roda cantada: cantar, girar e trocar de lugar",
+        "Dança da festa junina: quadrilha adaptada",
+        "Ritmo com o corpo: palmas, pés e percussão corporal",
+        "Brincadeiras da família: recriar o jogo que aprendi em casa"
       ]
     },
     {
@@ -1022,7 +1517,22 @@ PACK_DATA.manifest = {
         "Cada família tem seu jeito",
         "Guardar memórias: fotos, músicas e álbuns",
         "Símbolos ao nosso redor",
-        "Comidas que contam histórias"
+        "Comidas que contam histórias",
+        "Eu sou eu, você é você",
+        "Ser amigo de quem é diferente",
+        "As festas das tradições",
+        "Lugares sagrados",
+        "Histórias que as tradições contam",
+        "Cantos e músicas das tradições",
+        "Roupas e adornos das tradições",
+        "A natureza é sagrada",
+        "Ajudar quem precisa",
+        "Gestos de respeito",
+        "Danças de festa e de fé",
+        "Pessoas que ensinam o bem",
+        "Palavras de paz",
+        "Os livros sagrados",
+        "A festa das diferenças"
       ]
     },
     {
@@ -1038,7 +1548,22 @@ PACK_DATA.manifest = {
         "Campo e cidade",
         "Mapas simples",
         "Pontos de referência",
-        "Trabalho e profissões"
+        "Trabalho e profissões",
+        "A paisagem do meu lugar",
+        "A água no meu dia a dia",
+        "O solo e a plantação",
+        "Meios de transporte",
+        "Meios de comunicação",
+        "O dia e a noite no meu lugar",
+        "Os serviços do meu bairro",
+        "O lixo e o cuidado com o lugar",
+        "As festas do meu lugar",
+        "Os lugares de brincar",
+        "A maquete do meu bairro",
+        "Os animais do lugar onde vivo",
+        "Sol, chuva e vento",
+        "As casas do meu lugar",
+        "O meu lugar no Brasil"
       ]
     },
     {
@@ -1054,7 +1579,22 @@ PACK_DATA.manifest = {
         "Quem trabalha na comunidade",
         "Profissões de antigamente",
         "Brincadeiras de antigamente",
-        "Fontes históricas: o baú das memórias"
+        "Fontes históricas: o baú das memórias",
+        "O tempo passa: antes, durante e depois",
+        "O relógio e o calendário: marcadores do tempo",
+        "A minha linha do tempo: eu bebê, eu hoje",
+        "A história da minha família",
+        "Por que guardamos alguns objetos?",
+        "A escola de antigamente",
+        "Nossa rua de antigamente: a história do bairro",
+        "As festas da nossa comunidade",
+        "Lugares de memória: o que a comunidade guarda",
+        "Famílias diferentes, jeitos diferentes de viver",
+        "Eu e o outro: o que nos aproxima e o que nos diferencia",
+        "O trabalho muda a natureza ao nosso redor",
+        "Cuidando do nosso lugar: o que eu posso fazer",
+        "O jornal da nossa história: registrando a comunidade",
+        "O museu da nossa comunidade"
       ]
     },
     {
@@ -1070,7 +1610,22 @@ PACK_DATA.manifest = {
         "Mestre Vitalino e seus bonecos de barro",
         "Xilogravura e cordel",
         "Arte africana: máscaras, cores e ritmos",
-        "Candido Portinari e o povo brasileiro"
+        "Candido Portinari e o povo brasileiro",
+        "Arte rupestre: os primeiros desenhos do Brasil",
+        "Arte indígena brasileira: pintura corporal e grafismo",
+        "Cerâmica marajoara: os vasos dos antigos",
+        "Aleijadinho e o barroco mineiro",
+        "Tarsila do Amaral: Abaporu e as cores do Brasil",
+        "Semana de Arte Moderna de 1922: a festa da arte nova",
+        "Van Gogh: A Noite Estrelada",
+        "Monet: pintar a luz",
+        "Villa-Lobos: a música que conta o Brasil",
+        "Frevo e maracatu: a dança brasileira",
+        "Mamulengo: o teatro de bonecos",
+        "Oscar Niemeyer: prédios que dançam",
+        "Vik Muniz: arte feita com lixo",
+        "Grafite: a arte da rua",
+        "O museu e a nossa galeria"
       ]
     },
     {
@@ -1188,7 +1743,22 @@ PACK_DATA.manifest = {
         "Somos diferentes — e isso é bom",
         "Cuidar de mim: corpo, descanso e segurança",
         "Ajudar o outro: a mão que alcança",
-        "O que eu quero ser quando crescer"
+        "O que eu quero ser quando crescer",
+        "O que eu gosto de fazer",
+        "As coisas que eu sei fazer bem",
+        "O mapa das minhas emoções",
+        "A minha história: de onde eu vim",
+        "As pessoas que cuidam de mim",
+        "Eu sei pedir desculpas",
+        "Brincar junto sem brigar",
+        "Escolher é preciso",
+        "Os meus sonhos",
+        "O meu sonho em passos",
+        "A minha rotina: o meu dia de hoje",
+        "Cuidar das minhas coisas",
+        "Cuidar do lugar onde vivo",
+        "O que eu já aprendi: a festa das minhas conquistas",
+        "A minha cápsula do tempo: o meu projeto de vida"
       ]
     },
     {
@@ -1204,7 +1774,22 @@ PACK_DATA.manifest = {
         "Evolução humana: de onde viemos",
         "Biotecnologia e ética: células-tronco, edição genética e o limite",
         "Fisiologia: o corpo em movimento",
-        "Revisão e ENEM: maratona de questões"
+        "Revisão e ENEM: maratona de questões",
+        "Genética: heredogramas, herança mendeliana e probabilidade",
+        "Do gene à proteína: DNA, RNA e síntese proteica",
+        "Evolução: seleção natural, adaptação e especiação",
+        "Vacinas e imunidade: como o corpo aprende a se defender",
+        "ISTs e saúde sexual: prevenção, cuidado e respeito",
+        "Biodiversidade brasileira: biomas, extinção e conservação",
+        "Biotecnologia no prato: transgênicos, melhoramento genético e rótulos",
+        "Água e saneamento: o caminho da água limpa",
+        "Energia que vem da vida: biocombustíveis e matriz energética",
+        "A célula em ação: membrana, osmose e transporte",
+        "Reprodução humana: ciclo menstrual, contracepção e gravidez na adolescência",
+        "Bactérias e antibióticos: a era das superbactérias",
+        "Origem da vida: as primeiras células e a Terra primitiva",
+        "Fotossíntese e agricultura: comer depende de planta",
+        "Ciência contra a desinformação: como checar uma notícia de saúde"
       ]
     },
     {
@@ -1220,7 +1805,22 @@ PACK_DATA.manifest = {
         "Cultura popular e política: quando a festa vira palanque — e o palanque vira festa",
         "Patrimônio e turismo: a cultura vira destino — e o destino vira renda",
         "Projeto autoral: festival de cultura da escola — do roteiro ao palco",
-        "ENEM e repertório cultural: a cultura popular como argumento — e como nota"
+        "ENEM e repertório cultural: a cultura popular como argumento — e como nota",
+        "Festa junina: o São João que atravessou o Atlântico — festa, fé e economia",
+        "Congada, Reisado e Festa do Divino: a festa que os escravizados inventaram para celebrar — e resistir",
+        "Maracatu e afoxé: o tambor que atravessou o Atlântico — ritmo, religião e rua",
+        "Forró e baião: a música que migrou com o povo — Luiz Gonzaga e o Nordeste que virou Brasil",
+        "Moda de viola e música caipira: o sertão canta — e a cidade escuta?",
+        "A culinária das três matrizes: o prato como documento — acarajé, tacacá e feijoada",
+        "Feiras livres e mercados populares: a cidade que se encontra na feira — cheiro, pregão e economia",
+        "Cerâmica, cestaria e o ofício das mãos: o artesanato que guarda a memória dos povos",
+        "Renda, bordado e tecelagem: o trabalho das mãos das mulheres — e o preço que ninguém vê",
+        "Patrimônio imaterial e mestres dos saberes: quem guarda a cultura quando ninguém escreve?",
+        "Cultura popular e identidade: o que é ser brasileiro? — o mito das três raças e a pergunta que fica",
+        "Causos, lendas e mitos: a palavra que não precisa de livro — oralidade indígena e africana",
+        "Bumba meu boi, frevo e carimbó: o mapa das danças do Brasil — o corpo que conta a história",
+        "Cultura popular no mundo: o tambor é o mesmo em todo lugar? — festas e músicas de outros povos",
+        "Hip-hop, slam e batalha de rima: a palavra como resistência — o rap, o grafite e a rua"
       ]
     },
     {
@@ -1236,7 +1836,22 @@ PACK_DATA.manifest = {
         "Nietzsche: a crítica da moral e a vontade de potência",
         "Existencialismo: Sartre, a liberdade e a escolha",
         "Filosofia política: contrato social e democracia",
-        "Ética e tecnologia: IA, redes e o que decidimos"
+        "Ética e tecnologia: IA, redes e o que decidimos",
+        "Lógica: o que é um bom argumento",
+        "Teoria do conhecimento: razão e experiência",
+        "O problema da verdade: ceticismo, dogmatismo e relativismo",
+        "Filosofia da linguagem: palavras, sentido e desinformação",
+        "Bioética: o começo e o fim da vida",
+        "Ética animal e meio ambiente: quem conta moralmente?",
+        "Justiça: Rawls e o véu da ignorância",
+        "Direitos humanos: dignidade, universalidade e os entraves",
+        "Poder, ideologia e hegemonia: Marx e Gramsci",
+        "Trabalho e alienação: Marx e o mundo do trabalho hoje",
+        "Indústria cultural: Adorno, Horkheimer e o que eu consumo",
+        "Beauvoir e o feminismo filosófico: \"não se nasce mulher, torna-se\"",
+        "Filosofia africana e pensamento decolonial: ubuntu e os saberes que contam",
+        "Estética: o que é arte?",
+        "Filosofia e ENEM: argumentar na redação"
       ]
     },
     {
@@ -1252,7 +1867,22 @@ PACK_DATA.manifest = {
         "Ondas eletromagnéticas: rádio, luz e radiação",
         "Física moderna: relatividade e quântica, sem medo",
         "Energia elétrica: gerar, transmitir e consumir",
-        "Física no ENEM: revisão e simulado cronometrado"
+        "Física no ENEM: revisão e simulado cronometrado",
+        "Carga elétrica e campo elétrico: o invisível que empurra",
+        "Corrente elétrica e circuitos: a Lei de Ohm na prática",
+        "Resistores e a conta de luz: quanto custa cada aparelho?",
+        "Pilhas, baterias e capacitores: onde a energia espera",
+        "Ímãs e o campo magnético da Terra: a bússola",
+        "Transformadores: por que a energia viaja em alta tensão",
+        "O som: ondas que a gente ouve",
+        "Luz: reflexão, refração e o espelho",
+        "A luz é onda: interferência, difração e as cores",
+        "Calor e temperatura: o que o termômetro mede?",
+        "Máquinas térmicas: do motor a combustão à geladeira",
+        "Laser e fibra óptica: a luz que carrega a internet",
+        "Radioatividade: meia-vida, medicina e o debate",
+        "Gravitação e o Universo: de Kepler às estrelas",
+        "Segurança elétrica em casa: choque, disjuntor e aterramento"
       ]
     },
     {
@@ -1268,7 +1898,22 @@ PACK_DATA.manifest = {
         "Geopolítica mundial: o mundo depois da Guerra Fria — e o lugar do Brasil",
         "Desenvolvimento sustentável: o futuro não é um lugar — é uma decisão",
         "Questões ambientais globais: o planeta não espera a formatura",
-        "Revisão e ENEM: os três anos numa aula — e a prova na mão"
+        "Revisão e ENEM: os três anos numa aula — e a prova na mão",
+        "Globalização: o mundo em rede — e quem fica fora da rede",
+        "Blocos econômicos: quem comercia com quem — e por quê",
+        "Migrações: gente que se move — e fronteira que se fecha",
+        "População brasileira: menos filhos, mais idosos — e agora?",
+        "Urbanização brasileira: a cidade que cresce — e a cidade que falta",
+        "Energia: de onde vem a luz — e quem paga a conta",
+        "Indústria: do tear à fábrica inteligente — e o emprego no meio",
+        "Trabalho no século XXI: aplicativo, precarização e o futuro do emprego",
+        "Água no mundo: o recurso que não tem fronteira — e tem dono",
+        "Biomas brasileiros: Amazônia, Cerrado e Mata Atlântica em disputa",
+        "Conflitos territoriais: o mapa que muda — separatismo e fronteiras",
+        "Cartografia e geotecnologias: o mapa não mente — ou mente?",
+        "Transportes e logística: as redes que movem o Brasil",
+        "Cultura, território e identidade: quem somos — e onde cabe a diferença",
+        "Mineração no Brasil: riqueza no subsolo, desastre na superfície"
       ]
     },
     {
@@ -1284,7 +1929,22 @@ PACK_DATA.manifest = {
         "Segunda Guerra e Guerra Fria: o mundo se dividiu — e o Brasil ficou no meio",
         "Ditadura militar: 21 anos de censura e repressão — e 21 anos de resistência",
         "Redemocratização: o povo foi para a rua — e escreveu a Constituição",
-        "História contemporânea e cidadania: a história chegou na sua mão"
+        "História contemporânea e cidadania: a história chegou na sua mão",
+        "Primeira Guerra Mundial: o mundo que desabou em quatro anos",
+        "Revolução Russa de 1917: quando o povo tomou o poder",
+        "Crise de 1929: quando a Bolsa quebrou — e o café ficou no chão",
+        "Nazifascismo e Holocausto: a memória contra o ódio",
+        "República Populista: JK, Brasília e as reformas que não vieram",
+        "Descolonização: África e Ásia dizem não aos impérios",
+        "Guerra Fria na América Latina: Cuba, ditaduras e Operação Condor",
+        "Brasil dos anos 1990: Plano Real, privatizações e globalização",
+        "Protagonismo indígena e negro: quem conta a história do Brasil",
+        "Mulheres no século XX: voto, trabalho e a luta por igualdade",
+        "Queda do Muro de Berlim: o fim da Guerra Fria e a nova ordem mundial",
+        "Trabalho no século XXI: do fordismo à uberização",
+        "Migrações e refugiados: o mundo em movimento",
+        "Consumo e meio ambiente: quem paga a conta do consumismo?",
+        "Revisão para o ENEM: o Brasil contemporâneo em 10 questões"
       ]
     },
     {
@@ -1300,7 +1960,22 @@ PACK_DATA.manifest = {
         "Arte conceitual e performance: a ideia vale mais que o objeto",
         "Arte digital e IA: quando a máquina cria, quem é o autor?",
         "Crítica de arte: como ler uma obra e defender uma opinião",
-        "ENEM e repertório: a arte na prova — e na redação"
+        "ENEM e repertório: a arte na prova — e na redação",
+        "Vanguardas europeias I: expressionismo e fauvismo — a cor que grita",
+        "Vanguardas europeias II: cubismo e futurismo — o tempo cabe no quadro?",
+        "Dadaísmo e surrealismo: o absurdo como método",
+        "Semana de Arte Moderna de 1922: o Brasil quer ser moderno",
+        "Portinari e a arte social: o Brasil que trabalha",
+        "Arte afro-brasileira: memória, corpo e resistência",
+        "Arte indígena contemporânea: a floresta fala",
+        "Grafite e arte urbana: a cidade é galeria",
+        "Fotografia como arte: o olhar que documenta e denuncia",
+        "Videoarte e arte do corpo: a tela respira",
+        "Arte e meio ambiente: land art e a natureza como matéria",
+        "Arte e mercado: quem decide o preço de uma obra?",
+        "Curadoria e museu: quem escolhe o que a gente vê",
+        "Arte imersiva e bioarte: o corpo dentro da obra",
+        "Arte brasileira contemporânea no mundo: o fecho do repertório"
       ]
     },
     {
@@ -1316,7 +1991,22 @@ PACK_DATA.manifest = {
         "False friends — os falsos cognatos",
         "Argument in English — tese, prova e conclusão",
         "Science in English — a ciência em inglês",
-        "Simulado: reading race — simulado cronometrado"
+        "Simulado: reading race — simulado cronometrado",
+        "Listening with music — ouvir inglês de verdade",
+        "Job interview in English — a entrevista de emprego",
+        "News in English — a notícia e a checagem",
+        "Phrasal verbs — os verbos que mudam com uma palavrinha",
+        "Debate: our planet — o clima em debate",
+        "Social media English — o inglês das redes",
+        "Modal verbs — should, can, must e as escolhas da vida",
+        "Poetry in English — o poema que cabe no bolso",
+        "English around the world — o inglês tem muitos sotaques",
+        "Writing an email — o e-mail formal em inglês",
+        "Movies & series — o inglês da tela",
+        "Travel English — o inglês da viagem",
+        "Research in English — pesquisar na internet em inglês",
+        "Campaign in English — a campanha da turma",
+        "My future in English — o projeto final"
       ]
     },
     {
@@ -1434,7 +2124,22 @@ PACK_DATA.manifest = {
         "ENEM e vestibular: um plano de estudo que cabe na sua vida",
         "Vida adulta: contas, documentos, direitos e deveres",
         "Cidadania e impacto: o que eu devolvo para o mundo",
-        "Despedida e próximos passos: a carta para o eu do futuro"
+        "Despedida e próximos passos: a carta para o eu do futuro",
+        "Quem eu sou hoje: o mapa do autoconhecimento",
+        "O que eu sinto: nomear emoções e lidar com a ansiedade",
+        "Valores: o que eu não negocio",
+        "Sonhos: o que eu quero ser quando crescer",
+        "Ikigai: o meu propósito em 4 perguntas",
+        "Metas: transformar sonho em passo com prazo",
+        "Depois do Ensino Médio: faculdade, técnico, trabalho e outros caminhos",
+        "O mundo do trabalho: profissões, currículo e entrevista",
+        "Decisões difíceis: escolher com informação, não com medo",
+        "Convivência: relações, respeito e conflitos",
+        "Dinheiro e consumo: o primeiro salário e as armadilhas",
+        "Saúde e rotina: sono, corpo e cabeça no ano do ENEM",
+        "Quem eu sou online: identidade digital e redes sociais",
+        "Quando o plano falha: fracasso, resiliência e recomeço",
+        "Meu projeto de vida em 3 minutos: a apresentação final"
       ]
     },
     {
@@ -1450,7 +2155,22 @@ PACK_DATA.manifest = {
         "Equilíbrio químico: a reação que vai e volta",
         "Química orgânica: o carbono e suas funções",
         "Polímeros e plásticos: usar, reciclar, repensar",
-        "Radioatividade: energia, medicina e risco"
+        "Radioatividade: energia, medicina e risco",
+        "Eletrólise: da galvanoplastia ao alumínio",
+        "Cinética química: o que acelera (e o que freia) uma reação",
+        "Termoquímica: o calor das reações",
+        "Ácidos e bases: o pH da vida",
+        "Soluções: concentração, diluição e o soro caseiro",
+        "Isomeria: mesma fórmula, moléculas diferentes",
+        "Reações orgânicas: do sabão ao biodiesel",
+        "Combustíveis: do petróleo ao etanol",
+        "Química do ar: efeito estufa e chuva ácida",
+        "Ciclos da natureza: carbono e nitrogênio",
+        "Química dos alimentos: o que a gente come",
+        "Remédios e drogas: química, saúde e decisão",
+        "Química verde: produzir sem destruir",
+        "Energia limpa: hidrogênio verde e o futuro das baterias",
+        "Revisão ENEM: química em questões de prova"
       ]
     },
     {
@@ -1466,7 +2186,22 @@ PACK_DATA.manifest = {
         "Meio ambiente e sociedade: quem paga a conta",
         "Violência: números, causas e prevenção",
         "Gênero e raça: desigualdade que tem nome",
-        "Cidadania e direitos humanos: o que é meu por direito"
+        "Cidadania e direitos humanos: o que é meu por direito",
+        "Migração e refúgio: quem atravessa fronteiras",
+        "Organismos internacionais: quem manda no mundo?",
+        "Cultura, identidade e patrimônio: o que nos faz ser quem somos",
+        "Indústria cultural e consumismo: quem cria a necessidade?",
+        "Trabalho, emprego e renda: a desigualdade em números",
+        "Automação e plataformas: o futuro do trabalho",
+        "Culturas juvenis: território, tribo e pertencimento",
+        "Ética e dilemas do mundo contemporâneo: IA, privacidade e escolhas",
+        "Estado, poder e regimes: democracia e ditadura",
+        "Voto e participação: o que eu faço com meu voto",
+        "Povos indígenas e quilombolas: protagonismo e território",
+        "Campo e cidade: o rural e o urbano se encontram",
+        "Modelos econômicos e sustentabilidade: desenvolvimento para quem?",
+        "Religião e sociedade: fé, laicidade e intolerância",
+        "Sociologia no ENEM e na vida: revisão argumentada"
       ]
     },
     {
@@ -1533,7 +2268,22 @@ PACK_DATA.manifest = {
         "Solo e plantas",
         "Luz e sombra",
         "O som ao nosso redor",
-        "Seres vivos e ambiente"
+        "Seres vivos e ambiente",
+        "O céu de dia e de noite",
+        "As constelações e as histórias do céu",
+        "A Terra é redonda: mapas, globos e fotografias",
+        "Por dentro da Terra: crosta, manto e núcleo",
+        "Vulcões, terremotos e tsunamis",
+        "O ar que nos envolve",
+        "A poluição do ar e como cuidar do ar",
+        "Como o solo se forma",
+        "O solo se desgasta: cuidados com o solo",
+        "Animais com espinha e sem espinha",
+        "Os animais da nossa região",
+        "A planta cresce: a semente vira planta",
+        "Os animais nascem de jeitos diferentes",
+        "O que a gente faz com o ambiente",
+        "As fontes de luz: o Sol, a lâmpada e a vela"
       ]
     },
     {
@@ -1549,7 +2299,22 @@ PACK_DATA.manifest = {
         "Mamulengo: o teatro de bonecos",
         "Ciranda e frevo",
         "Festas do Brasil",
-        "Lendas brasileiras"
+        "Lendas brasileiras",
+        "Bumba Meu Boi: o boi que dança, morre e ressuscita",
+        "Peteca: o brinquedo indígena que voa",
+        "Amarelinha: o jogo de pular do chão da rua",
+        "Capoeira: o jogo que é luta, dança e música",
+        "Jongo e samba de roda: o tambor que veio da África",
+        "Maracatu: o cortejo dos reis e rainhas",
+        "Congada: a festa do rei do Congo",
+        "Acarajé: o bolinho da culinária afro-baiana",
+        "Pamonha e curau: o milho que alimenta o Brasil",
+        "Bonecos de barro: o artesanato do Vale do Jequitinhonha",
+        "Pião, bilboquê e bola de gude: brinquedos de outros tempos",
+        "Baião e xaxado: a sanfona de Luiz Gonzaga",
+        "Coco de roda: palmas, versos e sapateado",
+        "Parlendas, trava-línguas e adivinhas: a brincadeira das palavras",
+        "Feira de cultura popular: a turma mostra o que aprendeu"
       ]
     },
     {
@@ -1565,7 +2330,22 @@ PACK_DATA.manifest = {
         "Jogos de matriz africana: terra-mar e pegue a calda",
         "Mini-futsal: o primeiro esporte de invasão",
         "Ginástica geral em grupo: coreografia com fitas e arcos",
-        "Danças do Brasil: ciranda e carimbó adaptado"
+        "Danças do Brasil: ciranda e carimbó adaptado",
+        "Jogos de matriz indígena: jogo da onça e corrida de tora",
+        "Jogos do mundo: o lenço atrás e a estátua",
+        "Jogo ou esporte? Descobrindo a diferença",
+        "Esporte de marca: correr, saltar e arremessar",
+        "Esporte de rede: mini-vôlei com rede baixa",
+        "Esporte de campo e taco: bets adaptado",
+        "Esporte de invasão: mini-handebol",
+        "Esporte de invasão: mini-basquete",
+        "Ginástica com cordas: pular corda em grupo",
+        "Ginástica geral em duplas: apoios, rolamentos e pirâmides baixas",
+        "Danças de matriz africana: jongo e maculelê adaptado",
+        "Danças do mundo: dança circular e polca adaptada",
+        "Dança sem preconceito: todo corpo dança",
+        "Lutas: capoeira adaptada — o jogo da capoeira",
+        "Lutas de matriz indígena: huka-huka adaptado — luta não é briga"
       ]
     },
     {
@@ -1581,7 +2361,22 @@ PACK_DATA.manifest = {
         "O que acontece nos lugares sagrados",
         "Festas e celebrações de diferentes tradições",
         "Roupas e adereços que contam quem somos",
-        "Símbolos e histórias: o que os símbolos contam"
+        "Símbolos e histórias: o que os símbolos contam",
+        "Eu e o outro: o que nos faz iguais e diferentes",
+        "Cada família acredita de um jeito",
+        "Histórias sagradas de diferentes tradições",
+        "Quando alguém acredita diferente de mim",
+        "Quem guia cada tradição: os líderes religiosos",
+        "Comidas de festa: o sabor das tradições",
+        "Música e dança nas tradições",
+        "Orações, rezas e palavras que acalmam",
+        "A natureza sagrada: rios, árvores e montanhas",
+        "Peregrinações: viagens de fé",
+        "Os livros sagrados das tradições",
+        "O ano das tradições: como cada povo marca o tempo",
+        "Pedir desculpas e perdoar nas tradições",
+        "Quem não tem religião também merece respeito",
+        "A feira das tradições: nosso projeto final"
       ]
     },
     {
@@ -1597,7 +2392,22 @@ PACK_DATA.manifest = {
         "Paisagens naturais e culturais",
         "Rios e relevo",
         "Mapas e legendas",
-        "População"
+        "População",
+        "A cidade e o campo — dois jeitos de viver",
+        "Os povos e as comunidades tradicionais",
+        "A paisagem ontem e hoje",
+        "As festas e as comidas do nosso lugar",
+        "Os bairros da cidade e o interior do município",
+        "O caminho de casa até a escola",
+        "O lixo da escola e da nossa casa",
+        "Reduzir, reutilizar e reciclar",
+        "De onde vem o que a gente compra",
+        "O trabalho no campo — plantar, criar e colher",
+        "O trabalho na cidade — quem faz o que",
+        "O que a natureza nos dá — alimentos e minerais",
+        "Os impactos das atividades humanas no ambiente",
+        "O Brasil no mapa — o meu estado e os vizinhos",
+        "O lugar onde vivemos — o projeto final do município"
       ]
     },
     {
@@ -1613,7 +2423,22 @@ PACK_DATA.manifest = {
         "Povos africanos e sua cultura",
         "Povos europeus e a chegada",
         "A história de Erechim",
-        "Patrimônio, festas e tradições"
+        "Patrimônio, festas e tradições",
+        "Fontes históricas: como a gente descobre o passado",
+        "O tempo passa: antes, agora e depois",
+        "A minha família também tem história",
+        "Eventos que marcaram a nossa cidade",
+        "Cultura material e imaterial: objetos e jeitos que contam histórias",
+        "Marcos históricos e monumentos: por que tem estátua na praça?",
+        "Os nomes das ruas e das praças: a memória escrita na cidade",
+        "Outras comunidades, outras vidas: o Brasil é grande",
+        "A vida no campo e a vida na cidade: o que muda, o que fica",
+        "Trabalhadores do campo: quem planta, cria e colhe",
+        "Trabalhadores da cidade: profissões que sumiram e profissões novas",
+        "O trabalho e a tecnologia: do arado ao trator, da carta ao celular",
+        "Brincar e descansar: o lazer de ontem e de hoje",
+        "Espaços públicos e privados: o que é de todos, o que é da família e o que é da natureza",
+        "Os serviços públicos e a água: quem cuida da cidade"
       ]
     },
     {
@@ -1629,7 +2454,22 @@ PACK_DATA.manifest = {
         "Arte moderna brasileira: a Semana de 1922",
         "A paisagem na pintura",
         "Escultura: a arte que a gente pode rodear",
-        "Arte e natureza: a terra também é tela"
+        "Arte e natureza: a terra também é tela",
+        "Alfredo Volpi e as bandeirinhas de festa",
+        "Arte indígena brasileira: o grafismo que conta histórias",
+        "Arte africana: máscaras, padrões e histórias",
+        "Di Cavalcanti e a festa brasileira na pintura",
+        "Van Gogh e A Noite Estrelada: a cor que sente",
+        "Monet e as cores da luz: pintar ao ar livre",
+        "Danças do Brasil: frevo e maracatu",
+        "Música brasileira: o samba e o choro",
+        "Teatro popular: o mamulengo",
+        "A fotografia: a arte de congelar o tempo",
+        "Arte rupestre: os primeiros artistas do Brasil",
+        "Leonardo da Vinci e a Mona Lisa: o sorriso mais famoso do mundo",
+        "Hélio Oiticica e a arte de vestir: o Parangolé",
+        "Xilogravura e cordel: a arte do Nordeste que conta histórias",
+        "O museu: como se visita uma exposição — e a nossa exposição"
       ]
     },
     {
@@ -1747,7 +2587,22 @@ PACK_DATA.manifest = {
         "No lugar do outro: o que ele está sentindo?",
         "Juntos a gente vai mais longe",
         "Metas pequenas, passos de formiga",
-        "Não deu certo — e agora?"
+        "Não deu certo — e agora?",
+        "O meu termômetro de sentimentos",
+        "O que eu quero ser quando crescer",
+        "Cada escolha tem uma consequência",
+        "Cada um é de um jeito: respeitar as diferenças",
+        "Ajudar em casa e na escola: a minha responsabilidade",
+        "Querer, precisar e esperar: o dinheiro e as escolhas",
+        "O meu corpo, o meu cuidado",
+        "Quando eu fico bravo: o que fazer com a raiva",
+        "Pedir desculpas e perdoar",
+        "A minha família: quem me ajuda a crescer",
+        "O meu sonho grande: a linha do tempo",
+        "Resolver um problema sem brigar",
+        "O que me faz único: o meu jeito, a minha história",
+        "O meu talento a serviço da turma",
+        "A minha carta para o futuro"
       ]
     },
     {
@@ -1814,7 +2669,22 @@ PACK_DATA.manifest = {
         "Fotossíntese",
         "Rochas e solo",
         "A água e seu ciclo",
-        "Energia"
+        "Energia",
+        "Misturas no dia a dia",
+        "Separando misturas",
+        "Transformações dos materiais",
+        "A água do planeta",
+        "Decompositores: fungos e bactérias",
+        "Microrganismos que ajudam: pão, iogurte e queijo",
+        "Microrganismos e doenças: como se prevenir",
+        "A matéria circula, a energia flui",
+        "A célula: a menor parte dos seres vivos",
+        "Seres vivos e não vivos do ecossistema",
+        "Pontos cardeais: o Sol e a sombra do gnômon",
+        "A bússola: os pontos cardeais no bolso",
+        "A Lua e o calendário",
+        "O Sistema Solar: os planetas",
+        "O dia, a noite e as estações"
       ]
     },
     {
@@ -1830,7 +2700,22 @@ PACK_DATA.manifest = {
         "Chimarrão e tradição",
         "Festas regionais do Brasil",
         "Música popular brasileira",
-        "Patrimônio imaterial"
+        "Patrimônio imaterial",
+        "Brincadeiras tradicionais do Brasil",
+        "Brinquedos feitos à mão",
+        "Cantigas de roda",
+        "Lendas do folclore brasileiro",
+        "Carimbó e coco: danças do povo",
+        "Culinária brasileira: os sabores das três matrizes",
+        "Artesanato brasileiro: barro, renda e cerâmica",
+        "Literatura de cordel e xilogravura",
+        "Mamulengo: o teatro de bonecos",
+        "Maracatu: tambores e coroas de Pernambuco",
+        "Congada: a festa dos reis do Congo",
+        "Jongo: a dança e o canto dos tambores",
+        "Folia de Reis: a festa que bate de porta em porta",
+        "Moda de viola: a música do interior",
+        "Instrumentos de percussão com material reciclado"
       ]
     },
     {
@@ -1846,7 +2731,22 @@ PACK_DATA.manifest = {
         "Vôlei adaptado: o esporte de rede e parede",
         "Taco e bets: o esporte de campo e taco",
         "Danças de matriz africana: maculelê e jongo adaptados",
-        "Capoeira: luta, dança e cultura — sem contato"
+        "Capoeira: luta, dança e cultura — sem contato",
+        "Jogos de matriz africana: amarelinha africana, escravos de Jó e acompanhe meus pés",
+        "Queimada adaptada: o jogo popular de rua",
+        "Jogos populares do mundo: oware, elástico e corrida de saco",
+        "Futsal adaptado: o esporte de invasão",
+        "Handebol adaptado: passar, arremessar e defender",
+        "Basquete adaptado: driblar, passar e arremessar",
+        "Atletismo: corrida de velocidade e salto em distância",
+        "Atletismo: arremesso de peso adaptado e lançamento de dardo de papelão",
+        "Badminton adaptado: o esporte de rede com raquete",
+        "Ginástica geral: equilíbrios e saltos no circuito",
+        "Ginástica geral: coreografia coletiva com giros e acrobacias simples",
+        "Danças populares do Brasil: ciranda e samba de roda",
+        "Danças do mundo: tarantela e dança de roda europeia",
+        "Dançar sem preconceito: todo corpo dança",
+        "Huka-huka adaptado: a luta de matriz indígena"
       ]
     },
     {
@@ -1862,7 +2762,22 @@ PACK_DATA.manifest = {
         "Ritos de passagem: nascer, crescer e despedir-se",
         "Como as pessoas expressam o que sentem e acreditam",
         "Solidariedade e cuidado: o que as tradições ensinam",
-        "Honestidade e respeito: o que a arte conta sobre o sagrado"
+        "Honestidade e respeito: o que a arte conta sobre o sagrado",
+        "Ritos de cura e de proteção",
+        "As festas religiosas do ano",
+        "Os lugares sagrados",
+        "Os símbolos sagrados",
+        "Nomes e significados das divindades",
+        "As histórias sagradas das tradições",
+        "Eu, o outro e o nós: identidades diferentes",
+        "Os livros e as palavras sagradas",
+        "A música sagrada",
+        "A comida das festas religiosas",
+        "O cuidado com a natureza nas tradições",
+        "Perdão e paz: gestos que recomeçam",
+        "Roupas e objetos sagrados",
+        "Quem não tem religião também conta",
+        "O que eu acredito e o que o outro acredita"
       ]
     },
     {
@@ -1878,7 +2793,22 @@ PACK_DATA.manifest = {
         "O clima do Brasil",
         "Hidrografia",
         "Agricultura e indústria",
-        "Urbanização"
+        "Urbanização",
+        "O meu município: Erechim e os lugares onde vivo",
+        "Os pontos cardeais e a rosa dos ventos",
+        "Lendo mapas: título, legenda e escala",
+        "A paisagem do meu lugar",
+        "O relevo: morros, planícies e planaltos",
+        "A vegetação do Brasil: floresta, cerrado e caatinga",
+        "Os povos do Brasil: indígenas e quilombolas",
+        "Migrações: gente que vem e vai",
+        "A prefeitura e a Câmara: quem cuida do município",
+        "O trabalho no campo",
+        "O trabalho na cidade",
+        "O comércio: a feira, o mercado e o dinheiro",
+        "Transportes e meios de comunicação",
+        "Cuidando da natureza: lixo, água e área verde",
+        "O Brasil no mundo: vizinhos e fronteiras"
       ]
     },
     {
@@ -1894,7 +2824,22 @@ PACK_DATA.manifest = {
         "Escravidão e resistência: os quilombos",
         "A Independência do Brasil",
         "Imigração: quem veio morar no Brasil",
-        "História do Rio Grande do Sul"
+        "História do Rio Grande do Sul",
+        "O que é História? As fontes históricas",
+        "O tempo e a história: a linha do tempo da minha vida",
+        "Os primeiros grupos humanos: nômades e sedentários",
+        "A agricultura muda tudo: plantar, colher e ficar",
+        "A cidade muda com o tempo: da vila à cidade de hoje",
+        "As grandes navegações: caravelas e o encontro de dois mundos",
+        "Os povos indígenas do Brasil: quem já estava aqui",
+        "Os reinos africanos: a África antes da travessia",
+        "Entradas e bandeiras: a busca pelo ouro",
+        "Rotas e caminhos: rios, estradas e o comércio",
+        "O comércio: do escambo à feira",
+        "Meios de comunicação: da carta ao celular",
+        "A Proclamação da República: 15 de novembro de 1889",
+        "Do campo para a cidade: a migração dentro do Brasil",
+        "A memória da nossa cidade: patrimônio e história local"
       ]
     },
     {
@@ -1910,7 +2855,22 @@ PACK_DATA.manifest = {
         "O barroco: ouro, curvas e emoção",
         "Fotografia e arte",
         "Grafite e arte urbana",
-        "Patrimônio artístico"
+        "Patrimônio artístico",
+        "Arte rupestre: as primeiras pinturas do Brasil",
+        "Arte indígena: grafismo e pintura corporal",
+        "Arte africana no Brasil: máscaras, cores e ritmos",
+        "A Semana de Arte Moderna e Tarsila do Amaral",
+        "Portinari: a arte que conta a vida do povo",
+        "Literatura de cordel e xilogravura",
+        "O barro que vira arte: cerâmica e escultura popular",
+        "Danças brasileiras: frevo, maracatu e samba de roda",
+        "A música brasileira: choro, samba e Villa-Lobos",
+        "Teatro de bonecos: o mamulengo",
+        "Arte que se toca: Lygia Clark e Hélio Oiticica",
+        "A arquitetura moderna: Niemeyer e Burle Marx",
+        "Arte e tecnologia: animação e arte digital",
+        "Museus e galerias: como funciona o mundo da arte",
+        "A arte do mundo: obras famosas de outros países"
       ]
     },
     {
@@ -2028,7 +2988,22 @@ PACK_DATA.manifest = {
         "Toda escolha tem uma consequência",
         "Profissões: quem faz o quê na minha cidade",
         "Do sonho ao plano: a escada dos meus sonhos",
-        "Palavras que ferem: o que é bullying e o que eu faço"
+        "Palavras que ferem: o que é bullying e o que eu faço",
+        "O semáforo dos sentimentos: o que eu sinto por dentro",
+        "Quando a raiva chega: acalmar o corpo e a mente",
+        "Meus talentos: o que eu sei fazer bem",
+        "Errar faz parte: o que o erro me ensina",
+        "Ouvir de verdade: a escuta na roda",
+        "Cada um é de um jeito: respeitar as diferenças",
+        "Fazer as pazes: resolver o conflito com palavras",
+        "Amizade de verdade: como ser um bom amigo",
+        "O que é importante para mim: os meus valores",
+        "Dinheiro também é escolha: gastar com consciência",
+        "Meu corpo, meu cuidado: saúde e autocuidado",
+        "Eu na internet: o que mostro e o que guardo",
+        "A minha família, os meus costumes",
+        "Quando o plano dá errado: frustração e recomeço",
+        "O meu projeto de vida: o mapa do meu futuro"
       ]
     },
     {
@@ -2095,7 +3070,22 @@ PACK_DATA.manifest = {
         "Reprodução das plantas",
         "Misturas",
         "Eletricidade e magnetismo",
-        "Meio ambiente e sustentabilidade"
+        "Meio ambiente e sustentabilidade",
+        "Mudanças de estado físico da água",
+        "Usos da água: usar bem, desperdiçar nunca",
+        "De onde vem a energia elétrica",
+        "Transformações: o que volta e o que não volta",
+        "O solo: tipos, erosão e cuidado",
+        "Cardápio equilibrado: os grupos alimentares",
+        "Distúrbios nutricionais: comer bem para crescer bem",
+        "Ossos, músculos e movimento",
+        "Fotossíntese: a planta faz o próprio alimento",
+        "Cadeia alimentar: quem come quem",
+        "Microrganismos e decomposição: os recicladores da natureza",
+        "Constelações: desenhos no céu",
+        "Rotação da Terra: por que existe dia e noite",
+        "Fases da Lua: a Lua que muda de cara",
+        "Instrumentos óticos: luneta e periscópio"
       ]
     },
     {
@@ -2111,7 +3101,22 @@ PACK_DATA.manifest = {
         "Literatura de cordel",
         "Festas populares e religiosidade",
         "Cultura afro-brasileira",
-        "Projeto: festa da cultura da turma"
+        "Projeto: festa da cultura da turma",
+        "Brinquedos tradicionais",
+        "Ciranda e cantigas de roda",
+        "Bumba meu boi",
+        "Frevo, a dança do carnaval de Pernambuco",
+        "Cultura dos povos indígenas",
+        "Culinária brasileira: três matrizes num prato só",
+        "Artesanato brasileiro: cerâmica, renda e cestaria",
+        "Folia de Reis e Festa do Divino",
+        "Lendas do folclore brasileiro",
+        "Mamulengo, o teatro de bonecos do Nordeste",
+        "Forró e baião: a música do sertão",
+        "Carimbó, a dança do Pará",
+        "Cultura gaúcha: chimarrão, fandango e chimarrita",
+        "Repente e embolada: a poesia improvisada",
+        "A cultura da nossa cidade"
       ]
     },
     {
@@ -2127,7 +3132,22 @@ PACK_DATA.manifest = {
         "Handebol adaptado: invasão com as mãos",
         "Ginástica geral: nossa apresentação coletiva",
         "Danças do mundo: um giro pelo planeta",
-        "Circuito de aventura: superar desafios com segurança"
+        "Circuito de aventura: superar desafios com segurança",
+        "Amarelinha e pular corda: jogos populares do Brasil",
+        "Queimada: mirar, desviar e proteger o time",
+        "Pega-pega com regras nossas: recriar o jogo",
+        "Peteca: o jogo indígena que voa",
+        "O jogo do leão: brincadeira de matriz africana",
+        "Vôlei adaptado: a bola não pode cair",
+        "Futsal: invasão com os pés",
+        "Basquete adaptado: arremessar e tabelar",
+        "Taco e bets: esporte de campo e taco",
+        "Corrida de revezamento e salto: esportes de marca",
+        "Ginástica em duplas: equilíbrio e acrobacia com segurança",
+        "Frevo e forró: danças do Brasil",
+        "Maculelê e jongo: danças de matriz africana",
+        "Capoeira: o jogo que é luta e dança",
+        "Luta de equilíbrio: força, respeito e segurança"
       ]
     },
     {
@@ -2143,7 +3163,22 @@ PACK_DATA.manifest = {
         "A memória da nossa gente",
         "Quem conta, guarda: sábios e anciãos",
         "O que as histórias ensinam: modos de ser e de viver",
-        "Convivência no bairro e na escola: diálogo e respeito"
+        "Convivência no bairro e na escola: diálogo e respeito",
+        "Eu, o outro e o nós: o que nos faz iguais e diferentes",
+        "O meu nome, a minha história",
+        "Festas que celebram a fé",
+        "Ritos de passagem: nascer, crescer e despedir-se",
+        "Símbolos que contam histórias",
+        "Lugares sagrados: onde as pessoas se encontram com o sagrado",
+        "Livros sagrados: histórias escritas que guiam os povos",
+        "O sagrado: o que é sagrado para cada povo",
+        "Rezar, meditar e ficar em silêncio: jeitos de falar com o sagrado",
+        "Cuidar da Terra: a natureza nas tradições",
+        "A vida e a morte: o que as tradições contam",
+        "Ajudar quem precisa: solidariedade nas tradições",
+        "Intolerância religiosa: quando o respeito falta",
+        "Quem não tem religião também tem valores: filosofias de vida",
+        "A festa da diversidade: tudo o que a gente aprendeu"
       ]
     },
     {
@@ -2159,7 +3194,22 @@ PACK_DATA.manifest = {
         "Relevo e clima",
         "População e cultura",
         "Meio ambiente",
-        "Mapas do Brasil"
+        "Mapas do Brasil",
+        "A cidade onde vivemos",
+        "Cidade e campo",
+        "O trabalho na agropecuária",
+        "O trabalho na indústria",
+        "Comércio e serviços",
+        "Meios de transporte",
+        "Meios de comunicação",
+        "Energia",
+        "Os rios do Brasil",
+        "A paisagem muda",
+        "Clima e vegetação",
+        "Quem mora no meu bairro",
+        "O direito à cidade",
+        "Cidades ligadas",
+        "O meu lugar no Brasil"
       ]
     },
     {
@@ -2175,7 +3225,22 @@ PACK_DATA.manifest = {
         "Era Vargas: o rádio, a fábrica",
         "Ditadura militar e redemocratização",
         "A Constituição de 1988",
-        "Cidadania e direitos: eu sou cidadão"
+        "Cidadania e direitos: eu sou cidadão",
+        "Fontes históricas: o detetive da história",
+        "Contando o tempo: do relógio ao século",
+        "O tempo dos povos indígenas e africanos",
+        "Nômades e sedentários: como nasceram os primeiros povos",
+        "Povos antigos: religiões, festas e identidade",
+        "O surgimento da escrita: da pedra ao papel",
+        "O Brasil antes de 1500: os povos indígenas",
+        "1500: a chegada dos europeus e a disputa pelas terras",
+        "A formação do povo brasileiro na colônia",
+        "Os africanos no Brasil: cultura, trabalho e resistência",
+        "Quilombos: a liberdade que se construiu",
+        "A Independência do Brasil: 1822",
+        "O Império e a Abolição: 1888",
+        "As mulheres na história do Brasil",
+        "Patrimônio cultural: a história da minha cidade"
       ]
     },
     {
@@ -2191,7 +3256,22 @@ PACK_DATA.manifest = {
         "Arte contemporânea: tudo pode ser arte?",
         "Arte e tecnologia",
         "Curadoria e exposição",
-        "Os grandes museus do mundo"
+        "Os grandes museus do mundo",
+        "Arte rupestre: os primeiros artistas",
+        "Arte indígena: grafismo e cerâmica",
+        "Arte africana e afro-brasileira: máscaras e padrões",
+        "Tarsila do Amaral e o modernismo brasileiro",
+        "Portinari: o povo do Brasil em cores",
+        "Aleijadinho e o barroco mineiro",
+        "Van Gogh: a cor que sente",
+        "Picasso e o cubismo: ver de todos os lados",
+        "Cordel e xilogravura: a arte do povo",
+        "Música brasileira: samba, choro e Pixinguinha",
+        "Danças brasileiras: frevo e maracatu",
+        "Teatro de bonecos: o mamulengo",
+        "Fotografia: o instante congelado",
+        "Arquitetura: prédios que contam histórias",
+        "Arte na rua: grafite e muralismo"
       ]
     },
     {
@@ -2309,7 +3389,22 @@ PACK_DATA.manifest = {
         "Metas para o próximo ano: o meu mapa",
         "Profissões e futuro: o mundo do trabalho",
         "Cidadania: eu faço parte — direitos, deveres e cuidado",
-        "Despedida e novos começos: a carta para o meu eu do futuro"
+        "Despedida e novos começos: a carta para o meu eu do futuro",
+        "Quem sou eu? O meu retrato em palavras",
+        "O que eu sinto: o nome das emoções",
+        "O meu corpo precisa de cuidado: autocuidado",
+        "Escolher é viver: as minhas escolhas do dia a dia",
+        "Quando dá errado: frustração e recomeço",
+        "A minha família: quem me apoia",
+        "Amigos de verdade: amizade e confiança",
+        "Resolver sem brigar: conflitos",
+        "O que eu sei fazer bem: os meus talentos",
+        "O que os outros veem em mim: o espelho dos colegas",
+        "O meu dia, o meu jeito: organizar a rotina",
+        "O que eu faço com o meu dinheiro: gastar, guardar, doar",
+        "O meu lugar na turma: eu pertenço",
+        "Gratidão: o que eu já tenho",
+        "A minha marca: o que eu deixo"
       ]
     },
     {
@@ -2376,7 +3471,22 @@ PACK_DATA.manifest = {
         "Seres vivos e classificação: os grupos da vida",
         "Ecossistemas: quem come quem",
         "Água e solo: o chão que a gente pisa",
-        "O corpo humano: visão e sentidos"
+        "O corpo humano: visão e sentidos",
+        "Misturas do dia a dia: dá para ver ou não dá?",
+        "Quando a mistura vira outra coisa: as transformações químicas",
+        "Separar para aproveitar: os métodos de separação de misturas",
+        "Materiais sintéticos e medicamentos: a ciência que cria e o cuidado que pede",
+        "A matéria muda de estado: sólido, líquido e gasoso",
+        "Ossos e músculos: o time que faz o corpo se mover",
+        "O cérebro sob efeito: como as substâncias psicoativas afetam o sistema nervoso",
+        "Os microrganismos: pequenos demais para ver, grandes demais para ignorar",
+        "A audição: o som que a gente não vê, mas sente",
+        "O ciclo da vida: nascer, crescer e se transformar",
+        "As camadas da Terra: do núcleo quente até o ar que a gente respira",
+        "Rochas e fósseis: a memória guardada na pedra",
+        "A Terra é redonda: as provas que qualquer um pode ver",
+        "O gnômon: a sombra que conta o tempo e prova que a Terra se move",
+        "O Sistema Solar e as fases da Lua: a nossa vizinhança no espaço"
       ]
     },
     {
@@ -2392,7 +3502,22 @@ PACK_DATA.manifest = {
         "Lendas e mitos: Curupira, Saci, Iara e Boitatá",
         "Música popular: samba e forró, escuta e ritmo",
         "Festas juninas: São João, quadrilha e comidas de milho",
-        "Artesanato brasileiro: barro, renda e o trabalho do artesão"
+        "Artesanato brasileiro: barro, renda e o trabalho do artesão",
+        "Brinquedos e brincadeiras tradicionais: peteca, pião e amarelinha",
+        "Capoeira: a roda, a ginga e o berimbau",
+        "Bumba Meu Boi: o teatro popular do boi que morre e ressuscita",
+        "Literatura de cordel: rima, xilogravura e o poeta do sertão",
+        "Culinária brasileira: acarajé, tapioca e a comida que conta história",
+        "Carnaval: marchinha, samba-enredo e a festa que toma a rua",
+        "Maracatu: o cortejo do rei, os tambores e a coroa",
+        "Frevo: o passo, a sombrinha e a dança que nasceu da briga",
+        "Ciranda: a roda, o canto e a dança de todos",
+        "Folia de Reis: os três reis, a bandeira e a cantoria de porta em porta",
+        "Festa do Divino Espírito Santo: a bandeira, a coroa e a festa da partilha",
+        "Moda de viola: a música caipira, a dupla e a viola",
+        "Cantigas de roda e parlendas: a palavra que brinca",
+        "Cestaria e trançado: a palha, o cipó e a mão que tece",
+        "Mostra de cultura popular: a festa da turma"
       ]
     },
     {
@@ -2408,7 +3533,22 @@ PACK_DATA.manifest = {
         "Futsal com papéis: goleiro, defesa e ataque",
         "Capacidades físicas: força, velocidade, resistência e flexibilidade",
         "Jogos eletrônicos e o corpo: o que muda quando a gente joga?",
-        "Aventura urbana: parkour adaptado com segurança"
+        "Aventura urbana: parkour adaptado com segurança",
+        "Queimada: mirar, desviar e jogar em equipe",
+        "Handebol: passe, arremesso e defesa",
+        "Basquetebol: drible, passe e arremesso",
+        "Bocha e tiro ao alvo: esportes de precisão",
+        "Ginástica rítmica: fita, arco e bola",
+        "O esporte na TV e na rua: profissional e comunitário",
+        "Esportes que a gente inventa: adaptar o que não temos",
+        "Alongamento, postura e respiração: o corpo no dia a dia",
+        "Danças urbanas: ritmo, espaço e gestos",
+        "Danças urbanas: criar a coreografia da turma",
+        "Capoeira: ginga, roda e história",
+        "Judô adaptado: equilíbrio, queda e respeito",
+        "Lutas e respeito: derrubar preconceitos",
+        "Skate e patinação adaptados: aventura urbana sobre rodas",
+        "Aventura na natureza: trilha, mapa e orientação"
       ]
     },
     {
@@ -2424,7 +3564,22 @@ PACK_DATA.manifest = {
         "O que os livros guardam?",
         "Ensinamentos para viver",
         "Mito, rito e símbolo",
-        "O mesmo texto, jeitos diferentes de usar"
+        "O mesmo texto, jeitos diferentes de usar",
+        "Quem sou eu, quem é o outro?",
+        "As festas que marcam o ano",
+        "Lugares sagrados",
+        "Comida sagrada",
+        "Roupas e adornos que falam",
+        "A música e o canto nas tradições",
+        "Como o mundo começou?",
+        "Pessoas que ensinam",
+        "O sagrado na natureza",
+        "Ritos de passagem",
+        "O tempo sagrado",
+        "O que é sagrado?",
+        "Respeito e intolerância",
+        "Viver bem sem religião",
+        "O Brasil das muitas crenças"
       ]
     },
     {
@@ -2440,7 +3595,22 @@ PACK_DATA.manifest = {
         "Cartografia: do desenho ao mapa — escalas",
         "Relevo e hidrografia: a terra e a água",
         "Clima: tempo, clima e os climas do Brasil",
-        "População e urbanização: a cidade que cresce"
+        "População e urbanização: a cidade que cresce",
+        "Território: quem manda em cada pedaço de terra",
+        "O planeta Terra em movimento: rotação, translação e as estações do ano",
+        "Orientação e localização: onde estou e para onde vou",
+        "Zonas térmicas: o Sol não bate igual em todo lugar",
+        "As placas tectônicas: a Terra que se move",
+        "Oceanos e mares: a água que cobre o planeta",
+        "As vegetações da Terra: do deserto à floresta",
+        "O solo: de onde vem o que comemos",
+        "O espaço rural: agricultura, pecuária e a vida no campo",
+        "O espaço urbano por dentro: centro, bairros e periferia",
+        "Recursos naturais: água, minérios e energia",
+        "A indústria: da oficina à fábrica",
+        "Comércio e serviços: como as coisas chegam até nós",
+        "A água que bebemos: consumo, bacias e poluição",
+        "A natureza pede cuidado: o nosso lugar no futuro"
       ]
     },
     {
@@ -2456,7 +3626,22 @@ PACK_DATA.manifest = {
         "Egito e Mesopotâmia: os rios que fizeram civilizações",
         "Grécia antiga: a pólis, a democracia e a cidadania",
         "Roma antiga: do reino ao império",
-        "Idade Média inicial: castelos, feudos e a vida no campo"
+        "Idade Média inicial: castelos, feudos e a vida no campo",
+        "O tempo e os calendários: como medimos a história",
+        "Fontes históricas: como o historiador trabalha",
+        "O povoamento da América: como os primeiros humanos chegaram aqui",
+        "Os primeiros habitantes do Brasil: sambaquis e povos indígenas",
+        "China antiga: o rio Amarelo e a Grande Muralha",
+        "Índia antiga: o rio Indo, as castas e o hinduísmo",
+        "Fenícios: os navegadores do Mediterrâneo",
+        "Hebreus: um povo, um só Deus",
+        "Astecas, maias e incas: as grandes civilizações americanas",
+        "A cultura grega: mitos, jogos e teatro",
+        "A vida cotidiana em Roma: escravidão e trabalho livre",
+        "O Mediterrâneo: um mar que ligava o mundo",
+        "O que é um império? Equilíbrio e desequilíbrio no mundo antigo",
+        "A crise de Roma e a chegada dos povos germanos",
+        "A Igreja na Idade Média: fé, mosteiros e a vida medieval"
       ]
     },
     {
@@ -2472,7 +3657,22 @@ PACK_DATA.manifest = {
         "Egito e Grécia: duas maneiras de ver o mundo",
         "Roma: o arco, a cidade e o império",
         "Idade Média: a catedral e a luz colorida",
-        "Renascimento: olhar a natureza de novo"
+        "Renascimento: olhar a natureza de novo",
+        "Barroco: a arte que se move",
+        "Arte indígena: grafismo, cerâmica e pintura corporal",
+        "Arte africana e afro-brasileira: máscaras, cores e ritmo",
+        "Barroco brasileiro: Aleijadinho e as igrejas de Minas",
+        "Impressionismo: pintar a luz ao ar livre",
+        "Van Gogh: a cor que sente",
+        "A dança conta histórias: do balé ao frevo",
+        "Teatro de bonecos: o mamulengo brasileiro",
+        "Quando a música vira imagem: Kandinsky e Villa-Lobos",
+        "Picasso e o cubismo: ver de vários lados ao mesmo tempo",
+        "Semana de 1922 e Tarsila do Amaral: o Brasil moderno",
+        "Cordel e xilogravura: a arte que se lê e se imprime",
+        "Fotografia e cinema: a arte da máquina",
+        "Arte contemporânea e arte urbana: do museu para a rua",
+        "Nossa exposição: a linha do tempo da turma"
       ]
     },
     {
@@ -2488,7 +3688,22 @@ PACK_DATA.manifest = {
         "Cognatos: o inglês que você já sabe",
         "My daily routine — a rotina em inglês",
         "Classroom English — comandos de sala em inglês",
-        "English around me — o inglês no Brasil"
+        "English around me — o inglês no Brasil",
+        "My family — a família em inglês",
+        "Numbers 1 to 20 — números, idade e aniversário",
+        "Colors and school things — cores e objetos da escola",
+        "I like… I don't like… — gostos e preferências",
+        "Pets and animals — animais de estimação e animais do mundo",
+        "Food and drinks — comidas e bebidas",
+        "My house — a casa em inglês",
+        "Sports and free time — esportes e tempo livre",
+        "The weather — o clima e as estações",
+        "Clothes — roupas e o que eu visto",
+        "My school — a escola em inglês",
+        "Days, months and birthdays — dias, meses e aniversários",
+        "Reading a comic strip — lendo uma tirinha em inglês",
+        "Writing a postcard — escrevendo um cartão-postal em inglês",
+        "English in the world — o inglês no mundo"
       ]
     },
     {
@@ -2606,7 +3821,22 @@ PACK_DATA.manifest = {
         "Emoções na adolescência: dar nome ao que eu sinto",
         "Amizades: quem me faz bem",
         "Sonhos: o que eu quero para mim",
-        "Metas: de sonho a meta"
+        "Metas: de sonho a meta",
+        "Qualidades e talentos: o que eu sei fazer bem",
+        "Autoestima: o que eu gosto em mim",
+        "Medo e coragem: o que me assusta e o que eu faço com isso",
+        "Raiva e briga: resolver o conflito sem machucar ninguém",
+        "Família: de onde eu venho e quem me apoia",
+        "Escolhas: decidir pensando nas consequências",
+        "Valores: o que é importante para mim",
+        "Empatia: me colocar no lugar do outro",
+        "Comunicação: falar com jeito e escutar de verdade",
+        "Pressão do grupo: saber dizer não",
+        "Cuidar do corpo: sono, comida e movimento",
+        "Dinheiro: querer, precisar e escolher",
+        "Profissões: o mundo do trabalho ao meu redor",
+        "Meu tempo: organizar o dia sem correr",
+        "Meu projeto de vida: a carta para o meu eu do futuro"
       ]
     },
     {
@@ -2673,7 +3903,22 @@ PACK_DATA.manifest = {
         "Evolução: como a vida muda com o tempo",
         "Ecossistemas brasileiros: Mata Atlântica, Cerrado e Amazônia",
         "Fotossíntese e respiração: a troca que mantém a vida",
-        "Saúde e doenças: vacina, prevenção e cuidado"
+        "Saúde e doenças: vacina, prevenção e cuidado",
+        "A célula: a unidade da vida",
+        "Classificação dos seres vivos: os cinco reinos",
+        "Vírus e bactérias: os invisíveis que mudam tudo",
+        "O reino das plantas: raiz, caule e folha",
+        "Flor, fruto e semente: como a planta se reproduz",
+        "Animais invertebrados: a vida sem espinha dorsal",
+        "Animais vertebrados: peixes, anfíbios, répteis, aves e mamíferos",
+        "Cadeias e teias alimentares: quem come quem",
+        "O ar: uma mistura de gases",
+        "Efeito estufa e aquecimento global: o cobertor da Terra",
+        "Camada de ozônio: o escudo da Terra",
+        "Vulcões, terremotos e tsunamis: por que são raros no Brasil",
+        "Deriva dos continentes: Brasil e África já foram um só",
+        "Calor, temperatura e sensação térmica: não é a mesma coisa",
+        "Máquinas simples: alavanca, plano inclinado e roldana"
       ]
     },
     {
@@ -2689,7 +3934,22 @@ PACK_DATA.manifest = {
         "Capoeira: história, roda, ginga e berimbau",
         "Bumba Meu Boi e as festas do Norte e do Nordeste",
         "Cultura gaúcha: chimarrão, pilcha, música e tradição",
-        "Culinária regional: o mapa de sabores do Brasil"
+        "Culinária regional: o mapa de sabores do Brasil",
+        "Festas juninas: quadrilha, fogueira e comidas de milho",
+        "Frevo: a sombrinha, o passo e o Carnaval de Pernambuco",
+        "Maracatu: a corte real, o baque e o caboclo de lança",
+        "Samba de roda do Recôncavo Baiano: a roda, a umbigada e o canto",
+        "Jongo e coco: tambor, verso improvisado e memória africana",
+        "Carimbó do Pará: saia rodada, tambor e dança de roda",
+        "Brinquedos e brincadeiras tradicionais: pião, peteca, amarelinha e cinco marias",
+        "Pipa e papagaio: o brinquedo de vento, a arte e a segurança",
+        "Cantigas de roda e parlendas: a palavra cantada",
+        "Lendas e mitos do folclore: Curupira, Saci, Iara e Boitatá",
+        "Artesanato brasileiro: barro, renda, cerâmica e boneca de pano",
+        "Folia de Reis e Cavalhadas: festas de fé do interior",
+        "Congada: reis do Congo, tambor e Nossa Senhora do Rosário",
+        "Música popular de raiz: baião, forró, xaxado e Luiz Gonzaga",
+        "Patrimônio vivo: como as festas e as brincadeiras continuam"
       ]
     },
     {
@@ -2705,7 +3965,22 @@ PACK_DATA.manifest = {
         "Lutas do Brasil: capoeira e jiu-jítsu brasileiro",
         "Danças urbanas: hip hop e passinho",
         "Meu treino, minha saúde: ginástica de condicionamento",
-        "Ginástica rítmica adaptada: fita, arco e bola"
+        "Ginástica rítmica adaptada: fita, arco e bola",
+        "Jogos eletrônicos e exergames: o corpo joga na tela",
+        "Esporte de marca: atletismo — correr, saltar e arremessar",
+        "Esporte de invasão: futsal — passe, drible e gol",
+        "Esporte de precisão: bocha e tiro ao alvo",
+        "Basquete: arremesso e jogo em equipe",
+        "Handebol: arremesso, defesa e contra-ataque",
+        "O esporte que a gente não tem: badminton adaptado",
+        "Ginástica de demonstração: a coreografia da turma",
+        "Danças urbanas: break e funk — a coreografia da turma",
+        "Danças urbanas e respeito: de onde vêm e o que contam",
+        "Lutas do Brasil: luta livre e huka-huka",
+        "Lutas e respeito: o preconceito não entra na roda",
+        "Práticas de aventura urbanas: parkour seguro na escola",
+        "Práticas de aventura urbanas: corrida de orientação e slackline",
+        "A aventura fora da escola: trilha, acampamento e cuidado com a natureza"
       ]
     },
     {
@@ -2721,7 +3996,22 @@ PACK_DATA.manifest = {
         "Festas de matriz indígena",
         "Festas de matriz africana",
         "Festas europeias e orientais",
-        "Quem lidera, quem cuida?"
+        "Quem lidera, quem cuida?",
+        "Eu, o outro e o sagrado: identidade e alteridade",
+        "Ritos de passagem: nascer, crescer e casar",
+        "Água que purifica: ritos de purificação",
+        "Lugares sagrados: onde o sagrado mora?",
+        "Símbolos que falam: a cruz, a estrela, a lua e a roda",
+        "A palavra sagrada: textos que guiam",
+        "O sagrado na arte e na música",
+        "A morte e o luto: a última virada",
+        "Religião e filosofias de vida: crer, não crer e buscar sentido",
+        "Budismo e hinduísmo: o caminho e o ciclo",
+        "Espiritismo e tradições brasileiras: a fé que nasceu aqui",
+        "Intolerância religiosa: o que é e como combater",
+        "Mulheres nas tradições religiosas",
+        "Solidariedade: o cuidado com o próximo em todas as tradições",
+        "A feira das tradições: o que a turma aprendeu"
       ]
     },
     {
@@ -2737,7 +4027,22 @@ PACK_DATA.manifest = {
         "Agricultura e indústria: do campo à fábrica",
         "Urbanização: a cidade brasileira",
         "Meio ambiente: os biomas e as unidades de conservação",
-        "Globalização: o Brasil no mundo"
+        "Globalização: o Brasil no mundo",
+        "Paisagem e lugar: o lugar onde vivemos",
+        "Organização político-administrativa: quem manda em cada pedaço do Brasil",
+        "Relevo brasileiro: planaltos, planícies e depressões",
+        "O clima do Brasil: do equatorial ao subtropical",
+        "As águas do Brasil: rios, bacias e o uso da água",
+        "Solos e vegetação: o chão que sustenta o Brasil",
+        "A população brasileira: diversidade e distribuição",
+        "Dinâmicas populacionais: nascimentos, mortes e a pirâmide etária",
+        "Migrações no Brasil: quem muda de lugar e por quê",
+        "Desigualdades sociais: o Brasil que não aparece no mapa",
+        "Industrialização brasileira: como o Brasil virou um país industrial",
+        "O espaço rural: terra, trabalho e conflitos no campo",
+        "Energia e transportes: o que move o Brasil",
+        "As regiões do Brasil I: Norte e Nordeste — floresta, sertão e litoral",
+        "As regiões do Brasil II: Centro-Oeste, Sul e Sudeste — o cerrado, o Pampa e a metrópole"
       ]
     },
     {
@@ -2753,7 +4058,22 @@ PACK_DATA.manifest = {
         "Expansão marítima: navios, mapas e o “Novo Mundo”",
         "Brasil colonial: engenho, açúcar e sociedade",
         "Escravidão e resistência: o tráfico e o quilombo",
-        "Independência das Américas: novos países nascem"
+        "Independência das Américas: novos países nascem",
+        "Fontes históricas: como o historiador investiga o passado",
+        "O tempo na História: linha do tempo e mundos ao mesmo tempo",
+        "Renascimento e Humanismo: um novo olhar sobre o ser humano",
+        "Reformas religiosas: a cristandade se divide",
+        "Monarquias nacionais: o poder se concentra no rei",
+        "Reinos e povos africanos: ouro, sal e cidades",
+        "Maias, astecas e incas: as grandes civilizações americanas",
+        "A conquista da América: alianças, guerras e resistência",
+        "O comércio atlântico: açúcar, prata e gente em circulação",
+        "Mercantilismo: do comércio de metais à passagem para o capitalismo",
+        "A América espanhola: vice-reinos, minas e castas",
+        "A expansão do território brasileiro: bandeiras, gado e missões",
+        "O ouro de Minas Gerais: arraiais, irmandades e arte barroca",
+        "Povos indígenas no Brasil colonial: diversidade e resistência",
+        "Identidades brasileiras: as heranças que nos formam"
       ]
     },
     {
@@ -2769,7 +4089,22 @@ PACK_DATA.manifest = {
         "Arte colonial: a imagem que ensinava",
         "Modernismo brasileiro: a Semana de 1922",
         "Tarsila e Portinari: o Brasil na tela",
-        "Arte afro-brasileira: som, cor e fé"
+        "Arte afro-brasileira: som, cor e fé",
+        "Arte rupestre: as primeiras imagens do mundo",
+        "Arte do Egito Antigo: pirâmides, frontalidade e eternidade",
+        "Arte grega: corpo, teatro e cerâmica",
+        "Arte indígena brasileira: grafismo e cerâmica marajoara",
+        "Arte medieval: catedrais góticas e vitrais",
+        "Renascimento: Leonardo da Vinci e a perspectiva",
+        "Impressionismo: Monet e a luz",
+        "Arte africana: máscaras e os bronzes de Benim",
+        "Arte do Japão: xilogravura e A Grande Onda",
+        "Cubismo: Picasso e Guernica",
+        "Arte popular brasileira: cordel e xilogravura",
+        "Teatro de bonecos: o mamulengo",
+        "Dança brasileira: frevo e samba de roda",
+        "Música brasileira: choro e samba",
+        "Arte urbana: grafite e intervenções"
       ]
     },
     {
@@ -2785,7 +4120,22 @@ PACK_DATA.manifest = {
         "Yesterday — o passado em inglês",
         "Reading detectives — inferência e ideia principal",
         "I can, you can — habilidades e o modal can",
-        "English around the world — variação linguística"
+        "English around the world — variação linguística",
+        "What are you doing? — o presente contínuo",
+        "In, on, at — o quando da rotina",
+        "At the market — comida, preços e escolhas",
+        "My hero — a biografia de uma personalidade",
+        "Listening detectives — entender um texto oral",
+        "Cognates are friends — as palavras amigas",
+        "The -ed sounds — os 3 sons do passado",
+        "While I was walking… — o passado contínuo",
+        "My timeline — a minha história escrita",
+        "Same word, two meanings — palavras com dois sentidos",
+        "Opinions, please! — trocar opiniões sobre o que lemos",
+        "Who is he? — pronomes sujeito e objeto",
+        "Let's make a poster — planejar e organizar um cartaz",
+        "English online — pesquisar em inglês na internet",
+        "English in Brazil — o inglês no nosso dia a dia"
       ]
     },
     {
@@ -2903,7 +4253,22 @@ PACK_DATA.manifest = {
         "Lidar com pressão: quando tudo pesa",
         "Respeito e diversidade: cada um de um jeito",
         "Profissões: o que cada trabalho faz no dia a dia",
-        "Planejamento: meu plano de uma semana"
+        "Planejamento: meu plano de uma semana",
+        "Sentimentos: o que eu sinto tem nome",
+        "Comparação e ciúme: a vida do outro não é a minha",
+        "Conflito: discordar sem machucar",
+        "Escuta: ouvir de verdade antes de responder",
+        "Escolhas: decidir com calma e arcar com a consequência",
+        "Dinheiro: desejo, necessidade e o que eu faço com o que tenho",
+        "Trabalho em equipe: cada um faz a sua parte",
+        "Valores: o que é importante para mim",
+        "Família: o que eu aprendo em casa",
+        "Corpo e autocuidado: dormir, comer e mexer o corpo",
+        "Redes sociais: o que eu mostro e o que eu escondo",
+        "Frustração: quando dá errado, o que eu faço",
+        "Empatia na prática: ver o mundo pelos olhos do outro",
+        "Profissão que combina comigo: forças, gostos e trabalho",
+        "Meu projeto de vida: o mapa dos próximos passos"
       ]
     },
     {
@@ -2970,7 +4335,22 @@ PACK_DATA.manifest = {
         "Reprodução: como a vida continua",
         "Genética básica: por que somos parecidos",
         "Energia e matéria: de onde vem a energia",
-        "Meio ambiente: o equilíbrio que a gente quebra"
+        "Meio ambiente: o equilíbrio que a gente quebra",
+        "Nutrição: os nutrientes e o prato saudável",
+        "Sistema digestório: o caminho do alimento",
+        "Coração e circulação: o sangue em movimento",
+        "O sistema imunitário: as defesas do corpo",
+        "Respiração e excreção: o ar que entra, o que o corpo descarta",
+        "Sistema endócrino: os hormônios mandam recados",
+        "IST: conhecer para prevenir",
+        "Sexualidade: mais que biologia",
+        "Força e movimento: o que empurra e o que segura",
+        "Máquinas simples: alavanca, roldana e plano inclinado",
+        "Transformação de energia nos aparelhos de casa",
+        "Circuitos elétricos: em série, em paralelo e na tomada de casa",
+        "Fases da Lua e eclipses: o jogo de sombras no céu",
+        "Rotação, translação e estações do ano",
+        "Climas regionais e a previsão do tempo"
       ]
     },
     {
@@ -2986,7 +4366,22 @@ PACK_DATA.manifest = {
         "Cultura afro-brasileira: jongo, maracatu, congada e afoxé",
         "Arte indígena contemporânea: grafismo, cerâmica e artistas vivos",
         "Festas religiosas populares: fé que vira festa",
-        "Patrimônio imaterial: o que o Brasil protege e por quê"
+        "Patrimônio imaterial: o que o Brasil protege e por quê",
+        "Festa junina: São João, quadrilha e forró",
+        "Frevo: a sombrinha, o passo e o carnaval de rua",
+        "Capoeira: roda, ginga e berimbau",
+        "Cordel: literatura de cordel e xilogravura",
+        "Brinquedos e brincadeiras tradicionais: peteca, pião e amarelinha",
+        "Culinária popular brasileira: acarajé, feijoada, tapioca e pão de queijo",
+        "Artesanato brasileiro: renda de bilro, cerâmica e cestaria",
+        "Forró e baião: Luiz Gonzaga e o som do sertão",
+        "Bumba meu boi: o auto do boi",
+        "Mamulengo: teatro de bonecos popular",
+        "Repente, embolada e poesia cantada",
+        "Música caipira e moda de viola",
+        "Lendas e mitos do Brasil: saci, curupira e boitatá",
+        "Ciranda e coco: danças de roda do Nordeste",
+        "Mostra de cultura popular: a festa da turma"
       ]
     },
     {
@@ -3002,7 +4397,22 @@ PACK_DATA.manifest = {
         "Montar o meu treino: programas de exercícios físicos",
         "Alongamento e respiração: ginástica de conscientização corporal",
         "Danças de salão: forró e valsa adaptados",
-        "Lutas do mundo: judô e boxe — história e respeito"
+        "Lutas do mundo: judô e boxe — história e respeito",
+        "Jogos populares do Brasil: peteca, amarelinha e pular corda",
+        "Jogos populares do mundo: estratégias para vencer",
+        "Esporte de marca: atletismo — correr, saltar e lançar",
+        "Esporte de invasão: handebol — ataque e defesa",
+        "Esporte e mídia: doping, corrupção e violência",
+        "Esporte na comunidade: mapear e ocupar o tempo livre",
+        "Ginástica: excesso de exercício e medicamentos — o corpo no limite",
+        "Danças de salão: tango e samba de gafieira",
+        "Lutas do mundo: capoeira — história, esporte e mídia",
+        "Práticas de aventura na natureza: trilha e orientação",
+        "Aventura na natureza: equipamentos, mochila e acampamento",
+        "Aventura na natureza: escalada adaptada e rapel simulado",
+        "Lutas do mundo: taekwondo e caratê — sem contato",
+        "Danças de salão: recriar a coreografia da turma",
+        "Ginástica de condicionamento: o circuito de força, resistência e flexibilidade"
       ]
     },
     {
@@ -3018,7 +4428,22 @@ PACK_DATA.manifest = {
         "Princípios éticos em tradições diferentes",
         "Religião e esfera pública",
         "Liberdade de pensamento, crença e convicção",
-        "Religião nas mídias e nas tecnologias"
+        "Religião nas mídias e nas tecnologias",
+        "Identidade e alteridade: quem eu sou e quem é o outro",
+        "O Brasil das muitas crenças",
+        "Religiões de matriz africana: candomblé e umbanda",
+        "Espiritualidade indígena: os povos originários e o sagrado",
+        "Judaísmo: história, textos e festas",
+        "Islamismo: os cinco pilares e a vida muçulmana",
+        "Cristianismo: as muitas igrejas e o que as une",
+        "Hinduísmo e budismo: caminhos do Oriente",
+        "Filosofias de vida sem religião: humanismo, ateísmo e agnosticismo",
+        "Textos sagrados: como ler a Bíblia, o Corão, a Torá e os Vedas",
+        "Ritos de passagem: nascer, crescer, casar e morrer",
+        "O sagrado feminino: mulheres nas tradições religiosas",
+        "Religião e meio ambiente: o cuidado com a Terra",
+        "Religião e direitos humanos: a dignidade de todos",
+        "Convivência e diálogo inter-religioso: a escola que respeita"
       ]
     },
     {
@@ -3034,7 +4459,22 @@ PACK_DATA.manifest = {
         "Estados Unidos: potência e liderança mundial",
         "Europa: território, cultura e integração",
         "África e Ásia: dois continentes, muitos mundos",
-        "Blocos econômicos: Mercosul, União Europeia e os BRICS"
+        "Blocos econômicos: Mercosul, União Europeia e os BRICS",
+        "O lugar onde vivemos: Erechim, o bairro e a paisagem",
+        "População mundial: onde mora tanta gente?",
+        "Dinâmica demográfica: quem nasce, quem envelhece, quem se move",
+        "Migrações de hoje: refugiados, deslocados e quem cruza fronteiras",
+        "Fronteiras da América Latina: conflito, cooperação e quem decide",
+        "Movimentos sociais: quem luta por terra, moradia e direitos",
+        "Água na América Latina: rios, aquíferos e quem decide",
+        "Recursos naturais da América Latina: matéria-prima, energia e cooperação",
+        "As grandes cidades latino-americanas: quem cabe, quem fica de fora",
+        "Segregação socioespacial: favelas, alagados e zonas de risco",
+        "Trabalho e tecnologia: como a ciência muda o emprego no campo e na cidade",
+        "Fábricas pelo mundo: quem produz, onde produz e por quê",
+        "Cartografia que engana: cartogramas, croquis e anamorfoses",
+        "O mapa da turma: redes, território e o ordenamento do município",
+        "Antártica e as regiões polares: gelo, pesquisa e território"
       ]
     },
     {
@@ -3050,7 +4490,22 @@ PACK_DATA.manifest = {
         "Independência do Brasil: o Grito e quem lutou",
         "Segundo Reinado: café, imigração e conflitos",
         "Abolição: a luta, a lei e o depois",
-        "Primeira República: voto, coronelismo e revoltas"
+        "Primeira República: voto, coronelismo e revoltas",
+        "Fontes históricas: o historiador como detetive",
+        "O tempo histórico: o que muda, o que fica",
+        "Iluminismo: pensar por si mesmo",
+        "Revoluções inglesas: o rei perde a cabeça (e o poder)",
+        "Revolução Francesa: liberdade, igualdade, fraternidade",
+        "Napoleão: o general que virou imperador",
+        "Independência dos Estados Unidos: treze colônias viram país",
+        "Haiti: a revolução dos escravizados",
+        "Independências da América espanhola: Bolívar e San Martín",
+        "Rebeliões na América portuguesa: antes do Grito",
+        "Primeiro Reinado: um imperador, uma Constituição imposta",
+        "Regência: um país sem imperador e em revolta",
+        "Guerra do Paraguai: a maior guerra da América do Sul",
+        "Imperialismo: a Europa reparte a África e a Ásia",
+        "Culturas e identidades: quem era o Brasil do século XIX?"
       ]
     },
     {
@@ -3066,7 +4521,22 @@ PACK_DATA.manifest = {
         "Vanguardas europeias: quebrar a forma",
         "Surrealismo: o sonho dentro da tela",
         "Arte e fotografia: parar o tempo",
-        "Design e propaganda: a arte que convence"
+        "Design e propaganda: a arte que convence",
+        "Arte rupestre: as primeiras imagens do mundo",
+        "Arte do Egito antigo: a arte para a eternidade",
+        "Arte grega e romana: o corpo, a cidade e a medida",
+        "Arte medieval: catedrais, vitrais e manuscritos",
+        "Renascimento: a perspectiva e o homem no centro",
+        "Barroco: emoção, ouro e o Brasil de Aleijadinho",
+        "Arte africana: máscaras, tecidos e matrizes que vivem no Brasil",
+        "Arte indígena brasileira: grafismo, cerâmica e cestaria",
+        "Romantismo: a emoção, a natureza e a nação",
+        "Arte oriental: o Japão e a xilogravura de Hokusai",
+        "Arte e dança: do balé clássico à dança brasileira",
+        "Arte e música: a história da canção brasileira",
+        "Arte e teatro: do teatro grego ao teatro brasileiro",
+        "Pop art: a arte do consumo",
+        "Arte contemporânea e arte urbana: o grafite, a instalação e o museu hoje"
       ]
     },
     {
@@ -3082,7 +4552,22 @@ PACK_DATA.manifest = {
         "What do you think? — opinião, paráfrase e respeito",
         "Reading between the lines — inferência e perspectivas",
         "Better, bigger, best — comparativos e superlativos",
-        "Music in English — música, cultura e gestos"
+        "Music in English — música, cultura e gestos",
+        "What were you doing? — passado contínuo e o ontem da turma",
+        "At the market — some, any, many, much e a feira em inglês",
+        "The girl who lived in the library — pronomes relativos",
+        "Unhappy, rewrite, endless — prefixos e sufixos",
+        "Once upon a time — contos em inglês",
+        "Stories on the screen — literatura digital em inglês",
+        "My dream for the future — produção escrita: sonhos e projetos",
+        "Make it better — revisar, reescrever e publicar",
+        "News in English — notícias, escuta e sentido global",
+        "English around the world — sotaques, mal-entendidos e respeito",
+        "Ads everywhere — propaganda, persuasão e leitura crítica",
+        "Excuse me, where is…? — pedir informações e se localizar",
+        "Movies and series — cinema, cultura e inglês de verdade",
+        "Online in English — tecnologia, redes sociais e mensagens",
+        "My English portfolio — apresentação final e autoavaliação"
       ]
     },
     {
@@ -3200,7 +4685,22 @@ PACK_DATA.manifest = {
         "Escolhas e consequências: cada escolha tem um preço",
         "Futuro e profissões: o que o mundo do trabalho pede",
         "Saúde mental: cuidar da cabeça",
-        "Cidadania digital: na internet, eu sou eu"
+        "Cidadania digital: na internet, eu sou eu",
+        "Sentimentos: dar nome ao que eu sinto",
+        "Autoestima: o que eu sei fazer bem",
+        "Empatia: escutar de verdade o lugar do outro",
+        "Conflitos: brigar sem quebrar",
+        "Amizade e convivência: quem anda comigo",
+        "Preconceito e diversidade: respeito na prática",
+        "Sonhos: o que eu quero para mim",
+        "Metas: do sonho ao plano",
+        "Foco e atenção: terminar o que eu começo",
+        "Dinheiro e escolhas: o que o dinheiro compra e o que não compra",
+        "Família: as minhas raízes",
+        "Gratidão e gentileza: o que eu devolvo",
+        "Resiliência: cair e levantar",
+        "Protagonismo: mudar o que está ao meu redor",
+        "Meu projeto de vida em uma página: quem eu sou, para onde vou"
       ]
     },
     {
@@ -3267,7 +4767,22 @@ PACK_DATA.manifest = {
         "Física: força e movimento",
         "Genética e hereditariedade: o que passa de pai para filho",
         "Evolução: Lamarck, Darwin e a seleção natural",
-        "Sustentabilidade e mudanças climáticas"
+        "Sustentabilidade e mudanças climáticas",
+        "Transformações químicas: nada se perde, tudo se transforma",
+        "Ligações químicas: como os átomos se juntam",
+        "A luz e as cores: o arco-íris dentro da luz branca",
+        "Som e imagem: como a comunicação viaja pelo ar",
+        "Radiações eletromagnéticas: as ondas que a gente não vê",
+        "Radiações na medicina: ver dentro do corpo sem abrir",
+        "Biotecnologia: mexer no gene, com que direito?",
+        "Fósseis: as pedras que contam a história da vida",
+        "Seleção artificial: o cachorro, o milho e a banana",
+        "A biodiversidade em risco: quando uma espécie some",
+        "O Sistema Solar: a nossa vizinhança no espaço",
+        "Astronomia e cultura: o céu dos povos",
+        "Vida fora da Terra: existe alguém lá fora?",
+        "O ciclo de vida do Sol: a estrela que nos sustenta também morre",
+        "O Universo e as galáxias: quão grande é grande?"
       ]
     },
     {
@@ -3283,7 +4798,22 @@ PACK_DATA.manifest = {
         "Funk e rap como expressão: a voz da quebrada",
         "Festas populares e turismo: quem ganha, quem perde?",
         "Projeto: documentário da cultura local — a turma vira cineasta",
-        "Cultura popular e identidade: o que é ser brasileiro?"
+        "Cultura popular e identidade: o que é ser brasileiro?",
+        "Brinquedos e brincadeiras tradicionais: pião, pipa, bola de gude e amarelinha",
+        "Maracatu e frevo: o som e a dança de Pernambuco",
+        "Congada: a festa dos reis do Congo",
+        "Círio de Nazaré: a maior procissão do Brasil",
+        "Repente e embolada: a poesia cantada do Nordeste",
+        "Forró e baião: o som do sertão com Luiz Gonzaga",
+        "Comida de rua: acarajé, tapioca e tacacá",
+        "Artesanato: renda, cerâmica e bordado — as mãos que fazem",
+        "Mamulengo: o teatro de bonecos do Nordeste",
+        "Carimbó: a dança do Pará",
+        "Moda de viola e música caipira: o som do interior",
+        "Festa do Divino Espírito Santo: a festa da fartura",
+        "Tradição oral: causos e contadores de histórias",
+        "Cavalhadas: a festa de mouros e cristãos",
+        "Cultura popular nas redes: trend, meme e tradição"
       ]
     },
     {
@@ -3299,7 +4829,22 @@ PACK_DATA.manifest = {
         "Esporte na comunidade: mapear e ocupar os espaços",
         "Corpo, beleza e saúde: o que a mídia vende e o que o corpo precisa",
         "Danças de salão: análise e criação",
-        "Aventura na natureza: trilha, orientação e cuidado"
+        "Aventura na natureza: trilha, orientação e cuidado",
+        "Voleibol: saque, manchete e os papéis do jogo",
+        "Basquetebol: passe, arremesso e a tática do time",
+        "Handebol: sistemas de jogo e regras na prática",
+        "Atletismo: esporte de marca — correr, saltar e arremessar",
+        "Jogos populares e tradicionais: resgatar, recriar e jogar",
+        "Ginástica de condicionamento físico: meu programa de exercícios",
+        "Ginástica de conscientização corporal: respiração, postura e relaxamento",
+        "Danças de salão: estereótipos, preconceitos e quem pode dançar",
+        "Capoeira: luta, dança e cultura do Brasil",
+        "Judô: quedas, segurança e respeito ao oponente",
+        "Lutas e mídia: esportivização, espetáculo e respeito",
+        "Aventura na natureza: escalada, travessia e equilíbrio",
+        "Aventura na natureza: equipamentos, segurança e história",
+        "Esportes de campo e taco: tacobol e beisebol na escola",
+        "O festival do 9º ano: organizar, arbitrar e celebrar"
       ]
     },
     {
@@ -3315,7 +4860,22 @@ PACK_DATA.manifest = {
         "Viver e morrer: sentidos em diferentes tradições",
         "Coexistir é uma atitude ética",
         "Diálogo inter-religioso na prática",
-        "Meu projeto de vida com valores"
+        "Meu projeto de vida com valores",
+        "Identidade e alteridade: quem eu sou, quem é o outro",
+        "Intolerância religiosa no Brasil: reconhecer, nomear e combater",
+        "Religiões de matriz africana: história, resistência e festa",
+        "Espiritualidade indígena: a terra, os ancestrais e o sagrado",
+        "Judaísmo: história, símbolos e o Shabat",
+        "Islamismo: os cinco pilares e o cotidiano muçulmano",
+        "Cristianismo: muitas igrejas, uma fé — diversidade e ecumenismo",
+        "Hinduísmo e budismo: caminhos do Oriente",
+        "Espiritismo e novas religiões brasileiras: a diversidade que nasce aqui",
+        "Sem religião também é um caminho: ateísmo, agnosticismo e humanismo",
+        "Liberdade de crença é direito: a Constituição e os direitos humanos",
+        "Símbolos sagrados: como ler um símbolo sem preconceito",
+        "Religião e ciência: perguntas sobre a origem e o sentido",
+        "O sagrado no cotidiano: comida, roupa e gestos",
+        "Tolerância na prática: um plano de ação contra o preconceito na escola"
       ]
     },
     {
@@ -3331,7 +4891,22 @@ PACK_DATA.manifest = {
         "Geopolítica: fronteiras, conflitos e poder",
         "Meio ambiente global: clima, energia e recursos",
         "Migrações: gente em movimento",
-        "Desenvolvimento sustentável: o futuro é agora"
+        "Desenvolvimento sustentável: o futuro é agora",
+        "O lugar onde vivemos: paisagem, lugar e território",
+        "Ler o mapa: escalas, projeções e mapas temáticos",
+        "Europa: paisagens, povos e modos de viver",
+        "Eurásia: um continente, dois nomes",
+        "Ásia: diversidade e potências emergentes",
+        "Oceania: ilhas, povos originários e novos desafios",
+        "A indústria muda o trabalho: tecnologia e emprego no mundo",
+        "A cidade que cresce: urbanização e vida urbana",
+        "População mundial: quantos somos, onde vivemos e como vivemos",
+        "Do deserto ao gelo: os domínios morfoclimáticos do mundo",
+        "Muitas culturas, um só mundo: minorias étnicas e respeito",
+        "A terra e seus usos: florestas, mineração e agricultura",
+        "Desigualdade no mapa: quem vive melhor — e por quê?",
+        "Blocos econômicos: vizinhos que decidem juntos",
+        "O nosso lugar no mundo: síntese do ano"
       ]
     },
     {
@@ -3347,7 +4922,22 @@ PACK_DATA.manifest = {
         "Era Vargas: trabalho, rádio e Estado Novo",
         "Ditadura civil-militar: o golpe e a resistência",
         "Redemocratização: Diretas Já e a Constituição de 1988",
-        "História contemporânea e cidadania: o mundo de hoje"
+        "História contemporânea e cidadania: o mundo de hoje",
+        "Fontes históricas: o detetive do passado",
+        "O tempo histórico: ontem, hoje e amanhã",
+        "Proclamação da República: nasce a República",
+        "Canudos e Contestado: os sertões se levantam",
+        "A população negra no pós-abolição: resistência e imprensa negra",
+        "O Rio se transforma: urbanização, Revolta da Vacina e Semana de 22",
+        "Povos indígenas na República: pautas e exclusão",
+        "Revolução Russa: o país dos sovietes",
+        "Imperialismo e colonialismo na África e na Ásia",
+        "Ditaduras na América Latina: o continente em silêncio",
+        "Descolonização da África e da Ásia: novos países, novas vozes",
+        "O Brasil de JK: Brasília e os “50 anos em 5”",
+        "Mulheres em luta: voto, trabalho e direitos",
+        "Violência contra populações marginalizadas: uma cultura de paz",
+        "Identidades no século XXI: quem somos nós?"
       ]
     },
     {
@@ -3363,7 +4953,22 @@ PACK_DATA.manifest = {
         "Arte conceitual: quando a ideia vale mais",
         "Arte digital: pixel, tela e código",
         "Arte e política: quando a obra toma partido",
-        "Curadoria e mercado de arte: quem escolhe, quem compra"
+        "Curadoria e mercado de arte: quem escolhe, quem compra",
+        "Arte rupestre: as primeiras imagens do mundo",
+        "Arte do Egito Antigo: a arte para a eternidade",
+        "Arte grega: o corpo, o vaso e o teatro",
+        "Arte medieval: catedrais, vitrais e iluminuras",
+        "Renascimento: a perspectiva e o homem no centro",
+        "Barroco: luz, drama e o Aleijadinho",
+        "Arte indígena brasileira: grafismo, cerâmica e corpo",
+        "Arte africana e afro-brasileira: máscaras, ritmo e resistência",
+        "Impressionismo: pintar a luz ao ar livre",
+        "Pós-impressionismo e expressionismo: a cor que sente",
+        "Cubismo: quebrar a forma para ver tudo",
+        "Semana de Arte Moderna de 1922: o Brasil moderno",
+        "Surrealismo: o sonho na tela",
+        "História da música brasileira: do choro ao samba",
+        "Dança e teatro: o corpo em cena"
       ]
     },
     {
@@ -3379,7 +4984,22 @@ PACK_DATA.manifest = {
         "Advertising tricks — como a propaganda convence",
         "If I could… — condicionais 1 e 2",
         "Should, must, might — conselho, obrigação e possibilidade",
-        "English and the world — o inglês global"
+        "English and the world — o inglês global",
+        "I agree, I disagree — o debate de opiniões",
+        "Take notes! — ideias-chave e apresentação de pesquisa",
+        "Is it true? — fake news e a validade da informação",
+        "Reading circle — ler juntos, respeitar opiniões",
+        "Make an infographic — posicionamento crítico em imagem e texto",
+        "LOL, OMG, BRB — os gêneros digitais e a escrita da internet",
+        "Our campaign — criar uma campanha com persuasão",
+        "However, although, despite — oposição e contraste no argumento",
+        "My opinion in writing — o texto argumentativo escrito",
+        "If I listen… — condicionais nas músicas",
+        "You should… — conselhos para resolver problemas da escola",
+        "Many Englishes — sotaques, variações e comunicação intercultural",
+        "Jobs of the future — pesquisa sobre profissões em inglês",
+        "Science in English — o inglês da ciência",
+        "The final jury — o júri simulado de encerramento"
       ]
     },
     {
@@ -3497,7 +5117,22 @@ PACK_DATA.manifest = {
         "Ensino Médio e futuro: o que muda no Ensino Médio",
         "Profissões e mercado: o mercado de trabalho de verdade",
         "Sonhos e planos de ação: do sonho ao plano",
-        "Despedida do Fundamental: o que eu levo daqui"
+        "Despedida do Fundamental: o que eu levo daqui",
+        "Quem eu sou hoje: o meu retrato mudou",
+        "O que eu sinto: nomear para lidar",
+        "Pressão e ansiedade: respirar antes de decidir",
+        "Amizades: quem anda comigo me leva para onde?",
+        "Conflitos: resolver sem brigar",
+        "Respeito às diferenças: o outro também tem projeto",
+        "Decidir sob pressão: quando todo mundo escolhe diferente de mim",
+        "Dinheiro: quanto custa o meu sonho?",
+        "Estudo e trabalho: dá para fazer os dois?",
+        "Sonhar grande, começar pequeno",
+        "Meta de 30 dias: o meu primeiro hábito",
+        "Quem eu sou na internet",
+        "A minha família e o meu futuro",
+        "O poder do não: dizer não sem culpa",
+        "O meu compromisso: a promessa que eu assino"
       ]
     }
   ]

@@ -1,7 +1,39 @@
 {
   "volumes": 142,
-  "lessons": 1865,
+  "lessons": 3500,
   "files_without_5_lessons": [
+    [
+      "1a-serie-biologia",
+      20
+    ],
+    [
+      "1a-serie-cultura-popular",
+      20
+    ],
+    [
+      "1a-serie-filosofia",
+      20
+    ],
+    [
+      "1a-serie-fisica",
+      20
+    ],
+    [
+      "1a-serie-geografia",
+      20
+    ],
+    [
+      "1a-serie-historia",
+      20
+    ],
+    [
+      "1a-serie-historia-da-arte",
+      20
+    ],
+    [
+      "1a-serie-lingua-inglesa",
+      20
+    ],
     [
       "1a-serie-lingua-portuguesa",
       40
@@ -11,8 +43,48 @@
       40
     ],
     [
+      "1a-serie-projeto-de-vida",
+      20
+    ],
+    [
+      "1a-serie-quimica",
+      20
+    ],
+    [
+      "1a-serie-sociologia",
+      20
+    ],
+    [
       "1o-ano-arte",
       40
+    ],
+    [
+      "1o-ano-ciencias",
+      20
+    ],
+    [
+      "1o-ano-cultura-popular",
+      20
+    ],
+    [
+      "1o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "1o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "1o-ano-geografia",
+      20
+    ],
+    [
+      "1o-ano-historia",
+      20
+    ],
+    [
+      "1o-ano-historia-da-arte",
+      20
     ],
     [
       "1o-ano-lingua-portuguesa",
@@ -23,6 +95,42 @@
       40
     ],
     [
+      "1o-ano-projeto-de-vida",
+      20
+    ],
+    [
+      "2a-serie-biologia",
+      20
+    ],
+    [
+      "2a-serie-cultura-popular",
+      20
+    ],
+    [
+      "2a-serie-filosofia",
+      20
+    ],
+    [
+      "2a-serie-fisica",
+      20
+    ],
+    [
+      "2a-serie-geografia",
+      20
+    ],
+    [
+      "2a-serie-historia",
+      20
+    ],
+    [
+      "2a-serie-historia-da-arte",
+      20
+    ],
+    [
+      "2a-serie-lingua-inglesa",
+      20
+    ],
+    [
       "2a-serie-lingua-portuguesa",
       40
     ],
@@ -31,8 +139,48 @@
       40
     ],
     [
+      "2a-serie-projeto-de-vida",
+      20
+    ],
+    [
+      "2a-serie-quimica",
+      20
+    ],
+    [
+      "2a-serie-sociologia",
+      20
+    ],
+    [
       "2o-ano-arte",
       40
+    ],
+    [
+      "2o-ano-ciencias",
+      20
+    ],
+    [
+      "2o-ano-cultura-popular",
+      20
+    ],
+    [
+      "2o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "2o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "2o-ano-geografia",
+      20
+    ],
+    [
+      "2o-ano-historia",
+      20
+    ],
+    [
+      "2o-ano-historia-da-arte",
+      20
     ],
     [
       "2o-ano-lingua-portuguesa",
@@ -43,6 +191,42 @@
       40
     ],
     [
+      "2o-ano-projeto-de-vida",
+      20
+    ],
+    [
+      "3a-serie-biologia",
+      20
+    ],
+    [
+      "3a-serie-cultura-popular",
+      20
+    ],
+    [
+      "3a-serie-filosofia",
+      20
+    ],
+    [
+      "3a-serie-fisica",
+      20
+    ],
+    [
+      "3a-serie-geografia",
+      20
+    ],
+    [
+      "3a-serie-historia",
+      20
+    ],
+    [
+      "3a-serie-historia-da-arte",
+      20
+    ],
+    [
+      "3a-serie-lingua-inglesa",
+      20
+    ],
+    [
       "3a-serie-lingua-portuguesa",
       40
     ],
@@ -51,8 +235,48 @@
       40
     ],
     [
+      "3a-serie-projeto-de-vida",
+      20
+    ],
+    [
+      "3a-serie-quimica",
+      20
+    ],
+    [
+      "3a-serie-sociologia",
+      20
+    ],
+    [
       "3o-ano-arte",
       40
+    ],
+    [
+      "3o-ano-ciencias",
+      20
+    ],
+    [
+      "3o-ano-cultura-popular",
+      20
+    ],
+    [
+      "3o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "3o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "3o-ano-geografia",
+      20
+    ],
+    [
+      "3o-ano-historia",
+      20
+    ],
+    [
+      "3o-ano-historia-da-arte",
+      20
     ],
     [
       "3o-ano-lingua-portuguesa",
@@ -63,8 +287,40 @@
       40
     ],
     [
+      "3o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "4o-ano-arte",
       40
+    ],
+    [
+      "4o-ano-ciencias",
+      20
+    ],
+    [
+      "4o-ano-cultura-popular",
+      20
+    ],
+    [
+      "4o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "4o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "4o-ano-geografia",
+      20
+    ],
+    [
+      "4o-ano-historia",
+      20
+    ],
+    [
+      "4o-ano-historia-da-arte",
+      20
     ],
     [
       "4o-ano-lingua-portuguesa",
@@ -75,8 +331,40 @@
       40
     ],
     [
+      "4o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "5o-ano-arte",
       40
+    ],
+    [
+      "5o-ano-ciencias",
+      20
+    ],
+    [
+      "5o-ano-cultura-popular",
+      20
+    ],
+    [
+      "5o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "5o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "5o-ano-geografia",
+      20
+    ],
+    [
+      "5o-ano-historia",
+      20
+    ],
+    [
+      "5o-ano-historia-da-arte",
+      20
     ],
     [
       "5o-ano-lingua-portuguesa",
@@ -87,8 +375,44 @@
       40
     ],
     [
+      "5o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "6o-ano-arte",
       40
+    ],
+    [
+      "6o-ano-ciencias",
+      20
+    ],
+    [
+      "6o-ano-cultura-popular",
+      20
+    ],
+    [
+      "6o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "6o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "6o-ano-geografia",
+      20
+    ],
+    [
+      "6o-ano-historia",
+      20
+    ],
+    [
+      "6o-ano-historia-da-arte",
+      20
+    ],
+    [
+      "6o-ano-lingua-inglesa",
+      20
     ],
     [
       "6o-ano-lingua-portuguesa",
@@ -99,8 +423,44 @@
       40
     ],
     [
+      "6o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "7o-ano-arte",
       40
+    ],
+    [
+      "7o-ano-ciencias",
+      20
+    ],
+    [
+      "7o-ano-cultura-popular",
+      20
+    ],
+    [
+      "7o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "7o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "7o-ano-geografia",
+      20
+    ],
+    [
+      "7o-ano-historia",
+      20
+    ],
+    [
+      "7o-ano-historia-da-arte",
+      20
+    ],
+    [
+      "7o-ano-lingua-inglesa",
+      20
     ],
     [
       "7o-ano-lingua-portuguesa",
@@ -111,8 +471,44 @@
       40
     ],
     [
+      "7o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "8o-ano-arte",
       40
+    ],
+    [
+      "8o-ano-ciencias",
+      20
+    ],
+    [
+      "8o-ano-cultura-popular",
+      20
+    ],
+    [
+      "8o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "8o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "8o-ano-geografia",
+      20
+    ],
+    [
+      "8o-ano-historia",
+      20
+    ],
+    [
+      "8o-ano-historia-da-arte",
+      20
+    ],
+    [
+      "8o-ano-lingua-inglesa",
+      20
     ],
     [
       "8o-ano-lingua-portuguesa",
@@ -123,8 +519,44 @@
       40
     ],
     [
+      "8o-ano-projeto-de-vida",
+      20
+    ],
+    [
       "9o-ano-arte",
       40
+    ],
+    [
+      "9o-ano-ciencias",
+      20
+    ],
+    [
+      "9o-ano-cultura-popular",
+      20
+    ],
+    [
+      "9o-ano-educacao-fisica",
+      20
+    ],
+    [
+      "9o-ano-ensino-religioso",
+      20
+    ],
+    [
+      "9o-ano-geografia",
+      20
+    ],
+    [
+      "9o-ano-historia",
+      20
+    ],
+    [
+      "9o-ano-historia-da-arte",
+      20
+    ],
+    [
+      "9o-ano-lingua-inglesa",
+      20
     ],
     [
       "9o-ano-lingua-portuguesa",
@@ -133,6 +565,10 @@
     [
       "9o-ano-matematica",
       40
+    ],
+    [
+      "9o-ano-projeto-de-vida",
+      20
     ]
   ],
   "anomalies_missing_sections": [
@@ -220,6 +656,6 @@
   "empty_md": 0,
   "empty_diary": 10,
   "volumes_without_pages": 0,
-  "lessons_without_bncc": 120,
+  "lessons_without_bncc": 393,
   "lessons_without_objective": 0
 }
