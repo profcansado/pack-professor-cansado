@@ -72,7 +72,7 @@
     const map = {};
     (D.manifest.volumes || []).forEach(v => {
       const s = v.subject;
-      map[s] = map[s] || { name: s, slug: slugify(s), vols: 0, lessons: 0, levels: [] };
+      map[s] = map[s] || { name: s, slug: v.subjectSlug || slugify(s), vols: 0, lessons: 0, levels: [] };
       map[s].vols++; map[s].lessons += (v.lessons ? v.lessons.length : 5);
       if (map[s].levels.indexOf(v.level) < 0) map[s].levels.push(v.level);
     });
@@ -567,11 +567,13 @@
   function buildGeneratedPrompt(type, ano, materia, tema) {
     const t = (tema || "").trim() || "[TEMA]";
     const m = materia || "Todas as disciplinas";
-    const a = ano || "série não especificada";
-    if (type === "atividade") return "Você é um professor de " + m + " do " + a + " no Brasil. Crie uma atividade pronta para aplicar sobre o tema " + t + ", para alunos do " + a + ". A atividade deve ter: título, objetivo em uma frase, materiais simples, passo a passo numerado para ler em voz alta para a turma, e como verificar se os alunos aprenderam. Se for atividade para imprimir, formate como folha A4 em preto e branco, com cabeçalho Nome, Data e Turma. Linguagem simples e direta, de professor para professor.";
-    if (type === "avaliacao") return "Você é um professor de " + m + " do " + a + " no Brasil. Crie uma avaliação curta sobre o tema " + t + ", para alunos do " + a + ": 5 questões variadas (múltipla escolha, resposta curta e uma aberta), com gabarito e o que observar em cada resposta. A avaliação deve verificar se o aluno entendeu o conteúdo, sem prova longa. Linguagem simples e direta.";
-    if (type === "adaptacao") return "Você é um professor de " + m + " do " + a + " no Brasil. Adapte uma aula sobre o tema " + t + " para uma turma com alunos em ritmos diferentes, incluindo alunos com dificuldade de leitura e com TDAH. Dê 3 adaptações práticas: uma para quem tem mais dificuldade, uma para quem termina rápido e uma para a avaliação. Use linguagem simples, sem termos técnicos, e só materiais simples. Não invente códigos da BNCC.";
-    return "Você é um professor experiente de " + m + " do " + a + " no Brasil. Monte um plano de aula completo de 50 minutos sobre o tema " + t + ". O plano deve ter: 1) objetivo da aula em uma frase; 2) a habilidade BNCC trabalhada, descrita sem inventar código — se souber o código exato, cite; se não souber, descreva só a habilidade; 3) metodologia passo a passo com o tempo de cada momento (acolhimento, apresentação do conteúdo, prática, fechamento); 4) lista de materiais simples; 5) uma atividade pronta para aplicar; 6) como verificar se os alunos aprenderam. Linguagem simples, direta, de professor para professor.";
+    const a = (ano || "").trim();
+    const aDo = !a ? "" : ((/ª/.test(a) ? "da " : "do ") + a);
+    const aPhrase = aDo ? " " + aDo : "";
+    if (type === "atividade") return "Você é um professor de " + m + aPhrase + " no Brasil. Crie uma atividade pronta para aplicar sobre o tema " + t + ", para alunos" + aPhrase + ". A atividade deve ter: título, objetivo em uma frase, materiais simples, passo a passo numerado para ler em voz alta para a turma, e como verificar se os alunos aprenderam. Se for atividade para imprimir, formate como folha A4 em preto e branco, com cabeçalho Nome, Data e Turma. Linguagem simples e direta, de professor para professor.";
+    if (type === "avaliacao") return "Você é um professor de " + m + aPhrase + " no Brasil. Crie uma avaliação curta sobre o tema " + t + ", para alunos" + aPhrase + ": 5 questões variadas (múltipla escolha, resposta curta e uma aberta), com gabarito e o que observar em cada resposta. A avaliação deve verificar se o aluno entendeu o conteúdo, sem prova longa. Linguagem simples e direta.";
+    if (type === "adaptacao") return "Você é um professor de " + m + aPhrase + " no Brasil. Adapte uma aula sobre o tema " + t + " para uma turma com alunos em ritmos diferentes, incluindo alunos com dificuldade de leitura e com TDAH. Dê 3 adaptações práticas: uma para quem tem mais dificuldade, uma para quem termina rápido e uma para a avaliação. Use linguagem simples, sem termos técnicos, e só materiais simples. Não invente códigos da BNCC.";
+    return "Você é um professor experiente de " + m + aPhrase + " no Brasil. Monte um plano de aula completo de 50 minutos sobre o tema " + t + ". O plano deve ter: 1) objetivo da aula em uma frase; 2) a habilidade BNCC trabalhada, descrita sem inventar código — se souber o código exato, cite; se não souber, descreva só a habilidade; 3) metodologia passo a passo com o tempo de cada momento (acolhimento, apresentação do conteúdo, prática, fechamento); 4) lista de materiais simples; 5) uma atividade pronta para aplicar; 6) como verificar se os alunos aprenderam. Linguagem simples, direta, de professor para professor.";
   }
   let promptState = { cat: "", q: "", subject: "", shown: 30 };
   let promptFiltered = [];
