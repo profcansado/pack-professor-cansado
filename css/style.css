@@ -363,6 +363,39 @@ blockquote.x-quote{margin:14px 0;padding:12px 16px;background:#fff;border-left:5
   a{color:#000;text-decoration:none}
 }
 
+/* ---------- ENEM ---------- */
+button.chip{font-family:inherit;cursor:pointer}
+[id^="tema-"]{scroll-margin-top:90px}
+#simulado,#nota1000,#treino,#temas,#o-que-mais-cai{scroll-margin-top:80px}
+.enem-essay p{margin:0 0 12px}
+.enem-essay p:last-child{margin-bottom:0}
+details.enem-details{margin-top:10px}
+details.enem-details summary{cursor:pointer;font-weight:800;color:var(--indigo);padding:6px 0}
+.quiz-option{display:block;width:100%;text-align:left;font-family:inherit;cursor:pointer;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;color:var(--ink);margin:0 0 6px}
+.quiz-option:hover:not(:disabled){border-color:var(--indigo)}
+.quiz-option:disabled{cursor:default}
+.quiz-option b{color:var(--indigo)}
+.quiz-option.quiz-correct{background:#DDF3E9;border-color:var(--green)}
+.quiz-option.quiz-correct b{color:var(--green-dark)}
+.quiz-option.quiz-wrong{background:#FDECEA;border-color:var(--danger)}
+.quiz-option.quiz-wrong b{color:var(--danger)}
+.quiz-feedback{display:none;background:var(--indigo-soft);border-radius:10px;padding:10px 12px;margin:8px 0 4px;font-size:14.5px}
+.quiz-feedback.show{display:block}
+.quiz-progress{font-weight:700;color:var(--indigo);margin:0 0 8px}
+.quiz-bar{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin:0 0 18px}
+.quiz-bar-fill{height:100%;background:var(--green);width:0;transition:width .3s ease}
+.quiz-result{display:none;background:#E7F6F0;border:2px solid var(--green);border-radius:var(--radius);padding:18px;text-align:center;margin:20px 0}
+.quiz-result.show{display:block}
+.quiz-result h3{margin:0 0 6px;font-size:20px}
+.enem-table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff}
+.enem-table th,.enem-table td{border:1px solid var(--line);padding:9px 10px;text-align:left}
+.enem-table th{background:var(--indigo);color:#fff}
+.enem-table td:first-child{font-weight:700;color:var(--indigo)}
+.enem-table-wrap{overflow-x:auto;border-radius:12px;margin:12px 0}
+@media (max-width:760px){
+  .enem-table{font-size:13.5px}
+}
+
 /* ---------- responsivo ---------- */
 @media (max-width:760px){
   .topbar-inner{flex-wrap:wrap}

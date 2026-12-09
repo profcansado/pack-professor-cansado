@@ -132,6 +132,7 @@
         <a href="#/materias" class="${active === "materias" ? "active" : ""}">Matérias</a>
         <a href="#/prompts" class="${active === "prompts" ? "active" : ""}">Prompts</a>
         <a href="#/extras" class="${active === "extras" ? "active" : ""}">Extras</a>
+        <a href="#/enem" class="${active === "enem" ? "active" : ""}">ENEM</a>
       </nav>
       <button class="btn-logout" id="btn-logout">Sair</button>
     </div></header>`;
@@ -713,6 +714,194 @@
     renderPromptList();
   }
 
+  // ---------- ENEM ----------
+  const ENEM_THEMES = [
+    { year: 2024, theme: "Desafios para a valorização da herança africana no Brasil", abordagem: "Tese: a herança africana formou a cultura, a língua e a religiosidade do Brasil, mas ainda é pouco reconhecida. Repertório: a Lei 10.639/2003, que tornou obrigatório o ensino de história e cultura afro-brasileira; o samba e o candomblé como patrimônios. Proposta: ampliar a aplicação da lei nas escolas, com formação de professores e acervos sobre história africana." },
+    { year: 2023, theme: "Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil", abordagem: "Tese: o cuidado sustenta a vida e a economia, mas é invisível porque é feito sobretudo por mulheres, sem remuneração. Repertório: a Constituição de 1988 (igualdade entre os gêneros) e os dados do IBGE sobre o tempo que as mulheres gastam em afazeres domésticos. Proposta: políticas de remuneração e divisão do cuidado, como creches públicas e licença parental compartilhada." },
+    { year: 2022, theme: "Desafios para a valorização de comunidades e povos tradicionais no Brasil", abordagem: "Tese: povos indígenas, quilombolas e ribeirinhos guardam saberes e territórios essenciais, mas vivem sob ameaça. Repertório: a Constituição de 1988 (direitos territoriais) e a demarcação de terras indígenas. Proposta: acelerar a demarcação e garantir saúde e educação diferenciadas nas comunidades." },
+    { year: 2021, theme: "Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil", abordagem: "Tese: sem registro civil, a pessoa não existe oficialmente e fica fora de direitos básicos. Repertório: a certidão de nascimento como porta de entrada da cidadania; o sub-registro no Brasil. Proposta: mutirões de registro e busca ativa em maternidades e comunidades isoladas." },
+    { year: 2020, theme: "O estigma associado às doenças mentais na sociedade brasileira", abordagem: "Tese: o estigma afasta quem sofre de transtornos mentais do tratamento e do convívio. Repertório: a Reforma Psiquiátrica brasileira e a Lei 10.216/2001; campanhas como o Janeiro Branco. Proposta: ampliar os CAPS e levar educação sobre saúde mental às escolas." },
+    { year: 2019, theme: "Democratização do acesso ao cinema no Brasil", abordagem: "Tese: o cinema é cultura e direito, mas salas e produções se concentram nas grandes cidades. Repertório: a Lei 13.006/2014 (exibição de filmes nacionais nas escolas) e o papel do cinema na formação crítica. Proposta: cineclubes e mostras gratuitas em escolas e espaços públicos do interior." },
+    { year: 2018, theme: "Manipulação do comportamento do usuário pelo controle de dados na internet", abordagem: "Tese: plataformas usam dados pessoais para prever e influenciar o comportamento do usuário. Repertório: a Lei Geral de Proteção de Dados (LGPD, 2018) e o debate sobre o 'capitalismo de vigilância'. Proposta: educação digital nas escolas e fiscalização do uso de dados." },
+    { year: 2017, theme: "Desafios para a formação educacional de surdos no Brasil", abordagem: "Tese: surdos têm direito à educação em Libras, mas faltam escolas bilíngues e intérpretes. Repertório: a Lei 10.436/2002, que reconhece a Libras como meio legal de comunicação. Proposta: ampliar escolas bilíngues e a formação de professores e intérpretes de Libras." },
+    { year: 2016, theme: "Caminhos para combater a intolerância religiosa no Brasil", abordagem: "Tese: a intolerância religiosa fere a liberdade de crença garantida pela Constituição. Repertório: o art. 5º da Constituição (liberdade de consciência e de crença) e os casos de violência contra terreiros. Proposta: campanhas de respeito à diversidade religiosa e punição aos crimes de intolerância." },
+    { year: 2015, theme: "A persistência da violência contra a mulher na sociedade brasileira", abordagem: "Tese: a violência contra a mulher persiste porque o machismo ainda é tolerado. Repertório: a Lei Maria da Penha (2006) e a Lei do Feminicídio (2015). Proposta: fortalecer a rede de proteção (delegacias da mulher, casas-abrigo) e a educação para a igualdade de gênero." }
+  ];
+  const ENEM_TREINO = [
+    { n: 1, theme: "Desafios para a inclusão digital de idosos no Brasil", t1: "Para muitos idosos, o telefone celular é a ponte para a família, o banco e o médico. Mas letras pequenas, senhas que mudam o tempo todo e golpes cada vez mais convincentes transformam essa ponte em um obstáculo — e a exclusão digital vira exclusão social.", t2: "O Estatuto da Pessoa Idosa garante o direito ao respeito, à dignidade e à participação na vida comunitária. Garantir esses direitos hoje passa também por garantir o acesso às tecnologias que organizam a vida cotidiana.", estrutura: "1) Introdução: apresente o problema e sua tese — a exclusão digital isola o idoso. 2) Desenvolvimento 1: as barreiras (aparelhos pouco acessíveis, falta de ensino, medo de golpes). 3) Desenvolvimento 2: as consequências (isolamento, dependência, perda de autonomia). 4) Conclusão: proposta de intervenção — cursos gratuitos de tecnologia para idosos, com agentes públicos e materiais em letra grande." },
+    { n: 2, theme: "Os impactos do consumo de alimentos ultraprocessados na saúde dos brasileiros", t1: "Biscoitos recheados, refrigerantes, salgadinhos e macarrão instantâneo ocupam cada vez mais espaço no prato dos brasileiros. São baratos, práticos e feitos para viciar — e o preço aparece depois, na saúde.", t2: "O Guia Alimentar para a População Brasileira classifica os alimentos pelo grau de processamento e recomenda que os ultraprocessados sejam evitados, dando preferência a alimentos in natura e minimamente processados.", estrutura: "1) Introdução: apresente o problema e sua tese — o ultraprocessado virou base da alimentação. 2) Desenvolvimento 1: as causas (preço baixo, praticidade, publicidade). 3) Desenvolvimento 2: as consequências (obesidade, diabetes e doenças do coração). 4) Conclusão: proposta de intervenção — rotulagem clara, taxação e alimentação saudável nas escolas." },
+    { n: 3, theme: "Desafios para a preservação das línguas indígenas no Brasil", t1: "Centenas de línguas indígenas são faladas no Brasil, e muitas delas têm poucos falantes, quase sempre idosos. Quando uma língua some, some junto um modo inteiro de ver o mundo.", t2: "A Constituição de 1988 reconhece aos povos indígenas o direito de manter suas línguas, costumes e tradições, e garante o ensino fundamental também na língua materna indígena.", estrutura: "1) Introdução: apresente o problema e sua tese — cada língua que some é uma perda cultural. 2) Desenvolvimento 1: as causas (falta de registro e de ensino, pressão do português). 3) Desenvolvimento 2: as consequências (perda de saberes tradicionais e de identidade). 4) Conclusão: proposta de intervenção — escolas indígenas bilíngues, registro das línguas e produção de materiais didáticos." }
+  ];
+  const ENEM_QUIZ = [
+    { area: "Linguagens", q: "Leia o texto:\n\n“Dona Lúcia sai de casa duas horas antes da consulta. Não é exagero: é que o ônibus 'passa quando quer', como ela diz, rindo — um riso que não esconde o cansaço. Quando o ônibus atrasa, ela perde a consulta. Quando perde a consulta, espera meses por outra.”\n\nA fala da personagem revela, principalmente:", opts: ["a satisfação com o transporte público da cidade.", "a naturalização da precariedade do transporte público.", "o desinteresse da personagem pela própria saúde.", "a preferência da personagem por consultas particulares.", "a pontualidade do transporte coletivo."], answer: 1, why: "O riso de dona Lúcia não é de satisfação: ela trata o atraso como algo normal, esperado. O texto critica a precariedade do transporte, que faz a personagem perder consultas." },
+    { area: "Linguagens · Inglês", q: "Read the text:\n\n“In many Brazilian cities, community libraries run by volunteers do much more than lend books: they organize reading circles, help children with homework and offer a safe place to study after school.”\n\nAccording to the text, community libraries:", opts: ["only lend books to registered members.", "charge a monthly fee for their activities.", "offer reading circles, homework help and a study space.", "replace public schools in the neighborhoods.", "work only during school holidays."], answer: 2, why: "O texto diz que as bibliotecas fazem 'much more than lend books' e lista: círculos de leitura, ajuda com a lição de casa e um lugar seguro para estudar." },
+    { area: "Matemática", q: "Uma receita de bolo para 8 pessoas usa 400 g de farinha. Para preparar a mesma receita para 20 pessoas, mantendo a proporção, serão necessários:", opts: ["800 g de farinha.", "1 kg de farinha.", "1,2 kg de farinha.", "1,5 kg de farinha.", "2 kg de farinha."], answer: 1, why: "400 g ÷ 8 pessoas = 50 g por pessoa. Para 20 pessoas: 20 × 50 g = 1.000 g, ou seja, 1 kg." },
+    { area: "Matemática", q: "As notas de cinco alunos em uma prova foram: 6, 7, 8, 8 e 11. A média e a mediana dessas notas são, respectivamente:", opts: ["8 e 8.", "8 e 7.", "7 e 8.", "8,5 e 8.", "7,5 e 8."], answer: 0, why: "Média: (6 + 7 + 8 + 8 + 11) ÷ 5 = 40 ÷ 5 = 8. Mediana: com os valores ordenados (6, 7, 8, 8, 11), o valor central é 8." },
+    { area: "Ciências da Natureza · Biologia", q: "Em uma cadeia alimentar, o capim é comido pelo gafanhoto, que é comido pelo sapo, que é comido pela cobra. Se os sapos desaparecerem dessa cadeia, o efeito mais provável é:", opts: ["os gafanhotos diminuírem e as cobras aumentarem.", "os gafanhotos aumentarem e as cobras diminuírem por falta de alimento.", "o capim desaparecer por falta de polinização.", "as cobras passarem a comer capim.", "nada mudar, pois cada espécie vive isolada."], answer: 1, why: "Sem o predador (sapo), a população de gafanhotos cresce; sem sua presa, as cobras ficam sem alimento e diminuem. É o efeito em cascata da cadeia alimentar." },
+    { area: "Ciências da Natureza · Física", q: "Para aquecer 1 kg de água de 20 °C até 30 °C, são necessárias, aproximadamente, quantas calorias? (calor específico da água = 1 cal/g·°C)", opts: ["100 cal.", "1.000 cal.", "10.000 cal.", "100.000 cal.", "1.000.000 cal."], answer: 2, why: "Q = m · c · ΔT = 1.000 g × 1 cal/g·°C × 10 °C = 10.000 cal." },
+    { area: "Ciências da Natureza · Química", q: "O vinagre usado na cozinha é uma solução de ácido acético em água. O grupo funcional que caracteriza o ácido acético é:", opts: ["a hidroxila (–OH) dos álcoois.", "a carbonila (C=O) das cetonas.", "a carboxila (–COOH).", "o grupo amino (–NH₂).", "o grupo éster (–COO–)."], answer: 2, why: "O ácido acético é CH₃COOH: sua fórmula termina no grupo –COOH, a carboxila, que define os ácidos carboxílicos." },
+    { area: "Ciências Humanas · História", q: "No Brasil colonial, a principal atividade econômica do Nordeste durante o século XVI foi:", opts: ["a mineração de ouro.", "o cultivo da cana-de-açúcar nos engenhos.", "o cultivo do café.", "a extração da borracha.", "a criação de gado no sertão."], answer: 1, why: "A economia colonial do Nordeste se organizou em torno dos engenhos de açúcar, com mão de obra escravizada. A mineração é do século XVIII e o café, do século XIX." },
+    { area: "Ciências Humanas · Geografia", q: "A urbanização brasileira se intensificou a partir da segunda metade do século XX, principalmente por causa:", opts: ["da mecanização do campo e da industrialização, que empurraram migrantes para as cidades.", "do aumento da natalidade nas áreas rurais.", "da proibição legal da migração interna.", "da expansão do extrativismo vegetal.", "da criação das capitanias hereditárias."], answer: 0, why: "A mecanização reduziu o trabalho no campo e as indústrias atraíram trabalhadores para as cidades — o êxodo rural que acelerou a urbanização." },
+    { area: "Ciências Humanas · Sociologia", q: "Segundo a Constituição Federal de 1988, a educação é:", opts: ["direito de todos e dever do Estado e da família.", "dever exclusivo do Estado, sem participação da família.", "um privilégio de quem tem emprego formal.", "obrigação apenas das famílias.", "um direito restrito às crianças até 12 anos."], answer: 0, why: "É o art. 205 da Constituição: “A educação, direito de todos e dever do Estado e da família, será promovida e incentivada com a colaboração da sociedade”." }
+  ];
+  function viewEnem() {
+    return `${topbar("enem")}<main class="wrap">
+      <section class="hero">
+        <div class="hero-text">
+        <h1>ENEM — <em>tudo para o exame</em> num só lugar.</h1>
+        <p>Temas de redação, treino, redações nota 1000 de verdade e um simulado interativo para testar o que você já sabe.</p>
+        <div class="quick-chips">
+          <button type="button" class="chip" data-scroll="temas">Temas de redação</button>
+          <button type="button" class="chip" data-scroll="treino">Treino de redação</button>
+          <button type="button" class="chip" data-scroll="nota1000">Redações nota 1000</button>
+          <button type="button" class="chip" data-scroll="simulado">Simulado</button>
+          <button type="button" class="chip" data-scroll="o-que-mais-cai">O que mais cai</button>
+        </div>
+        </div>
+      </section>
+
+      <h2 class="section-title" id="temas">Temas de redação — 2015 a 2024</h2>
+      <p class="section-sub">Os temas oficiais do Enem, do mais recente ao mais antigo, cada um com uma ideia de como abordar.</p>
+      <div class="grid">${ENEM_THEMES.map(t => `<article class="card" id="tema-${t.year}">
+        <span class="tag">Enem ${t.year}</span>
+        <h3>${esc(t.theme)}</h3>
+        <p><b>Como abordar:</b> ${esc(t.abordagem)}</p></article>`).join("")}</div>
+
+      <h2 class="section-title" id="treino">Treino de redação</h2>
+      <p class="section-sub">Propostas de treino criadas para praticar — <b>não são temas oficiais de prova</b>. Escreva em até 30 linhas e confira com a checklist das 5 competências.</p>
+      ${ENEM_TREINO.map(p => `<div class="card" style="margin-bottom:14px">
+        <span class="tag yellow">Proposta de treino ${p.n}</span>
+        <h3 style="margin-top:8px">${esc(p.theme)}</h3>
+        <p class="x-category">Textos motivadores</p>
+        <p><b>Texto I</b> — ${esc(p.t1)}</p>
+        <p><b>Texto II</b> — ${esc(p.t2)}</p>
+        <p class="x-category">Estrutura sugerida</p>
+        <p>${esc(p.estrutura)}</p>
+        <p class="x-category">Checklist — as 5 competências do Enem</p>
+        <ul class="x-bullets">
+          <li><b>Competência 1:</b> norma culta, sem erros graves de gramática e ortografia.</li>
+          <li><b>Competência 2:</b> responda ao tema, sem fugir nem tangenciar.</li>
+          <li><b>Competência 3:</b> argumentos com repertório (lei, dado, autor, fato histórico).</li>
+          <li><b>Competência 4:</b> conectivos ligando as partes do texto.</li>
+          <li><b>Competência 5:</b> proposta com agente, ação, meio e finalidade, respeitando os direitos humanos.</li>
+        </ul></div>`).join("")}
+
+      <h2 class="section-title" id="nota1000">Redações nota 1000 — de verdade</h2>
+      <p class="section-sub">Textos que tiraram nota máxima no Enem 2023, publicados pelo Inep na Cartilha do Participante 2024. Leia, repare na estrutura e copie o método — não o texto.</p>
+      <div class="x-box-objective"><b>Como é uma redação nota 1000?</b> São 5 competências, cada uma valendo 200 pontos: (1) domínio da escrita formal; (2) compreensão da proposta e repertório; (3) seleção e organização dos argumentos; (4) coesão — os conectivos; (5) proposta de intervenção respeitando os direitos humanos. Nota 1000 é 200 em todas as cinco.</div>
+
+      <div class="card" style="margin-bottom:14px">
+        <span class="tag green">Nota 1000 · Enem 2023</span>
+        <h3 style="margin-top:8px">Amanda Teixeira Zampiris</h3>
+        <p>Tema: “Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil”. Fonte: Inep, <i>A redação no Enem 2024: cartilha do participante</i> (CC BY-NC).</p>
+        <details class="enem-details"><summary>Ler a redação completa</summary>
+        <div class="enem-essay" style="margin-top:10px">
+        <p>Na obra intitulada “Brasil, País do Futuro”, Stefan Zweig, autor austríaco, em sua visita ao Brasil, defendeu a ideia de que o país estava destinado a ser um dos mais importantes países do mundo no futuro. No entanto, 80 anos depois, as previsões do autor ainda não se concretizaram e os desafios para enfrentar a invisibilidade do trabalho de cuidado — realizado por mulheres — são entraves para isso. Observa-se, assim, que isso ocorre porque a negligência governamental e a permanência histórica impedem a resolução da questão.</p>
+        <p>Sob este viés, é preciso atentar para a omissão estatal presente nessa problemática. Nessa perspectiva, o pensador Thomas Hobbes afirma que o Estado é responsável por garantir o bem-estar da população. Entretanto, isso não ocorre no Brasil, pois a falta de atuação das autoridades corrobora a permanência do trabalho de cuidado não remunerado e mal pago realizado, principalmente, por mulheres — que inclui cuidar de crianças e idosos, bem como os afazeres domésticos —, visto que o Governo não tem cumprido seu papel no sentido de assegurar os direitos básicos a esse grupo social, como o direito a um salário digno. Assim, as funções sociais e estatais são descumpridas, agravando o problema.</p>
+        <p>Outrossim, a permanência histórica é fator importante como constituinte desse imbróglio. Nesse sentido, consoante ao pensamento do antropólogo Claude Lévi-Strauss, só é possível compreender adequadamente as ações coletivas por meio do entendimento dos eventos históricos. Desse modo, a questão da invisibilidade do trabalho de cuidado feito por mulheres majoritariamente pobres e vítimas de discriminação de gênero, mesmo que fortemente presente no século XXI, apresenta raízes indissociáveis à história brasileira — que foi marcada pelo machismo e pelo patriarcado —, uma vez que as atividades domésticas não pagas ainda são delegadas às pessoas do sexo feminino de forma quase que exclusiva.</p>
+        <p>Faz-se necessário, portanto, que meios sejam criados para intervir nesse óbice. Logo, o Governo Federal — órgão responsável pela administração federal em todo território nacional — deve estabelecer políticas públicas que garantam a remuneração e a valorização do trabalho de cuidado, por meio da utilização de verbas governamentais para o pagamento de salários. Tal ação deve ser realizada com a finalidade de mitigar a invisibilidade dos afazeres domésticos realizados pela mulher na sociedade brasileira e, consequentemente, combater as raízes históricas presentes nessa questão. Dessarte, o Brasil poderá se tornar um “País do Futuro”, como defendido por Stefan Zweig.</p>
+        <p style="color:var(--muted);font-size:13.5px">Texto reproduzido como o Inep publicou, com os desvios da participante.</p>
+        </div></details>
+        <p style="margin-top:12px"><b>O que a banca destacou:</b> excelente domínio da escrita formal e do texto dissertativo-argumentativo; projeto de texto com duas causas (omissão estatal e permanência histórica) e proposta de intervenção econômica completa; um único desvio apontado, de regência (“consoante ao”).</p>
+      </div>
+
+      <div class="card" style="margin-bottom:14px">
+        <span class="tag green">Nota 1000 · Enem 2023</span>
+        <h3 style="margin-top:8px">Lucas Malta de Carvalho</h3>
+        <p>Tema: “Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil”. Fonte: Inep, <i>A redação no Enem 2024: cartilha do participante</i> (CC BY-NC).</p>
+        <details class="enem-details"><summary>Ler a redação completa</summary>
+        <div class="enem-essay" style="margin-top:10px">
+        <p>A Constituição Federal de 1988, documento jurídico mais importante do país, garante o trabalho remunerado e a dignidade humana como direitos de todo cidadão brasileiro, além de estabelecer a igualdade entre os gêneros masculino e feminino na sociedade. Entretanto, nota-se que tal prerrogativa não tem se reverberado na prática, visto que ainda há uma invisibilidade do trabalho de cuidado realizado pela mulher no Brasil, o qual, muitas vezes, não apresenta retorno financeiro. Portanto, faz-se necessária a análise dos principais fatores que contribuem para esse triste cenário: o machismo e o descaso estatal.</p>
+        <p>Em primeira análise, é importante destacar que a mulher ocupa uma posição subjugada na sociedade brasileira desde o período colonial, sendo encarregada dos afazeres domésticos e dos cuidados familiares. A partir desse contexto, após anos de inferiorização, as mulheres conquistaram diversos direitos sociopolíticos, como o direito ao voto e o trabalho remunerado. Todavia, mesmo com essas conquistas, ainda é notável que existe um machismo estrutural na sociedade contemporânea, já que, segundo o IBGE, as mulheres gastam o dobro de tempo com tarefas de cuidado, quando comparadas aos homens. Nesse sentido, por ser uma tradição enraizada na sociedade, o trabalho de cuidado realizado pela população feminina é ignorado por grande parte das pessoas.</p>
+        <p>Ademais, é imperioso ressaltar que a invisibilidade e a desvalorização desse tipo de trabalho resultam, em alguns casos, na falta de remuneração, o que contraria o direito estabelecido na Constituição. De acordo com o filósofo Nicolau Maquiavel, o principal objetivo do governante é a manutenção do poder, deixando em segundo plano a busca pelo bem comum. Assim, é evidente que o Estado não se preocupa com a garantia dos direitos das mulheres, o que reflete na ausência de políticas públicas que assegurem uma remuneração digna àquelas que trabalham. Dessa forma, as mulheres se encontram desamparadas, ao mesmo tempo, pela sociedade e pelo governo.</p>
+        <p>Portanto, é necessário promover ações concretas, as quais alterem o quadro de invisibilidade do trabalho de cuidado realizado pela população feminina. Logo, cabe às emissoras de TV, as quais são grandes formadoras de opinião da sociedade, realizar campanhas sobre a importância de lutar contra o machismo, por meio de anúncios publicitários, a fim de desconstruir ideias de subjugação presentes no Brasil contemporâneo. Além disso, o Governo Federal deve fiscalizar as relações de trabalho para garantir a remuneração feminina.</p>
+        <p style="color:var(--muted);font-size:13.5px">Texto reproduzido como o Inep publicou, com os desvios do participante.</p>
+        </div></details>
+        <p style="margin-top:12px"><b>O que a banca destacou:</b> domínio da escrita e da estrutura dissertativo-argumentativa; duas causas (machismo e descaso estatal) e duas propostas (campanhas na mídia e fiscalização do trabalho); pequenos desvios apontados (“se reverberar” e “Período Colonial” com maiúscula).</p>
+      </div>
+
+      <h2 class="section-title" id="simulado">Simulado interativo</h2>
+      <p class="section-sub">10 questões de treino no estilo Enem — <b>não são questões oficiais de prova</b>. Toque numa alternativa e veja na hora se acertou, com explicação. No fim, sua pontuação.</p>
+      <div id="enem-quiz">
+        <p class="quiz-progress" id="quiz-progress">Respondidas: 0 de 10</p>
+        <div class="quiz-bar"><div class="quiz-bar-fill" id="quiz-bar-fill"></div></div>
+        ${ENEM_QUIZ.map((item, qi) => `<div class="x-question" data-qbox="${qi}">
+          <p class="x-q-text"><span class="x-q-num">${qi + 1}</span> <span class="x-q-points">${esc(item.area)}</span><br>${esc(item.q).replace(/\n/g, "<br>")}</p>
+          <div class="x-options">${item.opts.map((opt, oi) => `<button type="button" class="quiz-option" data-q="${qi}" data-opt="${oi}"><b>${"ABCDE"[oi]})</b> ${esc(opt)}</button>`).join("")}</div>
+          <div class="quiz-feedback"></div>
+        </div>`).join("")}
+        <div class="quiz-result" id="quiz-result"></div>
+      </div>
+      <p style="margin-top:14px">Quer treinar com provas de verdade? <a href="https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos" target="_blank" rel="noopener">Baixe as provas e gabaritos oficiais do Inep →</a></p>
+
+      <h2 class="section-title" id="o-que-mais-cai">O que mais cai</h2>
+      <p class="section-sub">O assunto mais frequente de cada disciplina, segundo o levantamento Raio-X Enem do SAS Educação, com as provas de 2009 a 2025. O Inep não divulga ranking oficial — os percentuais são calculados dentro de cada disciplina, por isso não servem para comparar uma com a outra.</p>
+      <div class="enem-table-wrap"><table class="enem-table">
+        <thead><tr><th>Disciplina</th><th>Assunto mais frequente</th><th>% na disciplina</th></tr></thead>
+        <tbody>
+          <tr><td>Matemática</td><td>Proporcionalidade direta e indireta</td><td>14,8%</td></tr>
+          <tr><td>Língua Portuguesa</td><td>Competência leitora</td><td>46,2%</td></tr>
+          <tr><td>Inglês</td><td>Estruturas linguísticas e aspectos discursivos em textos</td><td>42,3%</td></tr>
+          <tr><td>Biologia</td><td>Desequilíbrio em ecossistemas</td><td>11,6%</td></tr>
+          <tr><td>Física</td><td>Calorimetria</td><td>7,5%</td></tr>
+          <tr><td>Química</td><td>Funções orgânicas</td><td>6,0%</td></tr>
+          <tr><td>História</td><td>Brasil colonial</td><td>9,0%</td></tr>
+          <tr><td>Geografia</td><td>Urbanização</td><td>6,8%</td></tr>
+          <tr><td>Sociologia</td><td>Direito, cidadania e movimentos sociais</td><td>20,3%</td></tr>
+          <tr><td>Filosofia</td><td>Filosofia política</td><td>12,8%</td></tr>
+        </tbody>
+      </table></div>
+      <p style="color:var(--muted);font-size:14px">Dica de priorização: em Matemática, proporcionalidade e estatística, juntas, somam 27,4% das questões da disciplina. Em Língua Portuguesa, quase metade da prova é competência leitora — ler bem vale mais do que decorar regra.</p>
+    </main>${footer()}`;
+  }
+  function bindEnem() {
+    document.querySelectorAll("[data-scroll]").forEach(b => b.addEventListener("click", () => {
+      const el = document.getElementById(b.dataset.scroll);
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }));
+    const quiz = document.getElementById("enem-quiz");
+    if (!quiz) return;
+    let answered = 0, score = 0;
+    const total = ENEM_QUIZ.length;
+    const prog = document.getElementById("quiz-progress");
+    const bar = document.getElementById("quiz-bar-fill");
+    const result = document.getElementById("quiz-result");
+    function updateProgress() {
+      if (prog) prog.textContent = "Respondidas: " + answered + " de " + total;
+      if (bar) bar.style.width = (answered / total * 100) + "%";
+    }
+    quiz.addEventListener("click", e => {
+      const btn = e.target.closest(".quiz-option");
+      if (!btn || btn.disabled) return;
+      const qi = Number(btn.dataset.q);
+      const oi = Number(btn.dataset.opt);
+      const item = ENEM_QUIZ[qi];
+      const box = quiz.querySelector('[data-qbox="' + qi + '"]');
+      if (!box || box.dataset.done) return;
+      box.dataset.done = "1";
+      const options = box.querySelectorAll(".quiz-option");
+      options.forEach(o => { o.disabled = true; });
+      const correct = options[item.answer];
+      if (oi === item.answer) { btn.classList.add("quiz-correct"); score++; }
+      else { btn.classList.add("quiz-wrong"); if (correct) correct.classList.add("quiz-correct"); }
+      const fb = box.querySelector(".quiz-feedback");
+      if (fb) {
+        fb.innerHTML = (oi === item.answer ? "<b>✓ Correto!</b> " : "<b>✕ Resposta certa: " + "ABCDE"[item.answer] + ".</b> ") + esc(item.why);
+        fb.classList.add("show");
+      }
+      answered++;
+      updateProgress();
+      if (answered === total) {
+        const msg = score === total ? "Perfeito! Você acertou todas — está pronto para o Enem." : score >= 7 ? "Muito bem! Revise as explicações das que errou e refaça." : score >= 4 ? "Bom começo! Leia as explicações e tente de novo para fixar." : "Recomece com calma: leia cada explicação e refaça o simulado.";
+        result.innerHTML = "<h3>Sua pontuação: " + score + " de " + total + "</h3><p>" + msg + "</p><p><button type=\"button\" class=\"btn btn-green\" id=\"quiz-redo\">Refazer o simulado</button></p>";
+        result.classList.add("show");
+        const redo = document.getElementById("quiz-redo");
+        if (redo) redo.addEventListener("click", () => { render(); const q = document.getElementById("simulado"); if (q) q.scrollIntoView(); });
+        result.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+    updateProgress();
+  }
   function viewNotFound() {
     return `${topbar()}<main class="wrap"><div class="empty"><h2 style="margin-top:0">Página não encontrada</h2>
       <p>O link pode ter mudado. Volte ao início e busque de novo.</p>
@@ -764,6 +953,12 @@
     if (r === "extras") { app.innerHTML = viewExtras(query.get("kind") || ""); bindExtras(); bindChrome(); window.scrollTo(0, 0); return; }
     if (r === "extra") { app.innerHTML = viewExtra(a); bindExtra(a); bindChrome(); window.scrollTo(0, 0); return; }
     if (r === "busca") { app.innerHTML = viewBusca(query.get("q") || ""); bindBusca(); bindChrome(); window.scrollTo(0, 0); return; }
+    if (r === "enem") {
+      app.innerHTML = viewEnem(); bindEnem(); bindChrome();
+      if (a === "tema" && b) { const el = document.getElementById("tema-" + b); if (el) el.scrollIntoView(); else window.scrollTo(0, 0); }
+      else window.scrollTo(0, 0);
+      return;
+    }
     app.innerHTML = viewNotFound(); bindChrome(); window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", render);
