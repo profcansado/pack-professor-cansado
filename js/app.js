@@ -716,6 +716,8 @@
 
   // ---------- ENEM ----------
   const ENEM_THEMES = [
+    { year: 2026, theme: "A valorização do Sistema Único de Saúde (SUS) como direito universal", abordagem: "Tese: o SUS é o maior sistema público de saúde do mundo e garante atendimento gratuito a todos, mas sofre com subfinanciamento e falta de profissionais. Repertório: a Constituição de 1988, art. 196 — saúde como direito de todos e dever do Estado — e a Lei 8.080/1990, que regula o SUS. Proposta: ampliar o financiamento e fortalecer a atenção básica, com mais equipes de saúde da família e redução das filas." },
+    { year: 2025, theme: "Perspectivas acerca do envelhecimento na sociedade brasileira", abordagem: "Tese: o Brasil envelhece rápido e a sociedade ainda trata o idoso como peso, não como sujeito de direitos. Repertório: o Estatuto da Pessoa Idosa (Lei 10.741/2003) e os dados do IBGE — 10,9% da população com 65 anos ou mais em 2022. Proposta: políticas de envelhecimento ativo com Estado, família e sociedade, como centros de convivência e acessibilidade." },
     { year: 2024, theme: "Desafios para a valorização da herança africana no Brasil", abordagem: "Tese: a herança africana formou a cultura, a língua e a religiosidade do Brasil, mas ainda é pouco reconhecida. Repertório: a Lei 10.639/2003, que tornou obrigatório o ensino de história e cultura afro-brasileira; o samba e o candomblé como patrimônios. Proposta: ampliar a aplicação da lei nas escolas, com formação de professores e acervos sobre história africana." },
     { year: 2023, theme: "Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil", abordagem: "Tese: o cuidado sustenta a vida e a economia, mas é invisível porque é feito sobretudo por mulheres, sem remuneração. Repertório: a Constituição de 1988 (igualdade entre os gêneros) e os dados do IBGE sobre o tempo que as mulheres gastam em afazeres domésticos. Proposta: políticas de remuneração e divisão do cuidado, como creches públicas e licença parental compartilhada." },
     { year: 2022, theme: "Desafios para a valorização de comunidades e povos tradicionais no Brasil", abordagem: "Tese: povos indígenas, quilombolas e ribeirinhos guardam saberes e territórios essenciais, mas vivem sob ameaça. Repertório: a Constituição de 1988 (direitos territoriais) e a demarcação de terras indígenas. Proposta: acelerar a demarcação e garantir saúde e educação diferenciadas nas comunidades." },
@@ -760,7 +762,7 @@
         </div>
       </section>
 
-      <h2 class="section-title" id="temas">Temas de redação — 2015 a 2024</h2>
+      <h2 class="section-title" id="temas">Temas de redação — 2015 a 2026</h2>
       <p class="section-sub">Os temas oficiais do Enem, do mais recente ao mais antigo, cada um com uma ideia de como abordar.</p>
       <div class="grid">${ENEM_THEMES.map(t => `<article class="card" id="tema-${t.year}">
         <span class="tag">Enem ${t.year}</span>
