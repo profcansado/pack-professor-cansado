@@ -1,0 +1,14 @@
+# Configuração das Edge Functions — login por comprador.
+# Os webhooks da Kiwify e da Hotmart NÃO mandam JWT do Supabase, então a
+# verificação JWT do gateway precisa ficar DESLIGADA só nelas. A segurança
+# continua sendo a assinatura de cada provedor, validada dentro da função
+# (HMAC-SHA1 na Kiwify, hottok na Hotmart).
+# A função serve-data NÃO está aqui: ela continua com JWT ligado (padrão),
+# porque só serve os dados com sessão válida de comprador.
+# Sem isto, um redeploy futuro religaria o JWT e o webhook voltaria a dar 401.
+
+[functions.kiwify-webhook]
+verify_jwt = false
+
+[functions.hotmart-webhook]
+verify_jwt = false

@@ -41,13 +41,10 @@
   function loadVolume(id) {
     if (D.volumes[id] || D.volumesData[id]) return Promise.resolve(D.volumes[id] || D.volumesData[id]);
     if (D._loaded[id]) return D._loaded[id];
-    D._loaded[id] = new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = "data/volumes/" + id + ".js";
-      s.onload = () => (D.volumes[id] || D.volumesData[id]) ? resolve(D.volumes[id] || D.volumesData[id]) : reject(new Error("volume vazio: " + id));
-      s.onerror = () => reject(new Error("não carregou: " + id));
-      document.head.appendChild(s);
-    });
+    D._loaded[id] = PackData.loadVolume(id).then(() => {
+      if (D.volumes[id] || D.volumesData[id]) return D.volumes[id] || D.volumesData[id];
+      throw new Error("volume vazio: " + id);
+    }).catch((e) => { delete D._loaded[id]; throw e; });
     return D._loaded[id];
   }
   function rememberLesson(volId, n, title) {
@@ -80,6 +77,82 @@
   }
   function subjectBySlug(slug) { return subjects().find(s => s.slug === slug); }
   function subjectImg(slug) { return "assets/img/materias/" + slug + ".webp"; }
+  // Paleta por matéria (espelho do CSS) — usada pelo cartão de arte gerado por código.
+  const SUBJ_COLORS = {
+    "arte": ["#C2410C", "#F97316", "#FDEEE3"],
+    "historia-da-arte": ["#5E1224", "#BE123C", "#F9E9EC"],
+    "matematica": ["#1E2A6E", "#4F46E5", "#EBEEF6"],
+    "lingua-portuguesa": ["#0F4C4C", "#0D9488", "#E6F1F1"],
+    "ciencias": ["#0369A1", "#0EA5E9", "#E7F0F7"],
+    "biologia": ["#166534", "#16A34A", "#E8F4EB"],
+    "geografia": ["#92400E", "#D97706", "#FAF0E2"],
+    "historia": ["#4C1D95", "#7C3AED", "#F0EAF9"],
+    "lingua-inglesa": ["#0E7490", "#06B6D4", "#E4F2F5"],
+    "quimica": ["#86198F", "#C026D3", "#F8E9F9"],
+    "fisica": ["#1D4ED8", "#3B82F6", "#E8EEFB"],
+    "sociologia": ["#BE185D", "#EC4899", "#FBE9F0"],
+    "filosofia": ["#334155", "#64748B", "#E9EBEE"],
+    "educacao-fisica": ["#15803D", "#22C55E", "#E9F5EC"],
+    "ensino-religioso": ["#A16207", "#CA8A04", "#FBF3DC"],
+    "projeto-de-vida": ["#065F46", "#059669", "#E5F1EC"],
+    "cultura-popular": ["#B91C1C", "#EF4444", "#FBE9E9"]
+  };
+  // Cartão de arte por aula: bloco geométrico flat determinístico (nº da aula
+  // + cor da matéria). Zero peso, sempre na paleta. Exibido no hero da aula
+  // quando não houver ilustração própria da matéria.
+  function artCardSVG(n, slug) {
+    const c = SUBJ_COLORS[slug] || SUBJ_COLORS.matematica;
+    const subj = c[0], accent = c[1], tint = c[2];
+    const variant = ((Number(n) || 1) - 1) % 4;
+    let shapes = "";
+    if (variant === 0) {
+      shapes = '<circle cx="150" cy="34" r="30" fill="' + accent + '"/><rect x="14" y="66" width="86" height="40" fill="' + subj + '"/><circle cx="52" cy="86" r="12" fill="#FFC400"/><rect x="118" y="76" width="68" height="10" fill="' + subj + '"/>';
+    } else if (variant === 1) {
+      shapes = '<rect x="0" y="0" width="200" height="26" fill="' + accent + '"/><polygon points="100,34 150,104 50,104" fill="' + subj + '"/><circle cx="158" cy="84" r="20" fill="#FFC400"/><rect x="14" y="96" width="60" height="8" fill="' + subj + '"/>';
+    } else if (variant === 2) {
+      shapes = '<circle cx="60" cy="60" r="44" fill="' + subj + '"/><circle cx="60" cy="60" r="22" fill="' + tint + '"/><circle cx="60" cy="60" r="9" fill="' + accent + '"/><rect x="126" y="18" width="58" height="84" fill="' + accent + '"/><rect x="126" y="18" width="58" height="12" fill="#FFC400"/>';
+    } else {
+      shapes = '<rect x="14" y="14" width="70" height="70" fill="' + subj + '"/><rect x="40" y="40" width="70" height="70" fill="' + accent + '" opacity="0.85"/><circle cx="150" cy="36" r="24" fill="#FFC400"/><rect x="126" y="86" width="60" height="10" fill="' + subj + '"/>';
+    }
+    return '<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cartão de arte da aula ' + n + '"><rect width="200" height="120" fill="' + tint + '"/>' + shapes + '</svg>';
+  }
+  // Marca a matéria no <body> para a paleta por matéria do CSS.
+  // Rotas sem matéria (home, busca, prompts, extras, ENEM, login) limpam.
+  function setMateria(slug) {
+    if (slug) document.body.dataset.materia = slug;
+    else delete document.body.dataset.materia;
+  }
+  // Extrai "Eu consigo" e "Pergunta-guia" da seção 2 do md da aula.
+  // Devolve os textos e o md sem essas linhas (para não duplicar no cartão
+  // da seção 2). Se a aula não tiver, devolve null — nada é inventado.
+  function extractCallouts(md) {
+    const eu = String(md || "").match(/\*\*Eu consigo:\*\*\s*([^\n]+)/);
+    const pg = String(md || "").match(/\*\*Pergunta-guia:\*\*\s*([^\n]+)/);
+    const clean = String(md || "")
+      .replace(/\*\*Eu consigo:\*\*[^\n]*\n?/g, "")
+      .replace(/\*\*Pergunta-guia:\*\*[^\n]*\n?/g, "");
+    return { eu: eu && eu[1].trim(), pg: pg && pg[1].trim(), md: clean };
+  }
+  // Renderiza o md da aula como cartões de seção: cada "## N. Título" vira
+  // <section class="sec-card"> com o número em círculo. A seção 9 (Gemini
+  // + Flow) vira o cartão PROMPT índigo/amarelo; a seção 3 (BNCC) ganha o
+  // cartão branco interno; a seção 10 (diário) é removida daqui (vai para a
+  // caixa de diário) e o título "# Planejamento N" some (já está no hero).
+  function renderLessonSections(md) {
+    const body = String(md || "").replace(/\n## 10\.[\s\S]*$/, "").replace(/^#\s+[^\n]*\n/, "");
+    const parts = body.split(/(?=^##\s+\d+\.)/m);
+    return parts.map(part => {
+      const m = part.match(/^##\s+(\d+)\.\s*(.*)/);
+      if (!m) return PackMD.render(part);
+      const n = Number(m[1]);
+      const title = m[2].trim();
+      const rest = part.replace(/^##\s+\d+\.\s*[^\n]*\n?/, "");
+      const cls = n === 9 ? "sec-card ai" : "sec-card";
+      let inner = PackMD.render(rest);
+      if (n === 3) inner = '<div class="bncc-card">' + inner + '</div>';
+      return '<section class="' + cls + '"><h2><span class="n">' + n + '</span> ' + esc(title) + '</h2>' + inner + '</section>';
+    }).join("");
+  }
 
   // ---------- favoritos / já apliquei (localStorage) ----------
   const LS_FAV = "pack_favoritos", LS_APL = "pack_aplicadas", LS_FONT = "pack_fonte";
@@ -111,13 +184,10 @@
   function loadPrompts() {
     if (D.prompts) return Promise.resolve(D.prompts);
     if (D._promptsLoading) return D._promptsLoading;
-    D._promptsLoading = new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = "data/prompts.js";
-      s.onload = () => (D.prompts ? resolve(D.prompts) : reject(new Error("prompts vazios")));
-      s.onerror = () => reject(new Error("não carregou prompts.js"));
-      document.head.appendChild(s);
-    });
+    D._promptsLoading = PackData.loadPrompts().then(() => {
+      if (D.prompts) return D.prompts;
+      throw new Error("prompts vazios");
+    }).catch((e) => { D._promptsLoading = null; throw e; });
     return D._promptsLoading;
   }
 
@@ -157,7 +227,7 @@
     const vols = (D.manifest && D.manifest.volumes) || [];
     const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     const extras = (D.extras || []).length;
-    return `<footer class="footer"><b>Pack Professor Cansado</b> · ${vols.length || 142} volumes · ${lessons || 3500} planejamentos BNCC · ${extras || 16} materiais extras<br>
+    return `<footer class="footer"><b>Pack Professor Cansado</b> · ${vols.length || 142} volumes · ${lessons || 3560} planejamentos BNCC · ${extras || 16} materiais extras<br>
     Feito para professores — abra, leia, copie e aplique.</footer>`;
   }
   function bindChrome() {
@@ -168,41 +238,129 @@
       if (q) location.hash = "#/busca?q=" + encodeURIComponent(q);
     });
     const lo = document.getElementById("btn-logout");
-    if (lo) lo.addEventListener("click", () => { PackAuth.logout(); location.hash = "#/login"; render(); });
+    if (lo) lo.addEventListener("click", () => { PackAuth.logout().catch(function () {}).finally(function () { location.hash = "#/login"; render(); }); });
   }
 
   // ---------- telas ----------
+  const LOGIN_ERRORS = {
+    invalid: "E-mail ou senha incorretos. Confira e tente de novo.",
+    banned: "Este acesso foi bloqueado porque a compra foi reembolsada ou contestada. Se você comprou novamente, fale com o suporte no Instagram @profcansado.",
+    network: "Não consegui falar com o servidor de acesso. Confira a conexão e tente de novo.",
+    unconfigured: "O acesso por comprador ainda está em configuração. Tente de novo em instantes."
+  };
+  function showLoginError(id, code) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = LOGIN_ERRORS[code] || LOGIN_ERRORS.invalid;
+    el.classList.add("show");
+  }
   function viewLogin() {
     const vols = (D.manifest && D.manifest.volumes) || [];
     const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
+    const unconfigured = !PackAuth.configured();
     return `<div class="login-screen"><div class="login-card">
       <div class="brand-mark">P</div>
       <h1>Pack Professor Cansado</h1>
-      <p>Entre com seu acesso para abrir os planejamentos BNCC, os extras e copiar tudo o que precisar.</p>
+      <p>Entre com o e-mail da sua compra para abrir os planejamentos BNCC, os extras e copiar tudo o que precisar.</p>
       <ul class="login-facts">
-        <li><b>${lessons || 3500} planejamentos</b> prontos de 50 minutos, do 1º ano ao Ensino Médio</li>
+        <li><b>${lessons || 3560} planejamentos</b> prontos de 50 minutos, do 1º ano ao Ensino Médio</li>
         <li>Busque por tema, matéria ou código BNCC e abra a aula em segundos</li>
         <li>Copie a aula completa e o texto pronto para o diário</li>
       </ul>
+      ${unconfigured ? `<div class="login-err show">O acesso por comprador ainda está em configuração. Tente de novo em instantes.</div>` : ""}
       <form id="login-form">
-        <label for="login-user">Usuário</label>
-        <input id="login-user" type="text" autocomplete="username" placeholder="Seu usuário" required>
+        <label for="login-email">E-mail da compra</label>
+        <input id="login-email" type="email" autocomplete="username" placeholder="voce@exemplo.com" required>
         <label for="login-pass">Senha</label>
         <input id="login-pass" type="password" autocomplete="current-password" placeholder="Sua senha" required>
-        <div class="login-err" id="login-err">Usuário ou senha incorretos. Confira e tente de novo.</div>
+        <div class="login-err" id="login-err">E-mail ou senha incorretos. Confira e tente de novo.</div>
         <button class="btn btn-green" type="submit">Entrar na plataforma</button>
       </form>
-      <p class="login-note">Acesso exclusivo para quem adquiriu o Pack.<br>Perdeu a senha? Fale com o suporte no Instagram @profcansado.</p>
+      <p class="login-links"><a href="#" id="login-forgot">Primeiro acesso ou esqueci a senha</a></p>
+      <form id="reset-form" class="login-reset" hidden>
+        <label for="reset-email">E-mail da compra</label>
+        <input id="reset-email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+        <div class="login-ok" id="reset-ok">Enviamos um link para criar sua senha. Confira a caixa de entrada (e o spam).</div>
+        <div class="login-err" id="reset-err">Não consegui enviar o link. Confira o e-mail e tente de novo.</div>
+        <button class="btn btn-outline" type="submit">Enviar link para criar a senha</button>
+      </form>
+      <p class="login-note">Acesso exclusivo para quem adquiriu o Pack. O acesso é pessoal e intransferível.<br>Precisa de ajuda? Fale com o suporte no Instagram @profcansado.</p>
     </div></div>`;
   }
   function bindLogin() {
     const f = document.getElementById("login-form");
-    if (!f) return;
-    f.addEventListener("submit", e => {
+    if (f) f.addEventListener("submit", async function (e) {
       e.preventDefault();
-      const ok = PackAuth.login(document.getElementById("login-user").value, document.getElementById("login-pass").value);
-      if (ok) { location.hash = "#/"; render(); }
-      else document.getElementById("login-err").classList.add("show");
+      const btn = f.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.login(
+        document.getElementById("login-email").value,
+        document.getElementById("login-pass").value
+      );
+      if (btn) btn.disabled = false;
+      if (r.ok) { location.hash = "#/"; render(); }
+      else showLoginError("login-err", r.error);
+    });
+    const forgot = document.getElementById("login-forgot");
+    const resetForm = document.getElementById("reset-form");
+    if (forgot && resetForm) forgot.addEventListener("click", function (e) {
+      e.preventDefault();
+      resetForm.hidden = !resetForm.hidden;
+      const email = document.getElementById("login-email");
+      const re = document.getElementById("reset-email");
+      if (!resetForm.hidden && email && re && email.value) re.value = email.value;
+      if (!resetForm.hidden && re) re.focus();
+    });
+    if (resetForm) resetForm.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const btn = resetForm.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.requestPasswordReset(document.getElementById("reset-email").value);
+      if (btn) btn.disabled = false;
+      const okEl = document.getElementById("reset-ok");
+      const errEl = document.getElementById("reset-err");
+      if (errEl) errEl.classList.remove("show");
+      if (r.ok) { if (okEl) okEl.classList.add("show"); }
+      else if (errEl) showLoginError("reset-err", r.error);
+    });
+  }
+
+  // Tela de "defina sua nova senha" (link de recuperação do e-mail).
+  function viewSetPassword() {
+    return `<div class="login-screen"><div class="login-card">
+      <div class="brand-mark">P</div>
+      <h1>Defina sua nova senha</h1>
+      <p>Você chegou pelo link do e-mail. Crie uma senha só sua para entrar na plataforma.</p>
+      <form id="setpass-form">
+        <label for="setpass-1">Nova senha</label>
+        <input id="setpass-1" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" required minlength="6">
+        <label for="setpass-2">Repita a nova senha</label>
+        <input id="setpass-2" type="password" autocomplete="new-password" placeholder="Repita a senha" required minlength="6">
+        <div class="login-err" id="setpass-err">Não consegui definir a senha. O link pode ter expirado — peça outro na tela de login.</div>
+        <div class="login-err" id="setpass-mismatch">As senhas não são iguais.</div>
+        <button class="btn btn-green" type="submit">Salvar senha e entrar</button>
+      </form>
+      <p class="login-note">O acesso é pessoal e intransferível.</p>
+    </div></div>`;
+  }
+  function bindSetPassword(tokens) {
+    const f = document.getElementById("setpass-form");
+    if (!f) return;
+    f.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const p1 = document.getElementById("setpass-1").value;
+      const p2 = document.getElementById("setpass-2").value;
+      const mm = document.getElementById("setpass-mismatch");
+      const err = document.getElementById("setpass-err");
+      if (mm) mm.classList.remove("show");
+      if (err) err.classList.remove("show");
+      if (p1 !== p2) { if (mm) mm.classList.add("show"); return; }
+      const btn = f.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.setPasswordWithRecovery(tokens, p1);
+      if (btn) btn.disabled = false;
+      if (r.ok) { location.hash = "#/"; render(); }
+      else if (err) err.classList.add("show");
     });
   }
 
@@ -262,11 +420,11 @@
           <button class="btn-remove" data-unapl="${esc(r.vol)}:${r.n}" title="Desmarcar como aplicada" aria-label="Desmarcar como aplicada">✕</button></div>`;
       }).join("")}</div>` : ""}` : `<h2 class="section-title">Minhas aulas</h2>
       <p class="section-sub">Suas aulas favoritas e as que você já aplicou ficam aqui, salvas neste aparelho.</p>
-      <div class="empty">Você ainda não salvou nenhuma aula. Dentro de uma aula, toque em <b>♡ Favoritar</b> ou <b>✓ Já apliquei</b> para encontrá-la aqui rapidinho.<br><br><a class="btn btn-green btn-sm" href="#/materias">Procurar uma aula →</a></div>`}
+      <div class="empty">Você ainda não favoritou nada — explore as matérias abaixo.<br><br>Dentro de uma aula, toque em <b>♡ Favoritar</b> ou <b>✓ Já apliquei</b> para encontrá-la aqui rapidinho.<br><br><a class="btn btn-green btn-sm" href="#/materias">Explorar as matérias →</a></div>`}
 
       <h2 class="section-title">Navegue por matéria</h2>
       <p class="section-sub">Entre direto na matéria — todos os anos e níveis num só lugar.</p>
-      <div class="grid">${subs.map(s => `<a class="card subject-card" href="#/materia/${s.slug}">
+      <div class="grid">${subs.map(s => `<a class="card subject-card" data-subject="${s.slug}" href="#/materia/${s.slug}">
         <img class="subject-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}" loading="lazy">
         <h3>${esc(s.name)}</h3>
         <p>${s.levels.map(l => LEVEL_LABEL[l] || l).join(" · ")}</p>
@@ -321,7 +479,7 @@
       <div class="crumbs"><a href="#/">Início</a> › Matérias</div>
       <div class="page-head"><h1>Navegue por matéria</h1>
       <p>${subs.length} matérias · ${D.manifest.volumes.length} volumes · ${lessons} planejamentos — escolha a matéria e veja todos os anos.</p></div>
-      <div class="grid">${subs.map(s => `<a class="card subject-card" href="#/materia/${s.slug}">
+      <div class="grid">${subs.map(s => `<a class="card subject-card" data-subject="${s.slug}" href="#/materia/${s.slug}">
         <img class="subject-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}" loading="lazy">
         <h3>${esc(s.name)}</h3>
         <p>${s.levels.map(l => LEVEL_LABEL[l] || l).join(" · ")}</p>
@@ -344,7 +502,7 @@
       </div>
       ${["fi", "fii", "em"].filter(l => byLevel[l]).map(l => `
         <h2 class="section-title">${esc(LEVEL_LABEL[l] || l)}</h2>
-        <div class="grid">${byLevel[l].map(v => `<a class="card level-${l}" href="#/volume/${v.id}">
+        <div class="grid">${byLevel[l].map(v => `<a class="card vol-card level-${l}" href="#/volume/${v.id}">
           <span class="tag">${esc(v.yearLabel)}</span>
           <h3>${esc(v.yearLabel)} · ${esc(v.subject)}</h3><p>${(v.lessons || []).length} planejamentos prontos para aplicar</p>
           <div class="meta"><span><b>${(v.lessons || []).length}</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>`).join("")}
@@ -382,7 +540,7 @@
       <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${levelId}">${esc(level.label)}</a> › ${esc(year.label)}</div>
       <div class="page-head"><h1>${esc(year.label)} — ${esc(level.label)}</h1>
       <p>${vols.length} matérias · ${lessons} planejamentos</p></div>
-      <div class="grid">${vols.map(v => `<a class="card level-${levelId}" href="#/volume/${v.id}">
+      <div class="grid">${vols.map(v => `<a class="card vol-card level-${levelId}" href="#/volume/${v.id}">
         <span class="tag">${v.pages ? v.pages + " páginas" : "Volume"}</span>
         <h3>${esc(v.subject)}</h3><p>${(v.lessons || []).length} planejamentos prontos para aplicar</p>
         <div class="meta"><span><b>${(v.lessons || []).length}</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>
@@ -394,16 +552,22 @@
     if (!meta) return Promise.resolve(viewNotFound());
     return loadVolume(id).then(v => {
       const level = ((D.manifest || {}).levels || []).find(l => l.id === v.level);
+      const aplicadas = v.lessons.filter(l => isAplicada(v.id, l.n)).length;
       return `${topbar()}<main class="wrap">
         <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${v.level}">${esc(level ? level.label : "")}</a> › <a href="#/ano/${v.level}/${v.year}">${esc(v.yearLabel)}</a> › ${esc(v.subject)}</div>
-        <div class="page-head"><h1>${esc(v.yearLabel)} · ${esc(v.subject)}</h1>
+        <div class="page-head volume-head"><h1>${esc(v.yearLabel)} · ${esc(v.subject)}</h1>
         <p>${v.lessons.length} planejamentos de 50 minutos · ${v.pages ? v.pages + " páginas no volume" : ""}</p>
         ${v.introMd ? `<div class="intro">${PackMD.render(v.introMd)}</div>` : ""}</div>
+        <div class="volume-progress" role="progressbar" aria-valuenow="${aplicadas}" aria-valuemin="0" aria-valuemax="${v.lessons.length}" aria-label="Aulas aplicadas neste volume">
+          <div class="lesson-progress-track"><div class="lesson-progress-fill" style="width:${v.lessons.length ? Math.round(aplicadas / v.lessons.length * 100) : 0}%"></div></div>
+          <span class="lesson-progress-text">${aplicadas} de ${v.lessons.length} aulas aplicadas</span>
+        </div>
         <div class="lesson-list">${v.lessons.map(l => `<a class="lesson-item" href="#/aula/${v.id}/${l.n}">
           <span class="lesson-num">${l.n}</span>
           <span><h3>${esc(l.title)}</h3>
           ${l.objective ? `<p>${esc(l.objective)}</p>` : ""}
           ${(l.bncc && l.bncc.length) ? `<span class="bncc">${l.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
+          <span class="lesson-badges"><span class="lesson-badge">Aula ${l.n} de ${v.lessons.length}</span>${isFav(v.id, l.n) ? `<span class="lesson-state fav">♥ Favorita</span>` : ""}${isAplicada(v.id, l.n) ? `<span class="lesson-state apl">✓ Aplicada</span>` : ""}</span>
           </span></a>`).join("")}</div>
         ${v.materialsMd ? `<div class="materials-box"><h3>🧰 Lista de materiais gerais</h3>${PackMD.render(v.materialsMd.replace(/^#[^\n]*\n/, ""))}</div>` : ""}
       </main>${footer()}`;
@@ -420,34 +584,39 @@
       const idx = v.lessons.indexOf(lesson);
       const prev = v.lessons[idx - 1], next = v.lessons[idx + 1];
       const level = ((D.manifest || {}).levels || []).find(l => l.id === v.level);
+      const slug = v.subjectSlug || slugify(v.subject);
+      const pct = Math.round(lesson.n / v.lessons.length * 100);
+      const co = extractCallouts(lesson.md);
       return `${topbar()}<main class="wrap">
         <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${v.level}">${esc(level ? level.label : "")}</a> › <a href="#/ano/${v.level}/${v.year}">${esc(v.yearLabel)}</a> › <a href="#/volume/${v.id}">${esc(v.subject)}</a> › Aula ${lesson.n}</div>
-        <div class="lesson-head">
-          <span class="tag" style="display:inline-block;background:var(--indigo-soft);color:var(--indigo);font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.3px">${esc(v.yearLabel)} · ${esc(v.subject)} · Aula ${lesson.n} de ${v.lessons.length}</span>
-          <h1>${esc(lesson.title)}</h1>
-          ${lesson.objective ? `<p class="obj"><strong>Objetivo:</strong> ${esc(lesson.objective.replace(/^Objetivo da aula\s*/i, ""))}</p>` : ""}
-          ${(lesson.bncc && lesson.bncc.length) ? `<span class="bncc">${lesson.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
+        <div class="lesson-hero">
+          <div class="hero-main">
+            <div class="kicker">${esc(v.subject)} · ${esc(v.yearLabel)} · Aula ${lesson.n} de ${v.lessons.length}</div>
+            <h1>${esc(lesson.title)}</h1>
+            ${(lesson.bncc && lesson.bncc.length) ? `<span class="bncc">${lesson.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
+            <div class="progress" role="progressbar" aria-valuenow="${lesson.n}" aria-valuemin="1" aria-valuemax="${v.lessons.length}" aria-label="Progresso neste volume"><i style="width:${pct}%"></i></div>
+            <span class="progress-text">Aula ${lesson.n} de ${v.lessons.length} · ${pct}% do volume</span>
+            <div class="lesson-tools">
+              <button class="btn btn-outline btn-sm" id="btn-fav">${isFav(v.id, lesson.n) ? "♥ Favoritada" : "♡ Favoritar"}</button>
+              <button class="btn btn-outline btn-sm" id="btn-aplicada">${isAplicada(v.id, lesson.n) ? "✓ Aplicada" : "✓ Já apliquei"}</button>
+              <span class="font-tools" role="group" aria-label="Tamanho da letra">
+                <button class="btn btn-outline btn-sm" id="font-dec" title="Diminuir a letra">A-</button>
+                <button class="btn btn-outline btn-sm" id="font-reset" title="Tamanho normal da letra">A</button>
+                <button class="btn btn-outline btn-sm" id="font-inc" title="Aumentar a letra">A+</button>
+              </span>
+              <button class="btn btn-outline btn-sm" id="btn-print">🖨 Imprimir aula</button>
+            </div>
+          </div>
+          <img class="hero-img" src="${subjectImg(slug)}" alt="Ilustração de ${esc(v.subject)}" onerror="this.style.display='none';var a=this.nextElementSibling;if(a)a.style.display='block';">
+          <div class="hero-art" style="display:none">${artCardSVG(lesson.n, slug)}</div>
         </div>
-        <div class="lesson-progress" role="progressbar" aria-valuenow="${lesson.n}" aria-valuemin="1" aria-valuemax="${v.lessons.length}" aria-label="Progresso neste volume">
-          <div class="lesson-progress-track"><div class="lesson-progress-fill" style="width:${Math.round(lesson.n / v.lessons.length * 100)}%"></div></div>
-          <span class="lesson-progress-text">Aula ${lesson.n} de ${v.lessons.length} · ${Math.round(lesson.n / v.lessons.length * 100)}% do volume</span>
-        </div>
+        ${(co.eu || co.pg) ? `<div class="lesson-callout">${co.eu ? `<div><b>★ Eu consigo:</b> ${esc(co.eu)}</div>` : ""}${co.pg ? `<div><b>? Pergunta-guia:</b> ${esc(co.pg)}</div>` : ""}</div>` : ""}
         <div class="copybar">
           <button class="btn btn-green" id="copy-all">⧉ Copiar aula completa</button>
           ${lesson.diary ? `<button class="btn btn-yellow" id="copy-diary">✎ Copiar texto do diário</button>` : ""}
           <a class="btn btn-outline" href="#/volume/${v.id}">← Voltar às ${v.lessons.length} aulas</a>
         </div>
-        <div class="lesson-tools">
-          <button class="btn btn-outline btn-sm" id="btn-fav">${isFav(v.id, lesson.n) ? "♥ Favoritada" : "♡ Favoritar"}</button>
-          <button class="btn btn-outline btn-sm" id="btn-aplicada">${isAplicada(v.id, lesson.n) ? "✓ Aplicada" : "✓ Já apliquei"}</button>
-          <span class="font-tools" role="group" aria-label="Tamanho da letra">
-            <button class="btn btn-outline btn-sm" id="font-dec" title="Diminuir a letra">A-</button>
-            <button class="btn btn-outline btn-sm" id="font-reset" title="Tamanho normal da letra">A</button>
-            <button class="btn btn-outline btn-sm" id="font-inc" title="Aumentar a letra">A+</button>
-          </span>
-          <button class="btn btn-outline btn-sm" id="btn-print">🖨 Imprimir aula</button>
-        </div>
-        <article class="lesson-body">${PackMD.render(lesson.md.replace(/\n## 10\.[\s\S]*$/, ""))}</article>
+        <article class="lesson-body">${renderLessonSections(co.md)}</article>
         ${lesson.diary ? `<div class="diary-box"><h3>✎ Como registrar no diário</h3>
           <p>Texto pronto para copiar e colar no diário da turma.</p>
           <div class="diary-text" id="diary-text">${esc(lesson.diary)}</div>
@@ -940,11 +1109,42 @@
     const parts = path.split("/").filter(Boolean);
     return { parts, query: new URLSearchParams(query || "") };
   }
-  function render() {
-    if (!PackAuth.isLoggedIn()) {
+  async function render() {
+    setMateria(null);
+    // Link de recuperação de senha do e-mail: abre a tela de
+    // definir nova senha antes de qualquer outra coisa.
+    const recovery = PackAuth.recoveryTokens();
+    if (recovery) {
+      app.innerHTML = viewSetPassword(); bindSetPassword(recovery); window.scrollTo(0, 0); return;
+    }
+    let logged = PackAuth.isLoggedIn();
+    if (!logged) logged = await PackAuth.ensureSession();
+    if (!logged) {
       app.innerHTML = viewLogin(); bindLogin(); window.scrollTo(0, 0); return;
     }
+    // Sessão válida no navegador: confere no servidor em segundo
+    // plano (conta banida derruba o login sem travar a tela).
+    PackAuth.validateSession().then(function (ok) {
+      if (!ok && PackAuth.isLoggedIn() === false) render();
+    }).catch(function () {});
+    // Os dados iniciais (manifest/busca/extras) carregam aqui —
+    // no modo trancado (fase 2) só depois do login.
+    if (!PackData.ready()) {
+      app.innerHTML = viewLoading(); bindChrome();
+      try { await PackData.boot(); }
+      catch (e) {
+        app.innerHTML = `${topbar()}<main class="wrap"><div class="empty"><p>Não consegui carregar os planejamentos.</p><p><button class="btn btn-green" id="retry-load">Tentar de novo</button></p></div></main>${footer()}`;
+        const b = document.getElementById("retry-load");
+        if (b) b.addEventListener("click", function () { render(); });
+        return;
+      }
+    }
     const { parts, query } = parseHash();
+    // Paleta por matéria: rotas de matéria/volume/aula usam a cor da matéria;
+    // home, busca, prompts, extras e ENEM mantêm o índigo da marca.
+    if (parts[0] === "materia") setMateria(parts[1]);
+    else if (parts[0] === "volume" || parts[0] === "aula") { const _m = volById(parts[1]); setMateria(_m && _m.subjectSlug); }
+    else setMateria(null);
     let html;
     if (parts.length === 0) { app.innerHTML = viewHome(); bindHome(); bindChrome(); window.scrollTo(0, 0); return; }
     const [r, a, b] = parts;

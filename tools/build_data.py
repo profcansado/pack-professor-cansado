@@ -189,6 +189,12 @@ def parse_volume(path, pages_map, anomalies):
         objective = first_paragraph(sec2) if sec2 else ""
         bncc = list(dict.fromkeys(BNCC_RE.findall(sec3))) if sec3 else []
         diary = plain_text(sec10) if sec10 else ""
+        # Separador `---` entre planejamentos: gruda no fim da seção 10 e
+        # vira "—" literal no fim da caixa de diário na plataforma. O `md`
+        # da aula carrega o mesmo separador no fim — tira dos dois (o mesmo
+        # corte já era feito para a última aula no rodapé, abaixo).
+        diary = re.sub(r"\n---+\s*$", "", diary).rstrip()
+        lesson_md = re.sub(r"\n---+\s*$", "", lesson_md).rstrip() + "\n"
 
         lessons.append({
             "n": n, "title": title, "objective": objective,

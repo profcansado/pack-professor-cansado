@@ -1,11 +1,34 @@
 /* Pack Professor Cansado — plataforma de planejamentos */
 :root{
   --indigo:#1E2A6E; --indigo-2:#2A3A8C; --indigo-soft:#E8EBF7;
+  /* cor da matéria da página atual (padrão: índigo da marca) */
+  --subj:#1E2A6E; --subj-tint:#EEF1F8; --subj-accent:#4F46E5;
   --yellow:#FFC400; --green:#159A6C; --green-dark:#0F7A55;
   --ink:#1C2340; --muted:#5A6280; --line:#E3E6F0;
   --bg:#F6F7FB; --card:#FFFFFF; --danger:#C0392B;
   --radius:16px; --shadow:0 2px 10px rgba(20,28,80,.07), 0 10px 30px rgba(20,28,80,.06);
 }
+/* ---------- paleta por matéria (sistema visual novo) ----------
+   body[data-materia] colore a página da matéria/volume/aula;
+   [data-subject] colore o cartão da matéria na home e em #/materias.
+   Home, login, busca, prompts e extras mantêm o índigo da marca. */
+body[data-materia="historia-da-arte"],[data-subject="historia-da-arte"]{--subj:#5E1224;--subj-tint:#F9E9EC;--subj-accent:#BE123C}
+body[data-materia="arte"],[data-subject="arte"]{--subj:#C2410C;--subj-tint:#FDEEE3;--subj-accent:#F97316}
+body[data-materia="matematica"],[data-subject="matematica"]{--subj:#1E2A6E;--subj-tint:#EBEEF6;--subj-accent:#4F46E5}
+body[data-materia="lingua-portuguesa"],[data-subject="lingua-portuguesa"]{--subj:#0F4C4C;--subj-tint:#E6F1F1;--subj-accent:#0D9488}
+body[data-materia="ciencias"],[data-subject="ciencias"]{--subj:#0369A1;--subj-tint:#E7F0F7;--subj-accent:#0EA5E9}
+body[data-materia="biologia"],[data-subject="biologia"]{--subj:#166534;--subj-tint:#E8F4EB;--subj-accent:#16A34A}
+body[data-materia="geografia"],[data-subject="geografia"]{--subj:#92400E;--subj-tint:#FAF0E2;--subj-accent:#D97706}
+body[data-materia="historia"],[data-subject="historia"]{--subj:#4C1D95;--subj-tint:#F0EAF9;--subj-accent:#7C3AED}
+body[data-materia="lingua-inglesa"],[data-subject="lingua-inglesa"]{--subj:#0E7490;--subj-tint:#E4F2F5;--subj-accent:#06B6D4}
+body[data-materia="quimica"],[data-subject="quimica"]{--subj:#86198F;--subj-tint:#F8E9F9;--subj-accent:#C026D3}
+body[data-materia="fisica"],[data-subject="fisica"]{--subj:#1D4ED8;--subj-tint:#E8EEFB;--subj-accent:#3B82F6}
+body[data-materia="sociologia"],[data-subject="sociologia"]{--subj:#BE185D;--subj-tint:#FBE9F0;--subj-accent:#EC4899}
+body[data-materia="filosofia"],[data-subject="filosofia"]{--subj:#334155;--subj-tint:#E9EBEE;--subj-accent:#64748B}
+body[data-materia="educacao-fisica"],[data-subject="educacao-fisica"]{--subj:#15803D;--subj-tint:#E9F5EC;--subj-accent:#22C55E}
+body[data-materia="ensino-religioso"],[data-subject="ensino-religioso"]{--subj:#A16207;--subj-tint:#FBF3DC;--subj-accent:#CA8A04}
+body[data-materia="projeto-de-vida"],[data-subject="projeto-de-vida"]{--subj:#065F46;--subj-tint:#E5F1EC;--subj-accent:#059669}
+body[data-materia="cultura-popular"],[data-subject="cultura-popular"]{--subj:#B91C1C;--subj-tint:#FBE9E9;--subj-accent:#EF4444}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
@@ -31,7 +54,7 @@ button{font-family:inherit;cursor:pointer}
 .topbar nav a{color:#DDE2F5;text-decoration:none;font-size:14px;font-weight:600;padding:7px 10px;border-radius:6px 6px 0 0;white-space:nowrap}
 .topbar nav a:hover{background:rgba(255,255,255,.12);color:#fff}
 .topbar nav a.active{background:transparent;color:var(--yellow);box-shadow:inset 0 -2px 0 var(--yellow)}
-.btn-logout{flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(255,255,255,.28);border-radius:10px;
+.btn-logout{flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(255,255,255,.28);border-radius:10px;margin-left:auto;
   padding:0;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center}
 .btn-logout svg{width:19px;height:19px}
 .btn-logout:hover{background:rgba(255,255,255,.14)}
@@ -85,7 +108,13 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .page-head .intro{color:var(--ink);font-size:15px;background:#fff;border:1px solid var(--line);
   border-radius:12px;padding:14px 16px;margin:14px 0}
 .page-head .intro p{margin:0 0 8px;color:var(--ink)}
-.page-head .intro p:last-child{margin:0}
+/* cabeçalho da página da matéria: fundo claro da matéria, título na cor */
+.page-head.subject-head{background:var(--subj-tint);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.page-head.subject-head h1{color:var(--subj)}
+.page-head.subject-head p{color:var(--ink)}
+/* cabeçalho da página do volume: faixa na cor da matéria */
+.page-head.volume-head{border-top:6px solid var(--subj)}
+.page-head.volume-head h1{color:var(--subj)}
 
 /* ---------- filtros ---------- */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
@@ -97,19 +126,59 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .lesson-list{display:flex;flex-direction:column;gap:12px}
 .lesson-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
   display:flex;gap:14px;align-items:flex-start;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
-.lesson-item:hover{border-color:var(--indigo)}
-.lesson-num{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--indigo);color:#fff;
+.lesson-item:hover{border-color:var(--subj)}
+.lesson-num{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--subj);color:#fff;
   display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
 .lesson-item h3{margin:0 0 4px;font-size:16.5px;line-height:1.35}
 .lesson-item p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;
   -webkit-box-orient:vertical;overflow:hidden}
 .lesson-item .bncc{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
+.lesson-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.lesson-badge{background:var(--subj-tint);color:var(--subj);border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+.lesson-state{font-size:13px;font-weight:700}
+.lesson-state.fav{color:#BE123C}
+.lesson-state.apl{color:var(--green-dark)}
+.volume-progress{margin:14px 0 18px;max-width:760px}
+.volume-progress .lesson-progress-fill{background:linear-gradient(90deg,var(--subj),var(--subj-accent))}
 .bncc-code{background:var(--indigo-soft);color:var(--indigo);border-radius:6px;padding:2px 7px;font-size:12px;font-weight:700}
 
 /* ---------- página da aula ---------- */
-.lesson-head{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
-.lesson-head h1{font-size:24px;margin:6px 0 8px;line-height:1.3;letter-spacing:-.2px}
-.lesson-head p.obj{margin:0;color:var(--ink);font-size:15.5px}
+/* hero da aula: fundo na cor da matéria, texto branco */
+.lesson-hero{background:var(--subj);color:#fff;border-radius:14px;padding:22px 20px 18px;margin:0 0 14px;
+  display:flex;gap:16px;align-items:flex-start;box-shadow:var(--shadow)}
+.lesson-hero .hero-main{flex:1;min-width:0}
+.lesson-hero .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--yellow);text-transform:uppercase}
+.lesson-hero h1{font-size:24px;line-height:1.15;margin:6px 0 10px;color:#fff}
+.lesson-hero .hero-img{width:120px;height:120px;object-fit:cover;border-radius:12px;border:2px solid rgba(255,255,255,.35);flex:none}
+.lesson-hero .hero-art{width:120px;height:120px;flex:none;border-radius:12px;overflow:hidden;border:2px solid rgba(255,255,255,.35)}
+.lesson-hero .hero-art svg{display:block;width:100%;height:100%}
+.lesson-hero .bncc{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}
+.lesson-hero .bncc-code{background:rgba(255,255,255,.16);color:#fff}
+.lesson-hero .progress{height:8px;background:rgba(255,255,255,.25);border-radius:99px;overflow:hidden;margin-top:12px}
+.lesson-hero .progress>i{display:block;height:100%;background:var(--yellow)}
+.lesson-hero .progress-text{display:block;margin-top:6px;font-size:13px;color:rgba(255,255,255,.85);font-weight:600}
+.lesson-hero .lesson-tools{margin:14px 0 0}
+.lesson-hero .btn-outline{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.55);color:#fff}
+.lesson-hero .btn-outline:hover{background:rgba(255,255,255,.22)}
+.lesson-hero .lesson-tools .btn.active{background:#fff;border-color:#fff;color:var(--subj)}
+/* callout dourado: Eu consigo + pergunta-guia (extraídos da seção 2) */
+.lesson-callout{background:#FAF3DC;border-left:4px solid #C9A227;border-radius:10px;padding:12px 14px;margin:0 0 12px;font-size:15px;line-height:1.5}
+.lesson-callout b{color:var(--subj)}
+.lesson-callout>div+div{margin-top:6px}
+/* seções como cartões: fundo claro da matéria, título em faixa da matéria */
+.lesson-body .sec-card{background:var(--subj-tint);border-radius:12px;padding:14px 16px 16px;margin:0 0 12px}
+.lesson-body .sec-card>h2{background:var(--subj);color:#fff;border:0;border-radius:8px;padding:9px 12px;margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:10px}
+.lesson-body .sec-card>h2 .n{width:28px;height:28px;border-radius:50%;flex:none;background:rgba(255,255,255,.28);text-align:center;line-height:28px;font-size:14px;font-weight:800}
+.lesson-body .sec-card .bncc-card{background:#fff;border-radius:8px;padding:10px 12px}
+.lesson-body .sec-card .bncc-card p:last-child{margin-bottom:0}
+.lesson-body .sec-card li::marker{color:var(--subj)}
+.lesson-body .sec-card blockquote{background:#fff;border-left-color:var(--subj)}
+/* seção 9 (Gemini + Flow): caixa PROMPT índigo/borda amarela — padrão do produto, NÃO muda com a matéria */
+.lesson-body .sec-card.ai{background:var(--indigo);border:3px solid var(--yellow);color:#fff}
+.lesson-body .sec-card.ai>h2{background:rgba(255,255,255,.14);color:#fff}
+.lesson-body .sec-card.ai p,.lesson-body .sec-card.ai li,.lesson-body .sec-card.ai strong{color:#fff}
+.lesson-body .sec-card.ai li::marker{color:var(--yellow)}
+.lesson-body .sec-card.ai blockquote{background:rgba(255,255,255,.12);border-left-color:var(--yellow);color:#fff}
 .copybar{position:sticky;top:64px;z-index:40;display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;
   background:rgba(246,247,251,.94);backdrop-filter:blur(4px);padding:10px;border:1px solid var(--line);border-radius:12px}
 .btn{display:inline-flex;align-items:center;gap:7px;border:0;border-radius:999px;padding:11px 18px;
@@ -151,10 +220,11 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .materials-box p{margin:0 0 10px}
 .materials-box ul,.materials-box ol{margin:0 0 12px;padding-left:22px}
 .materials-box li{margin-bottom:5px}
-.diary-box{background:#FFF8D6;border:2px solid var(--yellow);border-radius:14px;padding:18px 20px;margin:26px 0 6px}
-.diary-box h3{margin:0 0 4px;color:var(--indigo);font-size:16px}
-.diary-box p{margin:0 0 10px;font-size:14px;color:var(--muted)}
-.diary-box .diary-text{white-space:pre-wrap;background:#fff;border:1px solid #EAD97A;border-radius:10px;
+/* diário: fundo na cor escura da matéria, título em dourado, texto em caixa branca */
+.diary-box{background:var(--subj);color:#fff;border:2px solid var(--subj);border-radius:14px;padding:18px 20px;margin:26px 0 6px}
+.diary-box h3{margin:0 0 4px;color:#C9A227;font-size:16px}
+.diary-box p{margin:0 0 10px;font-size:14px;color:rgba(255,255,255,.85)}
+.diary-box .diary-text{white-space:pre-wrap;background:#fff;color:var(--ink);border:1px solid rgba(0,0,0,.15);border-radius:10px;
   padding:14px 16px;font-size:15px;line-height:1.7}
 .lesson-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
 .lesson-nav a{flex:1;min-width:200px;flex-direction:column;align-items:flex-start;gap:2px}
@@ -279,6 +349,12 @@ blockquote.x-quote{margin:14px 0;padding:12px 16px;background:#fff;border-left:5
 .login-err{display:none;background:#FDECEA;color:var(--danger);border-radius:10px;padding:10px 14px;
   font-size:14px;font-weight:600;margin-top:14px}
 .login-err.show{display:block}
+.login-ok{display:none;background:#DDF3E9;color:var(--green-dark);border-radius:10px;padding:10px 14px;
+  font-size:14px;font-weight:600;margin-top:14px}
+.login-ok.show{display:block}
+.login-links{text-align:center;margin:14px 0 0}
+.login-links a{color:var(--indigo);font-size:14px;font-weight:700;text-decoration:underline}
+.login-reset{margin-top:6px}
 .login-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
 .login-facts{list-style:none;margin:0 0 6px;padding:0}
 .login-facts li{font-size:14.5px;line-height:1.5;color:var(--ink);padding-left:26px;position:relative;margin-bottom:10px}
@@ -302,6 +378,12 @@ blockquote.x-quote{margin:14px 0;padding:12px 16px;background:#fff;border-left:5
 
 /* ---------- cartões de matéria ---------- */
 .subject-card{overflow:hidden;padding:0}
+.subject-card::before{content:"";display:block;height:6px;background:var(--subj)}
+.subject-card h3{color:var(--subj)}
+.subject-card .meta b{color:var(--subj)}
+/* cartão de volume/ano: faixa superior na cor da matéria */
+.vol-card{overflow:hidden}
+.vol-card::before{content:"";display:block;height:6px;background:var(--subj);margin:-18px -18px 12px;border-radius:16px 16px 0 0}
 .subject-card h3,.subject-card p,.subject-card .meta{padding-left:18px;padding-right:18px}
 .subject-card .meta{padding-bottom:18px}
 .subject-img{width:100%;height:150px;object-fit:cover;display:block;background:var(--indigo-soft)}
@@ -352,9 +434,28 @@ blockquote.x-quote{margin:14px 0;padding:12px 16px;background:#fff;border-left:5
   .topbar,.bottomnav,.copybar,.lesson-tools,.lesson-nav,.footer,.crumbs,.toast,.diary-box .btn,#copy-diary-2{display:none!important}
   body{background:#fff}
   .wrap{max-width:100%;padding:0}
-  .lesson-head,.lesson-body{border:0;box-shadow:none;padding:0;margin:0 0 16px;max-width:100%}
+  .lesson-body{border:0;box-shadow:none;padding:0;margin:0 0 16px;max-width:100%}
   .lesson-body{font-size:12pt!important;line-height:1.6}
-  .diary-box{border:1.5px solid #999;background:#fff;break-inside:avoid}
+  /* impressão sem cor: hero vira título simples, sem imagem nem botões */
+  .lesson-hero{background:#fff!important;color:#000!important;box-shadow:none;border:0;border-bottom:1.5px solid #999;border-radius:0;padding:0 0 12px;margin:0 0 12px}
+  .lesson-hero h1{color:#000!important}
+  .lesson-hero .kicker{color:#555!important}
+  .lesson-hero .hero-img,.lesson-hero .hero-art{display:none!important}
+  .lesson-hero .progress{border:1px solid #999;background:#fff}
+  .lesson-hero .progress>i{background:#666!important}
+  .lesson-hero .progress-text{color:#555!important}
+  .lesson-hero .bncc-code{background:#fff!important;color:#000!important;border:1px solid #999}
+  .lesson-callout{background:#fff!important;border:1px solid #C9A227;border-left-width:4px}
+  .lesson-body .sec-card{background:#fff!important;border:1px solid #999;break-inside:avoid}
+  .lesson-body .sec-card>h2{background:#fff!important;color:#000!important;border-bottom:2px solid #000}
+  .lesson-body .sec-card>h2 .n{background:#fff!important;color:#000!important;border:1.5px solid #000}
+  .lesson-body .sec-card.ai{background:#fff!important;color:#000!important;border:2px solid #000}
+  .lesson-body .sec-card.ai>h2{color:#000!important}
+  .lesson-body .sec-card.ai p,.lesson-body .sec-card.ai li,.lesson-body .sec-card.ai strong{color:#000!important}
+  .lesson-body .sec-card.ai blockquote{background:#fff!important;color:#000!important;border-left-color:#000}
+  .diary-box{border:1.5px solid #999;background:#fff;color:#000;break-inside:avoid}
+  .diary-box h3{color:#000!important}
+  .diary-box p{color:#333!important}
   .lesson-body .table-wrap{overflow:visible;border:0}
   .lesson-body table{min-width:0;font-size:10.5pt}
   .lesson-progress-track{border:1px solid #999}
@@ -419,10 +520,11 @@ details.enem-details summary{cursor:pointer;font-weight:800;color:var(--indigo);
   .subject-head{flex-direction:column;align-items:flex-start}
   .subject-head-img{width:100%;max-height:170px;object-fit:cover}
   .hero h1{font-size:24px}
+  .lesson-hero{flex-direction:column;padding:18px 16px 16px}
+  .lesson-hero h1{font-size:21px}
+  .lesson-hero .hero-img,.lesson-hero .hero-art{width:100%;height:110px}
   .wrap{padding:14px 12px 96px}
   .lesson-body{padding:20px 18px;font-size:16px}
-  .lesson-head{padding:16px}
-  .lesson-head h1{font-size:21px}
   .copybar{top:104px}
   .copybar .btn{flex:1 1 auto;justify-content:center}
   .btn{padding:11px 15px;font-size:14.5px}
