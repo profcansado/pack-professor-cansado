@@ -196,10 +196,29 @@ def parse_volume(path, pages_map, anomalies):
             "_tema": tema,  # interno, so para o indice de busca
         })
 
+    # --- rodape do volume: o indice e a lista de materiais gerais ficam
+    # no fim do arquivo, colados na ultima aula. Eles sao informacao do
+    # VOLUME (a pagina do volume ja lista as aulas), nao da aula: tirar
+    # da ultima aula e guardar a lista de materiais como campo do volume.
+    # Sem isso o indice vira texto cru com | na pagina da aula.
+    materials_md = ""
+    if lessons:
+        last = lessons[-1]
+        m_idx = re.search(r"^# Índice dos \d+ planejamentos\s*$", last["md"], re.M)
+        if m_idx:
+            foot = last["md"][m_idx.start():]
+            m_mat = re.search(r"^# Lista de materiais gerais.*$", foot, re.M)
+            if m_mat:
+                materials_md = foot[m_mat.start():].strip()
+            last["md"] = re.sub(r"\n---+\s*$", "", last["md"][:m_idx.start()]).rstrip() + "\n"
+            d_idx = re.search(r"# Índice dos \d+ planejamentos", last["diary"])
+            if d_idx:
+                last["diary"] = re.sub(r"\n---+\s*$", "", last["diary"][:d_idx.start()]).rstrip() + "\n"
+
     volume = {
         "id": vol_id, "level": level, "year": year, "yearLabel": year_label,
         "subject": subject, "subjectSlug": subject_slug, "pages": pages,
-        "introMd": intro_md, "lessons": lessons,
+        "introMd": intro_md, "materialsMd": materials_md, "lessons": lessons,
     }
     return volume
 

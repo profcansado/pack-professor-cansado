@@ -1,6 +1,6 @@
 // Mini renderizador de Markdown (sem dependências, funciona em file://).
 // Suporta: títulos #, ##, ###, negrito, itálico, listas, listas
-// numeradas, citações >, links, regra --- e parágrafos.
+// numeradas, citações >, links, regra ---, tabelas | e parágrafos.
 const PackMD = (function () {
   function esc(s) {
     return String(s)
@@ -44,11 +44,29 @@ const PackMD = (function () {
         if (inList !== "ol") { closeList(); html += "<ol>"; inList = "ol"; }
         html += "<li>" + inline(m[1]) + "</li>"; i++; continue;
       }
+      // Tabela Markdown: linha de cabecalho | ... | seguida de |---|---|
+      if (/^\s*\|.*\|\s*$/.test(line) && i + 1 < lines.length &&
+          /^\s*\|[\s:|-]*-+:?\s*\|/.test(lines[i + 1]) && lines[i + 1].indexOf("-") >= 0) {
+        closeList();
+        const cells = (s) => s.trim().replace(/^\||\|$/g, "").split("|").map(c => inline(c.trim()));
+        const head = cells(line);
+        html += "<div class=\"table-wrap\"><table><thead><tr>" +
+          head.map(c => "<th>" + c + "</th>").join("") + "</tr></thead><tbody>";
+        i += 2;
+        while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i]) &&
+               !/^\s*\|[\s:|-]*-/.test(lines[i])) {
+          const row = cells(lines[i]);
+          html += "<tr>" + row.map(c => "<td>" + c + "</td>").join("") + "</tr>";
+          i++;
+        }
+        html += "</tbody></table></div>";
+        continue;
+      }
       // Parágrafo (junta linhas seguidas)
       closeList();
       const parts = [line];
       while (i + 1 < lines.length && !/^\s*$/.test(lines[i + 1]) &&
-             !/^(#{1,3}\s|>\s?|---+\s*$|\s*[-*]\s|\s*\d+[.)]\s)/.test(lines[i + 1])) {
+             !/^(#{1,3}\s|>\s?|---+\s*$|\s*[-*]\s|\s*\d+[.)]\s|\s*\|)/.test(lines[i + 1])) {
         parts.push(lines[++i]);
       }
       html += "<p>" + parts.map(inline).join("<br>") + "</p>";

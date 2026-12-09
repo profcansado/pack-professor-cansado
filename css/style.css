@@ -134,6 +134,17 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .lesson-body hr{border:0;border-top:1px solid var(--line);margin:22px 0}
 .lesson-body strong{color:var(--ink)}
 .lesson-body code{background:#F0F1F8;border-radius:5px;padding:1px 6px;font-size:.92em}
+.lesson-body .table-wrap{overflow-x:auto;margin:0 0 14px;border:1px solid var(--line);border-radius:10px}
+.lesson-body table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;min-width:480px}
+.lesson-body th{background:var(--indigo);color:#fff;text-align:left;padding:9px 12px;font-size:13px}
+.lesson-body td{padding:8px 12px;border-top:1px solid var(--line);vertical-align:top}
+.lesson-body tbody tr:nth-child(even){background:#F7F8FC}
+.materials-box{max-width:760px;margin:26px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;box-shadow:var(--shadow)}
+.materials-box h3{margin:0 0 10px;color:var(--indigo);font-size:17px}
+.materials-box p{margin:0 0 10px}
+.materials-box ul,.materials-box ol{margin:0 0 12px;padding-left:22px}
+.materials-box li{margin-bottom:5px}
 .diary-box{background:#FFF8D6;border:2px solid var(--yellow);border-radius:14px;padding:18px 20px;margin:26px 0 6px}
 .diary-box h3{margin:0 0 4px;color:var(--indigo);font-size:16px}
 .diary-box p{margin:0 0 10px;font-size:14px;color:var(--muted)}

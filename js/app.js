@@ -378,7 +378,7 @@
       return `${topbar()}<main class="wrap">
         <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${v.level}">${esc(level ? level.label : "")}</a> › <a href="#/ano/${v.level}/${v.year}">${esc(v.yearLabel)}</a> › ${esc(v.subject)}</div>
         <div class="page-head"><h1>${esc(v.yearLabel)} · ${esc(v.subject)}</h1>
-        <p>5 planejamentos de 50 minutos · ${v.pages ? v.pages + " páginas no volume" : ""}</p>
+        <p>${v.lessons.length} planejamentos de 50 minutos · ${v.pages ? v.pages + " páginas no volume" : ""}</p>
         ${v.introMd ? `<div class="intro">${PackMD.render(v.introMd)}</div>` : ""}</div>
         <div class="lesson-list">${v.lessons.map(l => `<a class="lesson-item" href="#/aula/${v.id}/${l.n}">
           <span class="lesson-num">${l.n}</span>
@@ -386,6 +386,7 @@
           ${l.objective ? `<p>${esc(l.objective)}</p>` : ""}
           ${(l.bncc && l.bncc.length) ? `<span class="bncc">${l.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
           </span></a>`).join("")}</div>
+        ${v.materialsMd ? `<div class="materials-box"><h3>🧰 Lista de materiais gerais</h3>${PackMD.render(v.materialsMd.replace(/^#[^\n]*\n/, ""))}</div>` : ""}
       </main>${footer()}`;
     }).catch(() => viewError("Não consegui carregar este volume. Verifique sua conexão e tente de novo."));
   }
@@ -403,7 +404,7 @@
       return `${topbar()}<main class="wrap">
         <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${v.level}">${esc(level ? level.label : "")}</a> › <a href="#/ano/${v.level}/${v.year}">${esc(v.yearLabel)}</a> › <a href="#/volume/${v.id}">${esc(v.subject)}</a> › Aula ${lesson.n}</div>
         <div class="lesson-head">
-          <span class="tag" style="display:inline-block;background:var(--indigo-soft);color:var(--indigo);font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.3px">${esc(v.yearLabel)} · ${esc(v.subject)} · Aula ${lesson.n} de 5</span>
+          <span class="tag" style="display:inline-block;background:var(--indigo-soft);color:var(--indigo);font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;text-transform:uppercase;letter-spacing:.3px">${esc(v.yearLabel)} · ${esc(v.subject)} · Aula ${lesson.n} de ${v.lessons.length}</span>
           <h1>${esc(lesson.title)}</h1>
           ${lesson.objective ? `<p class="obj"><strong>Objetivo:</strong> ${esc(lesson.objective.replace(/^Objetivo da aula\s*/i, ""))}</p>` : ""}
           ${(lesson.bncc && lesson.bncc.length) ? `<span class="bncc">${lesson.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
@@ -411,7 +412,7 @@
         <div class="copybar">
           <button class="btn btn-green" id="copy-all">⧉ Copiar aula completa</button>
           ${lesson.diary ? `<button class="btn btn-yellow" id="copy-diary">✎ Copiar texto do diário</button>` : ""}
-          <a class="btn btn-outline" href="#/volume/${v.id}">← Voltar às 5 aulas</a>
+          <a class="btn btn-outline" href="#/volume/${v.id}">← Voltar às ${v.lessons.length} aulas</a>
         </div>
         <div class="lesson-tools">
           <button class="btn btn-outline btn-sm" id="btn-fav">${isFav(v.id, lesson.n) ? "♥ Favoritada" : "♡ Favoritar"}</button>
@@ -423,7 +424,7 @@
           </span>
           <button class="btn btn-outline btn-sm" id="btn-print">🖨 Imprimir aula</button>
         </div>
-        <article class="lesson-body">${PackMD.render(lesson.md)}</article>
+        <article class="lesson-body">${PackMD.render(lesson.md.replace(/\n## 10\.[\s\S]*$/, ""))}</article>
         ${lesson.diary ? `<div class="diary-box"><h3>✎ Como registrar no diário</h3>
           <p>Texto pronto para copiar e colar no diário da turma.</p>
           <div class="diary-text" id="diary-text">${esc(lesson.diary)}</div>
