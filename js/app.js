@@ -117,7 +117,7 @@
 
   // ---------- layout ----------
   function topbar(active) {
-    return `<header class="topbar"><div class="topbar-inner">
+    return `<header class="topbar${active === "home" ? " topbar-home" : ""}"><div class="topbar-inner">
       <a class="brand" href="#/"><span class="brand-mark">P</span>
         <span class="brand-name">Pack Professor Cansado<small>PLANEJAMENTOS BNCC</small></span></a>
       <form class="topbar-search" id="top-search"><input type="search" name="q" placeholder="Buscar planejamento, tema, matéria…" aria-label="Buscar"><button type="submit">Buscar</button></form>
@@ -286,22 +286,6 @@
         <h1>O planejamento certo, <em>em segundos</em> — não em horas.</h1>
         <p>Busque por tema, matéria ou ano. Abra a aula, copie o texto e registre no diário sem retrabalho.</p>
         <form class="search-big" id="hero-search"><input type="search" name="q" placeholder="Ex.: frações, cordel, fotossíntese, ditado…" aria-label="Buscar planejamento"><button type="submit">Buscar</button></form>
-        <div class="chip-groups">
-          <div class="chip-group"><span class="chip-group-label">Língua Portuguesa</span>
-            <a class="chip" href="#/busca?q=leitura">Leitura</a>
-            <a class="chip" href="#/busca?q=ditado">Ditado</a></div>
-          <div class="chip-group"><span class="chip-group-label">Matemática</span>
-            <a class="chip" href="#/busca?q=fra%C3%A7%C3%B5es">Frações</a></div>
-          <div class="chip-group"><span class="chip-group-label">Ciências</span>
-            <a class="chip" href="#/busca?q=experimento">Experimentos</a>
-            <a class="chip" href="#/busca?q=fotoss%C3%ADntese">Fotossíntese</a></div>
-          <div class="chip-group"><span class="chip-group-label">Arte</span>
-            <a class="chip" href="#/busca?q=arte%20popular">Arte popular</a></div>
-          <div class="chip-group"><span class="chip-group-label">Para todas as matérias</span>
-            <a class="chip" href="#/busca?q=avalia%C3%A7%C3%A3o">Avaliação</a>
-            <a class="chip" href="#/extras">Materiais extras</a>
-            <a class="chip" href="#/prompts">Prompts com IA</a></div>
-        </div>
         <div class="hero-stats">
           <div><b>${vols.length || 142}</b>volumes</div>
           <div><b>${lessons || 710}</b>planejamentos</div>

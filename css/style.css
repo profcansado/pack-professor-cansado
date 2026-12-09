@@ -33,13 +33,12 @@ button{font-family:inherit;cursor:pointer}
 .topbar nav a.active{background:var(--yellow);color:var(--indigo)}
 .btn-logout{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600}
 .btn-logout:hover{background:rgba(255,255,255,.12)}
+.topbar-home .topbar-search{display:none}
 
 /* ---------- layout ---------- */
 .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 80px}
 .hero{background:linear-gradient(135deg,var(--indigo) 0%,#31409E 70%,#3D55B8 100%);
   color:#fff;border-radius:20px;padding:34px 28px 30px;box-shadow:var(--shadow);position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:230px;height:230px;border-radius:50%;
-  background:rgba(255,196,0,.18)}
 .hero h1{margin:0 0 8px;font-size:30px;line-height:1.2;letter-spacing:-.3px;max-width:640px}
 .hero h1 em{font-style:normal;color:var(--yellow)}
 .hero p{margin:0 0 20px;color:#D5DBF3;font-size:16px;max-width:620px}
