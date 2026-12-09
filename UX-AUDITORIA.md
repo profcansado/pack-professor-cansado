@@ -90,6 +90,59 @@ Público: professores brasileiros, maioria no celular. Base: 142 volumes, 3.500 
 - Bom: filtros por tipo, itens expansíveis com cópia individual.
 - P2 — Link de download some se o item não tiver `pdf` nem `docx` (href vazio).
 
+#### P0 — Extras com "design preguiçoso" (achado do Igor, 2026-12-08)
+**Diagnóstico.** A view `viewExtra` renderizava o texto do item com `esc()` puro
+dentro de `.item-text` (`white-space: pre-wrap`). O texto vem de extração de PDF
+(`data/extras.js`), com colunas alinhadas por espaços e números de passo
+intercalados. Em fonte proporcional no celular: as colunas desalinhavam, os
+números dos passos caíam em linhas próprias e tudo parecia texto cru — a
+plataforma parecia interessante, mas confusa. Exemplo real (dinâmica
+"Meu nome tem um gesto"):
+```
+SÉRIE INDICADA                         TEMPO                            MATERIAIS
+  1º e 2º ano                            15 minutos                       Nenhum material
+     OBJETIVO
+     Ajudar a turma a decorar o nome dos colegas logo nos primeiros dias, com movimento e risada.
+PASSO A PASSO
+       Forme uma roda com a turma, de pé.
+ 1
+       Diga o seu nome e faça um gesto que diga algo de você: “Eu sou
+ 2     a Ana e gosto de dançar!” — e dance.
+```
+**Antes → depois.** Novo formatador `js/extra-format.js` (`PackExtras.format`,
+renderização — nenhum dado alterado), ligado em `viewExtra` e carregado no
+`index.html`. Cada item vira componentes desenhados:
+- cabeçalho em **cartão de metadados** com campos rotulados (Série indicada /
+  Tempo / Materiais) — resolve os 2 formatos do PDF (colunas e linha única
+  "Série: … Tempo: … Materiais: …");
+- **objetivo** em caixa índigo; **passo a passo** em lista numerada de verdade
+  (círculo índigo com o número), reconstruída a partir dos números da extração;
+- **dica** em caixa amarela, **variação** em caixa índigo, **diário** em caixa
+  amarela com borda, **gabarito/critérios** em caixa tracejada "Só para o
+  professor", **anotações** com linhas pautadas para escrever;
+- **avaliações** viram prova desenhada: chips de tempo/pontuação/BNCC, campos
+  Nome/Turma/Data/Nº/Nota com linhas, questões numeradas com pontos, alternativas
+  em cartões, exercícios de ligar em duas colunas;
+- **leituras**: poema em bloco centralizado, perguntas "Vamos conversar?" em lista;
+- **prompts**: selo ✦ PROMPT + "Gemini gratuito" e o texto do prompt na caixa
+  índigo de borda amarela (padrão do Pack); **kit**: linha do tempo vira
+  marcadores 2010 → 2020 → HOJE → 2030; **folha do aluno** vira seção com
+  passos numerados e campos Nome/Data.
+- Artefatos da extração são descartados: rótulo "Ilustração da dinâmica",
+  falas soltas ("Oi!", "?", "~~~") e números "✓" perdidos.
+**Cobertura medida** (teste em Node sobre os 259 itens reais):
+259 itens, 0 vazios, 0 com texto cru restante; 77 listas de passos numeradas
+(dinâmicas 43 + kit 14 + atividades 20, contando as folhas do aluno); 74 blocos
+de questões; 75 formulários; 40 selos de prompt; 288 respostas de gabarito.
+**Limite conhecido:** 2 dinâmicas do Fundamental I ("A ilha dos amigos" e
+"Missão: resgate do tesouro") têm passos com 2 frases e a reconstrução por
+frases não casa com a contagem de números — caem no fallback honesto (texto
+corrido em parágrafo, conteúdo integral, sem numeração inventada). Não vale
+adivinhar a fronteira do passo: numeração errada é pior que parágrafo.
+**Não mudou:** o botão "Copiar este item" continua copiando o texto original
+bruto (o que a professora cola no WhatsApp/Docs); cópia limpa a partir dos
+blocos é um próximo passo, não desta leva.
+
 ### Impressão
 - P1 — Tabelas dentro de `.table-wrap` podem ser cortadas ao imprimir
   (overflow escondido). Liberar o overflow e reduzir a fonte da tabela no print.
@@ -103,6 +156,10 @@ Público: professores brasileiros, maioria no celular. Base: 142 volumes, 3.500 
 5. Estado vazio útil em "Minhas aulas" + contexto factual no login.
 6. Toque mínimo ~44 px (menu, botões, filtros) + correção do topo da barra de ações no celular.
 7. Spinner de carregamento, toast com aria-live, tabelas liberadas na impressão.
+8. **Extras redesenhados (P0 do Igor):** `js/extra-format.js` formata os 259 itens
+   de extra em componentes (metadados, passos numerados, questões, gabarito,
+   poema, prompt) — nada de texto cru. Verificado em Node sobre todos os itens
+   + 20 checks de renderização das rotas `#/extra/*`.
 
 ## Fica para depois (registrado, não implementado)
 
@@ -111,4 +168,9 @@ Público: professores brasileiros, maioria no celular. Base: 142 volumes, 3.500 
 - Sugerir aulas relacionadas ao fim da aula ("quem viu esta aula também abriu…").
 - Cache/offline (service worker) para abrir a aula sem internet na escola.
 - Revisão do contraste fino (`--muted` em textos pequenos) e foco visível de teclado.
+- Cópia limpa do item de extra (texto formatado a partir dos blocos, em vez do
+  texto bruto da extração) — o botão hoje copia o original.
+- Reconstrução dos passos das 2 dinâmicas restantes com passos de 2 frases
+  ("A ilha dos amigos", "Missão: resgate do tesouro") — hoje caem no fallback
+  de parágrafo; exige decisão de fronteira que o texto extraído não registra.
 - Download do extra sem arquivo associado (href vazio) — corrigir nos dados.

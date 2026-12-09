@@ -534,8 +534,8 @@
       <p><a class="btn btn-outline btn-sm" href="${esc(x.pdf || x.docx || "")}" target="_blank" rel="noopener">${x.docx ? "⬇ Baixar DOCX editável" : "⬇ Baixar PDF original (" + (x.pages ? x.pages + " páginas" : "PDF") + ")"}</a></p></div>
       ${(x.items || []).map((it, i) => `<details class="extra-item">
         <summary>${esc(it.title || ("Item " + (i + 1)))}</summary>
-        ${it.text ? `<div class="item-text">${esc(it.text)}</div>
-        <div class="item-actions"><button class="btn btn-green btn-sm" data-copy="${i}">⧉ Copiar este item</button></div>` : `<p style="color:var(--muted);font-size:14px">Texto disponível no PDF original (link acima).</p>`}
+        ${it.text ? (typeof PackExtras !== "undefined" ? `<div class="item-body">${PackExtras.format(it.text)}</div>` : `<div class="item-text">${esc(it.text)}</div>`)
+        + `<div class="item-actions"><button class="btn btn-green btn-sm" data-copy="${i}">⧉ Copiar este item</button></div>` : `<p style="color:var(--muted);font-size:14px">Texto disponível no PDF original (link acima).</p>`}
       </details>`).join("")}
     </main>${footer()}`;
   }
