@@ -86,7 +86,7 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 /* ---------- filtros ---------- */
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .filter-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
-  padding:8px 14px;font-size:14px;font-weight:600}
+  padding:8px 14px;font-size:14px;font-weight:600;min-height:40px}
 .filter-btn.active{background:var(--indigo);border-color:var(--indigo);color:#fff}
 
 /* ---------- lista de aulas ---------- */
@@ -97,7 +97,8 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .lesson-num{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--indigo);color:#fff;
   display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px}
 .lesson-item h3{margin:0 0 4px;font-size:16.5px;line-height:1.35}
-.lesson-item p{margin:0;color:var(--muted);font-size:14px}
+.lesson-item p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;
+  -webkit-box-orient:vertical;overflow:hidden}
 .lesson-item .bncc{margin-top:8px;display:flex;gap:6px;flex-wrap:wrap}
 .bncc-code{background:var(--indigo-soft);color:var(--indigo);border-radius:6px;padding:2px 7px;font-size:12px;font-weight:700}
 
@@ -108,22 +109,23 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .copybar{position:sticky;top:64px;z-index:40;display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;
   background:rgba(246,247,251,.94);backdrop-filter:blur(4px);padding:10px;border:1px solid var(--line);border-radius:12px}
 .btn{display:inline-flex;align-items:center;gap:7px;border:0;border-radius:999px;padding:11px 18px;
-  font-size:15px;font-weight:700;text-decoration:none}
+  font-size:15px;font-weight:700;text-decoration:none;min-height:44px}
 .btn-green{background:var(--green);color:#fff}
 .btn-green:hover{background:var(--green-dark)}
 .btn-yellow{background:var(--yellow);color:var(--indigo)}
 .btn-outline{background:#fff;border:1.5px solid var(--indigo);color:var(--indigo)}
 .btn-outline:hover{background:var(--indigo-soft)}
-.btn-sm{padding:8px 14px;font-size:14px}
+.btn-sm{padding:8px 14px;font-size:14px;min-height:38px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--indigo);color:#fff;
   padding:12px 20px;border-radius:999px;font-weight:600;font-size:14.5px;box-shadow:0 8px 24px rgba(0,0,0,.3);
   z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.show{opacity:1}
 .lesson-body{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
   padding:28px 30px;box-shadow:var(--shadow);font-size:16.5px;line-height:1.75}
-.lesson-body h2{font-size:19px;color:var(--indigo);margin:28px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
-.lesson-body h2:first-child{margin-top:0;padding-top:0;border-top:0}
-.lesson-body h2.h1{font-size:22px}
+.lesson-body h2{font-size:19px;color:var(--indigo);margin:32px 0 12px;padding:11px 14px;
+  background:var(--indigo-soft);border-left:4px solid var(--yellow);border-radius:0 10px 10px 0}
+.lesson-body h2:first-child{margin-top:0}
+.lesson-body h2.h1{font-size:22px;background:none;border:0;padding:0;margin:0 0 10px}
 .lesson-body h3{font-size:16.5px;margin:20px 0 8px}
 .lesson-body p{margin:0 0 12px}
 .lesson-body ul,.lesson-body ol{margin:0 0 14px;padding-left:22px}
@@ -151,9 +153,15 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
 .diary-box .diary-text{white-space:pre-wrap;background:#fff;border:1px solid #EAD97A;border-radius:10px;
   padding:14px 16px;font-size:15px;line-height:1.7}
 .lesson-nav{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}
-.lesson-nav a{flex:1;min-width:200px}
+.lesson-nav a{flex:1;min-width:200px;flex-direction:column;align-items:flex-start;gap:2px}
 .lesson-nav .prev{text-align:left}
-.lesson-nav .next{text-align:right}
+.lesson-nav .next{text-align:right;align-items:flex-end}
+.lesson-nav .nav-label{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.lesson-nav .nav-title{font-size:14.5px;font-weight:700;line-height:1.35}
+.lesson-progress{margin:14px 0 0}
+.lesson-progress-track{height:8px;border-radius:999px;background:var(--line);overflow:hidden}
+.lesson-progress-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--indigo),var(--green))}
+.lesson-progress-text{display:block;margin-top:6px;font-size:13px;color:var(--muted);font-weight:600}
 
 /* ---------- extras ---------- */
 .extra-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:12px;box-shadow:var(--shadow)}
@@ -190,6 +198,13 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
   font-size:14px;font-weight:600;margin-top:14px}
 .login-err.show{display:block}
 .login-note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:16px}
+.login-facts{list-style:none;margin:0 0 6px;padding:0}
+.login-facts li{font-size:14.5px;line-height:1.5;color:var(--ink);padding-left:26px;position:relative;margin-bottom:10px}
+.login-facts li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:#DDF3E9;color:var(--green-dark);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.spinner{width:34px;height:34px;border:3px solid var(--line);border-top-color:var(--indigo);
+  border-radius:50%;margin:6px auto 12px;animation:spin 1s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
 
 /* ---------- rodapé ---------- */
 .footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 16px 40px}
@@ -258,6 +273,9 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
   .lesson-head,.lesson-body{border:0;box-shadow:none;padding:0;margin:0 0 16px;max-width:100%}
   .lesson-body{font-size:12pt!important;line-height:1.6}
   .diary-box{border:1.5px solid #999;background:#fff;break-inside:avoid}
+  .lesson-body .table-wrap{overflow:visible;border:0}
+  .lesson-body table{min-width:0;font-size:10.5pt}
+  .lesson-progress-track{border:1px solid #999}
   a{color:#000;text-decoration:none}
 }
 
@@ -266,7 +284,8 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
   .topbar-inner{flex-wrap:wrap}
   .topbar-search{order:3;flex-basis:100%}
   .topbar nav{margin-left:auto}
-  .topbar nav a{padding:8px 7px;font-size:13px}
+  .topbar nav a{padding:11px 10px;font-size:13px;min-height:44px;display:inline-flex;align-items:center}
+  .btn-logout{min-height:44px;padding:9px 12px}
   .hero{padding:26px 20px 24px;flex-direction:column;align-items:stretch}
   .hero-img{width:100%;max-height:190px;object-fit:cover}
   .chip-group-label{min-width:0;flex-basis:100%}
@@ -276,9 +295,12 @@ a.card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(20,28,80,.1),
   .wrap{padding:14px 12px 70px}
   .lesson-body{padding:20px 18px;font-size:16px}
   .lesson-head{padding:16px}
-  .copybar{top:118px}
+  .lesson-head h1{font-size:21px}
+  .copybar{top:132px}
+  .copybar .btn{flex:1 1 auto;justify-content:center}
   .btn{padding:11px 15px;font-size:14.5px}
 }
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important}
+  .spinner{animation:none}
 }

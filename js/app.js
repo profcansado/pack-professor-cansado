@@ -21,7 +21,7 @@
   function esc(s) { return PackMD.esc(s); }
   function toast(msg) {
     let t = document.querySelector(".toast");
-    if (!t) { t = document.createElement("div"); t.className = "toast"; document.body.appendChild(t); }
+    if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
     t.textContent = msg; t.classList.add("show");
     clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
   }
@@ -137,7 +137,10 @@
     </div></header>`;
   }
   function footer() {
-    return `<footer class="footer"><b>Pack Professor Cansado</b> · 142 volumes · 710 planejamentos BNCC · 16 materiais extras<br>
+    const vols = (D.manifest && D.manifest.volumes) || [];
+    const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
+    const extras = (D.extras || []).length;
+    return `<footer class="footer"><b>Pack Professor Cansado</b> · ${vols.length || 142} volumes · ${lessons || 3500} planejamentos BNCC · ${extras || 16} materiais extras<br>
     Feito para professores — abra, leia, copie e aplique.</footer>`;
   }
   function bindChrome() {
@@ -153,10 +156,17 @@
 
   // ---------- telas ----------
   function viewLogin() {
+    const vols = (D.manifest && D.manifest.volumes) || [];
+    const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     return `<div class="login-screen"><div class="login-card">
       <div class="brand-mark">P</div>
       <h1>Pack Professor Cansado</h1>
       <p>Entre com seu acesso para abrir os planejamentos BNCC, os extras e copiar tudo o que precisar.</p>
+      <ul class="login-facts">
+        <li><b>${lessons || 3500} planejamentos</b> prontos de 50 minutos, do 1º ano ao Ensino Médio</li>
+        <li>Busque por tema, matéria ou código BNCC e abra a aula em segundos</li>
+        <li>Copie a aula completa e o texto pronto para o diário</li>
+      </ul>
       <form id="login-form">
         <label for="login-user">Usuário</label>
         <input id="login-user" type="text" autocomplete="username" placeholder="Seu usuário" required>
@@ -249,7 +259,9 @@
           <span><h3>${esc(r.title)}</h3>
           <p>${v ? esc(v.yearLabel + " · " + v.subject) : ""}</p></span></a>
           <button class="btn-remove" data-unapl="${esc(r.vol)}:${r.n}" title="Desmarcar como aplicada" aria-label="Desmarcar como aplicada">✕</button></div>`;
-      }).join("")}</div>` : ""}` : ""}
+      }).join("")}</div>` : ""}` : `<h2 class="section-title">Minhas aulas</h2>
+      <p class="section-sub">Suas aulas favoritas e as que você já aplicou ficam aqui, salvas neste aparelho.</p>
+      <div class="empty">Você ainda não salvou nenhuma aula. Dentro de uma aula, toque em <b>♡ Favoritar</b> ou <b>✓ Já apliquei</b> para encontrá-la aqui rapidinho.<br><br><a class="btn btn-green btn-sm" href="#/materias">Procurar uma aula →</a></div>`}
 
       <h2 class="section-title">Navegue por matéria</h2>
       <p class="section-sub">Entre direto na matéria — todos os anos e níveis num só lugar.</p>
@@ -263,11 +275,12 @@
       <p class="section-sub">Escolha o nível, depois o ano e a matéria.</p>
       <div class="grid">${levels.map(l => {
         const n = vols.filter(v => v.level === l.id).length;
+        const lessonsL = vols.filter(v => v.level === l.id).reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
         return `<a class="card level-${l.id}" href="#/nivel/${l.id}">
           <span class="tag">${l.years.length} anos/séries</span>
           <h3>${esc(l.label)}</h3>
           <p>${l.years.map(y => y.label).join(" · ")}</p>
-          <div class="meta"><span><b>${n}</b> volumes</span><span><b>${n * 5}</b> planejamentos</span></div></a>`;
+          <div class="meta"><span><b>${n}</b> volumes</span><span><b>${lessonsL}</b> planejamentos</span></div></a>`;
       }).join("")}</div>
 
       <h2 class="section-title">Materiais extras</h2>
@@ -302,10 +315,11 @@
 
   function viewMaterias() {
     const subs = subjects();
+    const lessons = (D.manifest.volumes || []).reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     return `${topbar("materias")}<main class="wrap">
       <div class="crumbs"><a href="#/">Início</a> › Matérias</div>
       <div class="page-head"><h1>Navegue por matéria</h1>
-      <p>${subs.length} matérias · 142 volumes · 710 planejamentos — escolha a matéria e veja todos os anos.</p></div>
+      <p>${subs.length} matérias · ${D.manifest.volumes.length} volumes · ${lessons} planejamentos — escolha a matéria e veja todos os anos.</p></div>
       <div class="grid">${subs.map(s => `<a class="card subject-card" href="#/materia/${s.slug}">
         <img class="subject-img" src="${subjectImg(s.slug)}" alt="Ilustração de ${esc(s.name)}" loading="lazy">
         <h3>${esc(s.name)}</h3>
@@ -331,8 +345,8 @@
         <h2 class="section-title">${esc(LEVEL_LABEL[l] || l)}</h2>
         <div class="grid">${byLevel[l].map(v => `<a class="card level-${l}" href="#/volume/${v.id}">
           <span class="tag">${esc(v.yearLabel)}</span>
-          <h3>${esc(v.yearLabel)} · ${esc(v.subject)}</h3><p>5 planejamentos prontos para aplicar</p>
-          <div class="meta"><span><b>5</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>`).join("")}
+          <h3>${esc(v.yearLabel)} · ${esc(v.subject)}</h3><p>${(v.lessons || []).length} planejamentos prontos para aplicar</p>
+          <div class="meta"><span><b>${(v.lessons || []).length}</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>`).join("")}
     </main>${footer()}`;
   }
 
@@ -340,16 +354,19 @@
     const level = ((D.manifest || {}).levels || []).find(l => l.id === levelId);
     if (!level) return viewNotFound();
     const vols = (D.manifest.volumes || []).filter(v => v.level === levelId);
+    const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     return `${topbar()}<main class="wrap">
       <div class="crumbs"><a href="#/">Início</a> › ${esc(level.label)}</div>
       <div class="page-head"><h1>${esc(level.label)}</h1>
-      <p>${vols.length} volumes · ${vols.length * 5} planejamentos de 50 minutos</p></div>
+      <p>${vols.length} volumes · ${lessons} planejamentos de 50 minutos</p></div>
       <div class="grid">${level.years.map(y => {
-        const n = vols.filter(v => v.year === y.id).length;
+        const yearVols = vols.filter(v => v.year === y.id);
+        const n = yearVols.length;
+        const lessonsY = yearVols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
         return `<a class="card level-${levelId}" href="#/ano/${levelId}/${y.id}">
           <span class="tag">${n} matérias</span><h3>${esc(y.label)}</h3>
           <p>${vols.filter(v => v.year === y.id).map(v => v.subject).join(" · ")}</p>
-          <div class="meta"><span><b>${n * 5}</b> planejamentos</span></div></a>`;
+          <div class="meta"><span><b>${lessonsY}</b> planejamentos</span></div></a>`;
       }).join("")}</div>
     </main>${footer()}`;
   }
@@ -359,14 +376,15 @@
     const year = level && level.years.find(y => y.id === yearId);
     if (!level || !year) return viewNotFound();
     const vols = (D.manifest.volumes || []).filter(v => v.level === levelId && v.year === yearId);
+    const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
     return `${topbar()}<main class="wrap">
       <div class="crumbs"><a href="#/">Início</a> › <a href="#/nivel/${levelId}">${esc(level.label)}</a> › ${esc(year.label)}</div>
       <div class="page-head"><h1>${esc(year.label)} — ${esc(level.label)}</h1>
-      <p>${vols.length} matérias · ${vols.length * 5} planejamentos</p></div>
+      <p>${vols.length} matérias · ${lessons} planejamentos</p></div>
       <div class="grid">${vols.map(v => `<a class="card level-${levelId}" href="#/volume/${v.id}">
         <span class="tag">${v.pages ? v.pages + " páginas" : "Volume"}</span>
-        <h3>${esc(v.subject)}</h3><p>5 planejamentos prontos para aplicar</p>
-        <div class="meta"><span><b>5</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>
+        <h3>${esc(v.subject)}</h3><p>${(v.lessons || []).length} planejamentos prontos para aplicar</p>
+        <div class="meta"><span><b>${(v.lessons || []).length}</b> aulas</span><span>BNCC incluída</span></div></a>`).join("")}</div>
     </main>${footer()}`;
   }
 
@@ -409,6 +427,10 @@
           ${lesson.objective ? `<p class="obj"><strong>Objetivo:</strong> ${esc(lesson.objective.replace(/^Objetivo da aula\s*/i, ""))}</p>` : ""}
           ${(lesson.bncc && lesson.bncc.length) ? `<span class="bncc">${lesson.bncc.map(c => `<span class="bncc-code">${esc(c)}</span>`).join("")}</span>` : ""}
         </div>
+        <div class="lesson-progress" role="progressbar" aria-valuenow="${lesson.n}" aria-valuemin="1" aria-valuemax="${v.lessons.length}" aria-label="Progresso neste volume">
+          <div class="lesson-progress-track"><div class="lesson-progress-fill" style="width:${Math.round(lesson.n / v.lessons.length * 100)}%"></div></div>
+          <span class="lesson-progress-text">Aula ${lesson.n} de ${v.lessons.length} · ${Math.round(lesson.n / v.lessons.length * 100)}% do volume</span>
+        </div>
         <div class="copybar">
           <button class="btn btn-green" id="copy-all">⧉ Copiar aula completa</button>
           ${lesson.diary ? `<button class="btn btn-yellow" id="copy-diary">✎ Copiar texto do diário</button>` : ""}
@@ -431,8 +453,8 @@
           <p style="margin-top:12px"><button class="btn btn-yellow btn-sm" id="copy-diary-2">Copiar texto do diário</button></p>
         </div>` : ""}
         <div class="lesson-nav">
-          ${prev ? `<a class="btn btn-outline prev" href="#/aula/${v.id}/${prev.n}">← Aula ${prev.n}: ${esc(prev.title)}</a>` : "<span></span>"}
-          ${next ? `<a class="btn btn-outline next" href="#/aula/${v.id}/${next.n}">Aula ${next.n}: ${esc(next.title)} →</a>` : ""}
+          ${prev ? `<a class="btn btn-outline prev" href="#/aula/${v.id}/${prev.n}"><span class="nav-label">← Aula anterior</span><span class="nav-title">Aula ${prev.n}: ${esc(prev.title)}</span></a>` : "<span></span>"}
+          ${next ? `<a class="btn btn-outline next" href="#/aula/${v.id}/${next.n}"><span class="nav-label">Próxima aula →</span><span class="nav-title">Aula ${next.n}: ${esc(next.title)}</span></a>` : ""}
         </div>
       </main>${footer()}`;
     }).then(html => {
@@ -529,10 +551,14 @@
   function viewBusca(q) {
     const nq = norm(q);
     const idx = D.searchIndex || [];
-    const results = nq ? idx.filter(it => (it.text || "").indexOf(nq) !== -1 ||
-      norm(it.title).indexOf(nq) !== -1 || norm(it.subject).indexOf(nq) !== -1) : [];
-    // ordena: título exato primeiro, depois o resto
-    results.sort((a, b) => (norm(b.title).indexOf(nq) === 0 ? 1 : 0) - (norm(a.title).indexOf(nq) === 0 ? 1 : 0));
+    // Busca por palavras: TODAS as palavras precisam aparecer (título, tema,
+    // objetivo ou matéria). "frações 5 ano" funciona; a ordem não importa.
+    const words = nq.split(/\s+/).filter(Boolean);
+    const hay = it => (it.text || "") + " " + norm(it.title) + " " + norm(it.subject) + " " + norm(it.yearLabel || "");
+    const results = words.length ? idx.filter(it => words.every(w => hay(it).indexOf(w) !== -1)) : [];
+    // ordena: título começando pela primeira palavra primeiro, depois o resto
+    const first = words[0] || "";
+    results.sort((a, b) => (norm(b.title).indexOf(first) === 0 ? 1 : 0) - (norm(a.title).indexOf(first) === 0 ? 1 : 0));
     const shown = results.slice(0, 60);
     return `${topbar()}<main class="wrap">
       <div class="crumbs"><a href="#/">Início</a> › Busca</div>
@@ -541,11 +567,9 @@
         <input type="search" name="q" value="${esc(q)}" aria-label="Buscar"><button type="submit">Buscar</button></form>
       <p class="search-meta">${results.length} planejamento(s) encontrado(s)${results.length > 60 ? " — mostrando os 60 primeiros" : ""}. Busca por título, tema, objetivo e código BNCC.</p>
       ${shown.length ? shown.map(r => {
-        const v = volById(r.vol);
         return `<a class="result-item" href="#/aula/${r.vol}/${r.n}">
           <span class="path">${esc(r.yearLabel || "")} · ${esc(r.subject || "")} · Aula ${r.n}</span>
-          <h3>${esc(r.title)}</h3>
-          <p>${v ? esc(v.yearLabel + " · " + v.subject) : ""}</p></a>`;
+          <h3>${esc(r.title)}</h3></a>`;
       }).join("") : `<div class="empty">Nada por aqui com esse termo. Tente outra palavra — ex.: “fração”, “cordel”, “experimento”, “ditado”.</div>`}
     </main>${footer()}`;
   }
@@ -715,7 +739,7 @@
       <p>${esc(msg)}</p><p><a class="btn btn-green btn-sm" href="#/">Voltar ao início</a></p></div></main>${footer()}`;
   }
   function viewLoading() {
-    return `${topbar()}<main class="wrap"><div class="empty">Carregando…</div></main>${footer()}`;
+    return `${topbar()}<main class="wrap"><div class="empty"><div class="spinner" aria-hidden="true"></div><p>Carregando…</p></div></main>${footer()}`;
   }
 
   // ---------- roteador ----------
