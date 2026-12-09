@@ -1401,6 +1401,206 @@ PACK_DATA.searchIndex = [
     "text": "arte publica: do muralismo mexicano ao grafite brasileiro arte publica — muralismo mexicano, grafite brasileiro e a arte na rua objetivo da aula ao final da aula, o aluno explica por que a arte saiu do museu para a rua, le um mural apontando tema, escala e publico, e argumenta se o grafite e vandalismo ou patrimonio — com evidencia. em13lgg604 em13lgg603 em13lgg701"
   },
   {
+    "id": "1a-serie-historia-da-arte#21",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 21,
+    "title": "Arte da Mesopotâmia: quem inventou a escrita inventou a arte?",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte da mesopotamia: quem inventou a escrita inventou a arte? arte da mesopotamia — zigurates, escrita cuneiforme e a arte dos primeiros imperios objetivo da aula ao final da aula, o aluno explica por que a arte mesopotamica servia aos deuses e aos reis, le um relevo ou uma estela apontando escrita, escala e simbolos, e argumenta por que o portao de ishtar e a estela de hamurabi sao arte — e nao so documento. em13lgg601 em13lgg604 em13lgg202"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#22",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 22,
+    "title": "Arte persa: o império que esculpiu a própria propaganda",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte persa: o imperio que esculpiu a propria propaganda arte persa — persepolis, os relevos aquemenidas e a arte do maior imperio antigo objetivo da aula ao final da aula, o aluno explica como os persas usaram a arte para unir um imperio de muitos povos, le um relevo de persepolis apontando figuras, roupas e gestos, e argumenta por que a arte persa mostra povos diferentes trazendo presentes — e nao vencidos acorrentados. em13lgg601 em13lgg602 em13lgg604"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#23",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 23,
+    "title": "Arte da China antiga: um exército de barro para proteger um imperador morto",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte da china antiga: um exercito de barro para proteger um imperador morto arte da china antiga — o exercito de terracota, a porcelana e a pintura em seda objetivo da aula ao final da aula, o aluno explica por que o primeiro imperador da china mandou fazer um exercito de barro, le uma figura de terracota apontando rosto, roupa e posicao, e argumenta por que a porcelana e a pintura em seda mostram uma china que valorizava o gesto e o vazio. em13lgg601 em13lgg602 em13lgg603"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#24",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 24,
+    "title": "Arte japonesa: a onda que virou o mundo de cabeça para baixo",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte japonesa: a onda que virou o mundo de cabeca para baixo arte japonesa — ukiyo-e, hokusai e a xilogravura que conquistou a europa objetivo da aula ao final da aula, o aluno explica o que e o ukiyo-e, le a grande onda de kanagawa, de hokusai, apontando composicao, cor e movimento, e argumenta por que uma gravura barata, feita para o povo, acabou mudando a arte europeia. em13lgg601 em13lgg602 em13lgg105"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#25",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 25,
+    "title": "Arte da Índia: templos que contam histórias em pedra",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte da india: templos que contam historias em pedra arte da india — templos esculpidos, miniaturas e o deus que danca objetivo da aula ao final da aula, o aluno explica por que o templo indiano e um livro esculpido em pedra, le uma escultura de shiva nataraja apontando gesto, ritmo e simbolos, e argumenta por que a arte indiana mistura religiao, corpo e festa sem separar uma coisa da outra. em13lgg601 em13lgg604 em13lgg602"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#26",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 26,
+    "title": "América pré-colombiana: pirâmides sem faraó?",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "america pre-colombiana: piramides sem farao? america pre-colombiana — maias, astecas e incas antes da chegada dos europeus objetivo da aula ao final da aula, o aluno explica o que maias, astecas e incas construiram antes de 1492, compara uma piramide maia e uma construcao inca em pelo menos dois aspectos e argumenta por que chamar essas obras de “primitivas” diz mais sobre quem olha do que sobre quem fez. em13lgg601 em13lgg604 em13lgg303"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#27",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 27,
+    "title": "Arte paleocristã: a arte escondida debaixo de Roma",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte paleocrista: a arte escondida debaixo de roma arte paleocrista — catacumbas, simbolos secretos e as primeiras imagens cristas objetivo da aula ao final da aula, o aluno explica por que os primeiros cristaos faziam arte escondida, le uma pintura de catacumba apontando simbolos secretos — o peixe, o bom pastor, o pao e o vinho — e argumenta por que a arte paleocrista usava codigos em vez de imagens diretas. em13lgg601 em13lgg604 em13lgg203"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#28",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 28,
+    "title": "Arte etrusca: os mestres que Roma copiou — e esqueceu?",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte etrusca: os mestres que roma copiou — e esqueceu? arte etrusca — sarcofagos, tumbas pintadas e os mestres dos romanos objetivo da aula ao final da aula, o aluno explica quem foram os etruscos e por que roma herdou tanto deles, le o sarcofago dos esposos apontando gesto, sorriso e material, e argumenta por que os etruscos foram apagados da historia — e o que a arte deles prova sobre quem eles eram. em13lgg601 em13lgg103 em13lgg202"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#29",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 29,
+    "title": "Arte celta: espirais, nós e um livro de ouro",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte celta: espirais, nos e um livro de ouro arte celta — espirais, nos entrelacados, o livro de kells e o ouro dos torques objetivo da aula ao final da aula, o aluno explica o que sao as espirais e os nos da arte celta, le uma pagina do livro de kells apontando entrelacamento, cor e detalhe, e argumenta por que uma arte sem perspectiva e sem figura realista pode ser tao sofisticada quanto a arte grega. em13lgg601 em13lgg602 em13lgg103"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#30",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 30,
+    "title": "Arte otomana: o império dos azulejos azuis",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte otomana: o imperio dos azulejos azuis arte otomana — sinan, a mesquita azul e os azulejos de iznik objetivo da aula ao final da aula, o aluno explica como os otomanos transformaram a mesquita num ceu de azulejos, le a mesquita azul apontando cupula, minaretes e azulejos, e argumenta por que a arquitetura otomana mistura fe, matematica e poder imperial. em13lgg601 em13lgg604 em13lgg203"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#31",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 31,
+    "title": "Iluminuras e vitrais: livros de ouro e janelas de luz",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "iluminuras e vitrais: livros de ouro e janelas de luz iluminuras e vitrais medievais — os livros de horas e a luz de chartres objetivo da aula ao final da aula, o aluno explica por que os livros medievais eram iluminados com ouro, le uma pagina das tres riches heures apontando cena, detalhe e cor, e argumenta por que o vitral era a “televisao” da idade media. em13lgg601 em13lgg602 em13lgg104"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#32",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 32,
+    "title": "Tapeçaria medieval: a história bordada na parede",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "tapecaria medieval: a historia bordada na parede tapecaria medieval — a tapecaria de bayeux e a dama e o unicornio objetivo da aula ao final da aula, o aluno explica por que a tapecaria era o “cinema” da idade media, le um trecho da tapecaria de bayeux apontando cena, gesto e texto bordado, e argumenta por que uma historia bordada em pano pode ser tao confiavel — ou tao mentirosa — quanto um livro. em13lgg601 em13lgg604 em13lgg603"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#33",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 33,
+    "title": "Arte bizantina: os mosaicos de Ravena — ouro que brilha no escuro",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte bizantina: os mosaicos de ravena — ouro que brilha no escuro arte bizantina — os mosaicos de ravena, justiniano e teodora objetivo da aula ao final da aula, o aluno explica por que os mosaicos de ravena brilham com ouro, le o mosaico de justiniano apontando ouro, olhar e posicao, e argumenta por que o imperador e a imperatriz aparecem como santos — e o que isso diz sobre o poder bizantino. em13lgg601 em13lgg602 em13lgg604"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#34",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 34,
+    "title": "Arte sacra brasileira: santos de madeira que andam em procissão",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte sacra brasileira: santos de madeira que andam em procissao arte sacra brasileira — imaginaria, santos de madeira policromada e devocao popular objetivo da aula ao final da aula, o aluno explica o que e a imaginaria brasileira, le uma imagem de santo apontando madeira, policromia e gesto, e argumenta por que um santo de madeira nao e so uma escultura: ele anda em procissao, recebe vela e promessa. em13lgg601 em13lgg604 em13lgg302"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#35",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 35,
+    "title": "Retrato e natureza-morta no século XVII: o que uma caveira diz sobre a vida?",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "retrato e natureza-morta no seculo xvii: o que uma caveira diz sobre a vida? retrato e natureza-morta no seculo xvii — vermeer, rembrandt e a vanitas holandesa objetivo da aula ao final da aula, o aluno explica por que os holandeses do seculo xvii pintavam retratos e naturezas-mortas, le uma vanitas apontando caveira, relogio e flores murchas, e argumenta por que uma pintura de objetos parados fala mais da vida do que um retrato de rei. em13lgg602 em13lgg103 em13lgg102"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#36",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 36,
+    "title": "A paisagem no século XIX: quando a natureza virou a estrela",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "a paisagem no seculo xix: quando a natureza virou a estrela a paisagem no seculo xix — turner, constable, friedrich e a natureza como protagonista objetivo da aula ao final da aula, o aluno explica como a paisagem deixou de ser fundo e virou tema, le uma paisagem de turner ou friedrich apontando ceu, luz e figura humana, e argumenta por que o seculo xix colocou a natureza no centro da pintura. em13lgg602 em13lgg601 em13lgg102"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#37",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 37,
+    "title": "Arte e ciência no Renascimento: o artista que abria corpos para pintar melhor",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte e ciencia no renascimento: o artista que abria corpos para pintar melhor arte e ciencia no renascimento — perspectiva, anatomia e o olhar de leonardo objetivo da aula ao final da aula, o aluno explica como a ciencia mudou a arte renascentista, le um estudo anatomico de leonardo apontando musculo, osso e movimento, e argumenta por que a perspectiva e a anatomia fizeram a pintura parecer real — e o que essa “verdade” esconde. em13lgg601 em13lgg103 em13lgg701"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#38",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 38,
+    "title": "Do mármore ao bronze: a escultura que pesa uma tonelada — e parece voar",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "do marmore ao bronze: a escultura que pesa uma tonelada — e parece voar do marmore ao bronze: a escultura — da talha a fundicao em cera perdida objetivo da aula ao final da aula, o aluno explica a diferenca entre esculpir marmore e fundir bronze, compara uma escultura de marmore e uma de bronze em pelo menos dois aspectos e argumenta por que o bronze permitiu gestos que o marmore nao aguenta. em13lgg601 em13lgg603 em13lgg104"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#39",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 39,
+    "title": "Arte e mitologia grega: deuses com corpo de gente — e defeito de gente",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte e mitologia grega: deuses com corpo de gente — e defeito de gente arte e mitologia grega — os deuses no vaso, no templo e na escultura objetivo da aula ao final da aula, o aluno explica por que os gregos davam aos deuses corpo, ciume e defeito humanos, le um vaso de figuras vermelhas apontando mito, gesto e atributo, e argumenta por que a mitologia era a “televisao” da grecia — a historia que todo mundo conhecia. em13lgg601 em13lgg202 em13lgg302"
+  },
+  {
+    "id": "1a-serie-historia-da-arte#40",
+    "vol": "1a-serie-historia-da-arte",
+    "n": 40,
+    "title": "Arte do ferro e da forja: o metal que virou deus, espada e portão",
+    "subject": "História da Arte",
+    "yearLabel": "1ª série",
+    "level": "em",
+    "text": "arte do ferro e da forja: o metal que virou deus, espada e portao arte do ferro e da forja — o ferreiro, ogum e o ferro como arte objetivo da aula ao final da aula, o aluno explica por que o ferro foi o metal mais temido e mais sagrado da historia, le uma obra de ferro — grade, espada ou escultura — apontando forma, funcao e simbolo, e argumenta por que o ferreiro era, ao mesmo tempo, artista, mago e deus. em13lgg601 em13lgg604 em13lgg603"
+  },
+  {
     "id": "1a-serie-lingua-inglesa#1",
     "vol": "1a-serie-lingua-inglesa",
     "n": 1,
@@ -7201,6 +7401,206 @@ PACK_DATA.searchIndex = [
     "text": "fechamento: a linha do tempo da arte — do neoclassicismo ao grafite fechamento — linha do tempo da historia da arte e preparacao para o enem objetivo da aula ao final da aula, o aluno situa os 20 movimentos estudados numa linha do tempo, explica a ruptura de cada um com uma evidencia e argumenta, com evidencia, qual ruptura mudou mais a historia da arte — e por que. em13lgg601 em13lgg302 em13lgg703"
   },
   {
+    "id": "2a-serie-historia-da-arte#21",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 21,
+    "title": "Design gráfico e cartaz político: um pedaço de papel pode derrubar um governo?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "design grafico e cartaz politico: um pedaco de papel pode derrubar um governo? design grafico e cartaz politico — el lissitzky, rodchenko e o cartaz de protesto objetivo da aula ao final da aula, o aluno explica como o cartaz politico virou arma de comunicacao no seculo xx, compara tres cartazes em pelo menos dois aspectos e argumenta, com evidencia, se o cartaz e arte, propaganda ou as duas coisas ao mesmo tempo. em13lgg102 em13lgg202 em13lgg604"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#22",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 22,
+    "title": "Arte cinética e op art: a obra que se mexe — ou mexe com você?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte cinetica e op art: a obra que se mexe — ou mexe com voce? arte cinetica e op art — vasarely, bridget riley, soto e palatnik objetivo da aula ao final da aula, o aluno explica a diferenca entre arte cinetica e op art, identifica o efeito de movimento em tres obras e argumenta, com evidencia, se a obra que se mexe e arte ou truque de otica. em13lgg602 em13lgg603 em13lgg103"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#23",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 23,
+    "title": "Minimalismo: menos é mais — ou menos é só menos?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "minimalismo: menos e mais — ou menos e so menos? minimalismo — donald judd, dan flavin e agnes martin objetivo da aula ao final da aula, o aluno explica o que foi o minimalismo, identifica as marcas do estilo em tres obras e argumenta, com evidencia, se “menos e mais” ou se “menos e so menos”. em13lgg602 em13lgg601 em13lgg103"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#24",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 24,
+    "title": "Arte feminista dos anos 1970: quem pode pintar o corpo da mulher?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte feminista dos anos 1970: quem pode pintar o corpo da mulher? arte feminista dos anos 1970 — judy chicago, guerrilla girls e yoko ono objetivo da aula ao final da aula, o aluno explica o que foi a arte feminista dos anos 1970, identifica tres obras e suas denuncias e argumenta, com evidencia, se a arte precisa ser feita por mulheres para falar das mulheres. em13lgg102 em13lgg302 em13lgg604"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#25",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 25,
+    "title": "Arte e ditadura no Brasil: o que fazer quando é proibido falar?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte e ditadura no brasil: o que fazer quando e proibido falar? arte e ditadura no brasil — censura, 1964–1985, cildo meireles e artur barrio objetivo da aula ao final da aula, o aluno explica como os artistas brasileiros responderam a censura da ditadura militar, identifica tres obras de resistencia e argumenta, com evidencia, se a arte censurada e mais forte ou mais fraca que a arte livre. em13lgg202 em13lgg302 em13lgg604"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#26",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 26,
+    "title": "Fluxus e happenings: quando a arte vira uma festa — e o público vira artista",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "fluxus e happenings: quando a arte vira uma festa — e o publico vira artista fluxus e happenings — george maciunas, allan kaprow e yoko ono objetivo da aula ao final da aula, o aluno explica o que foram o fluxus e os happenings, identifica tres obras ou acoes e argumenta, com evidencia, se uma acao que dura 5 minutos e some pode ser arte. em13lgg603 em13lgg301 em13lgg201"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#27",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 27,
+    "title": "Arte postal: a obra que chega pelo correio — e antes da internet",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte postal: a obra que chega pelo correio — e antes da internet arte postal (mail art) — ray johnson, paulo bruscky e clemente padin objetivo da aula ao final da aula, o aluno explica o que foi a arte postal, identifica tres artistas e suas redes e argumenta, com evidencia, se uma carta pode ser obra de arte — ou se e so correspondencia. em13lgg105 em13lgg101 em13lgg301"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#28",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 28,
+    "title": "Arte sonora e música experimental: dá para ouvir uma obra de arte?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte sonora e musica experimental: da para ouvir uma obra de arte? arte sonora e musica experimental — john cage, pierre schaeffer e walter smetak objetivo da aula ao final da aula, o aluno explica o que foi a arte sonora e a musica experimental, identifica tres obras ou compositores e argumenta, com evidencia, se o silencio e o ruido podem ser musica — e se a musica pode ser obra de arte visual. em13lgg602 em13lgg603 em13lgg201"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#29",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 29,
+    "title": "Cinema Novo brasileiro: uma câmera na mão e uma ideia na cabeça",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "cinema novo brasileiro: uma camera na mao e uma ideia na cabeca cinema novo brasileiro — glauber rocha, nelson pereira dos santos e vidas secas objetivo da aula ao final da aula, o aluno explica o que foi o cinema novo, identifica tres filmes e seus diretores e argumenta, com evidencia, se o cinema brasileiro precisa de muito dinheiro — ou so de uma ideia. em13lgg101 em13lgg202 em13lgg601"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#30",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 30,
+    "title": "Arte chicana e latino-americana além do muralismo: quem pinta a fronteira?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte chicana e latino-americana alem do muralismo: quem pinta a fronteira? arte chicana e latino-americana alem do muralismo — judy baca, wifredo lam e torres-garcia objetivo da aula ao final da aula, o aluno explica o que foi a arte chicana e a arte latino-americana alem do muralismo, identifica tres artistas e suas obras e argumenta, com evidencia, se existe uma identidade latino-americana na arte — ou so muitas identidades. em13lgg601 em13lgg604 em13lgg302"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#31",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 31,
+    "title": "Arquitetura brutalista: o concreto pode ser bonito?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arquitetura brutalista: o concreto pode ser bonito? arquitetura brutalista — le corbusier, vilanova artigas e paulo mendes da rocha objetivo da aula ao final da aula, o aluno explica o que foi a arquitetura brutalista, identifica as marcas do estilo em tres obras e argumenta, com evidencia, se o concreto aparente e bonito ou so feio e cinza. em13lgg604 em13lgg601 em13lgg602"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#32",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 32,
+    "title": "Arte e publicidade: quem manda na sua vontade — você ou o anúncio?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte e publicidade: quem manda na sua vontade — voce ou o anuncio? arte e publicidade — toulouse-lautrec, cassandre e oliviero toscani objetivo da aula ao final da aula, o aluno explica como a arte e a publicidade se misturam, compara tres anuncios em pelo menos dois aspectos e argumenta, com evidencia, se a publicidade e arte — ou se usa a arte para vender. em13lgg101 em13lgg102 em13lgg105"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#33",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 33,
+    "title": "Arte naïf brasileira: quem nunca estudou arte pode ser artista?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte naif brasileira: quem nunca estudou arte pode ser artista? arte naif brasileira — djanira, heitor dos prazeres e mestre vitalino objetivo da aula ao final da aula, o aluno explica o que e a arte naif, identifica tres artistas brasileiros e suas obras e argumenta, com evidencia, se e preciso estudar arte para ser artista. em13lgg601 em13lgg602 em13lgg603"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#34",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 34,
+    "title": "Geração 80 e o neoexpressionismo brasileiro: a pintura voltou — e voltou brava",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "geracao 80 e o neoexpressionismo brasileiro: a pintura voltou — e voltou brava geracao 80 e o neoexpressionismo brasileiro — parque lage, 1984, leonilson e beatriz milhazes objetivo da aula ao final da aula, o aluno explica o que foi a geracao 80, identifica tres artistas e suas obras e argumenta, com evidencia, se a volta da pintura foi um retrocesso ou uma resposta ao brasil dos anos 1980. em13lgg602 em13lgg603 em13lgg604"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#35",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 35,
+    "title": "Arte digital pioneira: o computador pode ser artista?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte digital pioneira: o computador pode ser artista? arte digital pioneira, anos 1960–80 — vera molnar, harold cohen e waldemar cordeiro objetivo da aula ao final da aula, o aluno explica o que foi a arte digital pioneira, identifica tres artistas e suas obras e argumenta, com evidencia, se o computador pode ser artista — ou se e so uma ferramenta. em13lgg105 em13lgg703 em13lgg103"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#36",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 36,
+    "title": "Arte e ecologia nos anos 1970: a obra pode salvar uma floresta?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte e ecologia nos anos 1970: a obra pode salvar uma floresta? arte e ecologia nos anos 1970 — robert smithson, joseph beuys e frans krajcberg objetivo da aula ao final da aula, o aluno explica como os artistas dos anos 1970 responderam a destruicao da natureza, identifica tres obras e argumenta, com evidencia, se a arte pode salvar uma floresta — ou so denunciar que ela esta morrendo. em13lgg604 em13lgg302 em13lgg303"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#37",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 37,
+    "title": "Arte africana moderna: o modernismo também é africano?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte africana moderna: o modernismo tambem e africano? arte africana moderna — el anatsui, ibrahim el-salahi e malangatana objetivo da aula ao final da aula, o aluno explica o que foi a arte africana moderna, identifica tres artistas e suas obras e argumenta, com evidencia, se o modernismo foi so europeu — ou se a africa tambem inventou o moderno. em13lgg601 em13lgg602 em13lgg604"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#38",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 38,
+    "title": "Escultura moderna: o que sobra quando se tira tudo da figura humana?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "escultura moderna: o que sobra quando se tira tudo da figura humana? escultura moderna — constantin brancusi, alberto giacometti e victor brecheret objetivo da aula ao final da aula, o aluno explica o que foi a escultura moderna, identifica tres escultores e suas obras e argumenta, com evidencia, se uma escultura precisa parecer com uma pessoa para falar de uma pessoa. em13lgg601 em13lgg602 em13lgg603"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#39",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 39,
+    "title": "Arte e moda: o vestido pode ser uma obra de arte?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "arte e moda: o vestido pode ser uma obra de arte? arte e moda — schiaparelli e dali, yves saint laurent e jum nakao objetivo da aula ao final da aula, o aluno explica como a arte e a moda se misturam, identifica tres encontros entre arte e moda e argumenta, com evidencia, se um vestido pode ser uma obra de arte — ou se e so roupa. em13lgg105 em13lgg604 em13lgg201"
+  },
+  {
+    "id": "2a-serie-historia-da-arte#40",
+    "vol": "2a-serie-historia-da-arte",
+    "n": 40,
+    "title": "Bienais e exposições universais: quem decide o que o mundo inteiro vai ver?",
+    "subject": "História da Arte",
+    "yearLabel": "2ª série",
+    "level": "em",
+    "text": "bienais e exposicoes universais: quem decide o que o mundo inteiro vai ver? bienais e exposicoes universais — paris 1889, bienal de veneza e bienal de sao paulo objetivo da aula ao final da aula, o aluno explica o que sao as bienais e as exposicoes universais, identifica tres mostras e seus marcos e argumenta, com evidencia, se as grandes exposicoes mostram a melhor arte do mundo — ou so a arte que o poder quer mostrar. em13lgg601 em13lgg101 em13lgg703"
+  },
+  {
     "id": "2a-serie-lingua-inglesa#1",
     "vol": "2a-serie-lingua-inglesa",
     "n": 1,
@@ -12999,6 +13399,206 @@ PACK_DATA.searchIndex = [
     "yearLabel": "3ª série",
     "level": "em",
     "text": "arte brasileira contemporanea no mundo: o fecho do repertorio arte brasileira contemporanea no mundo — adriana varejao, ernesto neto, cildo meireles e beatriz milhazes: fecho do repertorio objetivo da aula ao final da aula, o aluno explica o lugar da arte brasileira contemporanea no mundo, compara uma obra de adriana varejao e uma de ernesto neto em pelo menos dois aspectos e monta um repertorio final de 5 obras brasileiras contemporaneas com 5 frases prontas para o enem. em13lgg601 em13lgg602 em13lgg303"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#21",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 21,
+    "title": "Arte e política: quando o muro vira protesto",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e politica: quando o muro vira protesto arte e politica — a arte de protesto hoje: banksy, jr, guerrilla girls, barbara kruger objetivo da aula ao final da aula, o aluno explica o que e arte de protesto hoje, compara duas obras de protesto em pelo menos dois aspectos e argumenta, com evidencia, se uma obra de protesto precisa estar na rua ou se funciona tambem dentro do museu. em13lgg604 em13lgg302 em13lgg303"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#22",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 22,
+    "title": "Arte relacional: a obra é o encontro — e se a arte for um jantar?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte relacional: a obra e o encontro — e se a arte for um jantar? arte relacional e participativa — o encontro como obra: tiravanija, gonzalez-torres, lygia clark objetivo da aula ao final da aula, o aluno explica o que e arte relacional, compara duas obras relacionais em pelo menos dois aspectos e argumenta, com evidencia, se a obra existe sem o publico — ou se o publico e a obra. em13lgg602 em13lgg603 em13lgg604"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#23",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 23,
+    "title": "Arte queer: o corpo que não pede licença",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte queer: o corpo que nao pede licenca arte queer — corpo, desejo e identidade: keith haring, leonilson, zanele muholi, nan goldin objetivo da aula ao final da aula, o aluno explica o que e arte queer, compara duas obras queer em pelo menos dois aspectos e argumenta, com evidencia, se a arte queer e uma arte sobre identidade ou uma arte para todo mundo. em13lgg601 em13lgg302 em13lgg303"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#24",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 24,
+    "title": "Arte africana contemporânea: o continente que a bienal descobriu — ou ignorou?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte africana contemporanea: o continente que a bienal descobriu — ou ignorou? arte africana contemporanea — bienais africanas e artistas atuais: el anatsui, yinka shonibare, wangechi mutu, ibrahim mahama objetivo da aula ao final da aula, o aluno explica o que e arte africana contemporanea, compara duas obras africanas atuais em pelo menos dois aspectos e argumenta, com evidencia, se a arte africana precisa da bienal europeia para ser reconhecida — ou se ja tem os proprios palcos. em13lgg601 em13lgg602 em13lgg604"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#25",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 25,
+    "title": "Arte asiática contemporânea: bolinhas, girassóis e um vaso quebrado",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte asiatica contemporanea: bolinhas, girassois e um vaso quebrado arte asiatica contemporanea — ai weiwei, yayoi kusama, takashi murakami objetivo da aula ao final da aula, o aluno explica o que e arte asiatica contemporanea, compara duas obras asiaticas atuais em pelo menos dois aspectos e argumenta, com evidencia, se a obra asiatica contemporanea rompe com a tradicao ou se reinventa a partir dela. em13lgg601 em13lgg602 em13lgg101"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#26",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 26,
+    "title": "Arte e games: o jogo é arte — ou só diversão?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e games: o jogo e arte — ou so diversao? arte e games — o videogame como linguagem artistica: passage, journey, moma objetivo da aula ao final da aula, o aluno explica por que o game pode ser arte, compara dois jogos em pelo menos dois aspectos e argumenta, com evidencia, se o que faz o game ser arte e a imagem, a historia ou a jogabilidade. em13lgg701 em13lgg702 em13lgg603"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#27",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 27,
+    "title": "Arte e moda: o vestido é obra — ou só roupa?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e moda: o vestido e obra — ou so roupa? arte e moda — o desfile como obra: schiaparelli e dali, alexander mcqueen, iris van herpen, rei kawakubo objetivo da aula ao final da aula, o aluno explica a relacao entre arte e moda, compara duas criacoes de moda em pelo menos dois aspectos e argumenta, com evidencia, se o vestido e uma obra de arte ou so uma roupa bem feita. em13lgg604 em13lgg603 em13lgg101"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#28",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 28,
+    "title": "Arquitetura contemporânea: o prédio que dança",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arquitetura contemporanea: o predio que danca arquitetura contemporanea — o edificio como escultura: zaha hadid, frank gehry, oscar niemeyer objetivo da aula ao final da aula, o aluno explica o que e arquitetura contemporanea, compara dois edificios em pelo menos dois aspectos e argumenta, com evidencia, se um predio pode ser uma obra de arte ou se e so um predio bonito. em13lgg601 em13lgg604 em13lgg103"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#29",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 29,
+    "title": "Bienais: quem decide o que o mundo vê?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "bienais: quem decide o que o mundo ve? bienais — sao paulo e veneza como sistema da arte: pavilhoes, premios e curadoria objetivo da aula ao final da aula, o aluno explica como funciona o sistema das bienais, compara a bienal de sao paulo e a bienal de veneza em pelo menos dois aspectos e argumenta, com evidencia, se a bienal mostra a melhor arte do mundo ou so a arte que o sistema escolhe. em13lgg601 em13lgg203 em13lgg101"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#30",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 30,
+    "title": "Museus de memória: o que a gente guarda — e o que a gente esquece?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "museus de memoria: o que a gente guarda — e o que a gente esquece? museus de memoria e patrimonio imaterial — memorial da resistencia, museu da pessoa, samba de roda, frevo e capoeira objetivo da aula ao final da aula, o aluno explica o que e um museu de memoria e o que e patrimonio imaterial, compara dois lugares de memoria em pelo menos dois aspectos e argumenta, com evidencia, se a memoria precisa de um predio ou se vive nas pessoas. em13lgg601 em13lgg604 em13lgg302"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#31",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 31,
+    "title": "Arte e ciência: o que o telescópio vê — e o artista mostra?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e ciencia: o que o telescopio ve — e o artista mostra? arte e ciencia — astronomia, fisica e luz: olafur eliasson, james turrell, katie paterson, tomas saraceno objetivo da aula ao final da aula, o aluno explica a relacao entre arte e ciencia, compara duas obras de arte e ciencia em pelo menos dois aspectos e argumenta, com evidencia, se a arte explica a ciencia ou se ela faz a ciencia ser sentida. em13lgg604 em13lgg103 em13lgg701"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#32",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 32,
+    "title": "Arte e redes sociais: a galeria cabe no bolso?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e redes sociais: a galeria cabe no bolso? arte e redes sociais — instagram, performance digital e nft: amalia ulman, beeple, rafael rozendaal objetivo da aula ao final da aula, o aluno explica como as redes sociais mudaram a arte, compara duas obras feitas para a rede em pelo menos dois aspectos e argumenta, com evidencia, se a rede e uma galeria nova ou so uma vitrine de vaidade. em13lgg701 em13lgg702 em13lgg101"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#33",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 33,
+    "title": "Arte e acessibilidade: e se a arte for para tocar — e ouvir?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e acessibilidade: e se a arte for para tocar — e ouvir? arte e acessibilidade — audiodescricao, arte tatil e museu para todos: bichos de lygia clark, tours tateis, replicas objetivo da aula ao final da aula, o aluno explica o que e acessibilidade na arte, compara duas formas de tornar a arte acessivel em pelo menos dois aspectos e argumenta, com evidencia, se a obra muda quando e tocada ou ouvida em vez de so olhada. em13lgg602 em13lgg603 em13lgg302"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#34",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 34,
+    "title": "Arte e humor: a charge que derruba ministro",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e humor: a charge que derruba ministro arte e humor — cartum e charge: henfil, laerte, angeli, ziraldo, millor objetivo da aula ao final da aula, o aluno explica a diferenca entre cartum e charge, compara duas charges em pelo menos dois aspectos e argumenta, com evidencia, se o humor e uma forma de arte seria ou so uma piada. em13lgg103 em13lgg302 em13lgg303"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#35",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 35,
+    "title": "Arte e esporte: o gol vira obra?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e esporte: o gol vira obra? arte e esporte — posteres olimpicos, o cartaz da copa de 2014 e a camisa como design objetivo da aula ao final da aula, o aluno explica a relacao entre arte e esporte, compara duas obras de arte e esporte em pelo menos dois aspectos e argumenta, com evidencia, se o esporte e um tema da arte ou se a arte do esporte e so propaganda. em13lgg604 em13lgg602 em13lgg303"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#36",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 36,
+    "title": "Arte funerária contemporânea: a morte também é tema?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte funeraria contemporanea: a morte tambem e tema? arte funeraria contemporanea — dia de los muertos, cemiterios como museus e a caveira de diamantes: posada, brecheret, damien hirst objetivo da aula ao final da aula, o aluno explica o que e arte funeraria contemporanea, compara duas obras funerarias em pelo menos dois aspectos e argumenta, com evidencia, se a arte sobre a morte e uma celebracao da vida ou uma forma de negar a morte. em13lgg601 em13lgg602 em13lgg604"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#37",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 37,
+    "title": "Arte e religião hoje: fé, terreiro e catedral",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e religiao hoje: fe, terreiro e catedral arte e religiao hoje — sagrado contemporaneo: bill viola, el seed, carybe e os orixas objetivo da aula ao final da aula, o aluno explica como a arte contemporanea trata o sagrado, compara duas obras religiosas atuais em pelo menos dois aspectos e argumenta, com evidencia, se a arte religiosa de hoje e fe, cultura ou provocacao. em13lgg601 em13lgg302 em13lgg604"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#38",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 38,
+    "title": "Arte e infância: desenho de criança é arte?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e infancia: desenho de crianca e arte? arte e infancia — o desenho infantil, a ilustracao e a arte-educacao: roger mello, ana mae barbosa objetivo da aula ao final da aula, o aluno explica a relacao entre arte e infancia, compara o desenho infantil e a ilustracao profissional em pelo menos dois aspectos e argumenta, com evidencia, se o desenho de crianca e arte ou so um estagio antes da arte. em13lgg602 em13lgg603 em13lgg604"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#39",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 39,
+    "title": "Arte e saúde: a arte que cura — hospitais, prisões e o manto de Bispo",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e saude: a arte que cura — hospitais, prisoes e o manto de bispo arte e saude — arte em hospitais e prisoes, arteterapia: nise da silveira, arthur bispo do rosario, doutores da alegria objetivo da aula ao final da aula, o aluno explica o que e arte e saude, compara duas experiencias de arte e saude em pelo menos dois aspectos e argumenta, com evidencia, se a arte cura, alivia ou so distrai quem sofre. em13lgg604 em13lgg603 em13lgg302"
+  },
+  {
+    "id": "3a-serie-historia-da-arte#40",
+    "vol": "3a-serie-historia-da-arte",
+    "n": 40,
+    "title": "Arte e envelhecimento: a obra-prima pode chegar aos 90?",
+    "subject": "História da Arte",
+    "yearLabel": "3ª série",
+    "level": "em",
+    "text": "arte e envelhecimento: a obra-prima pode chegar aos 90? arte e envelhecimento — a obra tardia: louise bourgeois, carmen herrera, yayoi kusama, etel adnan objetivo da aula ao final da aula, o aluno explica a relacao entre arte e envelhecimento, compara duas obras tardias em pelo menos dois aspectos e argumenta, com evidencia, se a melhor obra de um artista chega no comeco ou no fim da vida. em13lgg601 em13lgg602 em13lgg303"
   },
   {
     "id": "3a-serie-lingua-inglesa#1",
@@ -19648,7 +20248,7 @@ PACK_DATA.searchIndex = [
     "subject": "Matemática",
     "yearLabel": "4º ano",
     "level": "fi",
-    "text": "probabilidade: o que pode acontecer? probabilidade — eventos aleatorios do dia a dia: o que tem mais chance de acontecer? objetivo da aula ao final da aula, a crianca identifica, entre eventos aleatorios do dia a dia, aqueles que tem maior chance de acontecer, reconhece caracteristicas de resultados mais provaveis e registra os resultados de experimentos simples (dado, moeda, sorteio). ef04ma25"
+    "text": "probabilidade: o que pode acontecer? probabilidade — eventos aleatorios do dia a dia: o que tem mais chance de acontecer? objetivo da aula ao final da aula, a crianca identifica, entre eventos aleatorios do dia a dia, aqueles que tem maior chance de acontecer, reconhece caracteristicas de resultados mais provaveis e registra os resultados de experimentos simples (dado, moeda, sorteio). ef04ma26"
   },
   {
     "id": "4o-ano-matematica#6",

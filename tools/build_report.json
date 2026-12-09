@@ -1,6 +1,6 @@
 {
   "volumes": 142,
-  "lessons": 3500,
+  "lessons": 3560,
   "files_without_5_lessons": [
     [
       "1a-serie-biologia",
@@ -28,7 +28,7 @@
     ],
     [
       "1a-serie-historia-da-arte",
-      20
+      40
     ],
     [
       "1a-serie-lingua-inglesa",
@@ -124,7 +124,7 @@
     ],
     [
       "2a-serie-historia-da-arte",
-      20
+      40
     ],
     [
       "2a-serie-lingua-inglesa",
@@ -220,7 +220,7 @@
     ],
     [
       "3a-serie-historia-da-arte",
-      20
+      40
     ],
     [
       "3a-serie-lingua-inglesa",
