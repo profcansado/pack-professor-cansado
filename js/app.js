@@ -41,13 +41,10 @@
   function loadVolume(id) {
     if (D.volumes[id] || D.volumesData[id]) return Promise.resolve(D.volumes[id] || D.volumesData[id]);
     if (D._loaded[id]) return D._loaded[id];
-    D._loaded[id] = new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = "data/volumes/" + id + ".js";
-      s.onload = () => (D.volumes[id] || D.volumesData[id]) ? resolve(D.volumes[id] || D.volumesData[id]) : reject(new Error("volume vazio: " + id));
-      s.onerror = () => reject(new Error("não carregou: " + id));
-      document.head.appendChild(s);
-    });
+    D._loaded[id] = PackData.loadVolume(id).then(() => {
+      if (D.volumes[id] || D.volumesData[id]) return D.volumes[id] || D.volumesData[id];
+      throw new Error("volume vazio: " + id);
+    }).catch((e) => { delete D._loaded[id]; throw e; });
     return D._loaded[id];
   }
   function rememberLesson(volId, n, title) {
@@ -111,13 +108,10 @@
   function loadPrompts() {
     if (D.prompts) return Promise.resolve(D.prompts);
     if (D._promptsLoading) return D._promptsLoading;
-    D._promptsLoading = new Promise((resolve, reject) => {
-      const s = document.createElement("script");
-      s.src = "data/prompts.js";
-      s.onload = () => (D.prompts ? resolve(D.prompts) : reject(new Error("prompts vazios")));
-      s.onerror = () => reject(new Error("não carregou prompts.js"));
-      document.head.appendChild(s);
-    });
+    D._promptsLoading = PackData.loadPrompts().then(() => {
+      if (D.prompts) return D.prompts;
+      throw new Error("prompts vazios");
+    }).catch((e) => { D._promptsLoading = null; throw e; });
     return D._promptsLoading;
   }
 
@@ -151,41 +145,129 @@
       if (q) location.hash = "#/busca?q=" + encodeURIComponent(q);
     });
     const lo = document.getElementById("btn-logout");
-    if (lo) lo.addEventListener("click", () => { PackAuth.logout(); location.hash = "#/login"; render(); });
+    if (lo) lo.addEventListener("click", () => { PackAuth.logout().catch(function () {}).finally(function () { location.hash = "#/login"; render(); }); });
   }
 
   // ---------- telas ----------
+  const LOGIN_ERRORS = {
+    invalid: "E-mail ou senha incorretos. Confira e tente de novo.",
+    banned: "Este acesso foi bloqueado porque a compra foi reembolsada ou contestada. Se você comprou novamente, fale com o suporte no Instagram @profcansado.",
+    network: "Não consegui falar com o servidor de acesso. Confira a conexão e tente de novo.",
+    unconfigured: "O acesso por comprador ainda está em configuração. Tente de novo em instantes."
+  };
+  function showLoginError(id, code) {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = LOGIN_ERRORS[code] || LOGIN_ERRORS.invalid;
+    el.classList.add("show");
+  }
   function viewLogin() {
     const vols = (D.manifest && D.manifest.volumes) || [];
     const lessons = vols.reduce((a, v) => a + (v.lessons ? v.lessons.length : 0), 0);
+    const unconfigured = !PackAuth.configured();
     return `<div class="login-screen"><div class="login-card">
       <div class="brand-mark">P</div>
       <h1>Pack Professor Cansado</h1>
-      <p>Entre com seu acesso para abrir os planejamentos BNCC, os extras e copiar tudo o que precisar.</p>
+      <p>Entre com o e-mail da sua compra para abrir os planejamentos BNCC, os extras e copiar tudo o que precisar.</p>
       <ul class="login-facts">
         <li><b>${lessons || 3500} planejamentos</b> prontos de 50 minutos, do 1º ano ao Ensino Médio</li>
         <li>Busque por tema, matéria ou código BNCC e abra a aula em segundos</li>
         <li>Copie a aula completa e o texto pronto para o diário</li>
       </ul>
+      ${unconfigured ? `<div class="login-err show">O acesso por comprador ainda está em configuração. Tente de novo em instantes.</div>` : ""}
       <form id="login-form">
-        <label for="login-user">Usuário</label>
-        <input id="login-user" type="text" autocomplete="username" placeholder="Seu usuário" required>
+        <label for="login-email">E-mail da compra</label>
+        <input id="login-email" type="email" autocomplete="username" placeholder="voce@exemplo.com" required>
         <label for="login-pass">Senha</label>
         <input id="login-pass" type="password" autocomplete="current-password" placeholder="Sua senha" required>
-        <div class="login-err" id="login-err">Usuário ou senha incorretos. Confira e tente de novo.</div>
+        <div class="login-err" id="login-err">E-mail ou senha incorretos. Confira e tente de novo.</div>
         <button class="btn btn-green" type="submit">Entrar na plataforma</button>
       </form>
-      <p class="login-note">Acesso exclusivo para quem adquiriu o Pack.<br>Perdeu a senha? Fale com o suporte no Instagram @profcansado.</p>
+      <p class="login-links"><a href="#" id="login-forgot">Primeiro acesso ou esqueci a senha</a></p>
+      <form id="reset-form" class="login-reset" hidden>
+        <label for="reset-email">E-mail da compra</label>
+        <input id="reset-email" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+        <div class="login-ok" id="reset-ok">Enviamos um link para criar sua senha. Confira a caixa de entrada (e o spam).</div>
+        <div class="login-err" id="reset-err">Não consegui enviar o link. Confira o e-mail e tente de novo.</div>
+        <button class="btn btn-outline" type="submit">Enviar link para criar a senha</button>
+      </form>
+      <p class="login-note">Acesso exclusivo para quem adquiriu o Pack. O acesso é pessoal e intransferível.<br>Precisa de ajuda? Fale com o suporte no Instagram @profcansado.</p>
     </div></div>`;
   }
   function bindLogin() {
     const f = document.getElementById("login-form");
-    if (!f) return;
-    f.addEventListener("submit", e => {
+    if (f) f.addEventListener("submit", async function (e) {
       e.preventDefault();
-      const ok = PackAuth.login(document.getElementById("login-user").value, document.getElementById("login-pass").value);
-      if (ok) { location.hash = "#/"; render(); }
-      else document.getElementById("login-err").classList.add("show");
+      const btn = f.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.login(
+        document.getElementById("login-email").value,
+        document.getElementById("login-pass").value
+      );
+      if (btn) btn.disabled = false;
+      if (r.ok) { location.hash = "#/"; render(); }
+      else showLoginError("login-err", r.error);
+    });
+    const forgot = document.getElementById("login-forgot");
+    const resetForm = document.getElementById("reset-form");
+    if (forgot && resetForm) forgot.addEventListener("click", function (e) {
+      e.preventDefault();
+      resetForm.hidden = !resetForm.hidden;
+      const email = document.getElementById("login-email");
+      const re = document.getElementById("reset-email");
+      if (!resetForm.hidden && email && re && email.value) re.value = email.value;
+      if (!resetForm.hidden && re) re.focus();
+    });
+    if (resetForm) resetForm.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const btn = resetForm.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.requestPasswordReset(document.getElementById("reset-email").value);
+      if (btn) btn.disabled = false;
+      const okEl = document.getElementById("reset-ok");
+      const errEl = document.getElementById("reset-err");
+      if (errEl) errEl.classList.remove("show");
+      if (r.ok) { if (okEl) okEl.classList.add("show"); }
+      else if (errEl) showLoginError("reset-err", r.error);
+    });
+  }
+
+  // Tela de "defina sua nova senha" (link de recuperação do e-mail).
+  function viewSetPassword() {
+    return `<div class="login-screen"><div class="login-card">
+      <div class="brand-mark">P</div>
+      <h1>Defina sua nova senha</h1>
+      <p>Você chegou pelo link do e-mail. Crie uma senha só sua para entrar na plataforma.</p>
+      <form id="setpass-form">
+        <label for="setpass-1">Nova senha</label>
+        <input id="setpass-1" type="password" autocomplete="new-password" placeholder="Mínimo 6 caracteres" required minlength="6">
+        <label for="setpass-2">Repita a nova senha</label>
+        <input id="setpass-2" type="password" autocomplete="new-password" placeholder="Repita a senha" required minlength="6">
+        <div class="login-err" id="setpass-err">Não consegui definir a senha. O link pode ter expirado — peça outro na tela de login.</div>
+        <div class="login-err" id="setpass-mismatch">As senhas não são iguais.</div>
+        <button class="btn btn-green" type="submit">Salvar senha e entrar</button>
+      </form>
+      <p class="login-note">O acesso é pessoal e intransferível.</p>
+    </div></div>`;
+  }
+  function bindSetPassword(tokens) {
+    const f = document.getElementById("setpass-form");
+    if (!f) return;
+    f.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const p1 = document.getElementById("setpass-1").value;
+      const p2 = document.getElementById("setpass-2").value;
+      const mm = document.getElementById("setpass-mismatch");
+      const err = document.getElementById("setpass-err");
+      if (mm) mm.classList.remove("show");
+      if (err) err.classList.remove("show");
+      if (p1 !== p2) { if (mm) mm.classList.add("show"); return; }
+      const btn = f.querySelector("button[type=submit]");
+      if (btn) btn.disabled = true;
+      const r = await PackAuth.setPasswordWithRecovery(tokens, p1);
+      if (btn) btn.disabled = false;
+      if (r.ok) { location.hash = "#/"; render(); }
+      else if (err) err.classList.add("show");
     });
   }
 
@@ -749,9 +831,34 @@
     const parts = path.split("/").filter(Boolean);
     return { parts, query: new URLSearchParams(query || "") };
   }
-  function render() {
-    if (!PackAuth.isLoggedIn()) {
+  async function render() {
+    // Link de recuperação de senha do e-mail: abre a tela de
+    // definir nova senha antes de qualquer outra coisa.
+    const recovery = PackAuth.recoveryTokens();
+    if (recovery) {
+      app.innerHTML = viewSetPassword(); bindSetPassword(recovery); window.scrollTo(0, 0); return;
+    }
+    let logged = PackAuth.isLoggedIn();
+    if (!logged) logged = await PackAuth.ensureSession();
+    if (!logged) {
       app.innerHTML = viewLogin(); bindLogin(); window.scrollTo(0, 0); return;
+    }
+    // Sessão válida no navegador: confere no servidor em segundo
+    // plano (conta banida derruba o login sem travar a tela).
+    PackAuth.validateSession().then(function (ok) {
+      if (!ok && PackAuth.isLoggedIn() === false) render();
+    }).catch(function () {});
+    // Os dados iniciais (manifest/busca/extras) carregam aqui —
+    // no modo trancado (fase 2) só depois do login.
+    if (!PackData.ready()) {
+      app.innerHTML = viewLoading(); bindChrome();
+      try { await PackData.boot(); }
+      catch (e) {
+        app.innerHTML = `${topbar()}<main class="wrap"><div class="empty"><p>Não consegui carregar os planejamentos.</p><p><button class="btn btn-green" id="retry-load">Tentar de novo</button></p></div></main>${footer()}`;
+        const b = document.getElementById("retry-load");
+        if (b) b.addEventListener("click", function () { render(); });
+        return;
+      }
     }
     const { parts, query } = parseHash();
     let html;
