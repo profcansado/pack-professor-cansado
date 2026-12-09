@@ -122,20 +122,36 @@
   }
 
   // ---------- layout ----------
+  const NAV_ICONS = {
+    home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>',
+    materias: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>',
+    prompts: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>',
+    extras: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg>',
+    enem: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>',
+    logout: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>'
+  };
   function topbar(active) {
+    const on = (k) => active === k ? "active" : "";
     return `<header class="topbar${active === "home" ? " topbar-home" : ""}"><div class="topbar-inner">
       <a class="brand" href="#/"><span class="brand-mark">P</span>
         <span class="brand-name">Pack Professor Cansado<small>PLANEJAMENTOS BNCC</small></span></a>
       <form class="topbar-search" id="top-search"><input type="search" name="q" placeholder="Buscar planejamento, tema, matéria…" aria-label="Buscar"><button type="submit">Buscar</button></form>
-      <nav>
-        <a href="#/" class="${active === "home" ? "active" : ""}">Início</a>
-        <a href="#/materias" class="${active === "materias" ? "active" : ""}">Matérias</a>
-        <a href="#/prompts" class="${active === "prompts" ? "active" : ""}">Prompts</a>
-        <a href="#/extras" class="${active === "extras" ? "active" : ""}">Extras</a>
-        <a href="#/enem" class="${active === "enem" ? "active" : ""}">ENEM</a>
+      <nav class="topnav" aria-label="Navegação principal">
+        <a href="#/" class="${on("home")}">Início</a>
+        <a href="#/materias" class="${on("materias")}">Matérias</a>
+        <a href="#/prompts" class="${on("prompts")}">Prompts</a>
+        <a href="#/extras" class="${on("extras")}">Extras</a>
+        <a href="#/enem" class="${on("enem")}">ENEM</a>
       </nav>
-      <button class="btn-logout" id="btn-logout">Sair</button>
-    </div></header>`;
+      <button class="btn-logout" id="btn-logout" aria-label="Sair" title="Sair">${NAV_ICONS.logout}</button>
+    </div></header>
+    <nav class="bottomnav" aria-label="Navegação principal">
+      <a href="#/" class="${on("home")}">${NAV_ICONS.home}<span>Início</span></a>
+      <a href="#/materias" class="${on("materias")}">${NAV_ICONS.materias}<span>Matérias</span></a>
+      <a href="#/prompts" class="${on("prompts")}">${NAV_ICONS.prompts}<span>Prompts</span></a>
+      <a href="#/extras" class="${on("extras")}">${NAV_ICONS.extras}<span>Extras</span></a>
+      <a href="#/enem" class="${on("enem")}">${NAV_ICONS.enem}<span>ENEM</span></a>
+    </nav>`;
   }
   function footer() {
     const vols = (D.manifest && D.manifest.volumes) || [];

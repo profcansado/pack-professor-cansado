@@ -17,23 +17,28 @@ button{font-family:inherit;cursor:pointer}
 /* ---------- topo ---------- */
 .topbar{position:sticky;top:0;z-index:50;background:var(--indigo);color:#fff;
   box-shadow:0 2px 12px rgba(10,15,50,.25)}
-.topbar-inner{max-width:1080px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;gap:12px}
+.topbar-inner{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:10px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
-.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--yellow);color:var(--indigo);
-  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;flex:0 0 auto}
-.brand-name{font-weight:800;line-height:1.15;font-size:16px;white-space:nowrap}
-.brand-name small{display:block;font-weight:600;font-size:11px;color:#C7CEE9;letter-spacing:.4px}
+.brand-mark{width:32px;height:32px;border-radius:9px;background:var(--yellow);color:var(--indigo);
+  display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;flex:0 0 auto}
+.brand-name{font-weight:800;line-height:1.15;font-size:15px;white-space:nowrap}
+.brand-name small{display:block;font-weight:600;font-size:10px;color:#C7CEE9;letter-spacing:.4px}
 .topbar-search{flex:1;display:flex;min-width:0}
 .topbar-search input{flex:1;min-width:0;border:0;border-radius:999px 0 0 999px;padding:10px 14px;font-size:15px;outline:none;background:#fff;color:var(--ink)}
 .topbar-search button{border:0;border-radius:0 999px 999px 0;background:var(--yellow);color:var(--indigo);
   font-weight:800;padding:0 16px;font-size:15px}
-.topbar nav{display:flex;gap:4px}
-.topbar nav a{color:#DDE2F5;text-decoration:none;font-size:14px;font-weight:600;padding:8px 10px;border-radius:8px;white-space:nowrap}
+.topbar nav{display:flex;gap:2px}
+.topbar nav a{color:#DDE2F5;text-decoration:none;font-size:14px;font-weight:600;padding:7px 10px;border-radius:6px 6px 0 0;white-space:nowrap}
 .topbar nav a:hover{background:rgba(255,255,255,.12);color:#fff}
-.topbar nav a.active{background:var(--yellow);color:var(--indigo)}
-.btn-logout{background:transparent;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:999px;padding:7px 12px;font-size:13px;font-weight:600}
-.btn-logout:hover{background:rgba(255,255,255,.12)}
+.topbar nav a.active{background:transparent;color:var(--yellow);box-shadow:inset 0 -2px 0 var(--yellow)}
+.btn-logout{flex:0 0 auto;width:36px;height:36px;border:1px solid rgba(255,255,255,.28);border-radius:10px;
+  padding:0;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center}
+.btn-logout svg{width:19px;height:19px}
+.btn-logout:hover{background:rgba(255,255,255,.14)}
 .topbar-home .topbar-search{display:none}
+
+/* ---------- barra de navegação inferior (só no celular) ---------- */
+.bottomnav{display:none}
 
 /* ---------- layout ---------- */
 .wrap{max-width:1080px;margin:0 auto;padding:20px 16px 80px}
@@ -344,7 +349,7 @@ blockquote.x-quote{margin:14px 0;padding:12px 16px;background:#fff;border-left:5
 
 /* ---------- impressão da aula ---------- */
 @media print{
-  .topbar,.copybar,.lesson-tools,.lesson-nav,.footer,.crumbs,.toast,.diary-box .btn,#copy-diary-2{display:none!important}
+  .topbar,.bottomnav,.copybar,.lesson-tools,.lesson-nav,.footer,.crumbs,.toast,.diary-box .btn,#copy-diary-2{display:none!important}
   body{background:#fff}
   .wrap{max-width:100%;padding:0}
   .lesson-head,.lesson-body{border:0;box-shadow:none;padding:0;margin:0 0 16px;max-width:100%}
@@ -398,22 +403,27 @@ details.enem-details summary{cursor:pointer;font-weight:800;color:var(--indigo);
 
 /* ---------- responsivo ---------- */
 @media (max-width:760px){
-  .topbar-inner{flex-wrap:wrap}
+  .topbar-inner{flex-wrap:wrap;padding:8px 12px;gap:8px}
+  .brand-name small{display:none}
   .topbar-search{order:3;flex-basis:100%}
-  .topbar nav{margin-left:auto}
-  .topbar nav a{padding:11px 10px;font-size:13px;min-height:44px;display:inline-flex;align-items:center}
-  .btn-logout{min-height:44px;padding:9px 12px}
+  .topbar nav{display:none}
+  .bottomnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--indigo);
+    box-shadow:0 -2px 14px rgba(10,15,50,.35);padding:2px 2px calc(2px + env(safe-area-inset-bottom))}
+  .bottomnav a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    padding:7px 2px 6px;color:#C7CEE9;text-decoration:none;font-size:11px;font-weight:700;line-height:1;min-height:52px}
+  .bottomnav a svg{width:22px;height:22px}
+  .bottomnav a.active{color:var(--yellow);box-shadow:inset 0 2px 0 var(--yellow)}
   .hero{padding:26px 20px 24px;flex-direction:column;align-items:stretch}
   .hero-img{width:100%;max-height:190px;object-fit:cover}
   .chip-group-label{min-width:0;flex-basis:100%}
   .subject-head{flex-direction:column;align-items:flex-start}
   .subject-head-img{width:100%;max-height:170px;object-fit:cover}
   .hero h1{font-size:24px}
-  .wrap{padding:14px 12px 70px}
+  .wrap{padding:14px 12px 96px}
   .lesson-body{padding:20px 18px;font-size:16px}
   .lesson-head{padding:16px}
   .lesson-head h1{font-size:21px}
-  .copybar{top:132px}
+  .copybar{top:104px}
   .copybar .btn{flex:1 1 auto;justify-content:center}
   .btn{padding:11px 15px;font-size:14.5px}
   .x-cols{grid-template-columns:1fr;gap:6px}
