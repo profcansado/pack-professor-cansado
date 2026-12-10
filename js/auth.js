@@ -170,7 +170,7 @@ const PackAuth = (function () {
       try {
         const r = await authFetch("/auth/v1/recover", {
           method: "POST",
-          body: JSON.stringify({ email: String(email || "").trim().toLowerCase() })
+          body: JSON.stringify({ email: String(email || "").trim().toLowerCase(), redirect_to: "https://profcansado.github.io/pack-professor-cansado/" })
         });
         return { ok: r.ok, error: r.ok ? null : "network" };
       } catch (e) {
