@@ -168,9 +168,14 @@ const PackAuth = (function () {
     requestPasswordReset: async function (email) {
       if (!configured()) return { ok: false, error: "unconfigured" };
       try {
-        const r = await authFetch("/auth/v1/recover", {
+        // ATENÇÃO: no GoTrue o redirect_to vai na QUERY STRING,
+        // não no corpo — no corpo ele é ignorado e o link volta
+        // para a Site URL (página de vendas). Bug confirmado
+        // em 11/12/2026.
+        const destino = encodeURIComponent("https://profcansado.github.io/pack-professor-cansado/");
+        const r = await authFetch("/auth/v1/recover?redirect_to=" + destino, {
           method: "POST",
-          body: JSON.stringify({ email: String(email || "").trim().toLowerCase(), redirect_to: "https://profcansado.github.io/pack-professor-cansado/" })
+          body: JSON.stringify({ email: String(email || "").trim().toLowerCase() })
         });
         return { ok: r.ok, error: r.ok ? null : "network" };
       } catch (e) {
